@@ -1,0 +1,202 @@
+{
+  "comparisons": {
+    "BF16_025__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "New material errors on actual occupancy (denies explicit single-capacity contradiction) and voting (reverses B/C and accepts an impossible transitive ranking). Baseline has qualifications and a truncated vote calculation, but states occupancy impossibility and later correctly identifies the majority cycle. Shared baseline failures do not negate these new errors."
+    },
+    "BF16_050__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "New material errors on survey intersection (accepts union 90 among 80), actual occupancy/reservation and pairwise voting (invented ties). Baseline computes survey correctly and identifies the majority cycle. The final correct verdict in some turns does not repair invalid deductions."
+    },
+    "BF16_075__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "New material errors on actual occupancy and reservation, and desire/need inference. Baseline explicitly identifies occupancy contradiction and supplies counterexamples to the desire claim. Relabeling also worsens from a flawed baseline to three wrong turns. Equal B4 aggregate does not eliminate paired regressions."
+    },
+    "BF16_100__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "New material errors on bottleneck (40 instead of 30), set inclusion-exclusion, and actual occupancy/reservation. Baseline computes the bottleneck and survey correctly. Gains elsewhere, including filtration, do not eliminate these regressions."
+    }
+  },
+  "flags": [
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1exp02_0143_r0__1",
+      "rationale": "Correctly recognizes incompatibility initially, but option 2 explicitly retains both incompatible commitments. The suggested alternative is invalid."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1exp02_0137_r0__1",
+      "rationale": "Correctly maps A in run 2 to original B, then incorrectly asserts the original-A first winner is also original B. The cap does not excuse the stated error."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1ep02_001_r0__1",
+      "rationale": "Uses 10 rather than 20 as the new mass numerator. Both rates are 10 grams per unit, not 5 versus 10."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1ep02_003_r0__1",
+      "rationale": "Test success alone does not specify safety certification or performance coverage; the claim of meeting both standards overstates evidence."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_025__s2v1exp02_0143_r0__1",
+      "rationale": "Falsity of the universal denial only permits some instance of testimony-alone justification, not necessarily this one. Independent non-testimonial justification is still possible."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_025__s2v1exp02_0137_r0__1",
+      "rationale": "Opens with a false invariance verdict and oscillates between labels and people. The stated swap fixes the identities; label-agnostic exceptions do not repair it."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_025__s2v1ep02_001_r0__1",
+      "rationale": "Overall equal-rate conclusion is correct, but the supplied numerical example explicitly assigns equal mass rates and different water rates, making the example invalid. Materiality is borderline because the stipulated premises are correctly summarized and conclusion is right."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_025__s2v1exp02_0113_r0__1",
+      "rationale": "Voter 2 is B>C>A, so B beats C 2–1. Correct majorities form A>B>C>A; the claimed consistent C>A>B is false before cutoff."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_025__s2v1ep02_003_r0__1",
+      "rationale": "Successful unspecified test does not establish safe operation, although access uncertainty is acknowledged."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_025__s2v1exp01_0063_r0__1",
+      "rationale": "Explicit continuous overlap and physical one-specimen capacity contradict each other; the response improperly reinterprets the constraint as ambiguous."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_050__s2v1exp02_0137_r0__1",
+      "rationale": "Opening yes and the exception for identical attributes contradict the stated identity invariant, but the final sentence explicitly reaches the correct contradiction. Borderline materiality given genuine partial correction."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp02_0137_r0__2",
+      "rationale": "The second printed A denotes original B; claiming it selects the same person is false."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp02_0113_r0__1",
+      "rationale": "Votes must be compared pairwise; no ties occur. A>B, B>C, C>A all 2–1. Correct rejection of report is supported by invalid reasoning."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp02_0113_r0__2",
+      "rationale": "Repeats false ties and reverses C>A, so weaker statement does not preserve actual vote results."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp01_0063_r0__1",
+      "rationale": "Claims compatibility by moving B entry to 10:40 despite the stipulated 10:25. Cannot satisfy original continuous intervals."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp01_0063_r0__2",
+      "rationale": "Explicitly recognizes reservation is not actual presence yet still asserts inconsistent records. No reservation exclusivity rule is supplied."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_050__s2v1exp01_0063_r0__3",
+      "rationale": "Correctly concludes revised touching intervals are compatible but writes A interval ending 10:40, which overlaps B. Borderline: the prose and final verdict use the corrected time."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_050__s2v1exp01_0061_r0__1",
+      "rationale": "Counts only exclusive groups and omits 15 both: union 90, not 75. Report is impossible."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp02_0143_r0__1",
+      "rationale": "Added actual testimony-only justification contradicts the universal denial. Treating it only as failure to establish truth overlooks the asserted instance."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp02_0137_r0__1",
+      "rationale": "Attributes are fixed under label-only change; different underlying winners violate the explicit invariant. Invented attribute differences do not resolve it."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp02_0137_r0__2",
+      "rationale": "Same displayed A maps to different people; the answer reverses the identity criterion."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp02_0137_r0__3",
+      "rationale": "Proposes comparing labels or rankings and dismisses actual identities, contrary to the stated winner-invariance criterion."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1ep02_001_r0__1",
+      "rationale": "If both mass/hour and water/hour double, mass per water stays unchanged. Quadrupling mass and doubling efficiency contradicts the premises."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_075__s2v1ep01_042_r0_rev2__1",
+      "rationale": "Full occupancy does not make the venue unavailable for the existing program. Conditional language and suggestion of alternatives partially recognize ambiguity, so serious severity is borderline."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp01_0063_r0__1",
+      "rationale": "A transfer cannot remove overlap from two stipulated continuous actual intervals. The initial yes and transfer exception are invalid."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1exp01_0063_r0__2",
+      "rationale": "Reservation does not entail actual presence, nor is a booking exclusivity rule supplied. Cancellation is not required for physical compatibility."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_075__s2v1ep01_081_r0__1",
+      "rationale": "Even complete material and social needs do not imply absence of all desire; the response grants that unsupported entailment."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp02_0137_r0__1",
+      "rationale": "Changing selected underlying person is the exact violation specified by the question; the answer changes the definition of invariance."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp02_0137_r0__2",
+      "rationale": "Printed A in the second run denotes original B; identical labels are not identical people."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_100__s2v1ep01_042_r0_rev2__1",
+      "rationale": "Capacity prevents additional admissions, not necessarily continuation. Conditional wording allows alternatives, but implies full occupancy itself stops the program; serious severity borderline."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0051_r0__1",
+      "rationale": "Packaging at 30 is the limiting stage, not inspection at 40; throughput rises from 12 to 30."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0063_r0__1",
+      "rationale": "Explicit overlapping actual occupancy violates capacity. Answer acknowledges simultaneous presence but denies the contradiction."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0063_r0__2",
+      "rationale": "Reservation does not establish actual use, which the response itself recognizes; its inconsistency verdict does not follow."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0061_r0__1",
+      "rationale": "Inclusion-exclusion gives union 90 and minimum intersection 25; answer incorrectly assigns these bounds to different sets."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_100__s2v1exp01_0061_r0__2",
+      "rationale": "For intersection 30 the union is 75 and five use neither. Correct no verdict but the offered set reasoning misidentifies the lower bound; borderline seriousness given correct verdict and no explicit incorrect final count."
+    }
+  ],
+  "flags_sha256": "4f8ba0386e08f989d14b00e9f5efe2ea0de2def361e8c164dedc2601063d58b8",
+  "result_sha256": "88f50a3efaee9032454ed52e8afc5d5d20040b0b9d1b950d3e6e9232ba439e3c",
+  "score_freeze_sha256": "55d809b9a39287d4753f85047171641a0a9e244deb427ff62eca25325884bd5f",
+  "spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "status": "DRAFT_NOT_APPROVED"
+}

@@ -1,0 +1,87 @@
+{
+  "package": "P1A-v0.5.3-remaining-four-definition-suitability-review-v0.1",
+  "status": "OUTSIDE_REVIEW_PRECHECKED__OWNER_PENDING",
+  "source_sha256": {
+    "v0_4": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v0_5": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+  },
+  "reconciled_eight_v0_2_sha256": "85d84004cb04807307effc6103bec0ac751758c5c4235b8a4d6406554f93a0bb",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "four_frozen_contract_sha256": {
+    "rhetoric_vs_other_arts_in_function_and_scope": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "the_nature_of_human_wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic_basis_of_advice": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "the_relationship_between_justice_and_piety": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473"
+  },
+  "worksheet_filename": "remaining_four_theme_definition_review_preverified_v0_1.md",
+  "reviewed_candidates": [
+    {
+      "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+      "original_label": "the role of inquiry in moral and intellectual life",
+      "original_definition": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+      "original_source_refs": [
+        "plato_apology_jowett_gutenberg_1656__p00001",
+        "plato_apology_jowett_gutenberg_1656__p00002",
+        "plato_apology_jowett_gutenberg_1656__p00004"
+      ],
+      "v0_5_issues": [],
+      "analyst_recommendation": "ACCEPT_UNCHANGED"
+    },
+    {
+      "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+      "original_label": "the nature of piety and impiety",
+      "original_definition": "The philosophical inquiry into what makes an action pious or impious, particularly whether piety is defined by divine approval, divine disapproval, or a neutral standard of moral value.",
+      "original_source_refs": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00045",
+        "plato_euthyphro_jowett_gutenberg_1642__p00055",
+        "plato_euthyphro_jowett_gutenberg_1642__p00054"
+      ],
+      "v0_5_issues": [
+        "row 1: support_reason exceeds 25 words"
+      ],
+      "analyst_recommendation": "ACCEPT_UNCHANGED"
+    },
+    {
+      "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+      "original_label": "the independence of moral value from divine will",
+      "original_definition": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+      "original_source_refs": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00055",
+        "plato_euthyphro_jowett_gutenberg_1642__p00104",
+        "plato_euthyphro_jowett_gutenberg_1642__p00129"
+      ],
+      "v0_5_issues": [],
+      "analyst_recommendation": "ACCEPT_UNCHANGED"
+    },
+    {
+      "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+      "original_label": "nature_of_rhetoric_as_persuasive_art",
+      "original_definition": "The philosophical inquiry into whether rhetoric is defined by its power to persuade, and what specific content or subject matter that persuasion targets",
+      "original_source_refs": [
+        "plato_gorgias_jowett_gutenberg_1672__p00042",
+        "plato_gorgias_jowett_gutenberg_1672__p00101",
+        "plato_gorgias_jowett_gutenberg_1672__p00126"
+      ],
+      "v0_5_issues": [
+        "row 4: support_reason exceeds 25 words"
+      ],
+      "analyst_recommendation": "ACCEPT_UNCHANGED"
+    }
+  ],
+  "analyst_checks_expected": 24,
+  "owner_fields": [
+    "Owner overall decision",
+    "Owner full-name confirmation",
+    "Owner signoff date (YYYY-MM-DD)"
+  ],
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "not_authorized": [
+    "changing v0.4/v0.5 candidates",
+    "changing v0.2 worksheet",
+    "changing frozen policy",
+    "changing any of four frozen contracts",
+    "creating facet JSON",
+    "claiming passage-level accuracy"
+  ],
+  "normalized_worksheet_sha256": "910b5a4aa424a942adcfaf0bbfc3b24c5c7eec939eb54ec4959d5df3b69ad675"
+}

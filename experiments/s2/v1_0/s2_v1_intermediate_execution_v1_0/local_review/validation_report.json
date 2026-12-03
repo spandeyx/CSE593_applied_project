@@ -1,0 +1,13 @@
+{
+  "status": "LOCAL_VALIDATION_PASS_SOL_PREFLIGHT_AND_GPU_SMOKE_PENDING",
+  "approved_manifest_sha256": "84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4",
+  "freeze_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+  "local_regression_tests_passed": 8,
+  "cpu_causal_ignore_index_test": "PASS",
+  "reproducible_compile": "PASS",
+  "training_executed": false,
+  "actual_tokenizer_test": "PENDING_SOL",
+  "gpu_smoke": "PENDING_SOL",
+  "development_inference": "NOT_RUN",
+  "private_benchmark_read": false
+}

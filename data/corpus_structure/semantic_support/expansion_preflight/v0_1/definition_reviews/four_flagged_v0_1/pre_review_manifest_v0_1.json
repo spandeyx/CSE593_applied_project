@@ -1,0 +1,56 @@
+{
+  "review_id": "P1A_v0_5_3_four_flagged_theme_definition_review_v0_1",
+  "status": "ASSISTANT_PRE_REVIEW__OWNER_SIGNOFF_PENDING",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "source_files": {
+    "v0_4": {
+      "filename": "p1a_theme_candidates_v0.4_smoke.jsonl",
+      "sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    "v0_5": {
+      "filename": "p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+      "sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    }
+  },
+  "worksheet_filename": "four_flagged_theme_definition_review_preverified_v0_1.md",
+  "analyst_recommendations": [
+    {
+      "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+      "original_theme_label": "the relationship between knowledge and belief",
+      "original_definition": "A tension over whether belief in divine or abstract entities implies belief in gods, and whether such belief constitutes genuine knowledge or mere superstition",
+      "prior_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "new_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "proposed_replacement_definition_review_only": "A philosophical inquiry into whether belief in divine or spiritual agencies entails belief in gods, and what, if anything, that inference establishes about the relationship between belief and knowledge.",
+      "v0_5_evidence_refinement_issues_count": 4
+    },
+    {
+      "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+      "original_theme_label": "nature_of_virtue",
+      "original_definition": "The fundamental quality or essence of virtue that underlies moral excellence in various contexts, including courage, desire, and fear.",
+      "prior_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "new_recommendation": "ACCEPT_UNCHANGED",
+      "proposed_replacement_definition_review_only": null,
+      "v0_5_evidence_refinement_issues_count": 0
+    },
+    {
+      "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+      "original_theme_label": "courage_as_multifaceted_quality",
+      "original_definition": "The diverse manifestations of courage in different contexts—such as in battle, in poverty, in fear, and in resistance to desires—rather than a single, uniform trait.",
+      "prior_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "new_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "proposed_replacement_definition_review_only": "An examination of the varied circumstances in which courage may be displayed—including battle, poverty, fear, and resistance to desires—without restricting courage to a single kind of action or situation.",
+      "v0_5_evidence_refinement_issues_count": 0
+    },
+    {
+      "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02",
+      "original_theme_label": "knowledge_vs_belief_in_arts_and_discourse",
+      "original_definition": "The tension between knowledge and belief as distinct states, and whether persuasion in arts like rhetoric produces true knowledge or only false belief without understanding",
+      "prior_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "new_recommendation": "REVISE_AS_SEPARATE_VERSION",
+      "proposed_replacement_definition_review_only": "An inquiry into the distinction between knowledge and belief, which may be true or false, and whether rhetorical persuasion conveys knowledge or produces belief without knowledge.",
+      "v0_5_evidence_refinement_issues_count": 0
+    }
+  ],
+  "rights": "No modification to original candidates, frozen policies, frozen contracts or previous review artifact.",
+  "review_body_sha256_before_signoff": "439f0bc8c2983e05483fa758b67f97fbbc85f4448342d7afd1f116db68add73d"
+}

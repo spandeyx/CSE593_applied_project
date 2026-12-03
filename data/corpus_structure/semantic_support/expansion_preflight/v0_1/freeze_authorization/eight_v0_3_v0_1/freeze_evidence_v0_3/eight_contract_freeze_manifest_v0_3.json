@@ -1,0 +1,65 @@
+{
+  "attestation_sha256": {
+    "courage_as_multifaceted_quality": "b003a37d66c62f6894cea36bee5b141c443bc7035ded078069bc5bdbfd4aba2f",
+    "knowledge_vs_belief_in_arts_and_discourse": "b0f4332f6088a284704b1eda8658056ae6bdd6894e0568f59ad88de76c25aab7",
+    "nature_of_rhetoric_as_persuasive_art": "016e91e35424952ef3c87cedc99276a4b908ea77668de04d4ec77a176171428d",
+    "nature_of_virtue": "d7ac0a6b55ddadabcc8429317ed223a629b177628017cd456aa497521a2220f9",
+    "the_independence_of_moral_value_from_divine_will": "357299a0feb452ed876f1fbe4873372ccecb3be1b68c369711fa5ca190ae3e2d",
+    "the_nature_of_piety_and_impiety": "a75c1b5d0909f28ffd4a4c8bbcc886de75e7b1a0f2e13ba45b2ca768738186bc",
+    "the_relationship_between_knowledge_and_belief": "3acd98db5188510a2199414d1538e6d1e72c9012f2032788a4ca20804f5c4d9f",
+    "the_role_of_inquiry_in_moral_and_intellectual_life": "b90ebb48cf4757950cdfb6687a3e1ef20b81eb0fcb1c3844c8fcabcad13ce376"
+  },
+  "contracts": [
+    {
+      "contract_sha256": "497288adfed729c90c274c57bb7b7970e0d5fb047fec539e0b40e5435a77d575",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/courage_as_multifaceted_quality/p1a_v0_5_3_theme_facet_contract_courage_as_multifaceted_quality_v0_3.json",
+      "theme_id": "courage_as_multifaceted_quality"
+    },
+    {
+      "contract_sha256": "e2a44bc158405c68dae7052a2cdf8613c325b1764fcf2e6130a967673073d626",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/knowledge_vs_belief_in_arts_and_discourse/p1a_v0_5_3_theme_facet_contract_knowledge_vs_belief_in_arts_and_discourse_v0_3.json",
+      "theme_id": "knowledge_vs_belief_in_arts_and_discourse"
+    },
+    {
+      "contract_sha256": "07a60ab781bcdcfbf711799a9b9efb0f6ebe8c502c938ee4a52e318462f42076",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/nature_of_rhetoric_as_persuasive_art/p1a_v0_5_3_theme_facet_contract_nature_of_rhetoric_as_persuasive_art_v0_3.json",
+      "theme_id": "nature_of_rhetoric_as_persuasive_art"
+    },
+    {
+      "contract_sha256": "5fc89cd96ac71c42ec947733337c0320447587da9e62448db8b9b51bfa0ee8b4",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/nature_of_virtue/p1a_v0_5_3_theme_facet_contract_nature_of_virtue_v0_3.json",
+      "theme_id": "nature_of_virtue"
+    },
+    {
+      "contract_sha256": "ff1fdb56adb5d3426bfb0b86d608cae639b9ea61463b31d15f1fa090dd914762",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/the_independence_of_moral_value_from_divine_will/p1a_v0_5_3_theme_facet_contract_the_independence_of_moral_value_from_divine_will_v0_3.json",
+      "theme_id": "the_independence_of_moral_value_from_divine_will"
+    },
+    {
+      "contract_sha256": "c253e5a0901c2d2060d3d5c0fa23430b91f28a1f9d1661a090fdbf42e9739277",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/the_nature_of_piety_and_impiety/p1a_v0_5_3_theme_facet_contract_the_nature_of_piety_and_impiety_v0_3.json",
+      "theme_id": "the_nature_of_piety_and_impiety"
+    },
+    {
+      "contract_sha256": "c76ef2bb2e3723efe50d4c55bb594c3fcb7090fdc0fefed3538ed6dce1e35fd8",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/the_relationship_between_knowledge_and_belief/p1a_v0_5_3_theme_facet_contract_the_relationship_between_knowledge_and_belief_v0_3.json",
+      "theme_id": "the_relationship_between_knowledge_and_belief"
+    },
+    {
+      "contract_sha256": "58b57358325c63f68acade820001ee4ad1240e84fbe44eac3e518de379fa535a",
+      "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/the_role_of_inquiry_in_moral_and_intellectual_life/p1a_v0_5_3_theme_facet_contract_the_role_of_inquiry_in_moral_and_intellectual_life_v0_3.json",
+      "theme_id": "the_role_of_inquiry_in_moral_and_intellectual_life"
+    }
+  ],
+  "decision": "FROZEN",
+  "limitations": [
+    "Development-set-informed only",
+    "Passage-level semantic accuracy unmeasured"
+  ],
+  "manifest_version": "v0.1",
+  "owner_confirmation": "Sarthak Pandey",
+  "owner_signoff_date": "2026-11-21",
+  "owner_signoff_sha256": "15831c11eccfa515948f238df83e5847a7be6a512fdddf2ce1559d7402e32a84",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "readiness_report_sha256": "936a8c34ae4fe4aba47052d41b37e1d564a167d4d4dd4ad1ec38f7f46922867d"
+}

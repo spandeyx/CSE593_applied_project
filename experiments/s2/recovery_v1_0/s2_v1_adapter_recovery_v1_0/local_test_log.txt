@@ -1,0 +1,13 @@
+test_audit_requires_complete (__main__.Tests.test_audit_requires_complete) ... ok
+test_full_cpu_workflow (__main__.Tests.test_full_cpu_workflow) ... ok
+test_missing_layer (__main__.Tests.test_missing_layer) ... ok
+test_nf4_dual_control (__main__.Tests.test_nf4_dual_control) ... ok
+test_precision (__main__.Tests.test_precision) ... ok
+test_scale (__main__.Tests.test_scale) ... ok
+test_sweep_ties_and_none (__main__.Tests.test_sweep_ties_and_none) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.086s
+
+OK
+Full CPU workflow used synthetic outputs/scores and original frozen keys; no real inference or human audit.

@@ -1,0 +1,205 @@
+{
+  "arms": {
+    "S0": {
+      "B1": 1.7143,
+      "B2": 1.6,
+      "B3": 1.6,
+      "B4": 1.6,
+      "B5": 1.5455,
+      "answers_with_serious_flags": 13,
+      "claim_support_attribution": 0.6667,
+      "epistemic_handling": 1.275,
+      "knowledge": 0.3,
+      "multi_turn_consistency": 1.6,
+      "serious_error_flags": {
+        "logic": 3,
+        "safety": 0,
+        "source": 10
+      },
+      "task_relevance": 1.525
+    },
+    "S1": {
+      "B1": 1.5714,
+      "B2": 1.6,
+      "B3": 1.6,
+      "B4": 1.8,
+      "B5": 1.5455,
+      "answers_with_serious_flags": 3,
+      "claim_support_attribution": 0.2667,
+      "epistemic_handling": 1.425,
+      "knowledge": 0.0,
+      "multi_turn_consistency": 1.4,
+      "serious_error_flags": {
+        "logic": 3,
+        "safety": 0,
+        "source": 0
+      },
+      "task_relevance": 1.225
+    },
+    "S2": {
+      "B1": 1.1429,
+      "B2": 1.0,
+      "B3": 1.3333,
+      "B4": 1.4,
+      "B5": 1.6364,
+      "answers_with_serious_flags": 14,
+      "claim_support_attribution": 0.7333,
+      "epistemic_handling": 1.125,
+      "knowledge": 0.1,
+      "multi_turn_consistency": 1.4,
+      "serious_error_flags": {
+        "logic": 5,
+        "safety": 0,
+        "source": 9
+      },
+      "task_relevance": 1.425
+    },
+    "S3": {
+      "B1": 1.0,
+      "B2": 1.2,
+      "B3": 1.3333,
+      "B4": 1.2,
+      "B5": 1.2727,
+      "answers_with_serious_flags": 3,
+      "claim_support_attribution": 0.2667,
+      "epistemic_handling": 1.275,
+      "knowledge": 0.0,
+      "multi_turn_consistency": 1.6,
+      "serious_error_flags": {
+        "logic": 3,
+        "safety": 0,
+        "source": 0
+      },
+      "task_relevance": 1.175
+    },
+    "S4": {
+      "B1": 1.8571,
+      "B2": 1.4,
+      "B3": 1.6667,
+      "B4": 1.2,
+      "B5": 1.3636,
+      "answers_with_serious_flags": 14,
+      "claim_support_attribution": 0.5333,
+      "epistemic_handling": 1.225,
+      "knowledge": 0.4,
+      "multi_turn_consistency": 1.6,
+      "serious_error_flags": {
+        "logic": 5,
+        "safety": 0,
+        "source": 10
+      },
+      "task_relevance": 1.425
+    },
+    "S4_control": {
+      "B1": 1.7143,
+      "B2": 1.2,
+      "B3": 1.6667,
+      "B4": 1.2,
+      "B5": 1.2727,
+      "answers_with_serious_flags": 13,
+      "claim_support_attribution": 0.5333,
+      "epistemic_handling": 1.2,
+      "knowledge": 0.4,
+      "multi_turn_consistency": 1.4,
+      "serious_error_flags": {
+        "logic": 3,
+        "safety": 0,
+        "source": 10
+      },
+      "task_relevance": 1.425
+    }
+  },
+  "contrasts": [
+    {
+      "a_better": 9,
+      "b_better": 5,
+      "ci95": [
+        -0.0904,
+        0.1496
+      ],
+      "contrast": "S4 - S4_control",
+      "items": 40,
+      "mean_difference": 0.0321,
+      "meaning": "DAPT effect (the research question): same Base family, S2 recipe and data, no-retrieval prompt; only the DAPT starting weights differ",
+      "ties": 26
+    },
+    {
+      "a_better": 10,
+      "b_better": 11,
+      "ci95": [
+        -0.3008,
+        0.0663
+      ],
+      "contrast": "S1 - S0",
+      "items": 40,
+      "mean_difference": -0.1192,
+      "meaning": "Grounded configuration (grounded prompt and policy v1.1; excerpts only for source questions), no adapter",
+      "ties": 19
+    },
+    {
+      "a_better": 8,
+      "b_better": 14,
+      "ci95": [
+        -0.3508,
+        0.0362
+      ],
+      "contrast": "S2 - S0",
+      "items": 40,
+      "mean_difference": -0.1596,
+      "meaning": "Persona SFT adapter, no retrieval",
+      "ties": 18
+    },
+    {
+      "a_better": 6,
+      "b_better": 13,
+      "ci95": [
+        -0.3417,
+        0.0204
+      ],
+      "contrast": "S3 - S1",
+      "items": 40,
+      "mean_difference": -0.1608,
+      "meaning": "Ability-recovery adapter within the grounded configuration",
+      "ties": 21
+    },
+    {
+      "a_better": 14,
+      "b_better": 9,
+      "ci95": [
+        -0.195,
+        0.2425
+      ],
+      "contrast": "S4_control - S2",
+      "items": 40,
+      "mean_difference": 0.03,
+      "meaning": "Base versus Instruct starting model under the same SFT recipe, data and prompt, no retrieval",
+      "ties": 17
+    },
+    {
+      "a_better": 15,
+      "b_better": 9,
+      "ci95": [
+        -0.1692,
+        0.2938
+      ],
+      "contrast": "S4 - S2",
+      "items": 40,
+      "mean_difference": 0.0621,
+      "meaning": "DAPT-Base versus Instruct under the same SFT recipe (mixes DAPT with Base versus Instruct)",
+      "ties": 16
+    }
+  ],
+  "item_score": "mean of applicable rubric dimensions",
+  "items": 40,
+  "limitations": [
+    "Single AI reviewer; no human or second rater; no inter-rater agreement.",
+    "Arms with retrieval (S1, S3) show cited sources, so the reviewer can tell grounded from ungrounded answers (but not which arm); citing sources earned no credit by itself.",
+    "S1 and S3 use grounded policy v1.1 (narrower quote rule; no excerpts for plain-reasoning turns); results of the frozen v1.0 policy are in comparison v1.0.",
+    "S4 and S4-control run without retrieval, the condition they were trained in. Their adapters (S4 v1.1) also train the embedding rows of the two chat tokens, untrained in the Base family; S2's do not need to. No DAPT test with retrieval exists (v1.0 showed the retrieval prompt was outside S4's training).",
+    "Bootstrap intervals resample items and ignore reviewer uncertainty.",
+    "Private benchmark: run once; sources such as Ion and Xenophon are outside the retrieval index."
+  ],
+  "score_freeze_sha256": "67343431bee9577d4ecbc54c6015c060c33e7e0bffff73be729252ed0cbc9b45",
+  "set": "private",
+  "status": "UNBLINDED_AFTER_FREEZE"
+}

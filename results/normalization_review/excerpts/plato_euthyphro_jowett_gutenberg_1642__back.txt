@@ -1,0 +1,500 @@
+000619: punished, but they argue about the fact of who the evil-doer is, and
+000620: what he did and when?
+000621: 
+000622: EUTHYPHRO: True.
+000623: 
+000624: SOCRATES: And the gods are in the same case, if as you assert they
+000625: quarrel about just and unjust, and some of them say while others deny
+000626: that injustice is done among them. For surely neither God nor man will
+000627: ever venture to say that the doer of injustice is not to be punished?
+000628: 
+000629: EUTHYPHRO: That is true, Socrates, in the main.
+000630: 
+000631: SOCRATES: But they join issue about the particulars--gods and men alike;
+000632: and, if they dispute at all, they dispute about some act which is called
+000633: in question, and which by some is affirmed to be just, by others to be
+000634: unjust. Is not that true?
+000635: 
+000636: EUTHYPHRO: Quite true.
+000637: 
+000638: SOCRATES: Well then, my dear friend Euthyphro, do tell me, for my better
+000639: instruction and information, what proof have you that in the opinion of
+000640: all the gods a servant who is guilty of murder, and is put in chains by
+000641: the master of the dead man, and dies because he is put in chains before
+000642: he who bound him can learn from the interpreters of the gods what he
+000643: ought to do with him, dies unjustly; and that on behalf of such an one
+000644: a son ought to proceed against his father and accuse him of murder. How
+000645: would you show that all the gods absolutely agree in approving of his
+000646: act? Prove to me that they do, and I will applaud your wisdom as long as
+000647: I live.
+000648: 
+000649: EUTHYPHRO: It will be a difficult task; but I could make the matter very
+000650: clear indeed to you.
+000651: 
+000652: SOCRATES: I understand; you mean to say that I am not so quick of
+000653: apprehension as the judges: for to them you will be sure to prove that
+000654: the act is unjust, and hateful to the gods.
+000655: 
+000656: EUTHYPHRO: Yes indeed, Socrates; at least if they will listen to me.
+000657: 
+000658: SOCRATES: But they will be sure to listen if they find that you are a
+000659: good speaker. There was a notion that came into my mind while you were
+000660: speaking; I said to myself: 'Well, and what if Euthyphro does prove to
+000661: me that all the gods regarded the death of the serf as unjust, how do I
+000662: know anything more of the nature of piety and impiety? for granting that
+000663: this action may be hateful to the gods, still piety and impiety are not
+000664: adequately defined by these distinctions, for that which is hateful
+000665: to the gods has been shown to be also pleasing and dear to them.' And
+000666: therefore, Euthyphro, I do not ask you to prove this; I will suppose, if
+000667: you like, that all the gods condemn and abominate such an action. But I
+000668: will amend the definition so far as to say that what all the gods hate
+000669: is impious, and what they love pious or holy; and what some of them
+000670: love and others hate is both or neither. Shall this be our definition of
+000671: piety and impiety?
+000672: 
+000673: EUTHYPHRO: Why not, Socrates?
+000674: 
+000675: SOCRATES: Why not! certainly, as far as I am concerned, Euthyphro, there
+000676: is no reason why not. But whether this admission will greatly assist you
+000677: in the task of instructing me as you promised, is a matter for you to
+000678: consider.
+000679: 
+000680: EUTHYPHRO: Yes, I should say that what all the gods love is pious and
+000681: holy, and the opposite which they all hate, impious.
+000682: 
+000683: SOCRATES: Ought we to enquire into the truth of this, Euthyphro, or
+000684: simply to accept the mere statement on our own authority and that of
+000685: others? What do you say?
+000686: 
+000687: EUTHYPHRO: We should enquire; and I believe that the statement will
+000688: stand the test of enquiry.
+000689: 
+000690: SOCRATES: We shall know better, my good friend, in a little while. The
+000691: point which I should first wish to understand is whether the pious or
+000692: holy is beloved by the gods because it is holy, or holy because it is
+000693: beloved of the gods.
+000694: 
+000695: EUTHYPHRO: I do not understand your meaning, Socrates.
+000696: 
+000697: SOCRATES: I will endeavour to explain: we, speak of carrying and we
+000698: speak of being carried, of leading and being led, seeing and being seen.
+000699: You know that in all such cases there is a difference, and you know also
+000700: in what the difference lies?
+000701: 
+000702: EUTHYPHRO: I think that I understand.
+000703: 
+000704: SOCRATES: And is not that which is beloved distinct from that which
+000705: loves?
+000706: 
+000707: EUTHYPHRO: Certainly.
+000708: 
+000709: SOCRATES: Well; and now tell me, is that which is carried in this state
+000710: of carrying because it is carried, or for some other reason?
+000711: 
+000712: EUTHYPHRO: No; that is the reason.
+000713: 
+000714: SOCRATES: And the same is true of what is led and of what is seen?
+000715: 
+000716: EUTHYPHRO: True.
+000717: 
+000718: SOCRATES: And a thing is not seen because it is visible, but conversely,
+000719: visible because it is seen; nor is a thing led because it is in the
+000720: state of being led, or carried because it is in the state of being
+000721: carried, but the converse of this. And now I think, Euthyphro, that
+000722: my meaning will be intelligible; and my meaning is, that any state of
+000723: action or passion implies previous action or passion. It does not become
+000724: because it is becoming, but it is in a state of becoming because it
+000725: becomes; neither does it suffer because it is in a state of suffering,
+000726: but it is in a state of suffering because it suffers. Do you not agree?
+000727: 
+000728: EUTHYPHRO: Yes.
+000729: 
+000730: SOCRATES: Is not that which is loved in some state either of becoming or
+000731: suffering?
+000732: 
+000733: EUTHYPHRO: Yes.
+000734: 
+000735: SOCRATES: And the same holds as in the previous instances; the state of
+000736: being loved follows the act of being loved, and not the act the state.
+000737: 
+000738: EUTHYPHRO: Certainly.
+000739: 
+000740: SOCRATES: And what do you say of piety, Euthyphro: is not piety,
+000741: according to your definition, loved by all the gods?
+000742: 
+000743: EUTHYPHRO: Yes.
+000744: 
+000745: SOCRATES: Because it is pious or holy, or for some other reason?
+000746: 
+000747: EUTHYPHRO: No, that is the reason.
+000748: 
+000749: SOCRATES: It is loved because it is holy, not holy because it is loved?
+000750: 
+000751: EUTHYPHRO: Yes.
+000752: 
+000753: SOCRATES: And that which is dear to the gods is loved by them, and is in
+000754: a state to be loved of them because it is loved of them?
+000755: 
+000756: EUTHYPHRO: Certainly.
+000757: 
+000758: SOCRATES: Then that which is dear to the gods, Euthyphro, is not holy,
+000759: nor is that which is holy loved of God, as you affirm; but they are two
+000760: different things.
+000761: 
+000762: EUTHYPHRO: How do you mean, Socrates?
+000763: 
+000764: SOCRATES: I mean to say that the holy has been acknowledged by us to be
+000765: loved of God because it is holy, not to be holy because it is loved.
+000766: 
+000767: EUTHYPHRO: Yes.
+000768: 
+000769: SOCRATES: But that which is dear to the gods is dear to them because it
+000770: is loved by them, not loved by them because it is dear to them.
+000771: 
+000772: EUTHYPHRO: True.
+000773: 
+000774: SOCRATES: But, friend Euthyphro, if that which is holy is the same with
+000775: that which is dear to God, and is loved because it is holy, then that
+000776: which is dear to God would have been loved as being dear to God; but if
+000777: that which is dear to God is dear to him because loved by him, then that
+000778: which is holy would have been holy because loved by him. But now you see
+000779: that the reverse is the case, and that they are quite different from
+000780: one another. For one (theophiles) is of a kind to be loved cause it
+000781: is loved, and the other (osion) is loved because it is of a kind to
+000782: be loved. Thus you appear to me, Euthyphro, when I ask you what is
+000783: the essence of holiness, to offer an attribute only, and not the
+000784: essence--the attribute of being loved by all the gods. But you still
+000785: refuse to explain to me the nature of holiness. And therefore, if you
+000786: please, I will ask you not to hide your treasure, but to tell me once
+000787: more what holiness or piety really is, whether dear to the gods or not
+000788: (for that is a matter about which we will not quarrel); and what is
+000789: impiety?
+000790: 
+000791: EUTHYPHRO: I really do not know, Socrates, how to express what I mean.
+000792: For somehow or other our arguments, on whatever ground we rest them,
+000793: seem to turn round and walk away from us.
+000794: 
+000795: SOCRATES: Your words, Euthyphro, are like the handiwork of my ancestor
+000796: Daedalus; and if I were the sayer or propounder of them, you might say
+000797: that my arguments walk away and will not remain fixed where they are
+000798: placed because I am a descendant of his. But now, since these notions
+000799: are your own, you must find some other gibe, for they certainly, as you
+000800: yourself allow, show an inclination to be on the move.
+000801: 
+000802: EUTHYPHRO: Nay, Socrates, I shall still say that you are the Daedalus
+000803: who sets arguments in motion; not I, certainly, but you make them
+000804: move or go round, for they would never have stirred, as far as I am
+000805: concerned.
+000806: 
+000807: SOCRATES: Then I must be a greater than Daedalus: for whereas he only
+000808: made his own inventions to move, I move those of other people as well.
+000809: And the beauty of it is, that I would rather not. For I would give the
+000810: wisdom of Daedalus, and the wealth of Tantalus, to be able to detain
+000811: them and keep them fixed. But enough of this. As I perceive that you are
+000812: lazy, I will myself endeavour to show you how you might instruct me in
+000813: the nature of piety; and I hope that you will not grudge your labour.
+000814: Tell me, then--Is not that which is pious necessarily just?
+000815: 
+000816: EUTHYPHRO: Yes.
+000817: 
+000818: SOCRATES: And is, then, all which is just pious? or, is that which is
+000819: pious all just, but that which is just, only in part and not all, pious?
+000820: 
+000821: EUTHYPHRO: I do not understand you, Socrates.
+000822: 
+000823: SOCRATES: And yet I know that you are as much wiser than I am, as you
+000824: are younger. But, as I was saying, revered friend, the abundance of your
+000825: wisdom makes you lazy. Please to exert yourself, for there is no
+000826: real difficulty in understanding me. What I mean I may explain by an
+000827: illustration of what I do not mean. The poet (Stasinus) sings--
+000828: 
+000829: 'Of Zeus, the author and creator of all these things, You will not tell:
+000830: for where there is fear there is also reverence.'
+000831: 
+000832: Now I disagree with this poet. Shall I tell you in what respect?
+000833: 
+000834: EUTHYPHRO: By all means.
+000835: 
+000836: SOCRATES: I should not say that where there is fear there is also
+000837: reverence; for I am sure that many persons fear poverty and disease, and
+000838: the like evils, but I do not perceive that they reverence the objects of
+000839: their fear.
+000840: 
+000841: EUTHYPHRO: Very true.
+000842: 
+000843: SOCRATES: But where reverence is, there is fear; for he who has a
+000844: feeling of reverence and shame about the commission of any action, fears
+000845: and is afraid of an ill reputation.
+000846: 
+000847: EUTHYPHRO: No doubt.
+000848: 
+000849: SOCRATES: Then we are wrong in saying that where there is fear there
+000850: is also reverence; and we should say, where there is reverence there is
+000851: also fear. But there is not always reverence where there is fear; for
+000852: fear is a more extended notion, and reverence is a part of fear, just as
+000853: the odd is a part of number, and number is a more extended notion than
+000854: the odd. I suppose that you follow me now?
+000855: 
+000856: EUTHYPHRO: Quite well.
+000857: 
+000858: SOCRATES: That was the sort of question which I meant to raise when
+000859: I asked whether the just is always the pious, or the pious always the
+000860: just; and whether there may not be justice where there is not piety; for
+000861: justice is the more extended notion of which piety is only a part. Do
+000862: you dissent?
+000863: 
+000864: EUTHYPHRO: No, I think that you are quite right.
+000865: 
+000866: SOCRATES: Then, if piety is a part of justice, I suppose that we should
+000867: enquire what part? If you had pursued the enquiry in the previous cases;
+000868: for instance, if you had asked me what is an even number, and what part
+000869: of number the even is, I should have had no difficulty in replying,
+000870: a number which represents a figure having two equal sides. Do you not
+000871: agree?
+000872: 
+000873: EUTHYPHRO: Yes, I quite agree.
+000874: 
+000875: SOCRATES: In like manner, I want you to tell me what part of justice
+000876: is piety or holiness, that I may be able to tell Meletus not to do me
+000877: injustice, or indict me for impiety, as I am now adequately instructed
+000878: by you in the nature of piety or holiness, and their opposites.
+000879: 
+000880: EUTHYPHRO: Piety or holiness, Socrates, appears to me to be that part of
+000881: justice which attends to the gods, as there is the other part of justice
+000882: which attends to men.
+000883: 
+000884: SOCRATES: That is good, Euthyphro; yet still there is a little point
+000885: about which I should like to have further information, What is the
+000886: meaning of 'attention'? For attention can hardly be used in the same
+000887: sense when applied to the gods as when applied to other things. For
+000888: instance, horses are said to require attention, and not every person is
+000889: able to attend to them, but only a person skilled in horsemanship. Is it
+000890: not so?
+000891: 
+000892: EUTHYPHRO: Certainly.
+000893: 
+000894: SOCRATES: I should suppose that the art of horsemanship is the art of
+000895: attending to horses?
+000896: 
+000897: EUTHYPHRO: Yes.
+000898: 
+000899: SOCRATES: Nor is every one qualified to attend to dogs, but only the
+000900: huntsman?
+000901: 
+000902: EUTHYPHRO: True.
+000903: 
+000904: SOCRATES: And I should also conceive that the art of the huntsman is the
+000905: art of attending to dogs?
+000906: 
+000907: EUTHYPHRO: Yes.
+000908: 
+000909: SOCRATES: As the art of the oxherd is the art of attending to oxen?
+000910: 
+000911: EUTHYPHRO: Very true.
+000912: 
+000913: SOCRATES: In like manner holiness or piety is the art of attending to
+000914: the gods?--that would be your meaning, Euthyphro?
+000915: 
+000916: EUTHYPHRO: Yes.
+000917: 
+000918: SOCRATES: And is not attention always designed for the good or benefit
+000919: of that to which the attention is given? As in the case of horses,
+000920: you may observe that when attended to by the horseman's art they are
+000921: benefited and improved, are they not?
+000922: 
+000923: EUTHYPHRO: True.
+000924: 
+000925: SOCRATES: As the dogs are benefited by the huntsman's art, and the oxen
+000926: by the art of the oxherd, and all other things are tended or attended
+000927: for their good and not for their hurt?
+000928: 
+000929: EUTHYPHRO: Certainly, not for their hurt.
+000930: 
+000931: SOCRATES: But for their good?
+000932: 
+000933: EUTHYPHRO: Of course.
+000934: 
+000935: SOCRATES: And does piety or holiness, which has been defined to be the
+000936: art of attending to the gods, benefit or improve them? Would you say
+000937: that when you do a holy act you make any of the gods better?
+000938: 
+000939: EUTHYPHRO: No, no; that was certainly not what I meant.
+000940: 
+000941: SOCRATES: And I, Euthyphro, never supposed that you did. I asked you the
+000942: question about the nature of the attention, because I thought that you
+000943: did not.
+000944: 
+000945: EUTHYPHRO: You do me justice, Socrates; that is not the sort of
+000946: attention which I mean.
+000947: 
+000948: SOCRATES: Good: but I must still ask what is this attention to the gods
+000949: which is called piety?
+000950: 
+000951: EUTHYPHRO: It is such, Socrates, as servants show to their masters.
+000952: 
+000953: SOCRATES: I understand--a sort of ministration to the gods.
+000954: 
+000955: EUTHYPHRO: Exactly.
+000956: 
+000957: SOCRATES: Medicine is also a sort of ministration or service, having in
+000958: view the attainment of some object--would you not say of health?
+000959: 
+000960: EUTHYPHRO: I should.
+000961: 
+000962: SOCRATES: Again, there is an art which ministers to the ship-builder
+000963: with a view to the attainment of some result?
+000964: 
+000965: EUTHYPHRO: Yes, Socrates, with a view to the building of a ship.
+000966: 
+000967: SOCRATES: As there is an art which ministers to the house-builder with a
+000968: view to the building of a house?
+000969: 
+000970: EUTHYPHRO: Yes.
+000971: 
+000972: SOCRATES: And now tell me, my good friend, about the art which ministers
+000973: to the gods: what work does that help to accomplish? For you must surely
+000974: know if, as you say, you are of all men living the one who is best
+000975: instructed in religion.
+000976: 
+000977: EUTHYPHRO: And I speak the truth, Socrates.
+000978: 
+000979: SOCRATES: Tell me then, oh tell me--what is that fair work which the
+000980: gods do by the help of our ministrations?
+000981: 
+000982: EUTHYPHRO: Many and fair, Socrates, are the works which they do.
+000983: 
+000984: SOCRATES: Why, my friend, and so are those of a general. But the chief
+000985: of them is easily told. Would you not say that victory in war is the
+000986: chief of them?
+000987: 
+000988: EUTHYPHRO: Certainly.
+000989: 
+000990: SOCRATES: Many and fair, too, are the works of the husbandman, if I
+000991: am not mistaken; but his chief work is the production of food from the
+000992: earth?
+000993: 
+000994: EUTHYPHRO: Exactly.
+000995: 
+000996: SOCRATES: And of the many and fair things done by the gods, which is the
+000997: chief or principal one?
+000998: 
+000999: EUTHYPHRO: I have told you already, Socrates, that to learn all these
+001000: things accurately will be very tiresome. Let me simply say that piety or
+001001: holiness is learning how to please the gods in word and deed, by prayers
+001002: and sacrifices. Such piety is the salvation of families and states,
+001003: just as the impious, which is unpleasing to the gods, is their ruin and
+001004: destruction.
+001005: 
+001006: SOCRATES: I think that you could have answered in much fewer words the
+001007: chief question which I asked, Euthyphro, if you had chosen. But I see
+001008: plainly that you are not disposed to instruct me--clearly not: else why,
+001009: when we reached the point, did you turn aside? Had you only answered
+001010: me I should have truly learned of you by this time the nature of
+001011: piety. Now, as the asker of a question is necessarily dependent on the
+001012: answerer, whither he leads I must follow; and can only ask again, what
+001013: is the pious, and what is piety? Do you mean that they are a sort of
+001014: science of praying and sacrificing?
+001015: 
+001016: EUTHYPHRO: Yes, I do.
+001017: 
+001018: SOCRATES: And sacrificing is giving to the gods, and prayer is asking of
+001019: the gods?
+001020: 
+001021: EUTHYPHRO: Yes, Socrates.
+001022: 
+001023: SOCRATES: Upon this view, then, piety is a science of asking and giving?
+001024: 
+001025: EUTHYPHRO: You understand me capitally, Socrates.
+001026: 
+001027: SOCRATES: Yes, my friend; the reason is that I am a votary of your
+001028: science, and give my mind to it, and therefore nothing which you say
+001029: will be thrown away upon me. Please then to tell me, what is the nature
+001030: of this service to the gods? Do you mean that we prefer requests and
+001031: give gifts to them?
+001032: 
+001033: EUTHYPHRO: Yes, I do.
+001034: 
+001035: SOCRATES: Is not the right way of asking to ask of them what we want?
+001036: 
+001037: EUTHYPHRO: Certainly.
+001038: 
+001039: SOCRATES: And the right way of giving is to give to them in return what
+001040: they want of us. There would be no meaning in an art which gives to any
+001041: one that which he does not want.
+001042: 
+001043: EUTHYPHRO: Very true, Socrates.
+001044: 
+001045: SOCRATES: Then piety, Euthyphro, is an art which gods and men have of
+001046: doing business with one another?
+001047: 
+001048: EUTHYPHRO: That is an expression which you may use, if you like.
+001049: 
+001050: SOCRATES: But I have no particular liking for anything but the truth. I
+001051: wish, however, that you would tell me what benefit accrues to the gods
+001052: from our gifts. There is no doubt about what they give to us; for there
+001053: is no good thing which they do not give; but how we can give any good
+001054: thing to them in return is far from being equally clear. If they give
+001055: everything and we give nothing, that must be an affair of business in
+001056: which we have very greatly the advantage of them.
+001057: 
+001058: EUTHYPHRO: And do you imagine, Socrates, that any benefit accrues to the
+001059: gods from our gifts?
+001060: 
+001061: SOCRATES: But if not, Euthyphro, what is the meaning of gifts which are
+001062: conferred by us upon the gods?
+001063: 
+001064: EUTHYPHRO: What else, but tributes of honour; and, as I was just now
+001065: saying, what pleases them?
+001066: 
+001067: SOCRATES: Piety, then, is pleasing to the gods, but not beneficial or
+001068: dear to them?
+001069: 
+001070: EUTHYPHRO: I should say that nothing could be dearer.
+001071: 
+001072: SOCRATES: Then once more the assertion is repeated that piety is dear to
+001073: the gods?
+001074: 
+001075: EUTHYPHRO: Certainly.
+001076: 
+001077: SOCRATES: And when you say this, can you wonder at your words not
+001078: standing firm, but walking away? Will you accuse me of being the
+001079: Daedalus who makes them walk away, not perceiving that there is another
+001080: and far greater artist than Daedalus who makes them go round in a
+001081: circle, and he is yourself; for the argument, as you will perceive,
+001082: comes round to the same point. Were we not saying that the holy or
+001083: pious was not the same with that which is loved of the gods? Have you
+001084: forgotten?
+001085: 
+001086: EUTHYPHRO: I quite remember.
+001087: 
+001088: SOCRATES: And are you not saying that what is loved of the gods is holy;
+001089: and is not this the same as what is dear to them--do you see?
+001090: 
+001091: EUTHYPHRO: True.
+001092: 
+001093: SOCRATES: Then either we were wrong in our former assertion; or, if we
+001094: were right then, we are wrong now.
+001095: 
+001096: EUTHYPHRO: One of the two must be true.
+001097: 
+001098: SOCRATES: Then we must begin again and ask, What is piety? That is an
+001099: enquiry which I shall never be weary of pursuing as far as in me lies;
+001100: and I entreat you not to scorn me, but to apply your mind to the utmost,
+001101: and tell me the truth. For, if any man knows, you are he; and therefore
+001102: I must detain you, like Proteus, until you tell. If you had not
+001103: certainly known the nature of piety and impiety, I am confident that
+001104: you would never, on behalf of a serf, have charged your aged father with
+001105: murder. You would not have run such a risk of doing wrong in the sight
+001106: of the gods, and you would have had too much respect for the opinions
+001107: of men. I am sure, therefore, that you know the nature of piety and
+001108: impiety. Speak out then, my dear Euthyphro, and do not hide your
+001109: knowledge.
+001110: 
+001111: EUTHYPHRO: Another time, Socrates; for I am in a hurry, and must go now.
+001112: 
+001113: SOCRATES: Alas! my companion, and will you leave me in despair? I was
+001114: hoping that you would instruct me in the nature of piety and impiety;
+001115: and then I might have cleared myself of Meletus and his indictment. I
+001116: would have told him that I had been enlightened by Euthyphro, and had
+001117: given up rash innovations and speculations, in which I indulged only
+001118: through ignorance, and that now I am about to lead a better life.

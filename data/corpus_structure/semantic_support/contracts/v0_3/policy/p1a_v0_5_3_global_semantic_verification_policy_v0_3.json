@@ -1,0 +1,217 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_GlobalSemanticVerificationPolicy",
+  "schema_version": "v0.3",
+  "policy_id": "P1A_v0.5.3_global_semantic_verification",
+  "purpose": "Shared semantic verification, context, evidence, aggregation, workflow, provenance, and versioning rules inherited by every P1A Evidence v0.5.3 theme-facet contract.",
+  "semantic_labels": [
+    "DIRECT_SUPPORT",
+    "QUALIFIED_SUPPORT",
+    "CONTEXT_REQUIRED",
+    "CHALLENGES",
+    "RELATED_ONLY",
+    "NO_SUPPORT"
+  ],
+  "theme_types": {
+    "INQUIRY": {
+      "definition": "A theme framed as a question, comparison, issue, tension, or area of inquiry without requiring one determinate propositional answer.",
+      "facet_relations": [
+        "SUPPORTED",
+        "NOT_ESTABLISHED"
+      ],
+      "challenge_mode": "THEME_LEVEL_ONLY",
+      "theme_level_challenge_definition": "PRESENT only when the authorized passage context explicitly denies or undermines a presupposition or framing required for the frozen inquiry to apply as written. A negative characterization of the subject, disagreement with one possible answer, or failure to establish a facet is not a theme-level challenge.",
+      "theme_level_challenge_target_required": true
+    },
+    "PROPOSITION": {
+      "definition": "A theme that asserts a substantive proposition whose truth or correctness may be supported or contradicted by textual evidence.",
+      "facet_relations": [
+        "SUPPORTED",
+        "CHALLENGED",
+        "NOT_ESTABLISHED"
+      ],
+      "challenge_mode": "DECISIVE_OBLIGATION_OR_THEME_LEVEL",
+      "theme_level_challenge_definition": "PRESENT when the authorized passage context explicitly contradicts, rejects, undermines, or supplies counterevidence against the proposition as a whole.",
+      "theme_level_challenge_target_required": true
+    }
+  },
+  "context_policy": {
+    "levels": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "maximum_context_level": "C2",
+    "context_sufficiency_values": [
+      "SUFFICIENT",
+      "CONTEXT_REQUIRED"
+    ],
+    "context_required_definition": "Use CONTEXT_REQUIRED only when indispensable local discourse is missing such that the relation to the frozen theme cannot responsibly be adjudicated at the current context level. Context that is merely useful, clarifying, or convenient is insufficient.",
+    "reason_codes": [
+      "ANAPHORA_DEIXIS",
+      "ELLIPTICAL_REPLY",
+      "ARGUMENT_DEPENDENCY",
+      "SPEAKER_QUOTATION_AMBIGUITY",
+      "CHUNK_BOUNDARY_TRUNCATION",
+      "LOCAL_DISCOURSE_DEPENDENCY"
+    ],
+    "record_invariants": {
+      "when_CONTEXT_REQUIRED": {
+        "context_reason_code": "EXACTLY_ONE_VALID_REASON_CODE",
+        "facet_judgments": "EMPTY_LIST",
+        "theme_level_challenge": null,
+        "theme_level_challenge_target": null,
+        "theme_level_challenge_evidence_span": null,
+        "theme_relevance": null,
+        "final_label": "CONTEXT_REQUIRED"
+      },
+      "when_SUFFICIENT": {
+        "context_reason_code": null,
+        "facet_judgments": "EXACTLY_ONE_JUDGMENT_PER_THEME_FACET"
+      }
+    }
+  },
+  "evidence_policy": {
+    "authorized_context_only": true,
+    "outside_knowledge_may_not_supply_missing_evidence": true,
+    "SUPPORTED": {
+      "evidence_span": "REQUIRED_EXACT_LITERAL_SUBSTRING"
+    },
+    "CHALLENGED": {
+      "evidence_span": "REQUIRED_EXACT_LITERAL_SUBSTRING"
+    },
+    "NOT_ESTABLISHED": {
+      "evidence_span": null
+    },
+    "theme_level_challenge_PRESENT": {
+      "theme_level_challenge_target": "REQUIRED_SHORT_DESCRIPTION_OF_CHALLENGED_FRAMING_OR_PRESUPPOSITION",
+      "theme_level_challenge_evidence_span": "REQUIRED_EXACT_LITERAL_SUBSTRING"
+    },
+    "theme_level_challenge_ABSENT": {
+      "theme_level_challenge_target": null,
+      "theme_level_challenge_evidence_span": null
+    },
+    "same_span_multiple_facets": "Permitted only when the same literal span independently establishes each distinct facet."
+  },
+  "relevance_policy": {
+    "evaluation_condition": "Evaluate theme_relevance only after context_sufficiency == SUFFICIENT, no CHALLENGES condition is true, and zero decisive obligations are SUPPORTED.",
+    "values": [
+      "RELATED",
+      "UNRELATED"
+    ],
+    "RELATED": "The passage substantively discusses, characterizes, compares, questions, or otherwise engages the subject matter of the frozen theme but establishes no decisive obligation. Isolated theme words, names, or incidental lexical overlap are insufficient.",
+    "UNRELATED": "The passage has no substantive semantic relation to the frozen theme beyond incidental word or entity overlap.",
+    "otherwise": "theme_relevance MUST be null"
+  },
+  "facet_and_obligation_policy": {
+    "facet_roles": [
+      "REQUIRED",
+      "ONE_OF",
+      "NONDECISIVE"
+    ],
+    "REQUIRED": "A semantic component necessary for DIRECT_SUPPORT. Its relation is evaluated independently.",
+    "ONE_OF": "A member of an alternative group. Group logic determines whether the decisive obligation is satisfied.",
+    "NONDECISIVE": "May be recorded for analysis but cannot independently change the six-way semantic label.",
+    "required_one_of_group_aggregation": {
+      "SUPPORTED": "At least one legitimate group member is SUPPORTED.",
+      "CHALLENGED": "PROPOSITION themes only: every legitimate group member is CHALLENGED.",
+      "NOT_ESTABLISHED": "No legitimate member is SUPPORTED and the group does not meet the CHALLENGED rule."
+    }
+  },
+  "challenge_policy": {
+    "INQUIRY": {
+      "facet_level_CHALLENGED_allowed": false,
+      "final_CHALLENGES_condition": "theme_level_challenge == PRESENT",
+      "guardrails": [
+        "Missing facet evidence is not a challenge.",
+        "A negative characterization of the subject is not by itself a challenge.",
+        "Disagreement with one possible answer to the inquiry is not by itself a challenge."
+      ]
+    },
+    "PROPOSITION": {
+      "facet_level_CHALLENGED_allowed": true,
+      "final_CHALLENGES_condition": "theme_level_challenge == PRESENT OR any decisive obligation == CHALLENGED"
+    }
+  },
+  "deterministic_aggregation": {
+    "precedence": [
+      "CONTEXT_REQUIRED",
+      "CHALLENGES",
+      "DIRECT_SUPPORT",
+      "QUALIFIED_SUPPORT",
+      "RELATED_ONLY",
+      "NO_SUPPORT"
+    ],
+    "rules": {
+      "CONTEXT_REQUIRED": "context_sufficiency == CONTEXT_REQUIRED",
+      "CHALLENGES": "(theme_type == INQUIRY AND theme_level_challenge == PRESENT) OR (theme_type == PROPOSITION AND (theme_level_challenge == PRESENT OR any decisive obligation == CHALLENGED))",
+      "DIRECT_SUPPORT": "context_sufficiency == SUFFICIENT AND no CHALLENGES condition is true AND all decisive obligations == SUPPORTED",
+      "QUALIFIED_SUPPORT": "context_sufficiency == SUFFICIENT AND no CHALLENGES condition is true AND at least one decisive obligation == SUPPORTED AND not all decisive obligations == SUPPORTED",
+      "RELATED_ONLY": "context_sufficiency == SUFFICIENT AND no CHALLENGES condition is true AND zero decisive obligations == SUPPORTED AND theme_relevance == RELATED",
+      "NO_SUPPORT": "context_sufficiency == SUFFICIENT AND no CHALLENGES condition is true AND zero decisive obligations == SUPPORTED AND theme_relevance == UNRELATED"
+    },
+    "final_label_source": "DETERMINISTIC_CODE_ONLY",
+    "llm_may_not_override_final_label": true
+  },
+  "workflow_policy": {
+    "states": [
+      "RESOLVED",
+      "CONTEXT_ESCALATION_REQUIRED",
+      "HUMAN_REVIEW"
+    ],
+    "rules": {
+      "CONTEXT_ESCALATION_REQUIRED": "Use when final_label == CONTEXT_REQUIRED and context_level is C0 or C1.",
+      "HUMAN_REVIEW": "Use when context remains required at C2, or when a structural validation error, model/verifier disagreement, invalid evidence span, or ambiguous contract application cannot be resolved automatically.",
+      "RESOLVED": "Use only when the semantic label is deterministically resolved and no human-review trigger remains."
+    },
+    "human_review_is_semantic_label": false
+  },
+  "output_record_policy": {
+    "always_present_fields": [
+      "item_id",
+      "theme_id",
+      "theme_contract_sha256",
+      "global_policy_sha256",
+      "context_level",
+      "context_sufficiency",
+      "context_reason_code",
+      "facet_judgments",
+      "theme_level_challenge",
+      "theme_level_challenge_target",
+      "theme_level_challenge_evidence_span",
+      "theme_relevance",
+      "final_label",
+      "workflow_state"
+    ],
+    "facet_judgment_fields": [
+      "facet_id",
+      "relation",
+      "evidence_span"
+    ],
+    "null_and_empty_semantics": {
+      "context_reason_code": "Exactly one valid reason code iff CONTEXT_REQUIRED; otherwise null.",
+      "facet_judgments": "Empty iff CONTEXT_REQUIRED; otherwise exactly one judgment for every theme facet.",
+      "theme_level_challenge": "null iff CONTEXT_REQUIRED; otherwise PRESENT or ABSENT.",
+      "theme_level_challenge_target": "Non-null iff theme_level_challenge == PRESENT; otherwise null.",
+      "theme_level_challenge_evidence_span": "Exact span iff theme_level_challenge == PRESENT; otherwise null.",
+      "theme_relevance": "RELATED or UNRELATED only when relevance_policy.evaluation_condition is met; otherwise null."
+    }
+  },
+  "provenance_policy": {
+    "development_exposure_values": [
+      "UNSEEN_HELD_OUT",
+      "DEVELOPMENT_SET_INFORMED",
+      "UNKNOWN"
+    ],
+    "manual_review_exposure_recorded_separately": true,
+    "rule": "A theme contract may be DEVELOPMENT_SET_INFORMED and still be used for development/calibration, but it must not be represented as held-out evidence. Final validation requires a separately frozen unseen evaluation set and contracts whose exposure status is truthfully recorded."
+  },
+  "freeze_and_versioning_policy": {
+    "approval_state_is_external_to_hashed_json": true,
+    "approval_artifact": "SEPARATE_HUMAN_SIGNOFF",
+    "hash_algorithm": "SHA-256_OF_EXACT_FILE_BYTES",
+    "approved_hashed_bytes_must_not_be_edited": true,
+    "global_policy_semantic_change_requires_new_version_and_hash": true,
+    "theme_contract_semantic_change_requires_new_version_and_hash": true,
+    "theme_contract_must_reference_exact_global_policy_sha256": true
+  }
+}

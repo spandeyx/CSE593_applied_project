@@ -1,0 +1,12 @@
+{
+  "blind_sha256": "adcb64202ad5c555badd8e9e625fae371a9f94a62d415668cea5e67b6675b66e",
+  "count": 75,
+  "frozen_utc": "2026-11-29T19:40:10.565115+00:00",
+  "keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+  "limitation": "Process separation depends on reviewer not seeing mapping; freeze alone does not prove blindness.",
+  "provenance_sha256": "3d8f4756ca9efaec917eba33a4905248e7b7bef0220d09165f3cd2cff8b78bda",
+  "result_sha256": "11340f3bd7c4fbbcf4f78d14a8264c1608b63f26514af445d861473c3913d356",
+  "score_sha256": "955662e5880cc3e318f0daed996d7cb4821b3bf94bcd7e54da93fd6ac78be941",
+  "scoring_code_sha256": "68bc230990091cc5da6210ae4aff489167effaf4333b5523716dc50d488ef0b2",
+  "status": "BLINDED_SCORES_FROZEN_BEFORE_UNBLIND"
+}

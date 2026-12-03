@@ -1,0 +1,265 @@
+{
+  "validation_status": "PASS",
+  "contract_definition": "A philosophical inquiry into whether human beings can possess true wisdom, and what it means to know that one knows nothing",
+  "sha256": {
+    "policy": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+    "rhetoric": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "worksheet": "75c118274f2a266ab9c892a17efd24b3eec7ad7c526b5f6bb37d59d0e099996e"
+  },
+  "check_counts": {
+    "passed": 46,
+    "failed": 0,
+    "total": 46
+  },
+  "test_counts": {
+    "global_aggregation": 198,
+    "global_one_of": 6,
+    "workflow": 7,
+    "wisdom_aggregation": 9,
+    "wisdom_context": 18,
+    "record_positive": 27,
+    "record_rejections": 22
+  },
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "sha256 exact bytes policy",
+      "status": "PASS",
+      "detail": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+    },
+    {
+      "name": "sha256 exact bytes rhetoric",
+      "status": "PASS",
+      "detail": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674"
+    },
+    {
+      "name": "sha256 exact bytes wisdom",
+      "status": "PASS",
+      "detail": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8"
+    },
+    {
+      "name": "sha256 exact bytes v04",
+      "status": "PASS",
+      "detail": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    {
+      "name": "sha256 exact bytes v05",
+      "status": "PASS",
+      "detail": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    },
+    {
+      "name": "sha256 exact bytes worksheet",
+      "status": "PASS",
+      "detail": "75c118274f2a266ab9c892a17efd24b3eec7ad7c526b5f6bb37d59d0e099996e"
+    },
+    {
+      "name": "adjacent checksum manifest policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "adjacent checksum manifest rhetoric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "adjacent checksum manifest wisdom",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy identity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy labels",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy types and INQUIRY statuses",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy no facet-level INQUIRY challenged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy context reason codes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy deterministic label precedence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "LLM cannot override labels",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy workflow",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "freeze is external to policy JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "contract contains no mutable freeze state",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "policy contains no mutable freeze state",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "rhetoric remains intact and refers to frozen policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "wisdom uses exact frozen policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "contract schema and identity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "unaltered original definition",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "source candidate metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exactly one matching candidate in each source",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "definition and label preserved v0.4 to v0.5 to contract",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "original candidate remains unreviewed structurally valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "two and only two required facets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "F1 exact accepted wording",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "F2 exact accepted wording",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "operational boundaries preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "formula F1 AND F2; no alternatives/nondecisive",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "obligations exactly F1/F2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "development provenance truthful",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "review basis agrees with accepted worksheet",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "human worksheet decision/date preserved byte-for-byte",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "project source matches verified snapshot: p1a_theme_candidates_v0.4_smoke.jsonl",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "project source matches verified snapshot: p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen global policy aggregation regression",
+      "status": "PASS",
+      "detail": "198 cases; failures=0"
+    },
+    {
+      "name": "ONE_OF policy regression (even though wisdom has none)",
+      "status": "PASS",
+      "detail": "6 cases; failures=0"
+    },
+    {
+      "name": "workflow transitions regression",
+      "status": "PASS",
+      "detail": "7 cases; failures=0"
+    },
+    {
+      "name": "wisdom two-facet exhaustive aggregation",
+      "status": "PASS",
+      "detail": "9 states; failures=0"
+    },
+    {
+      "name": "wisdom context gate + six reason codes at C0-C2",
+      "status": "PASS",
+      "detail": "18 cases; failures=0"
+    },
+    {
+      "name": "valid synthetic output records accepted",
+      "status": "PASS",
+      "detail": "27 cases; failures=0"
+    },
+    {
+      "name": "invalid synthetic records rejected",
+      "status": "PASS",
+      "detail": "22 negative cases; missed=[]"
+    }
+  ],
+  "environment": {
+    "host": "sol-login05",
+    "os": "Linux-4.18.0-553.172.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "python": "3.11.17"
+  },
+  "scope": "structural/hash/provenance and synthetic deterministic-policy compatibility only; no passage/LLM semantic evaluation; no freeze approval"
+}

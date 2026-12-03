@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: MENO
+000009: 
+000010: by Plato
+000011: 
+000012: Translated by Benjamin Jowett
+000013: 
+000014: 
+000015: 
+000016: 
+000017: INTRODUCTION.
+000018: 
+000019: This Dialogue begins abruptly with a question of Meno, who asks,
+000020: 'whether virtue can be taught.' Socrates replies that he does not as yet
+000021: know what virtue is, and has never known anyone who did. 'Then he cannot
+000022: have met Gorgias when he was at Athens.' Yes, Socrates had met him, but
+000023: he has a bad memory, and has forgotten what Gorgias said. Will Meno tell
+000024: him his own notion, which is probably not very different from that of
+000025: Gorgias? 'O yes--nothing easier: there is the virtue of a man, of a
+000026: woman, of an old man, and of a child; there is a virtue of every age and
+000027: state of life, all of which may be easily described.'
+000028: 
+000029: Socrates reminds Meno that this is only an enumeration of the virtues
+000030: and not a definition of the notion which is common to them all. In a
+000031: second attempt Meno defines virtue to be 'the power of command.' But to
+000032: this, again, exceptions are taken. For there must be a virtue of those
+000033: who obey, as well as of those who command; and the power of command must
+000034: be justly or not unjustly exercised. Meno is very ready to admit that
+000035: justice is virtue: 'Would you say virtue or a virtue, for there are
+000036: other virtues, such as courage, temperance, and the like; just as round
+000037: is a figure, and black and white are colours, and yet there are other
+000038: figures and other colours. Let Meno take the examples of figure and
+000039: colour, and try to define them.' Meno confesses his inability, and after
+000040: a process of interrogation, in which Socrates explains to him the
+000041: nature of a 'simile in multis,' Socrates himself defines figure as 'the
+000042: accompaniment of colour.' But some one may object that he does not know
+000043: the meaning of the word 'colour;' and if he is a candid friend, and not
+000044: a mere disputant, Socrates is willing to furnish him with a simpler and
+000045: more philosophical definition, into which no disputed word is allowed to
+000046: intrude: 'Figure is the limit of form.' Meno imperiously insists that
+000047: he must still have a definition of colour. Some raillery follows; and
+000048: at length Socrates is induced to reply, 'that colour is the effluence of
+000049: form, sensible, and in due proportion to the sight.' This definition is
+000050: exactly suited to the taste of Meno, who welcomes the familiar language
+000051: of Gorgias and Empedocles. Socrates is of opinion that the more abstract
+000052: or dialectical definition of figure is far better.
+000053: 
+000054: Now that Meno has been made to understand the nature of a general
+000055: definition, he answers in the spirit of a Greek gentleman, and in the
+000056: words of a poet, 'that virtue is to delight in things honourable, and to
+000057: have the power of getting them.' This is a nearer approximation than
+000058: he has yet made to a complete definition, and, regarded as a piece
+000059: of proverbial or popular morality, is not far from the truth. But the
+000060: objection is urged, 'that the honourable is the good,' and as every one
+000061: equally desires the good, the point of the definition is contained in
+000062: the words, 'the power of getting them.' 'And they must be got justly or
+000063: with justice.' The definition will then stand thus: 'Virtue is the power
+000064: of getting good with justice.' But justice is a part of virtue, and
+000065: therefore virtue is the getting of good with a part of virtue. The
+000066: definition repeats the word defined.
+000067: 
+000068: Meno complains that the conversation of Socrates has the effect of a
+000069: torpedo's shock upon him. When he talks with other persons he has plenty
+000070: to say about virtue; in the presence of Socrates, his thoughts desert
+000071: him. Socrates replies that he is only the cause of perplexity in others,
+000072: because he is himself perplexed. He proposes to continue the enquiry.
+000073: But how, asks Meno, can he enquire either into what he knows or into
+000074: what he does not know? This is a sophistical puzzle, which, as Socrates
+000075: remarks, saves a great deal of trouble to him who accepts it. But the
+000076: puzzle has a real difficulty latent under it, to which Socrates will
+000077: endeavour to find a reply. The difficulty is the origin of knowledge:--
+000078: 
+000079: He has heard from priests and priestesses, and from the poet Pindar, of
+000080: an immortal soul which is born again and again in successive periods of
+000081: existence, returning into this world when she has paid the penalty of
+000082: ancient crime, and, having wandered over all places of the upper and
+000083: under world, and seen and known all things at one time or other, is by
+000084: association out of one thing capable of recovering all. For nature is
+000085: of one kindred; and every soul has a seed or germ which may be developed
+000086: into all knowledge. The existence of this latent knowledge is further
+000087: proved by the interrogation of one of Meno's slaves, who, in the skilful
+000088: hands of Socrates, is made to acknowledge some elementary relations
+000089: of geometrical figures. The theorem that the square of the diagonal
+000090: is double the square of the side--that famous discovery of primitive
+000091: mathematics, in honour of which the legendary Pythagoras is said to
+000092: have sacrificed a hecatomb--is elicited from him. The first step in the
+000093: process of teaching has made him conscious of his own ignorance. He
+000094: has had the 'torpedo's shock' given him, and is the better for the
+000095: operation. But whence had the uneducated man this knowledge? He had
+000096: never learnt geometry in this world; nor was it born with him; he must
+000097: therefore have had it when he was not a man. And as he always either was
+000098: or was not a man, he must have always had it. (Compare Phaedo.)
+000099: 
+000100: After Socrates has given this specimen of the true nature of teaching,
+000101: the original question of the teachableness of virtue is renewed. Again
+000102: he professes a desire to know 'what virtue is' first. But he is willing
+000103: to argue the question, as mathematicians say, under an hypothesis. He
+000104: will assume that if virtue is knowledge, then virtue can be taught.
+000105: (This was the stage of the argument at which the Protagoras concluded.)
+000106: 
+000107: Socrates has no difficulty in showing that virtue is a good, and
+000108: that goods, whether of body or mind, must be under the direction of
+000109: knowledge. Upon the assumption just made, then, virtue is teachable. But
+000110: where are the teachers? There are none to be found. This is extremely
+000111: discouraging. Virtue is no sooner discovered to be teachable, than the
+000112: discovery follows that it is not taught. Virtue, therefore, is and is
+000113: not teachable.
+000114: 
+000115: In this dilemma an appeal is made to Anytus, a respectable and
+000116: well-to-do citizen of the old school, and a family friend of Meno,
+000117: who happens to be present. He is asked 'whether Meno shall go to the
+000118: Sophists and be taught.' The suggestion throws him into a rage. 'To
+000119: whom, then, shall Meno go?' asks Socrates. To any Athenian gentleman--to
+000120: the great Athenian statesmen of past times. Socrates replies here, as
+000121: elsewhere (Laches, Prot.), that Themistocles, Pericles, and other great
+000122: men, had sons to whom they would surely, if they could have done so,
+000123: have imparted their own political wisdom; but no one ever heard that
+000124: these sons of theirs were remarkable for anything except riding and
+000125: wrestling and similar accomplishments. Anytus is angry at the imputation
+000126: which is cast on his favourite statesmen, and on a class to which he
+000127: supposes himself to belong; he breaks off with a significant hint. The
+000128: mention of another opportunity of talking with him, and the suggestion
+000129: that Meno may do the Athenian people a service by pacifying him, are
+000130: evident allusions to the trial of Socrates.
+000131: 
+000132: Socrates returns to the consideration of the question 'whether virtue is
+000133: teachable,' which was denied on the ground that there are no teachers of
+000134: it: (for the Sophists are bad teachers, and the rest of the world do
+000135: not profess to teach). But there is another point which we failed to
+000136: observe, and in which Gorgias has never instructed Meno, nor Prodicus
+000137: Socrates. This is the nature of right opinion. For virtue may be under
+000138: the guidance of right opinion as well as of knowledge; and right opinion
+000139: is for practical purposes as good as knowledge, but is incapable of
+000140: being taught, and is also liable, like the images of Daedalus, to 'walk
+000141: off,' because not bound by the tie of the cause. This is the sort of
+000142: instinct which is possessed by statesmen, who are not wise or knowing
+000143: persons, but only inspired or divine. The higher virtue, which is
+000144: identical with knowledge, is an ideal only. If the statesman had this
+000145: knowledge, and could teach what he knew, he would be like Tiresias in
+000146: the world below,--'he alone has wisdom, but the rest flit like shadows.'
+000147: 
+000148: This Dialogue is an attempt to answer the question, Can virtue be
+000149: taught? No one would either ask or answer such a question in modern
+000150: times. But in the age of Socrates it was only by an effort that the mind
+000151: could rise to a general notion of virtue as distinct from the particular
+000152: virtues of courage, liberality, and the like. And when a hazy conception
+000153: of this ideal was attained, it was only by a further effort that the
+000154: question of the teachableness of virtue could be resolved.
+000155: 
+000156: The answer which is given by Plato is paradoxical enough, and seems
+000157: rather intended to stimulate than to satisfy enquiry. Virtue is
+000158: knowledge, and therefore virtue can be taught. But virtue is not taught,
+000159: and therefore in this higher and ideal sense there is no virtue and no
+000160: knowledge. The teaching of the Sophists is confessedly inadequate, and
+000161: Meno, who is their pupil, is ignorant of the very nature of general
+000162: terms. He can only produce out of their armoury the sophism, 'that you
+000163: can neither enquire into what you know nor into what you do not know;'
+000164: to which Socrates replies by his theory of reminiscence.
+000165: 
+000166: To the doctrine that virtue is knowledge, Plato has been constantly
+000167: tending in the previous Dialogues. But the new truth is no sooner found
+000168: than it vanishes away. 'If there is knowledge, there must be teachers;
+000169: and where are the teachers?' There is no knowledge in the higher sense
+000170: of systematic, connected, reasoned knowledge, such as may one day be
+000171: attained, and such as Plato himself seems to see in some far off vision
+000172: of a single science. And there are no teachers in the higher sense of
+000173: the word; that is to say, no real teachers who will arouse the spirit
+000174: of enquiry in their pupils, and not merely instruct them in rhetoric or
+000175: impart to them ready-made information for a fee of 'one' or of 'fifty
+000176: drachms.' Plato is desirous of deepening the notion of education, and
+000177: therefore he asserts the paradox that there are no educators. This
+000178: paradox, though different in form, is not really different from the
+000179: remark which is often made in modern times by those who would depreciate
+000180: either the methods of education commonly employed, or the standard
+000181: attained--that 'there is no true education among us.'
+000182: 
+000183: There remains still a possibility which must not be overlooked. Even
+000184: if there be no true knowledge, as is proved by 'the wretched state of
+000185: education,' there may be right opinion, which is a sort of guessing
+000186: or divination resting on no knowledge of causes, and incommunicable to
+000187: others. This is the gift which our statesmen have, as is proved by the
+000188: circumstance that they are unable to impart their knowledge to their
+000189: sons. Those who are possessed of it cannot be said to be men of science
+000190: or philosophers, but they are inspired and divine.
+000191: 
+000192: There may be some trace of irony in this curious passage, which forms
+000193: the concluding portion of the Dialogue. But Plato certainly does not
+000194: mean to intimate that the supernatural or divine is the true basis of
+000195: human life. To him knowledge, if only attainable in this world, is of
+000196: all things the most divine. Yet, like other philosophers, he is willing
+000197: to admit that 'probability is the guide of life (Butler's Analogy.);'
+000198: and he is at the same time desirous of contrasting the wisdom which
+000199: governs the world with a higher wisdom. There are many instincts,
+000200: judgments, and anticipations of the human mind which cannot be reduced
+000201: to rule, and of which the grounds cannot always be given in words. A
+000202: person may have some skill or latent experience which he is able to use
+000203: himself and is yet unable to teach others, because he has no principles,
+000204: and is incapable of collecting or arranging his ideas. He has practice,
+000205: but not theory; art, but not science. This is a true fact of psychology,
+000206: which is recognized by Plato in this passage. But he is far from
+000207: saying, as some have imagined, that inspiration or divine grace is to be
+000208: regarded as higher than knowledge. He would not have preferred the poet
+000209: or man of action to the philosopher, or the virtue of custom to the
+000210: virtue based upon ideas.
+000211: 
+000212: Also here, as in the Ion and Phaedrus, Plato appears to acknowledge an
+000213: unreasoning element in the higher nature of man. The philosopher only
+000214: has knowledge, and yet the statesman and the poet are inspired. There
+000215: may be a sort of irony in regarding in this way the gifts of genius. But
+000216: there is no reason to suppose that he is deriding them, any more than he
+000217: is deriding the phenomena of love or of enthusiasm in the Symposium, or
+000218: of oracles in the Apology, or of divine intimations when he is speaking
+000219: of the daemonium of Socrates. He recognizes the lower form of right
+000220: opinion, as well as the higher one of science, in the spirit of one who
+000221: desires to include in his philosophy every aspect of human life; just
+000222: as he recognizes the existence of popular opinion as a fact, and the
+000223: Sophists as the expression of it.
+000224: 
+000225: This Dialogue contains the first intimation of the doctrine of
+000226: reminiscence and of the immortality of the soul. The proof is very
+000227: slight, even slighter than in the Phaedo and Republic. Because men had
+000228: abstract ideas in a previous state, they must have always had them, and
+000229: their souls therefore must have always existed. For they must always
+000230: have been either men or not men. The fallacy of the latter words is
+000231: transparent. And Socrates himself appears to be conscious of their
+000232: weakness; for he adds immediately afterwards, 'I have said some things
+000233: of which I am not altogether confident.' (Compare Phaedo.) It may be
+000234: observed, however, that the fanciful notion of pre-existence is combined
+000235: with a true but partial view of the origin and unity of knowledge,
+000236: and of the association of ideas. Knowledge is prior to any particular
+000237: knowledge, and exists not in the previous state of the individual, but
+000238: of the race. It is potential, not actual, and can only be appropriated
+000239: by strenuous exertion.
+000240: 
+000241: The idealism of Plato is here presented in a less developed form than in
+000242: the Phaedo and Phaedrus. Nothing is said of the pre-existence of ideas
+000243: of justice, temperance, and the like. Nor is Socrates positive of
+000244: anything but the duty of enquiry. The doctrine of reminiscence too is
+000245: explained more in accordance with fact and experience as arising out of
+000246: the affinities of nature (ate tes thuseos oles suggenous ouses). Modern
+000247: philosophy says that all things in nature are dependent on one another;
+000248: the ancient philosopher had the same truth latent in his mind when
+000249: he affirmed that out of one thing all the rest may be recovered. The
+000250: subjective was converted by him into an objective; the mental phenomenon
+000251: of the association of ideas (compare Phaedo) became a real chain of
+000252: existences. The germs of two valuable principles of education may also
+000253: be gathered from the 'words of priests and priestesses:' (1) that
+000254: true knowledge is a knowledge of causes (compare Aristotle's theory of
+000255: episteme); and (2) that the process of learning consists not in what is
+000256: brought to the learner, but in what is drawn out of him.
+000257: 
+000258: Some lesser points of the dialogue may be noted, such as (1) the
+000259: acute observation that Meno prefers the familiar definition, which is
+000260: embellished with poetical language, to the better and truer one; or (2)
+000261: the shrewd reflection, which may admit of an application to modern
+000262: as well as to ancient teachers, that the Sophists having made large
+000263: fortunes; this must surely be a criterion of their powers of teaching,
+000264: for that no man could get a living by shoemaking who was not a good
+000265: shoemaker; or (3) the remark conveyed, almost in a word, that the verbal
+000266: sceptic is saved the labour of thought and enquiry (ouden dei to toiouto
+000267: zeteseos). Characteristic also of the temper of the Socratic enquiry
+000268: is, (4) the proposal to discuss the teachableness of virtue under
+000269: an hypothesis, after the manner of the mathematicians; and (5) the
+000270: repetition of the favourite doctrine which occurs so frequently in
+000271: the earlier and more Socratic Dialogues, and gives a colour to all
+000272: of them--that mankind only desire evil through ignorance; (6) the
+000273: experiment of eliciting from the slave-boy the mathematical truth which
+000274: is latent in him, and (7) the remark that he is all the better for
+000275: knowing his ignorance.
+000276: 
+000277: The character of Meno, like that of Critias, has no relation to the
+000278: actual circumstances of his life. Plato is silent about his treachery
+000279: to the ten thousand Greeks, which Xenophon has recorded, as he is also
+000280: silent about the crimes of Critias. He is a Thessalian Alcibiades,
+000281: rich and luxurious--a spoilt child of fortune, and is described as the
+000282: hereditary friend of the great king. Like Alcibiades he is inspired
+000283: with an ardent desire of knowledge, and is equally willing to learn of
+000284: Socrates and of the Sophists. He may be regarded as standing in the same
+000285: relation to Gorgias as Hippocrates in the Protagoras to the other
+000286: great Sophist. He is the sophisticated youth on whom Socrates tries his
+000287: cross-examining powers, just as in the Charmides, the Lysis, and
+000288: the Euthydemus, ingenuous boyhood is made the subject of a similar
+000289: experiment. He is treated by Socrates in a half-playful manner suited to
+000290: his character; at the same time he appears not quite to understand the
+000291: process to which he is being subjected. For he is exhibited as ignorant
+000292: of the very elements of dialectics, in which the Sophists have failed
+000293: to instruct their disciple. His definition of virtue as 'the power and
+000294: desire of attaining things honourable,' like the first definition
+000295: of justice in the Republic, is taken from a poet. His answers have a
+000296: sophistical ring, and at the same time show the sophistical incapacity
+000297: to grasp a general notion.
+000298: 
+000299: Anytus is the type of the narrow-minded man of the world, who is
+000300: indignant at innovation, and equally detests the popular teacher and
+000301: the true philosopher. He seems, like Aristophanes, to regard the new
+000302: opinions, whether of Socrates or the Sophists, as fatal to Athenian
+000303: greatness. He is of the same class as Callicles in the Gorgias, but of
+000304: a different variety; the immoral and sophistical doctrines of Callicles
+000305: are not attributed to him. The moderation with which he is described is
+000306: remarkable, if he be the accuser of Socrates, as is apparently indicated
+000307: by his parting words. Perhaps Plato may have been desirous of showing
+000308: that the accusation of Socrates was not to be attributed to badness or
+000309: malevolence, but rather to a tendency in men's minds. Or he may have
+000310: been regardless of the historical truth of the characters of his
+000311: dialogue, as in the case of Meno and Critias. Like Chaerephon (Apol.)
+000312: the real Anytus was a democrat, and had joined Thrasybulus in the
+000313: conflict with the thirty.
+000314: 
+000315: The Protagoras arrived at a sort of hypothetical conclusion, that if
+000316: 'virtue is knowledge, it can be taught.' In the Euthydemus, Socrates
+000317: himself offered an example of the manner in which the true teacher
+000318: may draw out the mind of youth; this was in contrast to the quibbling
+000319: follies of the Sophists. In the Meno the subject is more developed; the
+000320: foundations of the enquiry are laid deeper, and the nature of knowledge
+000321: is more distinctly explained. There is a progression by antagonism of
+000322: two opposite aspects of philosophy. But at the moment when we approach
+000323: nearest, the truth doubles upon us and passes out of our reach. We seem
+000324: to find that the ideal of knowledge is irreconcilable with experience.
+000325: In human life there is indeed the profession of knowledge, but right
+000326: opinion is our actual guide. There is another sort of progress from the
+000327: general notions of Socrates, who asked simply, 'what is friendship?'
+000328: 'what is temperance?' 'what is courage?' as in the Lysis, Charmides,
+000329: Laches, to the transcendentalism of Plato, who, in the second stage of
+000330: his philosophy, sought to find the nature of knowledge in a prior and
+000331: future state of existence.
+000332: 
+000333: The difficulty in framing general notions which has appeared in this and
+000334: in all the previous Dialogues recurs in the Gorgias and Theaetetus as
+000335: well as in the Republic. In the Gorgias too the statesmen reappear, but
+000336: in stronger opposition to the philosopher. They are no longer allowed to
+000337: have a divine insight, but, though acknowledged to have been clever men
+000338: and good speakers, are denounced as 'blind leaders of the blind.' The
+000339: doctrine of the immortality of the soul is also carried further, being
+000340: made the foundation not only of a theory of knowledge, but of a doctrine
+000341: of rewards and punishments. In the Republic the relation of knowledge
+000342: to virtue is described in a manner more consistent with modern
+000343: distinctions. The existence of the virtues without the possession
+000344: of knowledge in the higher or philosophical sense is admitted to be
+000345: possible. Right opinion is again introduced in the Theaetetus as
+000346: an account of knowledge, but is rejected on the ground that it is
+000347: irrational (as here, because it is not bound by the tie of the cause),
+000348: and also because the conception of false opinion is given up as
+000349: hopeless. The doctrines of Plato are necessarily different at different
+000350: times of his life, as new distinctions are realized, or new stages of
+000351: thought attained by him. We are not therefore justified, in order to
+000352: take away the appearance of inconsistency, in attributing to him hidden
+000353: meanings or remote allusions.
+000354: 
+000355: There are no external criteria by which we can determine the date of the
+000356: Meno. There is no reason to suppose that any of the Dialogues of Plato
+000357: were written before the death of Socrates; the Meno, which appears to be
+000358: one of the earliest of them, is proved to have been of a later date by
+000359: the allusion of Anytus.
+000360: 
+000361: We cannot argue that Plato was more likely to have written, as he has
+000362: done, of Meno before than after his miserable death; for we have already
+000363: seen, in the examples of Charmides and Critias, that the characters in
+000364: Plato are very far from resembling the same characters in history. The
+000365: repulsive picture which is given of him in the Anabasis of Xenophon,
+000366: where he also appears as the friend of Aristippus 'and a fair youth
+000367: having lovers,' has no other trait of likeness to the Meno of Plato.
+000368: 
+000369: The place of the Meno in the series is doubtfully indicated by internal
+000370: evidence. The main character of the Dialogue is Socrates; but to the
+000371: 'general definitions' of Socrates is added the Platonic doctrine of
+000372: reminiscence. The problems of virtue and knowledge have been discussed
+000373: in the Lysis, Laches, Charmides, and Protagoras; the puzzle about
+000374: knowing and learning has already appeared in the Euthydemus. The
+000375: doctrines of immortality and pre-existence are carried further in the
+000376: Phaedrus and Phaedo; the distinction between opinion and knowledge is
+000377: more fully developed in the Theaetetus. The lessons of Prodicus, whom he
+000378: facetiously calls his master, are still running in the mind of Socrates.
+000379: Unlike the later Platonic Dialogues, the Meno arrives at no conclusion.
+000380: Hence we are led to place the Dialogue at some point of time later than
+000381: the Protagoras, and earlier than the Phaedrus and Gorgias. The place
+000382: which is assigned to it in this work is due mainly to the desire to
+000383: bring together in a single volume all the Dialogues which contain
+000384: allusions to the trial and death of Socrates.
+000385: 
+000386: 
+000387: *****
+000388: 
+000389: 
+000390: 
+000391: 
+000392: ON THE IDEAS OF PLATO.
+000393: 
+000394: Plato's doctrine of ideas has attained an imaginary clearness and
+000395: definiteness which is not to be found in his own writings. The popular
+000396: account of them is partly derived from one or two passages in his
+000397: Dialogues interpreted without regard to their poetical environment. It
+000398: is due also to the misunderstanding of him by the Aristotelian school;
+000399: and the erroneous notion has been further narrowed and has become fixed
+000400: by the realism of the schoolmen. This popular view of the Platonic ideas
+000401: may be summed up in some such formula as the following: 'Truth consists
+000402: not in particulars, but in universals, which have a place in the mind of
+000403: God, or in some far-off heaven. These were revealed to men in a former
+000404: state of existence, and are recovered by reminiscence (anamnesis) or
+000405: association from sensible things. The sensible things are not
+000406: realities, but shadows only, in relation to the truth.' These unmeaning
+000407: propositions are hardly suspected to be a caricature of a great theory
+000408: of knowledge, which Plato in various ways and under many figures of
+000409: speech is seeking to unfold. Poetry has been converted into dogma; and
+000410: it is not remarked that the Platonic ideas are to be found only in about
+000411: a third of Plato's writings and are not confined to him. The forms which
+000412: they assume are numerous, and if taken literally, inconsistent with one
+000413: another. At one time we are in the clouds of mythology, at another among
+000414: the abstractions of mathematics or metaphysics; we pass imperceptibly
+000415: from one to the other. Reason and fancy are mingled in the same
+000416: passage. The ideas are sometimes described as many, coextensive with
+000417: the universals of sense and also with the first principles of ethics; or
+000418: again they are absorbed into the single idea of good, and subordinated
+000419: to it. They are not more certain than facts, but they are equally
+000420: certain (Phaedo). They are both personal and impersonal. They are
+000421: abstract terms: they are also the causes of things; and they are even
+000422: transformed into the demons or spirits by whose help God made the world.
+000423: And the idea of good (Republic) may without violence be converted into
+000424: the Supreme Being, who 'because He was good' created all things (Tim.).
+000425: 
+000426: It would be a mistake to try and reconcile these differing modes of
+000427: thought. They are not to be regarded seriously as having a distinct
+000428: meaning. They are parables, prophecies, myths, symbols, revelations,
+000429: aspirations after an unknown world. They derive their origin from a deep
+000430: religious and contemplative feeling, and also from an observation of
+000431: curious mental phenomena. They gather up the elements of the previous
+000432: philosophies, which they put together in a new form. Their great
+000433: diversity shows the tentative character of early endeavours to think.
+000434: They have not yet settled down into a single system. Plato uses them,
+000435: though he also criticises them; he acknowledges that both he and others
+000436: are always talking about them, especially about the Idea of Good; and
+000437: that they are not peculiar to himself (Phaedo; Republic; Soph.). But in
+000438: his later writings he seems to have laid aside the old forms of them.
+000439: As he proceeds he makes for himself new modes of expression more akin to
+000440: the Aristotelian logic.
+000441: 
+000442: Yet amid all these varieties and incongruities, there is a common
+000443: meaning or spirit which pervades his writings, both those in which he
+000444: treats of the ideas and those in which he is silent about them. This is
+000445: the spirit of idealism, which in the history of philosophy has had many
+000446: names and taken many forms, and has in a measure influenced those
+000447: who seemed to be most averse to it. It has often been charged with
+000448: inconsistency and fancifulness, and yet has had an elevating effect on
+000449: human nature, and has exercised a wonderful charm and interest over
+000450: a few spirits who have been lost in the thought of it. It has been
+000451: banished again and again, but has always returned. It has attempted to
+000452: leave the earth and soar heavenwards, but soon has found that only
+000453: in experience could any solid foundation of knowledge be laid. It has
+000454: degenerated into pantheism, but has again emerged. No other knowledge
+000455: has given an equal stimulus to the mind. It is the science of sciences,
+000456: which are also ideas, and under either aspect require to be defined.
+000457: They can only be thought of in due proportion when conceived in relation
+000458: to one another. They are the glasses through which the kingdoms of
+000459: science are seen, but at a distance. All the greatest minds, except when
+000460: living in an age of reaction against them, have unconsciously fallen
+000461: under their power.
+000462: 
+000463: The account of the Platonic ideas in the Meno is the simplest and
+000464: clearest, and we shall best illustrate their nature by giving this first
+000465: and then comparing the manner in which they are described elsewhere,
+000466: e.g. in the Phaedrus, Phaedo, Republic; to which may be added the
+000467: criticism of them in the Parmenides, the personal form which is
+000468: attributed to them in the Timaeus, the logical character which they
+000469: assume in the Sophist and Philebus, and the allusion to them in the
+000470: Laws. In the Cratylus they dawn upon him with the freshness of a
+000471: newly-discovered thought.
+000472: 
+000473: The Meno goes back to a former state of existence, in which men did and
+000474: suffered good and evil, and received the reward or punishment of them
+000475: until their sin was purged away and they were allowed to return to
+000476: earth. This is a tradition of the olden time, to which priests and poets
+000477: bear witness. The souls of men returning to earth bring back a latent
+000478: memory of ideas, which were known to them in a former state. The
+000479: recollection is awakened into life and consciousness by the sight of the
+000480: things which resemble them on earth. The soul evidently possesses such
+000481: innate ideas before she has had time to acquire them. This is proved by
+000482: an experiment tried on one of Meno's slaves, from whom Socrates elicits
+000483: truths of arithmetic and geometry, which he had never learned in this
+000484: world. He must therefore have brought them with him from another.
+000485: 
+000486: The notion of a previous state of existence is found in the verses
+000487: of Empedocles and in the fragments of Heracleitus. It was the natural
+000488: answer to two questions, 'Whence came the soul? What is the origin of
+000489: evil?' and prevailed far and wide in the east. It found its way into
+000490: Hellas probably through the medium of Orphic and Pythagorean rites and
+000491: mysteries. It was easier to think of a former than of a future life,
+000492: because such a life has really existed for the race though not for the
+000493: individual, and all men come into the world, if not 'trailing clouds of
+000494: glory,' at any rate able to enter into the inheritance of the past. In
+000495: the Phaedrus, as well as in the Meno, it is this former rather than a
+000496: future life on which Plato is disposed to dwell. There the Gods, and men
+000497: following in their train, go forth to contemplate the heavens, and are
+000498: borne round in the revolutions of them. There they see the divine forms
+000499: of justice, temperance, and the like, in their unchangeable beauty, but
+000500: not without an effort more than human. The soul of man is likened to

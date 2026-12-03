@@ -1,0 +1,52 @@
+{
+  "artifact": "P1A Evidence v0.5.3 Justice and Piety theme-facet contract",
+  "schema_version": "v0.3",
+  "freeze_state": "HUMAN_APPROVED_FROZEN",
+  "owner": "Sarthak Pandey",
+  "signoff_date": "2026-11-21",
+  "source_candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_02",
+  "exact_original_definition": "The question of whether piety is a subset of justice or a distinct moral domain, and whether actions that are just may or may not be pious.",
+  "contract_sha256": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473",
+  "worksheet_sha256": "22dfedddffb7470f6da357298114b8f4743446afa8da0b6ddda5a7b2edec1ba4",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "prior_frozen_contract_sha256": {
+    "rhetoric": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286"
+  },
+  "source_snapshots_sha256": {
+    "v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+  },
+  "step3_validator_sha256": "c673fb9732ff4ded51bbf31ef6534c1b32e71b52c1b650d30d46d87df4b72bff",
+  "step4_finalizer_sha256": "78727fd05aafd61dd1827d9c1fc86af5ae87b8e97c154934eeb773fd0fe48724",
+  "signoff_sha256": "77dfe4639619f77a21d5b3052d52f8792dcb154774003e1a0b17e7c0bbff03c3",
+  "local_step3_report_sha256": "e8e7210e7488e50349a9b725f2464938ef60223833963a9feebe8a867b59896f",
+  "sol_step3_report_sha256": "e8e7210e7488e50349a9b725f2464938ef60223833963a9feebe8a867b59896f",
+  "step3_checks_each": {
+    "passed": 83,
+    "failed": 0,
+    "total": 83
+  },
+  "step3_deterministic_tests": {
+    "global_aggregation": 198,
+    "global_one_of": 6,
+    "workflow": 7,
+    "inquiry_aggregation": 9,
+    "inquiry_context": 18,
+    "record_positive": 27,
+    "record_rejections": 41
+  },
+  "cross_machine_comparison": "PASS",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "snapshotted_file_hashes": {
+    "p1a_v0_5_3_theme_facet_contract_the_relationship_between_justice_and_piety_v0_3.json": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473",
+    "p1a_v0_5_3_theme_facet_contract_the_relationship_between_justice_and_piety_v0_3.sha256": "5089205b259144b153bc6576a3a879f32a05f516309e6c4ec8975e8fa5881f92",
+    "the_relationship_between_justice_and_piety_manual_facet_calibration_v0_1.md": "22dfedddffb7470f6da357298114b8f4743446afa8da0b6ddda5a7b2edec1ba4",
+    "the_relationship_between_justice_and_piety_theme_contract_freeze_signoff_v0_3.md": "77dfe4639619f77a21d5b3052d52f8792dcb154774003e1a0b17e7c0bbff03c3",
+    "results_local.json": "e8e7210e7488e50349a9b725f2464938ef60223833963a9feebe8a867b59896f",
+    "results_sol.json": "e8e7210e7488e50349a9b725f2464938ef60223833963a9feebe8a867b59896f",
+    "report_local.md": "b8d95143ba06a4271553d1cdf6be8647f29951a75cccc749fe0c1876c8009689"
+  },
+  "limitations": "Structural/deterministic regression and literal-span checking do not prove philosophical entailment, held-out generalization, or LLM performance."
+}

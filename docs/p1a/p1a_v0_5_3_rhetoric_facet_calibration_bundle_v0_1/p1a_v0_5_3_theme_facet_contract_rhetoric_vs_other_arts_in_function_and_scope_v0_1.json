@@ -1,0 +1,117 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "draft_v0.1",
+  "contract_status": "DRAFT_FOR_MANUAL_CALIBRATION",
+  "theme_id": "rhetoric_vs_other_arts_in_function_and_scope",
+  "theme_label": "Rhetoric vs. other arts in function and scope",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The philosophical question of how rhetoric differs from other arts in terms of function, method, and the nature of the things it addresses or produces.",
+  "design_constraints": {
+    "reference_side_decomposition": true,
+    "target_passages_must_not_be_used_during_contract_design": true,
+    "final_label_must_be_deterministic": true,
+    "direct_support_requires_all_decisive_obligations": true,
+    "supported_or_challenged_requires_source_span_at_inference_time": true,
+    "human_review_is_workflow_status_not_semantic_label": true
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_text": "The theme requires a material comparison or contrast between rhetoric and another art or class of arts.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "COMPARATIVE_FRAME",
+      "calibration_status": "PROPOSED"
+    },
+    {
+      "facet_id": "F2",
+      "facet_text": "The theme requires characterization of rhetoric's function—what rhetoric does or is for.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "FUNCTION",
+      "calibration_status": "PROPOSED"
+    },
+    {
+      "facet_id": "F3",
+      "facet_text": "The theme requires characterization of rhetoric's method or medium—how rhetoric operates or produces its effects.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "METHOD_OR_MEDIUM",
+      "calibration_status": "PROPOSED"
+    },
+    {
+      "facet_id": "F4a",
+      "facet_text": "The theme requires characterization of the kind of thing, subject matter, or object that rhetoric addresses.",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "OBJECT_ADDRESSED",
+      "calibration_status": "PROPOSED"
+    },
+    {
+      "facet_id": "F4b",
+      "facet_text": "The theme requires characterization of the kind of thing or product that rhetoric produces.",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "PRODUCT_PRODUCED",
+      "calibration_status": "PROPOSED"
+    }
+  ],
+  "alternative_groups": [
+    {
+      "group_id": "G1_OBJECT_OR_PRODUCT",
+      "members": [
+        "F4a",
+        "F4b"
+      ],
+      "satisfaction_rule": "AT_LEAST_ONE_SUPPORTED",
+      "challenge_rule": "ALL_MEMBERS_CHALLENGED",
+      "calibration_status": "PROPOSED"
+    }
+  ],
+  "nondecisive_facets": [],
+  "scope_notes": [
+    "The contract is intended to represent the semantic obligations of the frozen definition, not a complete theory of rhetoric in Gorgias.",
+    "The contract does not require a passage to state a final philosophical doctrine; it evaluates whether the frozen inquiry is substantively instantiated.",
+    "The terms 'function', 'method or medium', and 'object addressed or product produced' must remain distinguishable during review."
+  ],
+  "exclusion_notes": [
+    "Do not add persuasion, justice, politics, truth, knowledge, or belief unless the frozen definition is revised.",
+    "Do not infer a facet merely because it is a known theme in Plato or Gorgias.",
+    "Do not redesign the contract to fit any particular target passage."
+  ],
+  "deterministic_aggregation": {
+    "precedence": [
+      "CONTEXT_REQUIRED",
+      "CHALLENGES",
+      "DIRECT_SUPPORT",
+      "QUALIFIED_SUPPORT",
+      "RELATED_ONLY",
+      "NO_SUPPORT"
+    ],
+    "rules": {
+      "CONTEXT_REQUIRED": "context_sufficiency == CONTEXT_REQUIRED",
+      "CHALLENGES": "context_sufficiency == SUFFICIENT and any decisive obligation == CHALLENGED",
+      "DIRECT_SUPPORT": "context_sufficiency == SUFFICIENT and all decisive obligations == SUPPORTED and no decisive obligation == CHALLENGED",
+      "QUALIFIED_SUPPORT": "context_sufficiency == SUFFICIENT and at least one decisive obligation == SUPPORTED and not all decisive obligations == SUPPORTED and no decisive obligation == CHALLENGED",
+      "RELATED_ONLY": "context_sufficiency == SUFFICIENT and zero decisive obligations == SUPPORTED and zero decisive obligations == CHALLENGED and theme_relevance == RELATED",
+      "NO_SUPPORT": "context_sufficiency == SUFFICIENT and zero decisive obligations == SUPPORTED and zero decisive obligations == CHALLENGED and theme_relevance == UNRELATED"
+    }
+  },
+  "manual_calibration_decisions": {
+    "F1_comparison_required": "PENDING",
+    "F2_function_required": "PENDING",
+    "F3_method_or_medium_required": "PENDING",
+    "G1_object_or_product_structure_valid": "PENDING",
+    "facet_atomicity_acceptable": "PENDING",
+    "facet_coverage_matches_frozen_definition": "PENDING",
+    "no_target_passage_leakage": "PENDING",
+    "overall_contract_decision": "PENDING"
+  },
+  "review_metadata": {
+    "reviewer": null,
+    "review_date": null,
+    "review_status": "UNREVIEWED",
+    "review_notes": null,
+    "contract_sha256": null
+  }
+}

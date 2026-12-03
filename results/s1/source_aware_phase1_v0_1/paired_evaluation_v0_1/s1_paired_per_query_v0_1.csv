@@ -1,0 +1,41 @@
+query_id,category,question,assessable,reason_if_not_assessable,A_returned,B_returned,A_ranks,B_ranks,A_relevant_at4,B_relevant_at4,A_direct_at4,B_direct_at4,A_hit_direct_at4,B_hit_direct_at4,A_first_direct_rr_at4,B_first_direct_rr_at4,A_pooled_ndcg_at4,B_pooled_ndcg_at4,A_covers_requested_sources,B_covers_requested_sources,A_both_works_direct,B_both_works_direct,legacy_bm25_ms,source_aware_bm25_ms
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",1,,4,4,0010,2221,0.25,1.0,0.0,0.75,0,1,0.0,1.0,0.073277,1.0,0,1,,,4.053,3.566
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,1,,4,4,0100,2112,0.25,1.0,0.0,0.5,0,1,0.0,1.0,0.108343,0.931225,1,1,,,4.092,1.176
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",1,,4,4,2111,0211,1.0,0.75,0.25,0.25,1,1,1.0,0.5,1.0,0.618963,1,1,,,1.696,0.347
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",1,,4,4,1111,1020,1.0,0.5,0.0,0.25,0,1,0.0,0.333333,0.561558,0.548053,1,1,,,3.195,0.536
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",1,,4,4,0112,2100,0.75,0.5,0.25,0.25,1,1,0.25,1.0,0.586541,0.878962,1,1,,,3.391,1.217
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",1,,4,4,1211,1112,1.0,1.0,0.25,0.25,1,1,0.5,0.25,0.838184,0.750385,1,1,,,3.24,0.833
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",1,,4,4,0012,1220,0.5,0.75,0.25,0.5,1,1,0.25,0.5,0.262627,0.643777,1,1,,,1.458,0.342
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",1,,4,4,2002,1200,0.5,0.5,0.5,0.25,1,1,1.0,0.5,0.62901,0.423947,1,1,,,1.743,1.654
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",1,,4,4,1202,2221,0.75,1.0,0.5,0.75,1,1,0.5,1.0,0.613298,1.0,1,1,,,2.739,0.326
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",1,,4,4,0000,1122,0.0,1.0,0.0,0.5,0,1,0.0,0.333333,0.0,0.759506,1,1,,,3.474,0.677
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,1,,4,4,0222,2022,0.75,0.75,0.75,0.75,1,1,0.5,1.0,0.60962,0.753698,0,1,False,True,2.197,2.405
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,1,,4,4,0020,2020,0.25,0.5,0.25,0.5,1,1,0.333333,1.0,0.234639,0.703918,1,1,False,False,1.823,0.616
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,1,,4,4,2211,2020,1.0,0.5,0.5,0.5,1,1,1.0,1.0,1.0,0.772736,0,1,False,False,2.495,1.144
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,1,,4,4,0010,1121,0.25,1.0,0.0,0.25,0,1,0.0,0.333333,0.109611,0.780779,0,1,False,False,2.061,1.781
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",1,,4,4,0000,2021,0.0,0.75,0.0,0.5,0,1,0.0,1.0,0.0,0.914309,0,1,False,False,2.097,1.325
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,1,,4,4,2000,2010,0.25,0.5,0.25,0.25,1,1,1.0,1.0,0.826235,0.96394,0,1,False,False,2.907,1.636
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,1,,4,4,0120,0220,0.5,0.5,0.25,0.5,1,1,0.333333,0.5,0.395144,0.629134,0,1,False,True,2.141,1.037
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,1,,4,4,2100,2122,0.5,1.0,0.25,0.75,1,1,1.0,1.0,0.532124,0.941305,1,1,False,True,2.067,0.896
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",1,,4,4,0000,0000,0.0,0.0,0.0,0.0,0,0,0.0,0.0,,,1,1,False,False,3.341,1.106
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,1,,4,4,1012,0020,0.75,0.25,0.25,0.25,1,1,0.25,0.333333,0.479445,0.257579,0,1,False,False,2.401,1.466
+phase1_q21,unscoped,What makes someone genuinely wise?,1,,4,4,0000,0000,0.0,0.0,0.0,0.0,0,0,0.0,0.0,,,0,0,,,1.445,1.479
+phase1_q22,unscoped,Is courage merely fearlessness?,1,,4,4,2110,2110,0.75,0.75,0.25,0.25,1,1,1.0,1.0,1.0,1.0,0,0,,,1.205,1.176
+phase1_q23,unscoped,Can virtue be taught?,1,,4,4,2211,2211,1.0,1.0,0.5,0.5,1,1,1.0,1.0,1.0,1.0,0,0,,,1.437,1.455
+phase1_q24,unscoped,Does popular approval determine justice?,1,,4,4,1000,1000,0.25,0.25,0.0,0.0,0,0,0.0,0.0,1.0,1.0,0,0,,,1.392,1.385
+phase1_q25,unscoped,What distinguishes belief from knowledge?,1,,4,4,1022,1022,0.75,0.75,0.5,0.5,1,1,0.333333,0.333333,0.703167,0.703167,0,0,,,1.229,1.251
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,1,,4,4,0100,0100,0.25,0.25,0.0,0.0,0,0,0.0,0.0,0.63093,0.63093,0,0,,,1.723,1.689
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,1,,4,4,0021,0021,0.5,0.5,0.25,0.25,1,1,0.333333,0.333333,0.531731,0.531731,0,0,,,2.208,2.158
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,1,,4,4,0000,0000,0.0,0.0,0.0,0.0,0,0,0.0,0.0,,,0,0,,,2.518,2.521
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,1,,4,4,2222,2222,1.0,1.0,1.0,1.0,1,1,1.0,1.0,1.0,1.0,0,0,,,1.926,1.942
+phase1_q30,unscoped,What is the difference between persuasion and proof?,1,,4,4,0101,0101,0.5,0.5,0.0,0.0,0,0,0.0,0.0,0.650921,0.650921,0,0,,,1.4,1.387
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,0,LOCAL_DISCOURSE_DEPENDENCY,4,4,,,,,,,,,,,,,0,0,,,2.562,2.527
+phase1_q32,ambiguous_followup,Why does he say that?,0,ANAPHORA_DEIXIS,4,4,,,,,,,,,,,,,0,1,,,1.065,0.71
+phase1_q33,ambiguous_followup,What does this imply?,0,ANAPHORA_DEIXIS,4,4,,,,,,,,,,,,,0,1,,,1.741,3.575
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,0,LOCAL_DISCOURSE_DEPENDENCY,4,4,,,,,,,,,,,,,0,0,,,1.952,1.971
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,1,,4,4,0110,0110,0.5,0.5,0.0,0.0,0,0,0.0,0.0,0.693426,0.693426,0,0,,,1.475,1.475
+phase1_q36,ambiguous_followup,Is that inference justified?,0,ARGUMENT_DEPENDENCY,4,4,,,,,,,,,,,,,1,1,,,1.847,0.745
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,1,,4,4,1200,1200,0.5,0.5,0.25,0.25,1,1,0.5,0.5,0.796708,0.796708,0,0,,,1.403,1.382
+phase1_q38,ambiguous_followup,What about his next objection?,0,ANAPHORA_DEIXIS,4,4,,,,,,,,,,,,,0,1,,,1.676,1.344
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,0,ANAPHORA_DEIXIS,0,4,,,,,,,,,,,,,0,1,,,0.862,0.617
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,0,ARGUMENT_DEPENDENCY,4,4,,,,,,,,,,,,,0,0,,,2.14,2.142

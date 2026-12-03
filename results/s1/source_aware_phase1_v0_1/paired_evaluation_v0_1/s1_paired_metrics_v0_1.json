@@ -1,0 +1,390 @@
+{
+  "status": "PASS_PAIRED_RETRIEVAL_AUDIT_DEVELOPMENT_SET",
+  "comparison": "Original expanded BM25 versus source-aware expanded BM25",
+  "corpus_passages": 3566,
+  "corpus_sha256": "1954d485366b3015972b202ce9e4e3422727fc5d80e3709cf27e4e10618a3f3a",
+  "input_sha256": {
+    "original_review_csv": "8a3a883ff5276845ff5ec505ebb6d10f779058850dae12546541c384e1c38a52",
+    "source_aware_review_csv": "f6ebe6853f38502ee73a4fb4b9089944f64d38d5627b72ffe732b1b2aa36765e",
+    "scope_probe_json": "8c5327e32a422d9564dfd1f0a692cb397621e2af63e5aa35d1513ba556a342b4"
+  },
+  "query_count": 40,
+  "assessable_queries": 32,
+  "context_dependent_excluded_queries": 8,
+  "original_returned_passages": 156,
+  "source_aware_returned_passages": 160,
+  "shared_question_passage_judgments": 81,
+  "shared_judgment_conflicts": 0,
+  "original_only_question_passage_pairs": 75,
+  "source_aware_only_question_passage_pairs": 79,
+  "original_no_result_query_ids": [
+    "phase1_q39"
+  ],
+  "judgment_status": {
+    "original_arm": "User approved 2026-11-24 the original expanded-BM25 second-pass v0.2 grades; AI-assisted origins preserved in row metadata",
+    "source_aware_arm": "Calibrated AI-assisted grades, five individually marked human accepted; other row statuses retained",
+    "method": "Neither arm is a new independent blinded held-out relevance study"
+  },
+  "relevance_metrics": {
+    "all": {
+      "assessable_questions": 32,
+      "precision_partial_at4": {
+        "n": 32,
+        "original": 0.507812,
+        "source_aware": 0.617188,
+        "delta": 0.109375,
+        "improved_queries": 10,
+        "worse_queries": 5,
+        "unchanged_queries": 17,
+        "paired_bootstrap_95pct_delta_exploratory": [
+          -0.007812,
+          0.242188
+        ]
+      },
+      "precision_direct_at4": {
+        "n": 32,
+        "original": 0.226562,
+        "source_aware": 0.351562,
+        "delta": 0.125,
+        "improved_queries": 11,
+        "worse_queries": 1,
+        "unchanged_queries": 20,
+        "paired_bootstrap_95pct_delta_exploratory": [
+          0.054688,
+          0.203125
+        ]
+      },
+      "hit_direct_at4": {
+        "n": 32,
+        "original": 0.59375,
+        "source_aware": 0.78125,
+        "delta": 0.1875,
+        "improved_queries": 6,
+        "worse_queries": 0,
+        "unchanged_queries": 26,
+        "paired_bootstrap_95pct_delta_exploratory": [
+          0.0625,
+          0.34375
+        ]
+      },
+      "reciprocal_rank_first_direct_at4": {
+        "n": 32,
+        "original": 0.377604,
+        "source_aware": 0.554688,
+        "delta": 0.177083,
+        "improved_queries": 13,
+        "worse_queries": 3,
+        "unchanged_queries": 16,
+        "paired_bootstrap_95pct_delta_exploratory": [
+          0.049479,
+          0.309896
+        ]
+      },
+      "pooled_ndcg_at4": {
+        "n": 29,
+        "original": 0.581605,
+        "source_aware": 0.768245,
+        "delta": 0.18664,
+        "improved_queries": 13,
+        "worse_queries": 6,
+        "unchanged_queries": 10,
+        "paired_bootstrap_95pct_delta_exploratory": [
+          0.063607,
+          0.3156
+        ]
+      }
+    },
+    "explicit_single": {
+      "assessable_questions": 10,
+      "precision_partial_at4": {
+        "n": 10,
+        "original": 0.6,
+        "source_aware": 0.8,
+        "delta": 0.2,
+        "improved_queries": 5,
+        "worse_queries": 3,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "precision_direct_at4": {
+        "n": 10,
+        "original": 0.2,
+        "source_aware": 0.425,
+        "delta": 0.225,
+        "improved_queries": 6,
+        "worse_queries": 1,
+        "unchanged_queries": 3,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "hit_direct_at4": {
+        "n": 10,
+        "original": 0.6,
+        "source_aware": 1,
+        "delta": 0.4,
+        "improved_queries": 4,
+        "worse_queries": 0,
+        "unchanged_queries": 6,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "reciprocal_rank_first_direct_at4": {
+        "n": 10,
+        "original": 0.35,
+        "source_aware": 0.641667,
+        "delta": 0.291667,
+        "improved_queries": 7,
+        "worse_queries": 3,
+        "unchanged_queries": 0,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "pooled_ndcg_at4": {
+        "n": 10,
+        "original": 0.467284,
+        "source_aware": 0.755482,
+        "delta": 0.288198,
+        "improved_queries": 6,
+        "worse_queries": 4,
+        "unchanged_queries": 0,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      }
+    },
+    "comparison": {
+      "assessable_questions": 10,
+      "precision_partial_at4": {
+        "n": 10,
+        "original": 0.425,
+        "source_aware": 0.575,
+        "delta": 0.15,
+        "improved_queries": 5,
+        "worse_queries": 2,
+        "unchanged_queries": 3,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "precision_direct_at4": {
+        "n": 10,
+        "original": 0.25,
+        "source_aware": 0.425,
+        "delta": 0.175,
+        "improved_queries": 5,
+        "worse_queries": 0,
+        "unchanged_queries": 5,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "hit_direct_at4": {
+        "n": 10,
+        "original": 0.7,
+        "source_aware": 0.9,
+        "delta": 0.2,
+        "improved_queries": 2,
+        "worse_queries": 0,
+        "unchanged_queries": 8,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "reciprocal_rank_first_direct_at4": {
+        "n": 10,
+        "original": 0.441667,
+        "source_aware": 0.716667,
+        "delta": 0.275,
+        "improved_queries": 6,
+        "worse_queries": 0,
+        "unchanged_queries": 4,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "pooled_ndcg_at4": {
+        "n": 9,
+        "original": 0.465202,
+        "source_aware": 0.746377,
+        "delta": 0.281176,
+        "improved_queries": 7,
+        "worse_queries": 2,
+        "unchanged_queries": 0,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      }
+    },
+    "unscoped": {
+      "assessable_questions": 10,
+      "precision_partial_at4": {
+        "n": 10,
+        "original": 0.5,
+        "source_aware": 0.5,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 10,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "precision_direct_at4": {
+        "n": 10,
+        "original": 0.25,
+        "source_aware": 0.25,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 10,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "hit_direct_at4": {
+        "n": 10,
+        "original": 0.5,
+        "source_aware": 0.5,
+        "delta": 0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 10,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "reciprocal_rank_first_direct_at4": {
+        "n": 10,
+        "original": 0.366667,
+        "source_aware": 0.366667,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 10,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "pooled_ndcg_at4": {
+        "n": 8,
+        "original": 0.814593,
+        "source_aware": 0.814593,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 8,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      }
+    },
+    "ambiguous_followup": {
+      "assessable_questions": 2,
+      "precision_partial_at4": {
+        "n": 2,
+        "original": 0.5,
+        "source_aware": 0.5,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "precision_direct_at4": {
+        "n": 2,
+        "original": 0.125,
+        "source_aware": 0.125,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "hit_direct_at4": {
+        "n": 2,
+        "original": 0.5,
+        "source_aware": 0.5,
+        "delta": 0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "reciprocal_rank_first_direct_at4": {
+        "n": 2,
+        "original": 0.25,
+        "source_aware": 0.25,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      },
+      "pooled_ndcg_at4": {
+        "n": 2,
+        "original": 0.745067,
+        "source_aware": 0.745067,
+        "delta": 0.0,
+        "improved_queries": 0,
+        "worse_queries": 0,
+        "unchanged_queries": 2,
+        "paired_bootstrap_95pct_delta_exploratory": null
+      }
+    }
+  },
+  "source_compliance_and_comparison_coverage": {
+    "explicit_single": {
+      "queries": 10,
+      "A_all_top4_requested_work": 6,
+      "B_all_top4_requested_work": 10
+    },
+    "comparison": {
+      "queries": 10,
+      "A_both_requested_works_present": 3,
+      "B_both_requested_works_present": 10,
+      "A_both_works_directly_supported": 0,
+      "B_both_works_directly_supported": 3,
+      "A_both_works_at_least_partial": 1,
+      "B_both_works_at_least_partial": 5
+    },
+    "unscoped": {
+      "queries": 10
+    },
+    "ambiguous_followup": {
+      "queries": 10
+    }
+  },
+  "latency_ms": {
+    "scope": "Reported internal first-stage BM25 durations only, single development probe; no end-to-end latency measurement",
+    "all": {
+      "questions": 40,
+      "original_mean_ms": 2.145425,
+      "source_aware_mean_ms": 1.425425,
+      "delta_ms": -0.72,
+      "original_median_ms": 2.0065,
+      "source_aware_median_ms": 1.363
+    },
+    "explicit_single": {
+      "questions": 10,
+      "original_mean_ms": 2.9081,
+      "source_aware_mean_ms": 1.0674,
+      "delta_ms": -1.8407,
+      "original_median_ms": 3.2175,
+      "source_aware_median_ms": 0.755
+    },
+    "comparison": {
+      "questions": 10,
+      "original_mean_ms": 2.353,
+      "source_aware_mean_ms": 1.3412,
+      "delta_ms": -1.0118,
+      "original_median_ms": 2.169,
+      "source_aware_median_ms": 1.2345
+    },
+    "unscoped": {
+      "questions": 10,
+      "original_mean_ms": 1.6483,
+      "source_aware_mean_ms": 1.6443,
+      "delta_ms": -0.004,
+      "original_median_ms": 1.441,
+      "source_aware_median_ms": 1.467
+    },
+    "ambiguous_followup": {
+      "questions": 10,
+      "original_mean_ms": 1.6723,
+      "source_aware_mean_ms": 1.6488,
+      "delta_ms": -0.0235,
+      "original_median_ms": 1.7085,
+      "source_aware_median_ms": 1.4285
+    }
+  },
+  "not_estimable": {
+    "Recall@4/Recall@20": "No exhaustive judged relevant-passage denominator; only the union of displayed top-four passages is judged",
+    "MRR@10": "Only top-four rankings available; only reciprocal rank of first direct evidence at 4 is reported",
+    "Corpus-wide nDCG": "Pooled nDCG uses an ideal ordering within the observed A/B top-four union, not all possibly relevant passages",
+    "Claim entailment or persona fidelity": "No live generated answers or independently verified support relations in this retrieval comparison"
+  },
+  "limitations": [
+    "Development-authored 40 queries, not a held-out external sample.",
+    "Eight antecedent-dependent queries excluded from graded comparisons; retrieval source-scope smoke tests still include them.",
+    "Three assessable queries have no positive passage in either top-four union; excluded from pooled nDCG mean.",
+    "User approval of AI-generated grades is not independent blind annotation.",
+    "No statistical generalization claim from exploratory paired bootstrap confidence intervals.",
+    "Source compliance cannot establish correct dramatic speaker, philosophical stance, or citation support.",
+    "Unscoped result parity is the intended behavior, not independent evidence of semantic improvement."
+  ]
+}

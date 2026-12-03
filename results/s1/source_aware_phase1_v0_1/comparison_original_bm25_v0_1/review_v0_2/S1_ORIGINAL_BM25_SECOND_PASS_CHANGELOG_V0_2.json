@@ -1,0 +1,127 @@
+{
+  "revision": "v0.2",
+  "grade_changes": [
+    {
+      "query_id": "phase1_q07",
+      "rank": "1",
+      "passage_id": "plato_charmides_jowett_gutenberg_1580__p00140",
+      "previous_grade": "1",
+      "verified_grade": "0",
+      "grade_changed": true,
+      "previous_note": "References an author and contested definition of temperance, but does not identify the content of that definition in the passage.",
+      "verified_note": "The speaker disputes understanding of an unnamed definition but never identifies the account itself. Because the question asks what account of temperance is challenged, this isolated remark supplies no identifiable answer."
+    },
+    {
+      "query_id": "phase1_q12",
+      "rank": "2",
+      "passage_id": "plato_laches_jowett_gutenberg_1584__p00109",
+      "previous_grade": "1",
+      "verified_grade": "0",
+      "grade_changed": true,
+      "previous_note": "Laches rejects a proposed courage example, showing the definitional dialectic; the rejected proposal is unavailable in this isolated excerpt.",
+      "verified_note": "Laches rejects 'that' account, but the antecedent is absent: neither the proposed account nor its relation to Protagoras is recoverable from this excerpt. No substantive evidence of the requested difference is present."
+    },
+    {
+      "query_id": "phase1_q20",
+      "rank": "4",
+      "passage_id": "plato_gorgias_jowett_gutenberg_1672__p00256",
+      "previous_grade": "1",
+      "verified_grade": "2",
+      "grade_changed": true,
+      "previous_note": "Gorgias refers to Socrates’ characterization of rhetoric as counterfeit politics, but asks for explanation rather than supplying the comparison.",
+      "verified_note": "Gorgias explicitly reports Socrates' characterization of rhetoric as a counterfeit of part of politics. This is direct evidence of a specific position about rhetoric within Gorgias, though it does not provide the Meno side. The position is attributed to Socrates, not adopted by Gorgias in this question."
+    }
+  ],
+  "note_changes_without_grade_change": [
+    {
+      "query_id": "phase1_q03",
+      "rank": "2",
+      "passage_id": "plato_laches_jowett_gutenberg_1584__p00201",
+      "previous_grade": "1",
+      "verified_grade": "1",
+      "grade_changed": false,
+      "previous_note": "Nicias links courage with wisdom, but does not state his definition as knowledge of what inspires fear or confidence.",
+      "verified_note": "Nicias treats courage as entailing wisdom, a relevant premise in his account. But he does not give the actual definition as knowledge of what inspires fear or confidence, so it cannot be Grade 2."
+    },
+    {
+      "query_id": "phase1_q06",
+      "rank": "4",
+      "passage_id": "plato_meno_jowett_gutenberg_1643__p00445",
+      "previous_grade": "1",
+      "verified_grade": "1",
+      "grade_changed": false,
+      "previous_note": "Socrates explicitly restates whether virtue can be taught, but describes an ongoing question rather than its opening introduction.",
+      "verified_note": "Socrates explicitly restates the question whether virtue is teachable, and considers whether exemplary statesmen could teach it. It illuminates the inquiry, but is not the opening introduction requested by the question."
+    },
+    {
+      "query_id": "phase1_q07",
+      "rank": "4",
+      "passage_id": "plato_charmides_jowett_gutenberg_1580__p00133",
+      "previous_grade": "2",
+      "verified_grade": "2",
+      "grade_changed": false,
+      "previous_note": "Explicitly identifies and questions the “doing one’s own business” account of temperance; directly addresses a contested definition.",
+      "verified_note": "The passage names the challenged account of temperance as 'doing one's own business' and disputes its obvious meaning. It directly identifies a specific account, although it does not give the complete rebuttal."
+    },
+    {
+      "query_id": "phase1_q08",
+      "rank": "4",
+      "passage_id": "plato_protagoras_jowett_gutenberg_1591__p00456",
+      "previous_grade": "2",
+      "verified_grade": "2",
+      "grade_changed": false,
+      "previous_note": "Socrates relates justice, temperance, and courage to knowledge and exposes the teachability paradox; direct evidence for their proposed common basis.",
+      "verified_note": "The passage reports Socrates' argument that courage, justice, and temperance are all forms of knowledge, directly relevant to a common basis of virtues. It also highlights unsettled tensions about teachability; it is not a conclusive consensus or endorsement by Protagoras."
+    },
+    {
+      "query_id": "phase1_q09",
+      "rank": "1",
+      "passage_id": "plato_lysis_jowett_gutenberg_1579__p00369",
+      "previous_grade": "1",
+      "verified_grade": "1",
+      "grade_changed": false,
+      "previous_note": "Presents a tentative inference about friendship and natural congeniality; one step in the inquiry, but not the method of examination itself.",
+      "verified_note": "The proposed natural-congeniality explanation is an inference reached during Socrates' investigation of friendship. It illustrates a step in the investigation but does not directly describe the full questioning method."
+    },
+    {
+      "query_id": "phase1_q11",
+      "rank": "2",
+      "passage_id": "plato_crito_jowett_gutenberg_1657__p00029",
+      "previous_grade": "2",
+      "verified_grade": "2",
+      "grade_changed": false,
+      "previous_note": "Crito explicitly insists that the opinion of the many must be considered because the public can inflict harm. Attribute this position to Crito.",
+      "verified_note": "Crito himself argues that the many's opinion matters because the multitude can inflict real harm. This directly supplies Crito's side of the disagreement over public opinion; it does not express Socrates' own settled view."
+    },
+    {
+      "query_id": "phase1_q11",
+      "rank": "3",
+      "passage_id": "plato_crito_jowett_gutenberg_1657__p00028",
+      "previous_grade": "2",
+      "verified_grade": "2",
+      "grade_changed": false,
+      "previous_note": "Socrates explicitly questions deference to the many and privileges the judgment of good people; direct evidence from Crito.",
+      "verified_note": "The Socrates-labeled excerpt argues that the opinions of good, discerning people matter more than popular opinion. Direct evidence for Socrates' side of the Crito debate; the passage alone does not establish the Apology side."
+    },
+    {
+      "query_id": "phase1_q12",
+      "rank": "3",
+      "passage_id": "plato_laches_jowett_gutenberg_1584__p00165",
+      "previous_grade": "2",
+      "verified_grade": "2",
+      "grade_changed": false,
+      "previous_note": "Laches explicitly separates courage from wisdom, a position directly relevant to contrasting how the two dialogues relate them.",
+      "verified_note": "Laches explicitly distinguishes courage from wisdom. This directly establishes a position within Laches relevant to comparing the two dialogues, but it is Laches' assertion, not necessarily Socrates' final view."
+    },
+    {
+      "query_id": "phase1_q20",
+      "rank": "1",
+      "passage_id": "plato_gorgias_jowett_gutenberg_1672__p00042",
+      "previous_grade": "1",
+      "verified_grade": "1",
+      "grade_changed": false,
+      "previous_note": "Gorgias identifies rhetoric as his art; preliminary characterization, but no comparison with the treatment in Meno.",
+      "verified_note": "Gorgias merely identifies rhetoric as his art. It gives some background for his dialogue's topic but states no developed view or contrast with Meno; at most partial relevance."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "arms": [
+    "S0_matched",
+    "epoch-02",
+    "persona_control",
+    "ability_recovery"
+  ],
+  "assistant_turns": 232,
+  "code_hashes": {
+    "ability_common.py": "cd2f9f912b343cde1e1225ed78122d882daced06c6e7fad1834098650d1dd96d",
+    "ability_eval.py": "c86dab981e211642b583e52e775802fd3b3e5555d20b9334c108c065fe686854",
+    "ability_score.py": "14e848701abddeb4f6d3da268661bd41e85edc96b885311dd5b2442e5ad6cce2",
+    "ability_spec.json": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+    "ability_train.py": "975ae1cb48371cdc5c9a52991b80d72491cf8f269ebb374c5a761213a3f52fd0"
+  },
+  "continuation": {
+    "checkpoint_hashes": {
+      "ability_recovery": "fec8d24d83519b62d974e233d4e6f07e09fd5662fff2be2bd6bf54aa6a4e08ce",
+      "persona_control": "789aa3877bb585b88e4537a260900229ad598238c64c5387059cba6394b304a1"
+    },
+    "dev_nll_diagnostic_only": {
+      "ability_recovery": 1.8531333792462719,
+      "persona_control": 1.8478187437796545
+    },
+    "plan_sha256": "caad5006006934bcbcfb001673db731d8adddcd71400c4834fa1d21cba515ebe",
+    "release_manifest_sha256": "8911f547140673b13b79eb72b1ba9e9bb1c738440da77ae547a7a8931a64d877",
+    "steps_per_arm": 12,
+    "supervised_tokens": {
+      "ability_recovery": 2110,
+      "persona_control": 2110
+    },
+    "sweep_result_sha256": "88f50a3efaee9032454ed52e8afc5d5d20040b0b9d1b950d3e6e9232ba439e3c",
+    "training_result_sha256": "77cd823ee2e1911480a1a6c2f88fe55f1c406d0ecf5d13cfef943c65128460ad"
+  },
+  "empty_responses": 0,
+  "files": {
+    "PRIVATE_arm_mapping.jsonl": "250cd05adb910184f5ca3050911abc9a437ecea1617e5178643098e87c31549d",
+    "blinded_review.jsonl": "7811eccd1f5f345cc8a8500a2712e51a42f24c58f416f8672890cd2a8680cfbb",
+    "raw_transcripts.jsonl": "b0798e1ad0a9439c7d334525efd1493b12abe344bf7b6053b9717e0594e1b0ea",
+    "run_metadata.json": "f9bb575c1d359c207fd35d89e2827447c7c219dc12fc85d882360576a72d36b9"
+  },
+  "finished_utc": "2026-11-30T01:30:53.053510+00:00",
+  "generation_limits": 5,
+  "lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "precision": "BF16",
+  "probe_report": {
+    "ability_recovery": {
+      "base_max_abs_delta": 25.4375,
+      "parent_max_abs_delta": 0.7890625
+    },
+    "persona_control": {
+      "base_max_abs_delta": 25.1875,
+      "parent_max_abs_delta": 0.69091796875
+    }
+  },
+  "release_manifest_sha256": "8911f547140673b13b79eb72b1ba9e9bb1c738440da77ae547a7a8931a64d877",
+  "scenarios": 100,
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "stage": "ability",
+  "status": "ABILITY_GENERATED_NOT_SCORED"
+}

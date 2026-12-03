@@ -1,0 +1,67 @@
+{
+  "experiment_id": "qwen3_4b_dapt_pilot_v0.1",
+  "method": "full_parameter_domain_adaptive_continued_pretraining",
+  "model": {
+    "name_or_path": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "expected_architecture": "Qwen3ForCausalLM",
+    "expected_source_token_total": 282032,
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa"
+  },
+  "data": {
+    "split_manifest": "data/dapt/manifests/dapt_work_split_v0.1.csv",
+    "normalized_dir": "data/sources/normalized",
+    "prepared_dir": "data/dapt/prepared/qwen3_4b_v0.1",
+    "max_seq_length": 2048,
+    "append_one_eos_per_work": true,
+    "cross_document_packing": false,
+    "retain_final_partial_chunk": true,
+    "expected_train_source_tokens_before_eos": 247184,
+    "expected_validation_source_tokens_before_eos": 34848,
+    "expected_train_works": 11,
+    "expected_validation_works": 2
+  },
+  "training": {
+    "seed": 20260924,
+    "full_parameter_training": true,
+    "num_train_epochs_max": 5,
+    "learning_rate": 5e-06,
+    "weight_decay": 0.1,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "per_device_eval_batch_size": 1,
+    "gradient_checkpointing": true,
+    "bf16": true,
+    "tf32": true,
+    "max_grad_norm": 1.0,
+    "optim": "adamw_torch_fused",
+    "logging_steps": 5,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "save_total_limit": 3,
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss",
+    "greater_is_better": false,
+    "early_stopping_patience_evals": 2,
+    "early_stopping_threshold": 0.0,
+    "dataloader_num_workers": 2,
+    "report_to": "none"
+  },
+  "stopping_and_selection": {
+    "hard_stop_non_finite_loss": true,
+    "max_epochs": 5,
+    "early_stop": "Stop after two consecutive epoch-level validation evaluations without a new lower eval_loss.",
+    "checkpoint_selection": "Select the checkpoint with minimum held-out validation loss.",
+    "baseline_requirement": "Evaluate the untouched base checkpoint on the frozen validation split before the first optimizer step.",
+    "promotion_rule": "Do not promote the DAPT checkpoint to downstream S4 solely because training loss falls. It must improve held-out validation loss relative to the untouched base checkpoint; general-retention and downstream controlled evaluation are separate gates."
+  },
+  "smoke_test": {
+    "required_before_full_pilot": true,
+    "max_steps": 5,
+    "purpose": "Verify memory, throughput, gradients, checkpointing, and logging on the target GPU. Not an experimental result.",
+    "must_use_same_model_and_data_pipeline": true
+  }
+}

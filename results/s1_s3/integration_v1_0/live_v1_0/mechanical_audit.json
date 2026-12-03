@@ -1,0 +1,103 @@
+{
+  "arms": {
+    "S1": {
+      "attempts": 16,
+      "fallbacks": 3,
+      "generation_limits": 4,
+      "grounded_candidates": 3,
+      "inquiry_candidates": 1,
+      "normalizations": 0,
+      "partial_grounded": 1,
+      "turns": 8
+    },
+    "S3": {
+      "attempts": 11,
+      "fallbacks": 1,
+      "generation_limits": 0,
+      "grounded_candidates": 6,
+      "inquiry_candidates": 1,
+      "normalizations": 0,
+      "partial_grounded": 0,
+      "turns": 8
+    }
+  },
+  "functional_screen": {
+    "S1": {
+      "has_complete_grounded_source_candidate": true,
+      "has_nonfallback_inquiry_candidate": true
+    },
+    "S3": {
+      "has_complete_grounded_source_candidate": true,
+      "has_nonfallback_inquiry_candidate": true
+    }
+  },
+  "limitations": [
+    "No claim-level entailment certification.",
+    "The two old regression questions are reused; not independent generalization evidence.",
+    "No private benchmark used.",
+    "Fallbacks and partial answers are separate outcomes, not successful complete grounded answers.",
+    "S3 adapter is experimental; failed standalone S2 qualification."
+  ],
+  "matched_evidence": true,
+  "minimum_functional_candidates_present": true,
+  "paired_turns": 8,
+  "pairs": [
+    {
+      "S1_status": "GROUNDED_CANDIDATE",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "regression_apology",
+      "turn_index": 1
+    },
+    {
+      "S1_status": "GROUNDED_CANDIDATE",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "regression_comparison",
+      "turn_index": 1
+    },
+    {
+      "S1_status": "EVIDENCE_ONLY_FALLBACK",
+      "S3_status": "EVIDENCE_ONLY_FALLBACK",
+      "same_evidence": true,
+      "scenario_id": "regression_comparison",
+      "turn_index": 2
+    },
+    {
+      "S1_status": "GROUNDED_CANDIDATE",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "concept_paraphrase",
+      "turn_index": 1
+    },
+    {
+      "S1_status": "EVIDENCE_ONLY_FALLBACK",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "commitment_revision",
+      "turn_index": 1
+    },
+    {
+      "S1_status": "EVIDENCE_ONLY_FALLBACK",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "commitment_revision",
+      "turn_index": 2
+    },
+    {
+      "S1_status": "PARTIAL_GROUNDED",
+      "S3_status": "GROUNDED_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "insufficient_evidence",
+      "turn_index": 1
+    },
+    {
+      "S1_status": "INQUIRY_CANDIDATE",
+      "S3_status": "INQUIRY_CANDIDATE",
+      "same_evidence": true,
+      "scenario_id": "modern_dilemma",
+      "turn_index": 1
+    }
+  ],
+  "status": "MECHANICAL_INTEGRATION_COMPLETE_SEMANTIC_REVIEW_PENDING"
+}

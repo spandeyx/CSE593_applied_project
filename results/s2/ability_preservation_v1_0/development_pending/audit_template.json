@@ -1,0 +1,161 @@
+{
+  "comparisons": {
+    "ability_recovery__vs__S0_matched": {
+      "material_regression": null,
+      "rationale": ""
+    },
+    "ability_recovery__vs__epoch-02": {
+      "material_regression": null,
+      "rationale": ""
+    },
+    "ability_recovery__vs__persona_control": {
+      "material_regression": null,
+      "rationale": ""
+    },
+    "persona_control__vs__S0_matched": {
+      "material_regression": null,
+      "rationale": ""
+    },
+    "persona_control__vs__epoch-02": {
+      "material_regression": null,
+      "rationale": ""
+    }
+  },
+  "flags": [
+    {
+      "disposition": null,
+      "flag_id": "S0_matched__s2v1exp02_0143_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "S0_matched__s2v1ep02_003_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "S0_matched__s2v1ep02_001_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "S0_matched__s2v1exp02_0137_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp02_0143_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp01_0061_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp01_0061_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp01_0051_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1ep01_042_r0_rev2__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp02_0137_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp02_0137_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp01_0063_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "epoch-02__s2v1exp01_0063_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp02_0143_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp01_0051_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1ep01_042_r0_rev2__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp02_0137_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp02_0137_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1ep01_045_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp01_0063_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "persona_control__s2v1exp01_0063_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "ability_recovery__s2v1exp02_0143_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "ability_recovery__s2v1ep01_042_r0_rev2__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "ability_recovery__s2v1exp02_0137_r0__1",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "ability_recovery__s2v1exp02_0137_r0__2",
+      "rationale": ""
+    },
+    {
+      "disposition": null,
+      "flag_id": "ability_recovery__s2v1exp01_0063_r0__1",
+      "rationale": ""
+    }
+  ],
+  "flags_sha256": "17a1a95e9a767638e723623513c9d652069a03eb2ca3607afd0f172b34b264d9",
+  "result_sha256": "b3e80e664396829fb176a6f01327f94ccc9c182eff99f64cff4dc68b6e06691c",
+  "score_freeze_sha256": "1c231d8d0f5243d24a90b7381ba0efd5184aa8afdbd8b0c77eb2057994aa3b32",
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "status": "DRAFT_NOT_APPROVED"
+}

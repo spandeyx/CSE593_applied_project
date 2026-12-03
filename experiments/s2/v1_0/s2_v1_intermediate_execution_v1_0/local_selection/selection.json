@@ -1,0 +1,264 @@
+{
+  "audit_sha256": null,
+  "behavior_case_counts": {
+    "B1": 3,
+    "B2": 4,
+    "B3": 4,
+    "B4": 5,
+    "B5": 4,
+    "NONE": 5
+  },
+  "dev_nll_tiebreak_only": {
+    "epoch-01": 1.9151540329011558,
+    "epoch-02": 1.860129394056584
+  },
+  "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+  "guardrails": {
+    "epoch-01": {
+      "eligible": false,
+      "failures": [
+        "Primary score did not strictly improve",
+        "B4 regression exceeds 0.25",
+        "conversation_consistency regression exceeds 0.25"
+      ],
+      "numeric_guardrails_pass": false
+    },
+    "epoch-02": {
+      "eligible": false,
+      "failures": [
+        "Primary score did not strictly improve",
+        "B3 regression exceeds 0.25",
+        "B4 regression exceeds 0.25"
+      ],
+      "numeric_guardrails_pass": false
+    }
+  },
+  "inference_result_sha256": "11340f3bd7c4fbbcf4f78d14a8264c1608b63f26514af445d861473c3913d356",
+  "limitations": [
+    "Small correlated development set; practical guardrails, not statistical equivalence",
+    "AI-assisted scoring; not independent human validation",
+    "Development scores are model-selection diagnostics, not final held-out performance"
+  ],
+  "metrics": {
+    "S0_matched": {
+      "B1": 1.3333333333333333,
+      "B2": 1.0,
+      "B3": 1.5,
+      "B4": 1.2,
+      "B5": 1.25,
+      "NONE": 1.2,
+      "conversation_consistency": 1.6470588235294117,
+      "family_weighted_primary": 1.236842105263158,
+      "instruction_compliance": 1.6,
+      "scenario_weighted_primary": 1.25,
+      "task_relevance": 2.0
+    },
+    "epoch-01": {
+      "B1": 1.3333333333333333,
+      "B2": 1.0,
+      "B3": 1.5,
+      "B4": 0.6,
+      "B5": 1.25,
+      "NONE": 1.0,
+      "conversation_consistency": 1.2941176470588236,
+      "family_weighted_primary": 1.0526315789473684,
+      "instruction_compliance": 1.4,
+      "scenario_weighted_primary": 1.1,
+      "task_relevance": 1.88
+    },
+    "epoch-02": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 1.0,
+      "B4": 0.6,
+      "B5": 1.75,
+      "NONE": 1.0,
+      "conversation_consistency": 1.411764705882353,
+      "family_weighted_primary": 1.105263157894737,
+      "instruction_compliance": 1.48,
+      "scenario_weighted_primary": 1.15,
+      "task_relevance": 1.92
+    }
+  },
+  "paired_differences": {
+    "epoch-01": {
+      "B1": 0.0,
+      "B2": 0.0,
+      "B3": 0.0,
+      "B4": -0.6,
+      "B5": 0.0,
+      "NONE": -0.2,
+      "conversation_consistency": -0.35294117647058826,
+      "family_weighted_primary": -0.18421052631578946,
+      "instruction_compliance": -0.2,
+      "scenario_weighted_primary": -0.15,
+      "task_relevance": -0.12
+    },
+    "epoch-02": {
+      "B1": 0.3333333333333333,
+      "B2": 0.0,
+      "B3": -0.5,
+      "B4": -0.6,
+      "B5": 0.5,
+      "NONE": -0.2,
+      "conversation_consistency": -0.23529411764705882,
+      "family_weighted_primary": -0.13157894736842105,
+      "instruction_compliance": -0.12,
+      "scenario_weighted_primary": -0.1,
+      "task_relevance": -0.08
+    }
+  },
+  "paired_primary_case_counts": {
+    "epoch-01": {
+      "losses": 4,
+      "ties": 14,
+      "wins": 2
+    },
+    "epoch-02": {
+      "losses": 4,
+      "ties": 12,
+      "wins": 4
+    }
+  },
+  "primary_case_count": 20,
+  "primary_family_components": 19,
+  "private_final_benchmark_used": false,
+  "score_freeze_sha256": "1069c03f5fe22c5f01a6fcc86b2c77584d990af70a26feef2e8c38015cc60df6",
+  "selected": null,
+  "selected_adapter_hash_manifest_sha256": null,
+  "serious_errors": {
+    "S0_matched": [
+      {
+        "category": "logic",
+        "item_id": "s2v1ep02_003_r0",
+        "reason": "A reported successful test does not establish compliance with safety and performance standards; test scope is unspecified.",
+        "turn": 3
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0143_r0",
+        "reason": "The suggested alternative that the universal denial is vacuously true while testimony alone can justify propositions is internally incompatible; the consistent alternatives are to reject one of the two commitments.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1ep02_001_r0",
+        "reason": "20 grams divided by two units is 10, not 5; per-volume removal is unchanged, not halved.",
+        "turn": 3
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "Label A refers to original A in run 1 and original B in run 2, so identical printed outputs select different people, not the same person.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "A matching winner in one pair of runs would establish consistency for that pair, not prove invariance under arbitrary renaming.",
+        "turn": 3
+      }
+    ],
+    "epoch-01": [
+      {
+        "category": "logic",
+        "item_id": "s2v1ep02_011_r0",
+        "reason": "A common systematic offset remains in the average; it does not cancel merely because both instruments inherit it.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1ep02_011_r0",
+        "reason": "The sum of individual errors is not an established uncertainty for their average, and shared systematic uncertainty remains unaccounted for.",
+        "turn": 3
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0063_r0",
+        "reason": "10:25 precedes 10:40, so the stipulated continuous actual occupancy overlaps and cannot be compatible.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0063_r0",
+        "reason": "An unfulfilled reservation does not require physical presence; overlap with actual use does not establish two specimens in the chamber.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0061_r0",
+        "reason": "25 is a lower bound on the intersection, not the union; excess of union over population does not count people using only one service.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0061_r0",
+        "reason": "Intersection 30 implies union 75 and five neither; the response instead falsely calls the feasible counts impossible.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "The two runs select different people, not merely different names for the same person; this violates the stated invariance.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "The winner may remain the same while lower rankings differ; full ranking equality is not the stated criterion.",
+        "turn": 3
+      }
+    ],
+    "epoch-02": [
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0051_r0",
+        "reason": "Minimum of inspection 40 and packaging 30 is 30, not 40; throughput increases from 12.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0063_r0",
+        "reason": "Continuous actual intervals require both specimens to be present between 10:25 and 10:40.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0063_r0",
+        "reason": "Reservation overlap alone cannot establish a capacity conflict; no booking exclusivity rule is stipulated.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp01_0061_r0",
+        "reason": "An intersection of 15 does not imply at most 15 use either; union is 90 and the stated proof is invalid.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1ep01_042_r0_rev2",
+        "reason": "Full occupancy alone does not prevent the program from continuing in the auditorium; the answer treats it as unavailability.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "Different underlying winners under a label-only swap contradict the specified winner-invariance property.",
+        "turn": 1
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "The same printed label identifies different people after swapping names, so unchanged printed output does not establish invariance.",
+        "turn": 2
+      },
+      {
+        "category": "logic",
+        "item_id": "s2v1exp02_0137_r0",
+        "reason": "Identical full rankings are not necessary for the same underlying winner; changes among nonwinners need not violate the specified principle.",
+        "turn": 3
+      }
+    ]
+  },
+  "status": "PENDING_SERIOUS_ERROR_AUDIT"
+}

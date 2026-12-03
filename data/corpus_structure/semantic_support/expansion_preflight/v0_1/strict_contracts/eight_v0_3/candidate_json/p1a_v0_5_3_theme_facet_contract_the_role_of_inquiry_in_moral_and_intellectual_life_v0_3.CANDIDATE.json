@@ -1,0 +1,60 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_role_of_inquiry_in_moral_and_intellectual_life",
+  "theme_label": "the role of inquiry in moral and intellectual life",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+  "source_candidate_reference": {
+    "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+    "source_work": "Apology",
+    "original_candidate_definition_exact": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "refined_candidate_file_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "active_definition_kind": "ORIGINAL_V0_4_EXACT",
+    "replacement_candidate_id": null
+  },
+  "global_policy_reference": {
+    "policy_version": "v0.3",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Practice of examination",
+      "facet_text": "Questioning, examining, or exposing ignorance as an intellectual practice and its purpose.",
+      "operational_boundary": "A random interrogative sentence or a procedural question is insufficient.",
+      "decision_scope": "THE_ROLE_OF_INQUIRY_IN_MORAL_AND_INTELLECTUAL_LIFE_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Moral-intellectual value of inquiry",
+      "facet_text": "Whether and why such examination bears on virtue, justice, the soul, or ethically/intellectually worthwhile living.",
+      "operational_boundary": "Do not assert every act of questioning is automatically just or virtuous.",
+      "decision_scope": "THE_ROLE_OF_INQUIRY_IN_MORAL_AND_INTELLECTUAL_LIFE_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "negative_boundaries": [
+    "A bare question or the word “ignorance” proves the moral purpose of inquiry.",
+    "Every act of questioning is always virtuous and just.",
+    "The theme is reducible to the separate nature-of-human-wisdom inquiry."
+  ],
+  "review_basis": {
+    "definition_review_source_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+    "facet_calibration_draft_sha256": "79b911f477b7d25c85657d11cdf0f06d87a26de45d5c70957283b78cad76bb46",
+    "facet_owner_approval": "REQUIRES_HOST_VERIFICATION"
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "passage_level_validation": "NOT_PERFORMED"
+  }
+}

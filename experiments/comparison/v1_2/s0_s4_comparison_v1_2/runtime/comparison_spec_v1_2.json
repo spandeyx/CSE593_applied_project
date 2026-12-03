@@ -1,0 +1,178 @@
+{
+  "version": "VIDEOAVATAR_S0_S4_COMPARISON_V1_2",
+  "purpose": "Answers from the six arms on one question set, blinded for scoring. Generation only; no training, tuning or selection.",
+  "change_from_v1_0": "Two corrections, both decided before any v1.1 output exists. (1) S4 and S4-control: v1.0 ran them through the retrieval pipeline, a condition absent from their training data (S2's 153 no-retrieval dialogues); on the development set both looped on citation markers until the token limit (79/108 and 69/100 generation calls), so v1.0 did not test DAPT. v1.1 runs both in their training condition (S2's matched no-retrieval procedure). (2) S1 and S3: the frozen grounded policy rejected quotation marks around the user's own words and invented examples (15 of S1's 20 development fallbacks discarded a draft for that alone) and placed Plato excerpts in the prompt for plain reasoning questions (every fifth S1 draft brought Plato in unasked). v1.1 uses grounded policy v1.1 (integration v1.1) for both arms, as recommended by the integration review of 2026-11-30. S0 and S2 are unchanged. v1.1 also adds a GPU smoke gate before generation and a health gate before packaging.",
+  "change_from_v1_1": "v1.1's smoke test failed S4 and S4-control: 8 of 8 answers each ran to the token limit, emitting junk tokens where <|im_end|> belongs. Cause, measured on Sol: in Qwen3-4B-Base and the DAPT checkpoint the embedding rows of <|im_start|> and <|im_end|> are untrained (<|im_end|> ranks 22,621 against its own row; Instruct: 1), the output layer is tied to them, and LoRA does not change them. v1.2 uses the S4 v1.1 adapters, which also train these two rows and passed their own end-of-turn gate. Everything else is v1.1.",
+  "arms": {
+    "S0": {
+      "pipeline": "matched",
+      "weights": "instruct",
+      "adapter": null
+    },
+    "S1": {
+      "pipeline": "grounded",
+      "weights": "instruct",
+      "adapter": null,
+      "policy": "integration_v1_1"
+    },
+    "S2": {
+      "pipeline": "matched",
+      "weights": "instruct",
+      "adapter": "s2_epoch_02"
+    },
+    "S3": {
+      "pipeline": "grounded",
+      "weights": "instruct",
+      "adapter": "s3_ability_recovery",
+      "policy": "integration_v1_1"
+    },
+    "S4": {
+      "pipeline": "matched",
+      "weights": "dapt",
+      "adapter": "s4_epoch_02"
+    },
+    "S4_control": {
+      "pipeline": "matched",
+      "weights": "base",
+      "adapter": "s4_control_epoch_02"
+    }
+  },
+  "arm_order": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S4_control"
+  ],
+  "adapter_choice": "Epoch 2 for S2, S4 and S4-control: the end of the frozen two-epoch recipe, fixed before any comparison output exists (no selection by score or loss).",
+  "question_sets": {
+    "dev": {
+      "description": "S2 v1.0 development prompts (frozen/development_prompts.jsonl); scoring keys exist (development_keys.jsonl)",
+      "sha256": "5bd77c05a10759f8c0dbb9871994e7a45a24ec0dedf5b7edbb5446714234dcf3",
+      "items": 25,
+      "user_turns": 58
+    },
+    "private": {
+      "description": "Private final benchmark (inference_prompts_v1.jsonl in Archive A); run once; never opened by the package author",
+      "sha256": "74772a85958144f9699fb16a9aa5c89cec0cf423c216a8b05b4a66432744d376",
+      "items": 40,
+      "user_turns": 50,
+      "public_commitment_file_sha256": "51477e76474e26e8e8aed8ab2b367321cc2efd9bf0e6dc6139232e651dd21e28",
+      "private_manifest_sha256_commitment": "f737cbf3f2a8d7744a6f1462fbf943048501b65f14400b595715f879d296503d"
+    }
+  },
+  "s2": {
+    "code_sha256": {
+      "common.py": "77e4e18a36daa7448ae74c1dedc5d82fc6b4a9938dd7dd41253721aa9000b0ad",
+      "train_qlora.py": "5db6e0e05d9a63b8adc6a55e2ad773fa6c38b2566f0b6b7765f67efd42b88332",
+      "development_inference.py": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+      "local_snapshot_v0_5_1.py": "3e899624e934cc4793f52d572f99e1362748ce0c9abdda1d16ee0cd492a2d552"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "matched_prompt_sha256": "93109b0ffcf68906adc47acdac824d1ecac6b0f5574967f0022adf0a1beff0b6",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae",
+    "epoch_02_manifest_sha256": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae",
+    "scoring_code_sha256": "68bc230990091cc5da6210ae4aff489167effaf4333b5523716dc50d488ef0b2",
+    "reviewer_instructions_sha256": "ec1a2d0d1da2a7f72222307271624006c17e2b60dba0c16908d5846f9a5c2239",
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da"
+  },
+  "integration": {
+    "code_sha256": {
+      "integration_core.py": "1c6e8c4a31f46eb9896c7cd1afeb5bbe1358dabcce0270a67c05259f765dd988",
+      "integration_runtime.py": "dd8c5dd4aa8a1ec38483f02daedc1a77bb7a5a213982e57b6c31ba8575187840",
+      "integration_spec.json": "ef7e5479fcfcfb15ef4cfa5e52da203284ed9115158ddf0dd3b3d0f75d5d928c",
+      "legacy_pins.json": "9e11186ce95622616ea519ebd99d40c1e99e438c22353b620707138977df820e",
+      "scenarios.json": "f445143787144e5658a4cd26c9db803ebb35667140906aa5350177054e068482"
+    },
+    "mode": "auto"
+  },
+  "integration_v1_1": {
+    "code_sha256": {
+      "integration_v1_1.py": "f9ed39a969cd9b3ecf467db65b79b5924ed83476acb4ab1a81b7131d45f2c707"
+    },
+    "changes": [
+      "quote rule: a quoted span is accepted if exact in a cited excerpt, the user's own words (not in source mode), or in an answer that refers to no source",
+      "inquiry mode (plain reasoning): no retrieved excerpts in the prompt; source mode unchanged"
+    ]
+  },
+  "s4": {
+    "code_sha256": {
+      "s4_train.py": "f105dbd56f2b05d99e8017712d6126881b402e1eefe01fcffefc5cfedde010a6",
+      "s4_config_v1_1.json": "1a9853aca26e2cbbcbaebc9eacb1d0adb2f4d3d654f56406ede72a169caf80da",
+      "s2_chat_template_v1_0.jinja": "9215cee970b5c8d15c7f9c6e257082068c1899a46634824ce3809ffd67f42cab"
+    },
+    "dapt_weights_sha256": "0f65d44a827e78b2afd99e728ecfd4fda8dfd44364b971b5d7b6a24c525c0e09",
+    "training_steps": 78,
+    "lora_layers": 252,
+    "lora_scaling": 2.0,
+    "package": "s4_qlora_v1_1",
+    "run_names": {
+      "S4": "s4_train_v1_1",
+      "S4_control": "s4_control_train_v1_1"
+    },
+    "check_run_names": {
+      "S4": "s4_check_v1_1",
+      "S4_control": "s4_control_check_v1_1"
+    },
+    "token_row_ids": [
+      151644,
+      151645
+    ],
+    "adapter_pinning": "No hash is known before training: each epoch-02 adapter must match its training record (every file hashed) and the passing end-of-turn check of the same run, which names the same adapter manifest; preflight records the manifests and generation and packaging refuse any change from them."
+  },
+  "generation": {
+    "precision": "BF16",
+    "do_sample": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 384,
+    "seed": 20261123
+  },
+  "health": {
+    "description": "Mechanical gate: share of generation calls that reached the new-token limit, and empty shown answers. Judges no content.",
+    "max_limit_share": 0.25,
+    "max_empty_answers": 0,
+    "smoke_items": 8,
+    "smoke_note": "Smoke: first user turn of the first 8 development items (file order), every arm; development set only."
+  },
+  "blinding": {
+    "seed": 20261202,
+    "review_batches": 3
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261203
+  },
+  "contrasts": [
+    [
+      "S4",
+      "S4_control",
+      "DAPT effect (the research question): same Base family, S2 recipe and data, no-retrieval prompt; only the DAPT starting weights differ"
+    ],
+    [
+      "S1",
+      "S0",
+      "Grounded configuration (grounded prompt and policy v1.1; excerpts only for source questions), no adapter"
+    ],
+    [
+      "S2",
+      "S0",
+      "Persona SFT adapter, no retrieval"
+    ],
+    [
+      "S3",
+      "S1",
+      "Ability-recovery adapter within the grounded configuration"
+    ],
+    [
+      "S4_control",
+      "S2",
+      "Base versus Instruct starting model under the same SFT recipe, data and prompt, no retrieval"
+    ],
+    [
+      "S4",
+      "S2",
+      "DAPT-Base versus Instruct under the same SFT recipe (mixes DAPT with Base versus Instruct)"
+    ]
+  ]
+}

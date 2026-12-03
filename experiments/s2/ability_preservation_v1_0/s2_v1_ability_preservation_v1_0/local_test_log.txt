@@ -1,0 +1,18 @@
+test_blind_freeze_unblind (__main__.Tests.test_blind_freeze_unblind) ... ok
+test_candidates_and_packets (__main__.Tests.test_candidates_and_packets) ... ok
+test_cpu_gradient_weighting (__main__.Tests.test_cpu_gradient_weighting) ... ok
+test_mask_and_loss_weighting (__main__.Tests.test_mask_and_loss_weighting) ... ok
+test_minimum_coverage (__main__.Tests.test_minimum_coverage) ... ok
+test_numeric_guardrails (__main__.Tests.test_numeric_guardrails) ... ok
+test_plan_with_length_proxy (__main__.Tests.test_plan_with_length_proxy) ... ok
+test_release_bad_semantic_binding (__main__.Tests.test_release_bad_semantic_binding) ... ok
+test_release_gate (__main__.Tests.test_release_gate) ... ok
+test_training_verification (__main__.Tests.test_training_verification) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.795s
+
+OK
+
+Additional integration check: actual prior sweep result/freeze/audit and original recovery scorer reproduced expected BF16_000 fallback using a temporary simulated approval; release input validator accepted an explicitly synthetic all-PASS fixture against the exact frozen lineage. Declined owner approval created no release. Temporary fixtures were discarded. No real semantic/private approval or training release produced.
+Original package SHA256SUMS verified. Actual Qwen tokenizer, PEFT/BitsAndBytes and GPU training not available locally; mandatory SOL tokenizer and both-arm GPU smoke pending.

@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: THE DIALOGUES OF PLATO
+000009: 
+000010: CHARMIDES
+000011: 
+000012: By Plato
+000013: 
+000014: Translated into English with Analyses and Introductions By B. Jowett,
+000015: M.A.
+000016: 
+000017:      Master of Balliol College
+000018:      Regius Professor of Greek in the University of Oxford
+000019:      Doctor in Theology of the University of Leyden
+000020: 
+000021: 
+000022: TO MY FORMER PUPILS
+000023: 
+000024: in Balliol College and in the University of Oxford who during fifty
+000025: years have been the best of friends to me these volumes are inscribed in
+000026: grateful recognition of their never failing attachment.
+000027: 
+000028: 
+000029: The additions and alterations which have been made, both in the
+000030: Introductions and in the Text of this Edition, affect at least a third
+000031: of the work.
+000032: 
+000033: Having regard to the extent of these alterations, and to the annoyance
+000034: which is naturally felt by the owner of a book at the possession of it
+000035: in an inferior form, and still more keenly by the writer himself, who
+000036: must always desire to be read as he is at his best, I have thought that
+000037: the possessor of either of the former Editions (1870 and 1876) might
+000038: wish to exchange it for the present one. I have therefore arranged that
+000039: those who would like to make this exchange, on depositing a perfect
+000040: and undamaged copy of the first or second Edition with any agent of the
+000041: Clarendon Press, shall be entitled to receive a copy of a new Edition at
+000042: half-price.
+000043: 
+000044: 
+000045: 
+000046: 
+000047: PREFACE TO THE FIRST EDITION.
+000048: 
+000049: The Text which has been mostly followed in this Translation of Plato is
+000050: the latest 8vo. edition of Stallbaum; the principal deviations are noted
+000051: at the bottom of the page.
+000052: 
+000053: I have to acknowledge many obligations to old friends and pupils. These
+000054: are:--Mr. John Purves, Fellow of Balliol College, with whom I have
+000055: revised about half of the entire Translation; the Rev. Professor
+000056: Campbell, of St. Andrews, who has helped me in the revision of several
+000057: parts of the work, especially of the Theaetetus, Sophist, and Politicus;
+000058: Mr. Robinson Ellis, Fellow of Trinity College, and Mr. Alfred Robinson,
+000059: Fellow of New College, who read with me the Cratylus and the Gorgias;
+000060: Mr. Paravicini, Student of Christ Church, who assisted me in the
+000061: Symposium; Mr. Raper, Fellow of Queen's College, Mr. Monro, Fellow of
+000062: Oriel College, and Mr. Shadwell, Student of Christ Church, who gave me
+000063: similar assistance in the Laws. Dr. Greenhill, of Hastings, has also
+000064: kindly sent me remarks on the physiological part of the Timaeus, which I
+000065: have inserted as corrections under the head of errata at the end of the
+000066: Introduction. The degree of accuracy which I have been enabled to attain
+000067: is in great measure due to these gentlemen, and I heartily thank them
+000068: for the pains and time which they have bestowed on my work.
+000069: 
+000070: I have further to explain how far I have received help from other
+000071: labourers in the same field. The books which I have found of most
+000072: use are Steinhart and Muller's German Translation of Plato with
+000073: Introductions; Zeller's 'Philosophie der Griechen,' and 'Platonische
+000074: Studien;' Susemihl's 'Genetische Entwickelung der Paltonischen
+000075: Philosophie;' Hermann's 'Geschichte der Platonischen Philosophie;'
+000076: Bonitz, 'Platonische Studien;' Stallbaum's Notes and Introductions;
+000077: Professor Campbell's editions of the 'Theaetetus,' the 'Sophist,' and
+000078: the 'Politicus;' Professor Thompson's 'Phaedrus;' Th. Martin's 'Etudes
+000079: sur le Timee;' Mr. Poste's edition and translation of the 'Philebus;'
+000080: the Translation of the 'Republic,' by Messrs. Davies and Vaughan, and
+000081: the Translation of the 'Gorgias,' by Mr. Cope.
+000082: 
+000083: I have also derived much assistance from the great work of Mr. Grote,
+000084: which contains excellent analyses of the Dialogues, and is rich in
+000085: original thoughts and observations. I agree with him in rejecting as
+000086: futile the attempt of Schleiermacher and others to arrange the Dialogues
+000087: of Plato into a harmonious whole. Any such arrangement appears to me not
+000088: only to be unsupported by evidence, but to involve an anachronism in
+000089: the history of philosophy. There is a common spirit in the writings of
+000090: Plato, but not a unity of design in the whole, nor perhaps a perfect
+000091: unity in any single Dialogue. The hypothesis of a general plan which
+000092: is worked out in the successive Dialogues is an after-thought of the
+000093: critics who have attributed a system to writings belonging to an age
+000094: when system had not as yet taken possession of philosophy.
+000095: 
+000096: If Mr. Grote should do me the honour to read any portion of this work
+000097: he will probably remark that I have endeavoured to approach Plato from a
+000098: point of view which is opposed to his own. The aim of the Introductions
+000099: in these volumes has been to represent Plato as the father of Idealism,
+000100: who is not to be measured by the standard of utilitarianism or any
+000101: other modern philosophical system. He is the poet or maker of ideas,
+000102: satisfying the wants of his own age, providing the instruments
+000103: of thought for future generations. He is no dreamer, but a great
+000104: philosophical genius struggling with the unequal conditions of light
+000105: and knowledge under which he is living. He may be illustrated by the
+000106: writings of moderns, but he must be interpreted by his own, and by his
+000107: place in the history of philosophy. We are not concerned to determine
+000108: what is the residuum of truth which remains for ourselves. His truth may
+000109: not be our truth, and nevertheless may have an extraordinary value and
+000110: interest for us.
+000111: 
+000112: I cannot agree with Mr. Grote in admitting as genuine all the
+000113: writings commonly attributed to Plato in antiquity, any more than with
+000114: Schaarschmidt and some other German critics who reject nearly half of
+000115: them. The German critics, to whom I refer, proceed chiefly on grounds
+000116: of internal evidence; they appear to me to lay too much stress on the
+000117: variety of doctrine and style, which must be equally acknowledged as a
+000118: fact, even in the Dialogues regarded by Schaarschmidt as genuine, e.g.
+000119: in the Phaedrus, or Symposium, when compared with the Laws. He
+000120: who admits works so different in style and matter to have been the
+000121: composition of the same author, need have no difficulty in admitting
+000122: the Sophist or the Politicus. (The negative argument adduced by the same
+000123: school of critics, which is based on the silence of Aristotle, is not
+000124: worthy of much consideration. For why should Aristotle, because he has
+000125: quoted several Dialogues of Plato, have quoted them all? Something must
+000126: be allowed to chance, and to the nature of the subjects treated of in
+000127: them.) On the other hand, Mr. Grote trusts mainly to the Alexandrian
+000128: Canon. But I hardly think that we are justified in attributing much
+000129: weight to the authority of the Alexandrian librarians in an age when
+000130: there was no regular publication of books, and every temptation to forge
+000131: them; and in which the writings of a school were naturally attributed to
+000132: the founder of the school. And even without intentional fraud, there was
+000133: an inclination to believe rather than to enquire. Would Mr. Grote accept
+000134: as genuine all the writings which he finds in the lists of learned
+000135: ancients attributed to Hippocrates, to Xenophon, to Aristotle? The
+000136: Alexandrian Canon of the Platonic writings is deprived of credit by the
+000137: admission of the Epistles, which are not only unworthy of Plato, and in
+000138: several passages plagiarized from him, but flagrantly at variance with
+000139: historical fact. It will be seen also that I do not agree with Mr.
+000140: Grote's views about the Sophists; nor with the low estimate which he has
+000141: formed of Plato's Laws; nor with his opinion respecting Plato's doctrine
+000142: of the rotation of the earth. But I 'am not going to lay hands on my
+000143: father Parmenides' (Soph.), who will, I hope, forgive me for differing
+000144: from him on these points. I cannot close this Preface without expressing
+000145: my deep respect for his noble and gentle character, and the great
+000146: services which he has rendered to Greek Literature.
+000147: 
+000148: Balliol College, January, 1871.
+000149: 
+000150: 
+000151: 
+000152: 
+000153: PREFACE TO THE SECOND AND THIRD EDITIONS.
+000154: 
+000155: In publishing a Second Edition (1875) of the Dialogues of Plato in
+000156: English, I had to acknowledge the assistance of several friends: of
+000157: the Rev. G.G. Bradley, Master of University College, now Dean of
+000158: Westminster, who sent me some valuable remarks on the Phaedo; of Dr.
+000159: Greenhill, who had again revised a portion of the Timaeus; of Mr. R.L.
+000160: Nettleship, Fellow and Tutor of Balliol College, to whom I was indebted
+000161: for an excellent criticism of the Parmenides; and, above all, of the
+000162: Rev. Professor Campbell of St. Andrews, and Mr. Paravicini, late Student
+000163: of Christ Church and Tutor of Balliol College, with whom I had read over
+000164: the greater part of the translation. I was also indebted to Mr. Evelyn
+000165: Abbott, Fellow and Tutor of Balliol College, for a complete and accurate
+000166: index.
+000167: 
+000168: In this, the Third Edition, I am under very great obligations to Mr.
+000169: Matthew Knight, who has not only favoured me with valuable suggestions
+000170: throughout the work, but has largely extended the Index (from 61 to 175
+000171: pages) and translated the Eryxias and Second Alcibiades; and to Mr
+000172: Frank Fletcher, of Balliol College, my Secretary. I am also considerably
+000173: indebted to Mr. J.W. Mackail, late Fellow of Balliol College, who read
+000174: over the Republic in the Second Edition and noted several inaccuracies.
+000175: 
+000176: In both editions the Introductions to the Dialogues have been enlarged,
+000177: and essays on subjects having an affinity to the Platonic Dialogues have
+000178: been introduced into several of them. The analyses have been corrected,
+000179: and innumerable alterations have been made in the Text. There have been
+000180: added also, in the Third Edition, headings to the pages and a marginal
+000181: analysis to the text of each dialogue.
+000182: 
+000183: At the end of a long task, the translator may without impropriety point
+000184: out the difficulties which he has had to encounter. These have been far
+000185: greater than he would have anticipated; nor is he at all sanguine that
+000186: he has succeeded in overcoming them. Experience has made him feel that a
+000187: translation, like a picture, is dependent for its effect on very minute
+000188: touches; and that it is a work of infinite pains, to be returned to in
+000189: many moods and viewed in different lights.
+000190: 
+000191: I. An English translation ought to be idiomatic and interesting, not
+000192: only to the scholar, but to the unlearned reader. Its object should not
+000193: simply be to render the words of one language into the words of another
+000194: or to preserve the construction and order of the original;--this is the
+000195: ambition of a schoolboy, who wishes to show that he has made a good use
+000196: of his Dictionary and Grammar; but is quite unworthy of the translator,
+000197: who seeks to produce on his reader an impression similar or nearly
+000198: similar to that produced by the original. To him the feeling should be
+000199: more important than the exact word. He should remember Dryden's quaint
+000200: admonition not to 'lacquey by the side of his author, but to mount up
+000201: behind him.' (Dedication to the Aeneis.) He must carry in his mind a
+000202: comprehensive view of the whole work, of what has preceded and of what
+000203: is to follow,--as well as of the meaning of particular passages. His
+000204: version should be based, in the first instance, on an intimate knowledge
+000205: of the text; but the precise order and arrangement of the words may be
+000206: left to fade out of sight, when the translation begins to take shape. He
+000207: must form a general idea of the two languages, and reduce the one to the
+000208: terms of the other. His work should be rhythmical and varied, the
+000209: right admixture of words and syllables, and even of letters, should be
+000210: carefully attended to; above all, it should be equable in style. There
+000211: must also be quantity, which is necessary in prose as well as in verse:
+000212: clauses, sentences, paragraphs, must be in due proportion. Metre and
+000213: even rhyme may be rarely admitted; though neither is a legitimate
+000214: element of prose writing, they may help to lighten a cumbrous
+000215: expression (Symp.). The translation should retain as far as possible
+000216: the characteristic qualities of the ancient writer--his freedom, grace,
+000217: simplicity, stateliness, weight, precision; or the best part of him will
+000218: be lost to the English reader. It should read as an original work, and
+000219: should also be the most faithful transcript which can be made of the
+000220: language from which the translation is taken, consistently with the
+000221: first requirement of all, that it be English. Further, the translation
+000222: being English, it should also be perfectly intelligible in itself
+000223: without reference to the Greek, the English being really the more lucid
+000224: and exact of the two languages. In some respects it may be maintained
+000225: that ordinary English writing, such as the newspaper article, is
+000226: superior to Plato: at any rate it is couched in language which is very
+000227: rarely obscure. On the other hand, the greatest writers of Greece,
+000228: Thucydides, Plato, Aeschylus, Sophocles, Pindar, Demosthenes, are
+000229: generally those which are found to be most difficult and to diverge most
+000230: widely from the English idiom. The translator will often have to convert
+000231: the more abstract Greek into the more concrete English, or vice versa,
+000232: and he ought not to force upon one language the character of another.
+000233: In some cases, where the order is confused, the expression feeble, the
+000234: emphasis misplaced, or the sense somewhat faulty, he will not strive in
+000235: his rendering to reproduce these characteristics, but will re-write the
+000236: passage as his author would have written it at first, had he not been
+000237: 'nodding'; and he will not hesitate to supply anything which, owing to
+000238: the genius of the language or some accident of composition, is
+000239: omitted in the Greek, but is necessary to make the English clear and
+000240: consecutive.
+000241: 
+000242: It is difficult to harmonize all these conflicting elements. In a
+000243: translation of Plato what may be termed the interests of the Greek
+000244: and English are often at war with one another. In framing the English
+000245: sentence we are insensibly diverted from the exact meaning of the Greek;
+000246: when we return to the Greek we are apt to cramp and overlay the English.
+000247: We substitute, we compromise, we give and take, we add a little here
+000248: and leave out a little there. The translator may sometimes be allowed to
+000249: sacrifice minute accuracy for the sake of clearness and sense. But he is
+000250: not therefore at liberty to omit words and turns of expression which the
+000251: English language is quite capable of supplying. He must be patient and
+000252: self-controlled; he must not be easily run away with. Let him never
+000253: allow the attraction of a favourite expression, or a sonorous cadence,
+000254: to overpower his better judgment, or think much of an ornament which is
+000255: out of keeping with the general character of his work. He must ever be
+000256: casting his eyes upwards from the copy to the original, and down again
+000257: from the original to the copy (Rep.). His calling is not held in much
+000258: honour by the world of scholars; yet he himself may be excused
+000259: for thinking it a kind of glory to have lived so many years in the
+000260: companionship of one of the greatest of human intelligences, and in
+000261: some degree, more perhaps than others, to have had the privilege of
+000262: understanding him (Sir Joshua Reynolds' Lectures: Disc. xv.).
+000263: 
+000264: There are fundamental differences in Greek and English, of which some
+000265: may be managed while others remain intractable. (1). The structure of
+000266: the Greek language is partly adversative and alternative, and partly
+000267: inferential; that is to say, the members of a sentence are either
+000268: opposed to one another, or one of them expresses the cause or effect
+000269: or condition or reason of another. The two tendencies may be called the
+000270: horizontal and perpendicular lines of the language; and the opposition
+000271: or inference is often much more one of words than of ideas. But modern
+000272: languages have rubbed off this adversative and inferential form: they
+000273: have fewer links of connection, there is less mortar in the interstices,
+000274: and they are content to place sentences side by side, leaving their
+000275: relation to one another to be gathered from their position or from
+000276: the context. The difficulty of preserving the effect of the Greek
+000277: is increased by the want of adversative and inferential particles in
+000278: English, and by the nice sense of tautology which characterizes all
+000279: modern languages. We cannot have two 'buts' or two 'fors' in the same
+000280: sentence where the Greek repeats (Greek). There is a similar want of
+000281: particles expressing the various gradations of objective and subjective
+000282: thought--(Greek) and the like, which are so thickly scattered over the
+000283: Greek page. Further, we can only realize to a very imperfect degree
+000284: the common distinction between (Greek), and the combination of the
+000285: two suggests a subtle shade of negation which cannot be expressed
+000286: in English. And while English is more dependent than Greek upon the
+000287: apposition of clauses and sentences, yet there is a difficulty in using
+000288: this form of construction owing to the want of case endings. For the
+000289: same reason there cannot be an equal variety in the order of words or an
+000290: equal nicety of emphasis in English as in Greek.
+000291: 
+000292: (2) The formation of the sentence and of the paragraph greatly differs
+000293: in Greek and English. The lines by which they are divided are generally
+000294: much more marked in modern languages than in ancient. Both sentences
+000295: and paragraphs are more precise and definite--they do not run into
+000296: one another. They are also more regularly developed from within.
+000297: The sentence marks another step in an argument or a narrative or a
+000298: statement; in reading a paragraph we silently turn over the page and
+000299: arrive at some new view or aspect of the subject. Whereas in Plato we
+000300: are not always certain where a sentence begins and ends; and paragraphs
+000301: are few and far between. The language is distributed in a different way,
+000302: and less articulated than in English. For it was long before the true
+000303: use of the period was attained by the classical writers both in poetry
+000304: or prose; it was (Greek). The balance of sentences and the introduction
+000305: of paragraphs at suitable intervals must not be neglected if the harmony
+000306: of the English language is to be preserved. And still a caution has to
+000307: be added on the other side, that we must avoid giving it a numerical or
+000308: mechanical character.
+000309: 
+000310: (3) This, however, is not one of the greatest difficulties of the
+000311: translator; much greater is that which arises from the restriction
+000312: of the use of the genders. Men and women in English are masculine
+000313: and feminine, and there is a similar distinction of sex in the words
+000314: denoting animals; but all things else, whether outward objects or
+000315: abstract ideas, are relegated to the class of neuters. Hardly in some
+000316: flight of poetry do we ever endue any of them with the characteristics
+000317: of a sentient being, and then only by speaking of them in the feminine
+000318: gender. The virtues may be pictured in female forms, but they are not so
+000319: described in language; a ship is humorously supposed to be the sailor's
+000320: bride; more doubtful are the personifications of church and country as
+000321: females. Now the genius of the Greek language is the opposite of
+000322: this. The same tendency to personification which is seen in the Greek
+000323: mythology is common also in the language; and genders are attributed to
+000324: things as well as persons according to their various degrees of strength
+000325: and weakness; or from fanciful resemblances to the male or female form,
+000326: or some analogy too subtle to be discovered. When the gender of any
+000327: object was once fixed, a similar gender was naturally assigned to
+000328: similar objects, or to words of similar formation. This use of genders
+000329: in the denotation of objects or ideas not only affects the words
+000330: to which genders are attributed, but the words with which they are
+000331: construed or connected, and passes into the general character of the
+000332: style. Hence arises a difficulty in translating Greek into English
+000333: which cannot altogether be overcome. Shall we speak of the soul and
+000334: its qualities, of virtue, power, wisdom, and the like, as feminine or
+000335: neuter? The usage of the English language does not admit of the former,
+000336: and yet the life and beauty of the style are impaired by the latter.
+000337: Often the translator will have recourse to the repetition of the word,
+000338: or to the ambiguous 'they,' 'their,' etc.; for fear of spoiling the
+000339: effect of the sentence by introducing 'it.' Collective nouns in Greek
+000340: and English create a similar but lesser awkwardness.
+000341: 
+000342: (4) To use of relation is far more extended in Greek than in English.
+000343: Partly the greater variety of genders and cases makes the connexion of
+000344: relative and antecedent less ambiguous: partly also the greater number
+000345: of demonstrative and relative pronouns, and the use of the article, make
+000346: the correlation of ideas simpler and more natural. The Greek appears
+000347: to have had an ear or intelligence for a long and complicated sentence
+000348: which is rarely to be found in modern nations; and in order to bring
+000349: the Greek down to the level of the modern, we must break up the long
+000350: sentence into two or more short ones. Neither is the same precision
+000351: required in Greek as in Latin or English, nor in earlier Greek as in
+000352: later; there was nothing shocking to the contemporary of Thucydides and
+000353: Plato in anacolutha and repetitions. In such cases the genius of
+000354: the English language requires that the translation should be more
+000355: intelligible than the Greek. The want of more distinctions between the
+000356: demonstrative pronouns is also greatly felt. Two genitives dependent
+000357: on one another, unless familiarised by idiom, have an awkward effect
+000358: in English. Frequently the noun has to take the place of the pronoun.
+000359: 'This' and 'that' are found repeating themselves to weariness in the
+000360: rough draft of a translation. As in the previous case, while the feeling
+000361: of the modern language is more opposed to tautology, there is also a
+000362: greater difficulty in avoiding it.
+000363: 
+000364: (5) Though no precise rule can be laid down about the repetition of
+000365: words, there seems to be a kind of impertinence in presenting to the
+000366: reader the same thought in the same words, repeated twice over in the
+000367: same passage without any new aspect or modification of it. And the
+000368: evasion of tautology--that is, the substitution of one word of precisely
+000369: the same meaning for another--is resented by us equally with the
+000370: repetition of words. Yet on the other hand the least difference of
+000371: meaning or the least change of form from a substantive to an adjective,
+000372: or from a participle to a verb, will often remedy the unpleasant effect.
+000373: Rarely and only for the sake of emphasis or clearness can we allow an
+000374: important word to be used twice over in two successive sentences or even
+000375: in the same paragraph. The particles and pronouns, as they are of most
+000376: frequent occurrence, are also the most troublesome. Strictly speaking,
+000377: except a few of the commonest of them, 'and,' 'the,' etc., they ought
+000378: not to occur twice in the same sentence. But the Greek has no such
+000379: precise rules; and hence any literal translation of a Greek author is
+000380: full of tautology. The tendency of modern languages is to become more
+000381: correct as well as more perspicuous than ancient. And, therefore, while
+000382: the English translator is limited in the power of expressing relation or
+000383: connexion, by the law of his own language increased precision and also
+000384: increased clearness are required of him. The familiar use of logic, and
+000385: the progress of science, have in these two respects raised the standard.
+000386: But modern languages, while they have become more exacting in their
+000387: demands, are in many ways not so well furnished with powers of
+000388: expression as the ancient classical ones.
+000389: 
+000390: Such are a few of the difficulties which have to be overcome in the work
+000391: of translation; and we are far from having exhausted the list. (6) The
+000392: excellence of a translation will consist, not merely in the faithful
+000393: rendering of words, or in the composition of a sentence only, or yet
+000394: of a single paragraph, but in the colour and style of the whole work.
+000395: Equability of tone is best attained by the exclusive use of familiar and
+000396: idiomatic words. But great care must be taken; for an idiomatic phrase,
+000397: if an exception to the general style, is of itself a disturbing element.
+000398: No word, however expressive and exact, should be employed, which makes
+000399: the reader stop to think, or unduly attracts attention by difficulty
+000400: and peculiarity, or disturbs the effect of the surrounding language.
+000401: In general the style of one author is not appropriate to another; as in
+000402: society, so in letters, we expect every man to have 'a good coat of his
+000403: own,' and not to dress himself out in the rags of another. (a) Archaic
+000404: expressions are therefore to be avoided. Equivalents may be occasionally
+000405: drawn from Shakspere, who is the common property of us all; but they
+000406: must be used sparingly. For, like some other men of genius of the
+000407: Elizabethan and Jacobean age, he outdid the capabilities of the
+000408: language, and many of the expressions which he introduced have been laid
+000409: aside and have dropped out of use. (b) A similar principle should be
+000410: observed in the employment of Scripture. Having a greater force and
+000411: beauty than other language, and a religious association, it disturbs the
+000412: even flow of the style. It may be used to reproduce in the translation
+000413: the quaint effect of some antique phrase in the original, but rarely;
+000414: and when adopted, it should have a certain freshness and a suitable
+000415: 'entourage.' It is strange to observe that the most effective use of
+000416: Scripture phraseology arises out of the application of it in a sense
+000417: not intended by the author. (c) Another caution: metaphors differ in
+000418: different languages, and the translator will often be compelled to
+000419: substitute one for another, or to paraphrase them, not giving word for
+000420: word, but diffusing over several words the more concentrated thought of
+000421: the original. The Greek of Plato often goes beyond the English in its
+000422: imagery: compare Laws, (Greek); Rep.; etc. Or again the modern word,
+000423: which in substance is the nearest equivalent to the Greek, may be found
+000424: to include associations alien to Greek life: e.g. (Greek), 'jurymen,'
+000425: (Greek), 'the bourgeoisie.' (d) The translator has also to provide
+000426: expressions for philosophical terms of very indefinite meaning in the
+000427: more definite language of modern philosophy. And he must not allow
+000428: discordant elements to enter into the work. For example, in translating
+000429: Plato, it would equally be an anachronism to intrude on him the feeling
+000430: and spirit of the Jewish or Christian Scriptures or the technical terms
+000431: of the Hegelian or Darwinian philosophy.
+000432: 
+000433: (7) As no two words are precise equivalents (just as no two leaves of
+000434: the forest are exactly similar), it is a mistaken attempt at precision
+000435: always to translate the same Greek word by the same English word. There
+000436: is no reason why in the New Testament (Greek) should always be rendered
+000437: 'righteousness,' or (Greek) 'covenant.' In such cases the translator may
+000438: be allowed to employ two words--sometimes when the two meanings occur
+000439: in the same passage, varying them by an 'or'--e.g. (Greek), 'science'
+000440: or 'knowledge,' (Greek), 'idea' or 'class,' (Greek), 'temperance'
+000441: or 'prudence,'--at the point where the change of meaning occurs. If
+000442: translations are intended not for the Greek scholar but for the general
+000443: reader, their worst fault will be that they sacrifice the general effect
+000444: and meaning to the over-precise rendering of words and forms of speech.
+000445: 
+000446: (8) There is no kind of literature in English which corresponds to the
+000447: Greek Dialogue; nor is the English language easily adapted to it. The
+000448: rapidity and abruptness of question and answer, the constant repetition
+000449: of (Greek), etc., which Cicero avoided in Latin (de Amicit),
+000450: the frequent occurrence of expletives, would, if reproduced in a
+000451: translation, give offence to the reader. Greek has a freer and more
+000452: frequent use of the Interrogative, and is of a more passionate and
+000453: emotional character, and therefore lends itself with greater readiness
+000454: to the dialogue form. Most of the so-called English Dialogues are but
+000455: poor imitations of Plato, which fall very far short of the original. The
+000456: breath of conversation, the subtle adjustment of question and answer,
+000457: the lively play of fancy, the power of drawing characters, are wanting
+000458: in them. But the Platonic dialogue is a drama as well as a dialogue, of
+000459: which Socrates is the central figure, and there are lesser performers as
+000460: well:--the insolence of Thrasymachus, the anger of Callicles and Anytus,
+000461: the patronizing style of Protagoras, the self-consciousness of Prodicus
+000462: and Hippias, are all part of the entertainment. To reproduce this living
+000463: image the same sort of effort is required as in translating poetry. The
+000464: language, too, is of a finer quality; the mere prose English is slow in
+000465: lending itself to the form of question and answer, and so the ease of
+000466: conversation is lost, and at the same time the dialectical precision
+000467: with which the steps of the argument are drawn out is apt to be
+000468: impaired.
+000469: 
+000470: II. In the Introductions to the Dialogues there have been added some
+000471: essays on modern philosophy, and on political and social life. The chief
+000472: subjects discussed in these are Utility, Communism, the Kantian and
+000473: Hegelian philosophies, Psychology, and the Origin of Language. (There
+000474: have been added also in the Third Edition remarks on other subjects.
+000475: A list of the most important of these additions is given at the end of
+000476: this Preface.)
+000477: 
+000478: Ancient and modern philosophy throw a light upon one another: but they
+000479: should be compared, not confounded. Although the connexion between
+000480: them is sometimes accidental, it is often real. The same questions
+000481: are discussed by them under different conditions of language and
+000482: civilization; but in some cases a mere word has survived, while nothing
+000483: or hardly anything of the pre-Socratic, Platonic, or Aristotelian
+000484: meaning is retained. There are other questions familiar to the moderns,
+000485: which have no place in ancient philosophy. The world has grown older in
+000486: two thousand years, and has enlarged its stock of ideas and methods of
+000487: reasoning. Yet the germ of modern thought is found in ancient, and we
+000488: may claim to have inherited, notwithstanding many accidents of time and
+000489: place, the spirit of Greek philosophy. There is, however, no continuous
+000490: growth of the one into the other, but a new beginning, partly
+000491: artificial, partly arising out of the questionings of the mind itself,
+000492: and also receiving a stimulus from the study of ancient writings.
+000493: 
+000494: Considering the great and fundamental differences which exist in ancient
+000495: and modern philosophy, it seems best that we should at first study them
+000496: separately, and seek for the interpretation of either, especially of the
+000497: ancient, from itself only, comparing the same author with himself and
+000498: with his contemporaries, and with the general state of thought and
+000499: feeling prevalent in his age. Afterwards comes the remoter light which
+000500: they cast on one another. We begin to feel that the ancients had the

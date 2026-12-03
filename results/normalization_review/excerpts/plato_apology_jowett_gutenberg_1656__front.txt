@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher, and David Widger
+000003: 
+000004: 
+000005: 
+000006: 
+000007: Apology
+000008: 
+000009: by Plato
+000010: 
+000011: Translated by Benjamin Jowett
+000012: 
+000013: 
+000014: Contents
+000015: 
+000016:  INTRODUCTION
+000017:  APOLOGY
+000018: 
+000019: 
+000020: 
+000021: 
+000022: INTRODUCTION.
+000023: 
+000024: 
+000025: In what relation the “Apology” of Plato stands to the real defence of
+000026: Socrates, there are no means of determining. It certainly agrees in
+000027: tone and character with the description of Xenophon, who says in the
+000028: “Memorabilia” that Socrates might have been acquitted “if in any
+000029: moderate degree he would have conciliated the favour of the dicasts;”
+000030: and who informs us in another passage, on the testimony of Hermogenes,
+000031: the friend of Socrates, that he had no wish to live; and that the
+000032: divine sign refused to allow him to prepare a defence, and also that
+000033: Socrates himself declared this to be unnecessary, on the ground that
+000034: all his life long he had been preparing against that hour. For the
+000035: speech breathes throughout a spirit of defiance, “_ut non supplex aut
+000036: reus sed magister aut dominus videretur esse judicum_” (Cic. “de Orat.”
+000037: i. 54); and the loose and desultory style is an imitation of the
+000038: “accustomed manner” in which Socrates spoke in “the _agora_ and among
+000039: the tables of the money-changers.” The allusion in the “Crito” (45 B)
+000040: may, perhaps, be adduced as a further evidence of the literal accuracy
+000041: of some parts (37 C, D). But in the main it must be regarded as the
+000042: ideal of Socrates, according to Plato’s conception of him, appearing in
+000043: the greatest and most public scene of his life, and in the height of
+000044: his triumph, when he is weakest, and yet his mastery over mankind is
+000045: greatest, and his habitual irony acquires a new meaning and a sort of
+000046: tragic pathos in the face of death. The facts of his life are summed
+000047: up, and the features of his character are brought out as if by accident
+000048: in the course of the defence. The conversational manner, the seeming
+000049: want of arrangement, the ironical simplicity, are found to result in a
+000050: perfect work of art, which is the portrait of Socrates.
+000051: 
+000052: Yet some of the topics may have been actually used by Socrates; and the
+000053: recollection of his very words may have rung in the ears of his
+000054: disciple. The “Apology” of Plato may be compared generally with those
+000055: speeches of Thucydides in which he has embodied his conception of the
+000056: lofty character and policy of the great Pericles, and which at the same
+000057: time furnish a commentary on the situation of affairs from the point of
+000058: view of the historian. So in the “Apology” there is an ideal rather
+000059: than a literal truth; much is said which was not said, and is only
+000060: Plato’s view of the situation. Plato was not, like Xenophon, a
+000061: chronicler of facts; he does not appear in any of his writings to have
+000062: aimed at literal accuracy. He is not therefore to be supplemented from
+000063: the Memorabilia and Symposium of Xenophon, who belongs to an entirely
+000064: different class of writers. The Apology of Plato is not the report of
+000065: what Socrates said, but an elaborate composition, quite as much so in
+000066: fact as one of the Dialogues. And we may perhaps even indulge in the
+000067: fancy that the actual defence of Socrates was as much greater than the
+000068: Platonic defence as the master was greater than the disciple. But in
+000069: any case, some of the words used by him must have been remembered, and
+000070: some of the facts recorded must have actually occurred. It is
+000071: significant that Plato is said to have been present at the defence
+000072: (Apol.), as he is also said to have been absent at the last scene in
+000073: the “Phædo”. Is it fanciful to suppose that he meant to give the stamp
+000074: of authenticity to the one and not to the other?—especially when we
+000075: consider that these two passages are the only ones in which Plato makes
+000076: mention of himself. The circumstance that Plato was to be one of his
+000077: sureties for the payment of the fine which he proposed has the
+000078: appearance of truth. More suspicious is the statement that Socrates
+000079: received the first impulse to his favourite calling of cross-examining
+000080: the world from the Oracle of Delphi; for he must already have been
+000081: famous before Chaerephon went to consult the Oracle (Riddell), and the
+000082: story is of a kind which is very likely to have been invented. On the
+000083: whole we arrive at the conclusion that the “Apology” is true to the
+000084: character of Socrates, but we cannot show that any single sentence in
+000085: it was actually spoken by him. It breathes the spirit of Socrates, but
+000086: has been cast anew in the mould of Plato.
+000087: 
+000088: There is not much in the other Dialogues which can be compared with the
+000089: “Apology”. The same recollection of his master may have been present to
+000090: the mind of Plato when depicting the sufferings of the Just in the
+000091: “Republic”. The “Crito” may also be regarded as a sort of appendage to
+000092: the “Apology”, in which Socrates, who has defied the judges, is
+000093: nevertheless represented as scrupulously obedient to the laws. The
+000094: idealization of the sufferer is carried still further in the
+000095: “Georgias”, in which the thesis is maintained, that “to suffer is
+000096: better than to do evil;” and the art of rhetoric is described as only
+000097: useful for the purpose of self-accusation. The parallelisms which occur
+000098: in the so-called “Apology” of Xenophon are not worth noticing, because
+000099: the writing in which they are contained is manifestly spurious. The
+000100: statements of the “Memorabilia” respecting the trial and death of
+000101: Socrates agree generally with Plato; but they have lost the flavour of
+000102: Socratic irony in the narrative of Xenophon.
+000103: 
+000104: The “Apology” or Platonic defence of Socrates is divided into three
+000105: parts: 1st. The defence properly so called; 2nd. The shorter address in
+000106: mitigation of the penalty; 3rd. The last words of prophetic rebuke and
+000107: exhortation.
+000108: 
+000109: The first part commences with an apology for his colloquial style; he
+000110: is, as he has always been, the enemy of rhetoric, and knows of no
+000111: rhetoric but truth; he will not falsify his character by making a
+000112: speech. Then he proceeds to divide his accusers into two classes;
+000113: first, there is the nameless accuser—public opinion. All the world from
+000114: their earliest years had heard that he was a corrupter of youth, and
+000115: had seen him caricatured in the “Clouds” of Aristophanes. Secondly,
+000116: there are the professed accusers, who are but the mouth-piece of the
+000117: others. The accusations of both might be summed up in a formula. The
+000118: first say, “Socrates is an evil-doer and a curious person, searching
+000119: into things under the earth and above the heaven; and making the worse
+000120: appear the better cause, and teaching all this to others.” The second,
+000121: “Socrates is an evil-doer and corrupter of the youth, who does not
+000122: receive the gods whom the state receives, but introduces other new
+000123: divinities.” These last words appear to have been the actual indictment
+000124: (compare Xen. Mem.); and the previous formula, which is a summary of
+000125: public opinion, assumes the same legal style.
+000126: 
+000127: The answer begins by clearing up a confusion. In the representations of
+000128: the Comic poets, and in the opinion of the multitude, he had been
+000129: identified with the teachers of physical science and with the Sophists.
+000130: But this was an error. For both of them he professes a respect in the
+000131: open court, which contrasts with his manner of speaking about them in
+000132: other places. (Compare for Anaxagoras, Phædo, Laws; for the Sophists,
+000133: Meno, Republic, Tim., Theaet., Soph., etc.) But at the same time he
+000134: shows that he is not one of them. Of natural philosophy he knows
+000135: nothing; not that he despises such pursuits, but the fact is that he is
+000136: ignorant of them, and never says a word about them. Nor is he paid for
+000137: giving instruction—that is another mistaken notion:—he has nothing to
+000138: teach. But he commends Evenus for teaching virtue at such a “moderate”
+000139: rate as five minæ. Something of the “accustomed irony,” which may
+000140: perhaps be expected to sleep in the ear of the multitude, is lurking
+000141: here.
+000142: 
+000143: He then goes on to explain the reason why he is in such an evil name.
+000144: That had arisen out of a peculiar mission which he had taken upon
+000145: himself. The enthusiastic Chaerephon (probably in anticipation of the
+000146: answer which he received) had gone to Delphi and asked the oracle if
+000147: there was any man wiser than Socrates; and the answer was, that there
+000148: was no man wiser. What could be the meaning of this—that he who knew
+000149: nothing, and knew that he knew nothing, should be declared by the
+000150: oracle to be the wisest of men? Reflecting upon the answer, he
+000151: determined to refute it by finding “a wiser;” and first he went to the
+000152: politicians, and then to the poets, and then to the craftsmen, but
+000153: always with the same result—he found that they knew nothing, or hardly
+000154: anything more than himself; and that the little advantage which in some
+000155: cases they possessed was more than counter-balanced by their conceit of
+000156: knowledge. He knew nothing, and knew that he knew nothing: they knew
+000157: little or nothing, and imagined that they knew all things. Thus he had
+000158: passed his life as a sort of missionary in detecting the pretended
+000159: wisdom of mankind; and this occupation had quite absorbed him and taken
+000160: him away both from public and private affairs. Young men of the richer
+000161: sort had made a pastime of the same pursuit, “which was not unamusing.”
+000162: And hence bitter enmities had arisen; the professors of knowledge had
+000163: revenged themselves by calling him a villainous corrupter of youth, and
+000164: by repeating the commonplaces about atheism and materialism and
+000165: sophistry, which are the stock-accusations against all philosophers
+000166: when there is nothing else to be said of them.
+000167: 
+000168: The second accusation he meets by interrogating Meletus, who is present
+000169: and can be interrogated. “If he is the corrupter, who is the improver
+000170: of the citizens?” (Compare Meno.) “All men everywhere.” But how absurd,
+000171: how contrary to analogy is this! How inconceivable too, that he should
+000172: make the citizens worse when he has to live with them. This surely
+000173: cannot be intentional; and if unintentional, he ought to have been
+000174: instructed by Meletus, and not accused in the court.
+000175: 
+000176: But there is another part of the indictment which says that he teaches
+000177: men not to receive the gods whom the city receives, and has other new
+000178: gods. “Is that the way in which he is supposed to corrupt the youth?”
+000179: “Yes, it is.” “Has he only new gods, or none at all?” “None at all.”
+000180: “What, not even the sun and moon?” “No; why, he says that the sun is a
+000181: stone, and the moon earth.” That, replies Socrates, is the old
+000182: confusion about Anaxagoras; the Athenian people are not so ignorant as
+000183: to attribute to the influence of Socrates notions which have found
+000184: their way into the drama, and may be learned at the theatre. Socrates
+000185: undertakes to show that Meletus (rather unjustifiably) has been
+000186: compounding a riddle in this part of the indictment: “There are no
+000187: gods, but Socrates believes in the existence of the sons of gods, which
+000188: is absurd.”
+000189: 
+000190: Leaving Meletus, who has had enough words spent upon him, he returns to
+000191: the original accusation. The question may be asked, Why will he persist
+000192: in following a profession which leads him to death? Why?—because he
+000193: must remain at his post where the god has placed him, as he remained at
+000194: Potidaea, and Amphipolis, and Delium, where the generals placed him.
+000195: Besides, he is not so overwise as to imagine that he knows whether
+000196: death is a good or an evil; and he is certain that desertion of his
+000197: duty is an evil. Anytus is quite right in saying that they should never
+000198: have indicted him if they meant to let him go. For he will certainly
+000199: obey God rather than man; and will continue to preach to all men of all
+000200: ages the necessity of virtue and improvement; and if they refuse to
+000201: listen to him he will still persevere and reprove them. This is his way
+000202: of corrupting the youth, which he will not cease to follow in obedience
+000203: to the god, even if a thousand deaths await him.
+000204: 
+000205: He is desirous that they should let him live—not for his own sake, but
+000206: for theirs; because he is their heaven-sent friend (and they will never
+000207: have such another), or, as he may be ludicrously described, he is the
+000208: gadfly who stirs the generous steed into motion. Why then has he never
+000209: taken part in public affairs? Because the familiar divine voice has
+000210: hindered him; if he had been a public man, and had fought for the
+000211: right, as he would certainly have fought against the many, he would not
+000212: have lived, and could therefore have done no good. Twice in public
+000213: matters he has risked his life for the sake of justice—once at the
+000214: trial of the generals; and again in resistance to the tyrannical
+000215: commands of the Thirty.
+000216: 
+000217: But, though not a public man, he has passed his days in instructing the
+000218: citizens without fee or reward—this was his mission. Whether his
+000219: disciples have turned out well or ill, he cannot justly be charged with
+000220: the result, for he never promised to teach them anything. They might
+000221: come if they liked, and they might stay away if they liked: and they
+000222: did come, because they found an amusement in hearing the pretenders to
+000223: wisdom detected. If they have been corrupted, their elder relatives (if
+000224: not themselves) might surely come into court and witness against him,
+000225: and there is an opportunity still for them to appear. But their fathers
+000226: and brothers all appear in court (including “this” Plato), to witness
+000227: on his behalf; and if their relatives are corrupted, at least they are
+000228: uncorrupted; “and they are my witnesses. For they know that I am
+000229: speaking the truth, and that Meletus is lying.”
+000230: 
+000231: This is about all that he has to say. He will not entreat the judges to
+000232: spare his life; neither will he present a spectacle of weeping
+000233: children, although he, too, is not made of “rock or oak.” Some of the
+000234: judges themselves may have complied with this practice on similar
+000235: occasions, and he trusts that they will not be angry with him for not
+000236: following their example. But he feels that such conduct brings
+000237: discredit on the name of Athens: he feels too, that the judge has sworn
+000238: not to give away justice; and he cannot be guilty of the impiety of
+000239: asking the judge to break his oath, when he is himself being tried for
+000240: impiety.
+000241: 
+000242: As he expected, and probably intended, he is convicted. And now the
+000243: tone of the speech, instead of being more conciliatory, becomes more
+000244: lofty and commanding. Anytus proposes death as the penalty: and what
+000245: counter-proposition shall he make? He, the benefactor of the Athenian
+000246: people, whose whole life has been spent in doing them good, should at
+000247: least have the Olympic victor’s reward of maintenance in the Prytaneum.
+000248: Or why should he propose any counter-penalty when he does not know
+000249: whether death, which Anytus proposes, is a good or an evil? And he is
+000250: certain that imprisonment is an evil, exile is an evil. Loss of money
+000251: might be an evil, but then he has none to give; perhaps he can make up
+000252: a mina. Let that be the penalty, or, if his friends wish, thirty minæ;
+000253: for which they will be excellent securities.
+000254: 
+000255: 
+000256:            [_He is condemned to death._]
+000257: 
+000258: 
+000259: He is an old man already, and the Athenians will gain nothing but
+000260: disgrace by depriving him of a few years of life. Perhaps he could have
+000261: escaped, if he had chosen to throw down his arms and entreat for his
+000262: life. But he does not at all repent of the manner of his defence; he
+000263: would rather die in his own fashion than live in theirs. For the
+000264: penalty of unrighteousness is swifter than death; that penalty has
+000265: already overtaken his accusers as death will soon overtake him.
+000266: 
+000267: And now, as one who is about to die, he will prophesy to them. They
+000268: have put him to death in order to escape the necessity of giving an
+000269: account of their lives. But his death “will be the seed” of many
+000270: disciples who will convince them of their evil ways, and will come
+000271: forth to reprove them in harsher terms, because they are younger and
+000272: more inconsiderate.
+000273: 
+000274: He would like to say a few words, while there is time, to those who
+000275: would have acquitted him. He wishes them to know that the divine sign
+000276: never interrupted him in the course of his defence; the reason of
+000277: which, as he conjectures, is that the death to which he is going is a
+000278: good and not an evil. For either death is a long sleep, the best of
+000279: sleeps, or a journey to another world in which the souls of the dead
+000280: are gathered together, and in which there may be a hope of seeing the
+000281: heroes of old—in which, too, there are just judges; and as all are
+000282: immortal, there can be no fear of any one suffering death for his
+000283: opinions.
+000284: 
+000285: Nothing evil can happen to the good man either in life or death, and
+000286: his own death has been permitted by the gods, because it was better for
+000287: him to depart; and therefore he forgives his judges because they have
+000288: done him no harm, although they never meant to do him any good.
+000289: 
+000290: He has a last request to make to them—that they will trouble his sons
+000291: as he has troubled them, if they appear to prefer riches to virtue, or
+000292: to think themselves something when they are nothing.
+000293: 
+000294: 
+000295: “Few persons will be found to wish that Socrates should have defended
+000296: himself otherwise,”—if, as we must add, his defence was that with which
+000297: Plato has provided him. But leaving this question, which does not admit
+000298: of a precise solution, we may go on to ask what was the impression
+000299: which Plato in the “Apology” intended to give of the character and
+000300: conduct of his master in the last great scene? Did he intend to
+000301: represent him (1) as employing sophistries; (2) as designedly
+000302: irritating the judges? Or are these sophistries to be regarded as
+000303: belonging to the age in which he lived and to his personal character,
+000304: and this apparent haughtiness as flowing from the natural elevation of
+000305: his position?
+000306: 
+000307: For example, when he says that it is absurd to suppose that one man is
+000308: the corrupter and all the rest of the world the improvers of the youth;
+000309: or, when he argues that he never could have corrupted the men with whom
+000310: he had to live; or, when he proves his belief in the gods because he
+000311: believes in the sons of gods, is he serious or jesting? It may be
+000312: observed that these sophisms all occur in his cross-examination of
+000313: Meletus, who is easily foiled and mastered in the hands of the great
+000314: dialectician. Perhaps he regarded these answers as good enough for his
+000315: accuser, of whom he makes very light. Also there is a touch of irony in
+000316: them, which takes them out of the category of sophistry. (Compare
+000317: Euthyph.)
+000318: 
+000319: That the manner in which he defends himself about the lives of his
+000320: disciples is not satisfactory, can hardly be denied. Fresh in the
+000321: memory of the Athenians, and detestable as they deserved to be to the
+000322: newly restored democracy, were the names of Alcibiades, Critias,
+000323: Charmides. It is obviously not a sufficient answer that Socrates had
+000324: never professed to teach them anything, and is therefore not justly
+000325: chargeable with their crimes. Yet the defence, when taken out of this
+000326: ironical form, is doubtless sound: that his teaching had nothing to do
+000327: with their evil lives. Here, then, the sophistry is rather in form than
+000328: in substance, though we might desire that to such a serious charge
+000329: Socrates had given a more serious answer.
+000330: 
+000331: Truly characteristic of Socrates is another point in his answer, which
+000332: may also be regarded as sophistical. He says that “if he has corrupted
+000333: the youth, he must have corrupted them involuntarily.” But if, as
+000334: Socrates argues, all evil is involuntary, then all criminals ought to
+000335: be admonished and not punished. In these words the Socratic doctrine of
+000336: the involuntariness of evil is clearly intended to be conveyed. Here
+000337: again, as in the former instance, the defence of Socrates is untrue
+000338: practically, but may be true in some ideal or transcendental sense. The
+000339: commonplace reply, that if he had been guilty of corrupting the youth
+000340: their relations would surely have witnessed against him, with which he
+000341: concludes this part of his defence, is more satisfactory.
+000342: 
+000343: Again, when Socrates argues that he must believe in the gods because he
+000344: believes in the sons of gods, we must remember that this is a
+000345: refutation not of the original indictment, which is consistent
+000346: enough—“Socrates does not receive the gods whom the city receives, and
+000347: has other new divinities”—but of the interpretation put upon the words
+000348: by Meletus, who has affirmed that he is a downright atheist. To this
+000349: Socrates fairly answers, in accordance with the ideas of the time, that
+000350: a downright atheist cannot believe in the sons of gods or in divine
+000351: things. The notion that demons or lesser divinities are the sons of
+000352: gods is not to be regarded as ironical or sceptical. He is arguing “ad
+000353: hominem” according to the notions of mythology current in his age. Yet
+000354: he abstains from saying that he believed in the gods whom the State
+000355: approved. He does not defend himself, as Xenophon has defended him, by
+000356: appealing to his practice of religion. Probably he neither wholly
+000357: believed, nor disbelieved, in the existence of the popular gods; he had
+000358: no means of knowing about them. According to Plato (compare Phædo;
+000359: Symp.), as well as Xenophon (Memor.), he was punctual in the
+000360: performance of the least religious duties; and he must have believed in
+000361: his own oracular sign, of which he seemed to have an internal witness.
+000362: But the existence of Apollo or Zeus, or the other gods whom the State
+000363: approves, would have appeared to him both uncertain and unimportant in
+000364: comparison of the duty of self-examination, and of those principles of
+000365: truth and right which he deemed to be the foundation of religion.
+000366: (Compare Phaedr.; Euthyph.; Republic.)
+000367: 
+000368: The second question, whether Plato meant to represent Socrates as
+000369: braving or irritating his judges, must also be answered in the
+000370: negative. His irony, his superiority, his audacity, “regarding not the
+000371: person of man,” necessarily flow out of the loftiness of his situation.
+000372: He is not acting a part upon a great occasion, but he is what he has
+000373: been all his life long, “a king of men.” He would rather not appear
+000374: insolent, if he could avoid it (ouch os authadizomenos touto lego).
+000375: Neither is he desirous of hastening his own end, for life and death are
+000376: simply indifferent to him. But such a defence as would be acceptable to
+000377: his judges and might procure an acquittal, it is not in his nature to
+000378: make. He will not say or do anything that might pervert the course of
+000379: justice; he cannot have his tongue bound even “in the throat of death.”
+000380: With his accusers he will only fence and play, as he had fenced with
+000381: other “improvers of youth,” answering the Sophist according to his
+000382: sophistry all his life long. He is serious when he is speaking of his
+000383: own mission, which seems to distinguish him from all other reformers of
+000384: mankind, and originates in an accident. The dedication of himself to
+000385: the improvement of his fellow-citizens is not so remarkable as the
+000386: ironical spirit in which he goes about doing good only in vindication
+000387: of the credit of the oracle, and in the vain hope of finding a wiser
+000388: man than himself. Yet this singular and almost accidental character of
+000389: his mission agrees with the divine sign which, according to our
+000390: notions, is equally accidental and irrational, and is nevertheless
+000391: accepted by him as the guiding principle of his life. Socrates is
+000392: nowhere represented to us as a freethinker or sceptic. There is no
+000393: reason to doubt his sincerity when he speculates on the possibility of
+000394: seeing and knowing the heroes of the Trojan war in another world. On
+000395: the other hand, his hope of immortality is uncertain;—he also conceives
+000396: of death as a long sleep (in this respect differing from the Phædo),
+000397: and at last falls back on resignation to the divine will, and the
+000398: certainty that no evil can happen to the good man either in life or
+000399: death. His absolute truthfulness seems to hinder him from asserting
+000400: positively more than this; and he makes no attempt to veil his
+000401: ignorance in mythology and figures of speech. The gentleness of the
+000402: first part of the speech contrasts with the aggravated, almost
+000403: threatening, tone of the conclusion. He characteristically remarks that
+000404: he will not speak as a rhetorician, that is to say, he will not make a
+000405: regular defence such as Lysias or one of the orators might have
+000406: composed for him, or, according to some accounts, did compose for him.
+000407: But he first procures himself a hearing by conciliatory words. He does
+000408: not attack the Sophists; for they were open to the same charges as
+000409: himself; they were equally ridiculed by the Comic poets, and almost
+000410: equally hateful to Anytus and Meletus. Yet incidentally the antagonism
+000411: between Socrates and the Sophists is allowed to appear. He is poor and
+000412: they are rich; his profession that he teaches nothing is opposed to
+000413: their readiness to teach all things; his talking in the marketplace to
+000414: their private instructions; his tarry-at-home life to their wandering
+000415: from city to city. The tone which he assumes towards them is one of
+000416: real friendliness, but also of concealed irony. Towards Anaxagoras, who
+000417: had disappointed him in his hopes of learning about mind and nature, he
+000418: shows a less kindly feeling, which is also the feeling of Plato in
+000419: other passages (Laws). But Anaxagoras had been dead thirty years, and
+000420: was beyond the reach of persecution.
+000421: 
+000422: It has been remarked that the prophecy of a new generation of teachers
+000423: who would rebuke and exhort the Athenian people in harsher and more
+000424: violent terms was, as far as we know, never fulfilled. No inference can
+000425: be drawn from this circumstance as to the probability of the words
+000426: attributed to him having been actually uttered. They express the
+000427: aspiration of the first martyr of philosophy, that he would leave
+000428: behind him many followers, accompanied by the not unnatural feeling
+000429: that they would be fiercer and more inconsiderate in their words when
+000430: emancipated from his control.
+000431: 
+000432: The above remarks must be understood as applying with any degree of
+000433: certainty to the Platonic Socrates only. For, although these or similar
+000434: words may have been spoken by Socrates himself, we cannot exclude the
+000435: possibility, that like so much else, _e.g._ the wisdom of Critias, the
+000436: poem of Solon, the virtues of Charmides, they may have been due only to
+000437: the imagination of Plato. The arguments of those who maintain that the
+000438: Apology was composed during the process, resting on no evidence, do not
+000439: require a serious refutation. Nor are the reasonings of Schleiermacher,
+000440: who argues that the Platonic defence is an exact or nearly exact
+000441: reproduction of the words of Socrates, partly because Plato would not
+000442: have been guilty of the impiety of altering them, and also because many
+000443: points of the defence might have been improved and strengthened, at all
+000444: more conclusive. (See English Translation.) What effect the death of
+000445: Socrates produced on the mind of Plato, we cannot certainly determine;
+000446: nor can we say how he would or must have written under the
+000447: circumstances. We observe that the enmity of Aristophanes to Socrates
+000448: does not prevent Plato from introducing them together in the Symposium
+000449: engaged in friendly intercourse. Nor is there any trace in the
+000450: Dialogues of an attempt to make Anytus or Meletus personally odious in
+000451: the eyes of the Athenian public.
+000452: 
+000453: 
+000454: 
+000455: 
+000456: APOLOGY
+000457: 
+000458: 
+000459: How you, O Athenians, have been affected by my accusers, I cannot tell;
+000460: but I know that they almost made me forget who I was—so persuasively
+000461: did they speak; and yet they have hardly uttered a word of truth. But
+000462: of the many falsehoods told by them, there was one which quite amazed
+000463: me;—I mean when they said that you should be upon your guard and not
+000464: allow yourselves to be deceived by the force of my eloquence. To say
+000465: this, when they were certain to be detected as soon as I opened my lips
+000466: and proved myself to be anything but a great speaker, did indeed appear
+000467: to me most shameless—unless by the force of eloquence they mean the
+000468: force of truth; for if such is their meaning, I admit that I am
+000469: eloquent. But in how different a way from theirs! Well, as I was
+000470: saying, they have scarcely spoken the truth at all; but from me you
+000471: shall hear the whole truth: not, however, delivered after their manner
+000472: in a set oration duly ornamented with words and phrases. No, by heaven!
+000473: but I shall use the words and arguments which occur to me at the
+000474: moment; for I am confident in the justice of my cause (Or, I am certain
+000475: that I am right in taking this course.): at my time of life I ought not
+000476: to be appearing before you, O men of Athens, in the character of a
+000477: juvenile orator—let no one expect it of me. And I must beg of you to
+000478: grant me a favour:—If I defend myself in my accustomed manner, and you
+000479: hear me using the words which I have been in the habit of using in the
+000480: agora, at the tables of the money-changers, or anywhere else, I would
+000481: ask you not to be surprised, and not to interrupt me on this account.
+000482: For I am more than seventy years of age, and appearing now for the
+000483: first time in a court of law, I am quite a stranger to the language of
+000484: the place; and therefore I would have you regard me as if I were really
+000485: a stranger, whom you would excuse if he spoke in his native tongue, and
+000486: after the fashion of his country:—Am I making an unfair request of you?
+000487: Never mind the manner, which may or may not be good; but think only of
+000488: the truth of my words, and give heed to that: let the speaker speak
+000489: truly and the judge decide justly.
+000490: 
+000491: And first, I have to reply to the older charges and to my first
+000492: accusers, and then I will go on to the later ones. For of old I have
+000493: had many accusers, who have accused me falsely to you during many
+000494: years; and I am more afraid of them than of Anytus and his associates,
+000495: who are dangerous, too, in their own way. But far more dangerous are
+000496: the others, who began when you were children, and took possession of
+000497: your minds with their falsehoods, telling of one Socrates, a wise man,
+000498: who speculated about the heaven above, and searched into the earth
+000499: beneath, and made the worse appear the better cause. The disseminators
+000500: of this tale are the accusers whom I dread; for their hearers are apt

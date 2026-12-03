@@ -1,0 +1,14 @@
+source_id,author,work,corpus_structure_role,theme_discovery,notes
+plato_apology_jowett_gutenberg_1656,Plato,Apology,THEME_DISCOVERY,INCLUDE,Narrative/manual-aware
+plato_euthyphro_jowett_gutenberg_1642,Plato,Euthyphro,THEME_DISCOVERY,INCLUDE,Speaker-labelled
+plato_crito_jowett_gutenberg_1657,Plato,Crito,SFT_HELDOUT_EVAL_SOURCE,EXCLUDE,Do not use for theme/proposition/SFT supervision v0.1
+plato_laches_jowett_gutenberg_1584,Plato,Laches,THEME_DISCOVERY,INCLUDE,Speaker-labelled
+plato_charmides_jowett_gutenberg_1580,Plato,Charmides,THEME_DISCOVERY,INCLUDE,Narrative/dialogue mixed
+plato_lysis_jowett_gutenberg_1579,Plato,Lysis,THEME_DISCOVERY,INCLUDE,Narrative/dialogue mixed; earlier DAPT validation role is closed
+plato_ion_jowett_gutenberg_1635,Plato,Ion,SFT_HELDOUT_EVAL_SOURCE,EXCLUDE,Do not use for theme/proposition/SFT supervision v0.1
+plato_protagoras_jowett_gutenberg_1591,Plato,Protagoras,THEME_DISCOVERY,INCLUDE,Speaker-labelled
+plato_gorgias_jowett_gutenberg_1672,Plato,Gorgias,THEME_DISCOVERY,INCLUDE,Speaker-labelled
+plato_meno_jowett_gutenberg_1643,Plato,Meno,THEME_DISCOVERY,INCLUDE,Speaker-labelled
+xenophon_memorabilia_dakyns_gutenberg_1177,Xenophon,Memorabilia,CROSS_TRADITION_REFERENCE,EXCLUDE,Evaluation/reference only
+xenophon_symposium_dakyns_gutenberg_1181,Xenophon,Symposium,CROSS_TRADITION_REFERENCE,EXCLUDE,Evaluation/reference only
+xenophon_apology_dakyns_gutenberg_1171,Xenophon,Apology,CROSS_TRADITION_REFERENCE,EXCLUDE,Evaluation/reference only

@@ -1,0 +1,148 @@
+{
+  "audit_approval": null,
+  "audit_sha256": null,
+  "confirmation_required": false,
+  "continuation": {
+    "checkpoint_hashes": {
+      "ability_recovery": "fec8d24d83519b62d974e233d4e6f07e09fd5662fff2be2bd6bf54aa6a4e08ce",
+      "persona_control": "789aa3877bb585b88e4537a260900229ad598238c64c5387059cba6394b304a1"
+    },
+    "dev_nll_diagnostic_only": {
+      "ability_recovery": 1.8531333792462719,
+      "persona_control": 1.8478187437796545
+    },
+    "plan_sha256": "caad5006006934bcbcfb001673db731d8adddcd71400c4834fa1d21cba515ebe",
+    "release_manifest_sha256": "8911f547140673b13b79eb72b1ba9e9bb1c738440da77ae547a7a8931a64d877",
+    "steps_per_arm": 12,
+    "supervised_tokens": {
+      "ability_recovery": 2110,
+      "persona_control": 2110
+    },
+    "sweep_result_sha256": "88f50a3efaee9032454ed52e8afc5d5d20040b0b9d1b950d3e6e9232ba439e3c",
+    "training_result_sha256": "77cd823ee2e1911480a1a6c2f88fe55f1c406d0ecf5d13cfef943c65128460ad"
+  },
+  "guardrails": {
+    "ability_recovery": {
+      "eligible": false,
+      "failures": [
+        "primary did not strictly improve",
+        "B1 regression exceeds 0.25"
+      ],
+      "numeric_guardrails_pass": false
+    },
+    "persona_control": {
+      "eligible": false,
+      "failures": [
+        "primary did not strictly improve"
+      ],
+      "numeric_guardrails_pass": false
+    }
+  },
+  "inference_result_sha256": "b3e80e664396829fb176a6f01327f94ccc9c182eff99f64cff4dc68b6e06691c",
+  "limitations": [
+    "Development diagnostics only; same 25 seen cases, correlated families, AI-assisted scoring",
+    "NLL diagnostic only; exact primary tie prefers persona-only control",
+    "Audit adjudicates comparative errors without changing frozen grades"
+  ],
+  "metrics": {
+    "S0_matched": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 1.0,
+      "B4": 1.0,
+      "B5": 1.25,
+      "NONE": 1.2,
+      "conversation_consistency": 1.5294117647058822,
+      "family_weighted_primary": 1.131578947368421,
+      "instruction_compliance": 1.72,
+      "scenario_weighted_primary": 1.15,
+      "task_relevance": 1.8
+    },
+    "ability_recovery": {
+      "B1": 1.3333333333333333,
+      "B2": 1.0,
+      "B3": 1.25,
+      "B4": 0.8,
+      "B5": 1.5,
+      "NONE": 1.4,
+      "conversation_consistency": 1.588235294117647,
+      "family_weighted_primary": 1.105263157894737,
+      "instruction_compliance": 1.72,
+      "scenario_weighted_primary": 1.15,
+      "task_relevance": 1.76
+    },
+    "epoch-02": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 0.75,
+      "B4": 0.6,
+      "B5": 1.5,
+      "NONE": 1.0,
+      "conversation_consistency": 1.3529411764705883,
+      "family_weighted_primary": 1.0,
+      "instruction_compliance": 1.64,
+      "scenario_weighted_primary": 1.05,
+      "task_relevance": 1.68
+    },
+    "persona_control": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 0.75,
+      "B4": 0.8,
+      "B5": 1.25,
+      "NONE": 1.2,
+      "conversation_consistency": 1.3529411764705883,
+      "family_weighted_primary": 1.0,
+      "instruction_compliance": 1.52,
+      "scenario_weighted_primary": 1.05,
+      "task_relevance": 1.64
+    }
+  },
+  "paired_primary_case_counts": {
+    "ability_recovery": {
+      "S0_matched": {
+        "losses": 3,
+        "ties": 14,
+        "wins": 3
+      },
+      "epoch-02": {
+        "losses": 1,
+        "ties": 17,
+        "wins": 2
+      },
+      "persona_control": {
+        "losses": 1,
+        "ties": 17,
+        "wins": 2
+      }
+    },
+    "persona_control": {
+      "S0_matched": {
+        "losses": 4,
+        "ties": 14,
+        "wins": 2
+      },
+      "epoch-02": {
+        "losses": 1,
+        "ties": 18,
+        "wins": 1
+      }
+    }
+  },
+  "parent_checkpoint_hash_manifest_sha256": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae",
+  "private_final_benchmark_used": false,
+  "recovery_specific_benefit_on_development": false,
+  "score_freeze_sha256": "1c231d8d0f5243d24a90b7381ba0efd5184aa8afdbd8b0c77eb2057994aa3b32",
+  "selected": null,
+  "selected_adapter_hash_manifest_sha256": null,
+  "selected_utc": "2026-11-30T01:46:49.362878+00:00",
+  "serious_error_counts": {
+    "S0_matched": 4,
+    "ability_recovery": 5,
+    "epoch-02": 9,
+    "persona_control": 8
+  },
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "stage": "ability",
+  "status": "PENDING_SERIOUS_ERROR_AUDIT"
+}

@@ -1,0 +1,70 @@
+{
+  "adapter": "epoch-02",
+  "adapter_hash_manifest_sha256": "1895a943a01375c909187160a736fd379646c0d1e56ffd4c30cfef10665bc962",
+  "answers_sha256": "598ebced881dd6e8654ba77607a10bc1af92ed8d54fff1298cf9a6d2261a1b51",
+  "arm": "s4_control",
+  "code_hashes": {
+    "s2_chat_template_v1_0.jinja": "9215cee970b5c8d15c7f9c6e257082068c1899a46634824ce3809ffd67f42cab",
+    "s4_config_v1_1.json": "1a9853aca26e2cbbcbaebc9eacb1d0adb2f4d3d654f56406ede72a169caf80da",
+    "s4_train.py": "f105dbd56f2b05d99e8017712d6126881b402e1eefe01fcffefc5cfedde010a6"
+  },
+  "gate": {
+    "max_empty_answers": 0,
+    "max_limit_share": 0.25
+  },
+  "generation": {
+    "answers": 25,
+    "answers_with_junk_characters": 0,
+    "calls_at_limit": 0,
+    "empty_answers": 0,
+    "mean_words": 36.5,
+    "stopped_by": {
+      "151643": 0,
+      "151645": 25,
+      "None": 0
+    }
+  },
+  "model_identity": {
+    "arm": "s4_control",
+    "model_dir": "/scratch/spande96/hf_cache/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "model_id": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+  },
+  "preflight_result_sha256": "5eac7f820299b94ee6789e61b99f4aedb9c993ae0615462b518f2653b4e920af",
+  "probe": {
+    "disabled_max_abs_delta": 0.0,
+    "enabled_max_abs_delta": 11.8125
+  },
+  "status": "END_OF_TURN_PASS",
+  "teacher_forced": {
+    "end_positions": 58,
+    "end_recall": 0.9828,
+    "other_positions": 2509,
+    "premature_end_rate": 0.00837
+  },
+  "token_rows": {
+    "moved_by": [
+      0.1893,
+      0.2662
+    ],
+    "original_norms": [
+      0.3566,
+      0.3566
+    ],
+    "token_ids": [
+      151644,
+      151645
+    ],
+    "trained_norms": [
+      0.4052,
+      0.431
+    ]
+  },
+  "train_result_sha256": "8a0765a634263e8df7627b6c7799b99be1c07e91e01a0bae8e6bd9bdacf7d3e7",
+  "versions": {
+    "device": "NVIDIA A100-SXM4-80GB",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.17.0"
+  }
+}

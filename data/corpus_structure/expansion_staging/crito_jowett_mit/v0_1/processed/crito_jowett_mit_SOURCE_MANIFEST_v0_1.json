@@ -1,0 +1,56 @@
+{
+  "schema": "videoavatar_crito_source_processing_manifest_v0_1",
+  "processing_status": "PRECANONICAL_SOURCE_PROCESSED_HUMAN_REVIEW_REQUIRED",
+  "canonical_ingestion_status": "NOT_INGESTED",
+  "canonical_schema_compatibility": "NOT_VERIFIED_AGAINST_REAL_REPO_CANONICAL_BATCH_SCHEMA",
+  "canonical_index_status": "NOT_BUILT",
+  "DAPT_and_P1A": "UNCHANGED",
+  "author": "Plato",
+  "work": "Crito",
+  "translator": "Benjamin Jowett",
+  "proposed_source_id": "plato_crito_jowett_mit_ica",
+  "source_type": "Google cached snapshot of MIT Internet Classics Archive",
+  "source_site": "https://classics.mit.edu/Plato/crito.html",
+  "source_original_text_location": "http://classics.mit.edu/Plato/crito.1b.txt",
+  "input_file_name": "crito.1b.txt",
+  "input_sha256": "bd3101f532f1aa00d495094ef0d4260afe2d1a27099eee07ae333c1a82f0c8e9",
+  "raw_input_bytes": 30128,
+  "dramatic_turns": 95,
+  "dramatic_speaker_counts": {
+    "SOCRATES": 48,
+    "CRITO": 47
+  },
+  "word_count_edited": 5331,
+  "word_count_source_fidelity": 5331,
+  "source_char_span": [
+    1601,
+    29541
+  ],
+  "no_synthetic_stephanus_citations": true,
+  "embedded_voice_policy": "Dramatic speaker remains SOCRATES for imagined Laws of Athens speeches, marked for independent review",
+  "line_wrap_policy": "Join source hard-wraps within each turn with single spaces; separate turns by blank line",
+  "speaker_normalization": "Socrates./Soc. -> SOCRATES:; Crito./Cr. -> CRITO:",
+  "edit_policy": "Only four documented substitutions applied to EDITED_REVIEW; SOURCE_FIDELITY preserves original words/punctuation",
+  "repair_count": 4,
+  "repair_types": {
+    "editorial_punctuation_fix": 1,
+    "word_typo_independently_corroborated": 3
+  },
+  "artifacts_sha256": {
+    "source_fidelity": "3ae2750e54ab8c4d8e2f3919575ea2bbbbdc45217a756cda62e5311d4d914a40",
+    "edited_review": "e7820bd5f9b13c037ee8af50f8be716b022353469f3794119b63fcddb2aad659",
+    "turn_records": "eaa54cef758816242101dd9fc5c8c45db44bf50c2227874c156a70b840d52e33",
+    "correction_log": "325e9a8f5288156c749f93a9377ff36409cb30ccea403e07fbab8f7ba274bef5"
+  },
+  "source_qa_references": [
+    "https://hume.ucdavis.edu/phi001/crito.htm",
+    "https://plato-scroll.com/s/crito-b/"
+  ],
+  "remaining_issues": [
+    "Human approval of punctuation edit",
+    "Exact canonical ingestion and segmentation schema not provided",
+    "No verified Stephanus mapping",
+    "Do not present edited text as literal byte-verbatim MIT source",
+    "No application-wide S1 freeze or corpus reindex performed"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "S2_LEGACY_REVIEW_PACKAGE_V0_1",
+  "files": {
+    "docs/s2/S2_LEGACY_MATERIALS_REVIEW_V0_1.md": "5b684397c17b009f2f3104a725276c081492595cf602c353405c74e205b2cc8c",
+    "docs/s2/S2_LEGACY_SOURCE_PREFLIGHT_RUNBOOK_V0_1.md": "5ef3a506803e0ed0d2667fb6b6cbadd1ddf1504090980f66c4a8b8a1741653c9",
+    "src/evaluation/s2_legacy_source_preflight_v0_1.py": "710adeba7751823da6de2c93bc7e32af87da77159acbad7271318246e5f581ca",
+    "tests/test_s2_legacy_source_preflight_v0_1.py": "3e3c9758bdb4259cc247f60c64e574fd6a047f3e99d219879b1c8d759cb91c64"
+  },
+  "local_cpu_tests": "5/5 PASS (local Python 3.13; SOL 3.11 tests pending)",
+  "scope": "read-only normalized-source structural preflight, no SFT dataset"
+}

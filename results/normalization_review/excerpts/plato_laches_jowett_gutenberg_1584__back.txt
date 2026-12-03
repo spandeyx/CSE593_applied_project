@@ -1,0 +1,500 @@
+000875: the other?
+000876: 
+000877: LACHES: That is true.
+000878: 
+000879: SOCRATES: Then you would say that he who in an engagement of cavalry
+000880: endures, having the knowledge of horsemanship, is not so courageous as
+000881: he who endures, having no such knowledge?
+000882: 
+000883: LACHES: So I should say.
+000884: 
+000885: SOCRATES: And he who endures, having a knowledge of the use of the
+000886: sling, or the bow, or of any other art, is not so courageous as he who
+000887: endures, not having such a knowledge?
+000888: 
+000889: LACHES: True.
+000890: 
+000891: SOCRATES: And he who descends into a well, and dives, and holds out in
+000892: this or any similar action, having no knowledge of diving, or the
+000893: like, is, as you would say, more courageous than those who have this
+000894: knowledge?
+000895: 
+000896: LACHES: Why, Socrates, what else can a man say?
+000897: 
+000898: SOCRATES: Nothing, if that be what he thinks.
+000899: 
+000900: LACHES: But that is what I do think.
+000901: 
+000902: SOCRATES: And yet men who thus run risks and endure are foolish, Laches,
+000903: in comparison of those who do the same things, having the skill to do
+000904: them.
+000905: 
+000906: LACHES: That is true.
+000907: 
+000908: SOCRATES: But foolish boldness and endurance appeared before to be base
+000909: and hurtful to us.
+000910: 
+000911: LACHES: Quite true.
+000912: 
+000913: SOCRATES: Whereas courage was acknowledged to be a noble quality.
+000914: 
+000915: LACHES: True.
+000916: 
+000917: SOCRATES: And now on the contrary we are saying that the foolish
+000918: endurance, which was before held in dishonour, is courage.
+000919: 
+000920: LACHES: Very true.
+000921: 
+000922: SOCRATES: And are we right in saying so?
+000923: 
+000924: LACHES: Indeed, Socrates, I am sure that we are not right.
+000925: 
+000926: SOCRATES: Then according to your statement, you and I, Laches, are not
+000927: attuned to the Dorian mode, which is a harmony of words and deeds; for
+000928: our deeds are not in accordance with our words. Any one would say that
+000929: we had courage who saw us in action, but not, I imagine, he who heard us
+000930: talking about courage just now.
+000931: 
+000932: LACHES: That is most true.
+000933: 
+000934: SOCRATES: And is this condition of ours satisfactory?
+000935: 
+000936: LACHES: Quite the reverse.
+000937: 
+000938: SOCRATES: Suppose, however, that we admit the principle of which we are
+000939: speaking to a certain extent.
+000940: 
+000941: LACHES: To what extent and what principle do you mean?
+000942: 
+000943: SOCRATES: The principle of endurance. We too must endure and persevere
+000944: in the enquiry, and then courage will not laugh at our faint-heartedness
+000945: in searching for courage; which after all may, very likely, be
+000946: endurance.
+000947: 
+000948: LACHES: I am ready to go on, Socrates; and yet I am unused to
+000949: investigations of this sort. But the spirit of controversy has been
+000950: aroused in me by what has been said; and I am really grieved at being
+000951: thus unable to express my meaning. For I fancy that I do know the nature
+000952: of courage; but, somehow or other, she has slipped away from me, and I
+000953: cannot get hold of her and tell her nature.
+000954: 
+000955: SOCRATES: But, my dear friend, should not the good sportsman follow the
+000956: track, and not be lazy?
+000957: 
+000958: LACHES: Certainly, he should.
+000959: 
+000960: SOCRATES: And shall we invite Nicias to join us? he may be better at the
+000961: sport than we are. What do you say?
+000962: 
+000963: LACHES: I should like that.
+000964: 
+000965: SOCRATES: Come then, Nicias, and do what you can to help your friends,
+000966: who are tossing on the waves of argument, and at the last gasp: you see
+000967: our extremity, and may save us and also settle your own opinion, if you
+000968: will tell us what you think about courage.
+000969: 
+000970: NICIAS: I have been thinking, Socrates, that you and Laches are not
+000971: defining courage in the right way; for you have forgotten an excellent
+000972: saying which I have heard from your own lips.
+000973: 
+000974: SOCRATES: What is it, Nicias?
+000975: 
+000976: NICIAS: I have often heard you say that 'Every man is good in that in
+000977: which he is wise, and bad in that in which he is unwise.'
+000978: 
+000979: SOCRATES: That is certainly true, Nicias.
+000980: 
+000981: NICIAS: And therefore if the brave man is good, he is also wise.
+000982: 
+000983: SOCRATES: Do you hear him, Laches?
+000984: 
+000985: LACHES: Yes, I hear him, but I do not very well understand him.
+000986: 
+000987: SOCRATES: I think that I understand him; and he appears to me to mean
+000988: that courage is a sort of wisdom.
+000989: 
+000990: LACHES: What can he possibly mean, Socrates?
+000991: 
+000992: SOCRATES: That is a question which you must ask of himself.
+000993: 
+000994: LACHES: Yes.
+000995: 
+000996: SOCRATES: Tell him then, Nicias, what you mean by this wisdom; for you
+000997: surely do not mean the wisdom which plays the flute?
+000998: 
+000999: NICIAS: Certainly not.
+001000: 
+001001: SOCRATES: Nor the wisdom which plays the lyre?
+001002: 
+001003: NICIAS: No.
+001004: 
+001005: SOCRATES: But what is this knowledge then, and of what?
+001006: 
+001007: LACHES: I think that you put the question to him very well, Socrates;
+001008: and I would like him to say what is the nature of this knowledge or
+001009: wisdom.
+001010: 
+001011: NICIAS: I mean to say, Laches, that courage is the knowledge of that
+001012: which inspires fear or confidence in war, or in anything.
+001013: 
+001014: LACHES: How strangely he is talking, Socrates.
+001015: 
+001016: SOCRATES: Why do you say so, Laches?
+001017: 
+001018: LACHES: Why, surely courage is one thing, and wisdom another.
+001019: 
+001020: SOCRATES: That is just what Nicias denies.
+001021: 
+001022: LACHES: Yes, that is what he denies; but he is so silly.
+001023: 
+001024: SOCRATES: Suppose that we instruct instead of abusing him?
+001025: 
+001026: NICIAS: Laches does not want to instruct me, Socrates; but having been
+001027: proved to be talking nonsense himself, he wants to prove that I have
+001028: been doing the same.
+001029: 
+001030: LACHES: Very true, Nicias; and you are talking nonsense, as I shall
+001031: endeavour to show. Let me ask you a question: Do not physicians know
+001032: the dangers of disease? or do the courageous know them? or are the
+001033: physicians the same as the courageous?
+001034: 
+001035: NICIAS: Not at all.
+001036: 
+001037: LACHES: No more than the husbandmen who know the dangers of husbandry,
+001038: or than other craftsmen, who have a knowledge of that which inspires
+001039: them with fear or confidence in their own arts, and yet they are not
+001040: courageous a whit the more for that.
+001041: 
+001042: SOCRATES: What is Laches saying, Nicias? He appears to be saying
+001043: something of importance.
+001044: 
+001045: NICIAS: Yes, he is saying something, but it is not true.
+001046: 
+001047: SOCRATES: How so?
+001048: 
+001049: NICIAS: Why, because he does not see that the physician's knowledge only
+001050: extends to the nature of health and disease: he can tell the sick man no
+001051: more than this. Do you imagine, Laches, that the physician knows whether
+001052: health or disease is the more terrible to a man? Had not many a man
+001053: better never get up from a sick bed? I should like to know whether you
+001054: think that life is always better than death. May not death often be the
+001055: better of the two?
+001056: 
+001057: LACHES: Yes certainly so in my opinion.
+001058: 
+001059: NICIAS: And do you think that the same things are terrible to those who
+001060: had better die, and to those who had better live?
+001061: 
+001062: LACHES: Certainly not.
+001063: 
+001064: NICIAS: And do you suppose that the physician or any other artist knows
+001065: this, or any one indeed, except he who is skilled in the grounds of fear
+001066: and hope? And him I call the courageous.
+001067: 
+001068: SOCRATES: Do you understand his meaning, Laches?
+001069: 
+001070: LACHES: Yes; I suppose that, in his way of speaking, the soothsayers are
+001071: courageous. For who but one of them can know to whom to die or to live
+001072: is better? And yet Nicias, would you allow that you are yourself a
+001073: soothsayer, or are you neither a soothsayer nor courageous?
+001074: 
+001075: NICIAS: What! do you mean to say that the soothsayer ought to know the
+001076: grounds of hope or fear?
+001077: 
+001078: LACHES: Indeed I do: who but he?
+001079: 
+001080: NICIAS: Much rather I should say he of whom I speak; for the soothsayer
+001081: ought to know only the signs of things that are about to come to pass,
+001082: whether death or disease, or loss of property, or victory, or defeat
+001083: in war, or in any sort of contest; but to whom the suffering or not
+001084: suffering of these things will be for the best, can no more be decided
+001085: by the soothsayer than by one who is no soothsayer.
+001086: 
+001087: LACHES: I cannot understand what Nicias would be at, Socrates; for he
+001088: represents the courageous man as neither a soothsayer, nor a physician,
+001089: nor in any other character, unless he means to say that he is a god. My
+001090: opinion is that he does not like honestly to confess that he is talking
+001091: nonsense, but that he shuffles up and down in order to conceal the
+001092: difficulty into which he has got himself. You and I, Socrates, might
+001093: have practised a similar shuffle just now, if we had only wanted to
+001094: avoid the appearance of inconsistency. And if we had been arguing in a
+001095: court of law there might have been reason in so doing; but why should
+001096: a man deck himself out with vain words at a meeting of friends such as
+001097: this?
+001098: 
+001099: SOCRATES: I quite agree with you, Laches, that he should not. But
+001100: perhaps Nicias is serious, and not merely talking for the sake of
+001101: talking. Let us ask him just to explain what he means, and if he has
+001102: reason on his side we will agree with him; if not, we will instruct him.
+001103: 
+001104: LACHES: Do you, Socrates, if you like, ask him: I think that I have
+001105: asked enough.
+001106: 
+001107: SOCRATES: I do not see why I should not; and my question will do for
+001108: both of us.
+001109: 
+001110: LACHES: Very good.
+001111: 
+001112: SOCRATES: Then tell me, Nicias, or rather tell us, for Laches and I
+001113: are partners in the argument: Do you mean to affirm that courage is the
+001114: knowledge of the grounds of hope and fear?
+001115: 
+001116: NICIAS: I do.
+001117: 
+001118: SOCRATES: And not every man has this knowledge; the physician and the
+001119: soothsayer have it not; and they will not be courageous unless they
+001120: acquire it--that is what you were saying?
+001121: 
+001122: NICIAS: I was.
+001123: 
+001124: SOCRATES: Then this is certainly not a thing which every pig would know,
+001125: as the proverb says, and therefore he could not be courageous.
+001126: 
+001127: NICIAS: I think not.
+001128: 
+001129: SOCRATES: Clearly not, Nicias; not even such a big pig as the
+001130: Crommyonian sow would be called by you courageous. And this I say not as
+001131: a joke, but because I think that he who assents to your doctrine, that
+001132: courage is the knowledge of the grounds of fear and hope, cannot allow
+001133: that any wild beast is courageous, unless he admits that a lion, or a
+001134: leopard, or perhaps a boar, or any other animal, has such a degree of
+001135: wisdom that he knows things which but a few human beings ever know
+001136: by reason of their difficulty. He who takes your view of courage must
+001137: affirm that a lion, and a stag, and a bull, and a monkey, have equally
+001138: little pretensions to courage.
+001139: 
+001140: LACHES: Capital, Socrates; by the gods, that is truly good. And I hope,
+001141: Nicias, that you will tell us whether these animals, which we all admit
+001142: to be courageous, are really wiser than mankind; or whether you will
+001143: have the boldness, in the face of universal opinion, to deny their
+001144: courage.
+001145: 
+001146: NICIAS: Why, Laches, I do not call animals or any other things which
+001147: have no fear of dangers, because they are ignorant of them, courageous,
+001148: but only fearless and senseless. Do you imagine that I should call
+001149: little children courageous, which fear no dangers because they know
+001150: none? There is a difference, to my way of thinking, between fearlessness
+001151: and courage. I am of opinion that thoughtful courage is a quality
+001152: possessed by very few, but that rashness and boldness, and fearlessness,
+001153: which has no forethought, are very common qualities possessed by many
+001154: men, many women, many children, many animals. And you, and men in
+001155: general, call by the term 'courageous' actions which I call rash;--my
+001156: courageous actions are wise actions.
+001157: 
+001158: LACHES: Behold, Socrates, how admirably, as he thinks, he dresses
+001159: himself out in words, while seeking to deprive of the honour of courage
+001160: those whom all the world acknowledges to be courageous.
+001161: 
+001162: NICIAS: Not so, Laches, but do not be alarmed; for I am quite willing to
+001163: say of you and also of Lamachus, and of many other Athenians, that you
+001164: are courageous and therefore wise.
+001165: 
+001166: LACHES: I could answer that; but I would not have you cast in my teeth
+001167: that I am a haughty Aexonian.
+001168: 
+001169: SOCRATES: Do not answer him, Laches; I rather fancy that you are not
+001170: aware of the source from which his wisdom is derived. He has got all
+001171: this from my friend Damon, and Damon is always with Prodicus, who, of
+001172: all the Sophists, is considered to be the best puller to pieces of words
+001173: of this sort.
+001174: 
+001175: LACHES: Yes, Socrates; and the examination of such niceties is a much
+001176: more suitable employment for a Sophist than for a great statesman whom
+001177: the city chooses to preside over her.
+001178: 
+001179: SOCRATES: Yes, my sweet friend, but a great statesman is likely to have
+001180: a great intelligence. And I think that the view which is implied in
+001181: Nicias' definition of courage is worthy of examination.
+001182: 
+001183: LACHES: Then examine for yourself, Socrates.
+001184: 
+001185: SOCRATES: That is what I am going to do, my dear friend. Do not,
+001186: however, suppose I shall let you out of the partnership; for I shall
+001187: expect you to apply your mind, and join with me in the consideration of
+001188: the question.
+001189: 
+001190: LACHES: I will if you think that I ought.
+001191: 
+001192: SOCRATES: Yes, I do; but I must beg of you, Nicias, to begin again. You
+001193: remember that we originally considered courage to be a part of virtue.
+001194: 
+001195: NICIAS: Very true.
+001196: 
+001197: SOCRATES: And you yourself said that it was a part; and there were many
+001198: other parts, all of which taken together are called virtue.
+001199: 
+001200: NICIAS: Certainly.
+001201: 
+001202: SOCRATES: Do you agree with me about the parts? For I say that justice,
+001203: temperance, and the like, are all of them parts of virtue as well as
+001204: courage. Would you not say the same?
+001205: 
+001206: NICIAS: Certainly.
+001207: 
+001208: SOCRATES: Well then, so far we are agreed. And now let us proceed a
+001209: step, and try to arrive at a similar agreement about the fearful and the
+001210: hopeful: I do not want you to be thinking one thing and myself another.
+001211: Let me then tell you my own opinion, and if I am wrong you shall set me
+001212: right: in my opinion the terrible and the hopeful are the things which
+001213: do or do not create fear, and fear is not of the present, nor of the
+001214: past, but is of future and expected evil. Do you not agree to that,
+001215: Laches?
+001216: 
+001217: LACHES: Yes, Socrates, entirely.
+001218: 
+001219: SOCRATES: That is my view, Nicias; the terrible things, as I should say,
+001220: are the evils which are future; and the hopeful are the good or not evil
+001221: things which are future. Do you or do you not agree with me?
+001222: 
+001223: NICIAS: I agree.
+001224: 
+001225: SOCRATES: And the knowledge of these things you call courage?
+001226: 
+001227: NICIAS: Precisely.
+001228: 
+001229: SOCRATES: And now let me see whether you agree with Laches and myself as
+001230: to a third point.
+001231: 
+001232: NICIAS: What is that?
+001233: 
+001234: SOCRATES: I will tell you. He and I have a notion that there is not one
+001235: knowledge or science of the past, another of the present, a third of
+001236: what is likely to be best and what will be best in the future; but
+001237: that of all three there is one science only: for example, there is one
+001238: science of medicine which is concerned with the inspection of health
+001239: equally in all times, present, past, and future; and one science of
+001240: husbandry in like manner, which is concerned with the productions of the
+001241: earth in all times. As to the art of the general, you yourselves will be
+001242: my witnesses that he has an excellent foreknowledge of the future, and
+001243: that he claims to be the master and not the servant of the soothsayer,
+001244: because he knows better what is happening or is likely to happen in war:
+001245: and accordingly the law places the soothsayer under the general, and not
+001246: the general under the soothsayer. Am I not correct in saying so, Laches?
+001247: 
+001248: LACHES: Quite correct.
+001249: 
+001250: SOCRATES: And do you, Nicias, also acknowledge that the same science has
+001251: understanding of the same things, whether future, present, or past?
+001252: 
+001253: NICIAS: Yes, indeed Socrates; that is my opinion.
+001254: 
+001255: SOCRATES: And courage, my friend, is, as you say, a knowledge of the
+001256: fearful and of the hopeful?
+001257: 
+001258: NICIAS: Yes.
+001259: 
+001260: SOCRATES: And the fearful, and the hopeful, are admitted to be future
+001261: goods and future evils?
+001262: 
+001263: NICIAS: True.
+001264: 
+001265: SOCRATES: And the same science has to do with the same things in the
+001266: future or at any time?
+001267: 
+001268: NICIAS: That is true.
+001269: 
+001270: SOCRATES: Then courage is not the science which is concerned with the
+001271: fearful and hopeful, for they are future only; courage, like the other
+001272: sciences, is concerned not only with good and evil of the future, but of
+001273: the present and past, and of any time?
+001274: 
+001275: NICIAS: That, as I suppose, is true.
+001276: 
+001277: SOCRATES: Then the answer which you have given, Nicias, includes only a
+001278: third part of courage; but our question extended to the whole nature of
+001279: courage: and according to your view, that is, according to your present
+001280: view, courage is not only the knowledge of the hopeful and the fearful,
+001281: but seems to include nearly every good and evil without reference to
+001282: time. What do you say to that alteration in your statement?
+001283: 
+001284: NICIAS: I agree, Socrates.
+001285: 
+001286: SOCRATES: But then, my dear friend, if a man knew all good and evil,
+001287: and how they are, and have been, and will be produced, would he not be
+001288: perfect, and wanting in no virtue, whether justice, or temperance,
+001289: or holiness? He would possess them all, and he would know which were
+001290: dangers and which were not, and guard against them whether they were
+001291: supernatural or natural; and he would provide the good, as he would know
+001292: how to deal both with gods or men.
+001293: 
+001294: NICIAS: I think, Socrates, that there is a great deal of truth in what
+001295: you say.
+001296: 
+001297: SOCRATES: But then, Nicias, courage, according to this new definition of
+001298: yours, instead of being a part of virtue only, will be all virtue?
+001299: 
+001300: NICIAS: It would seem so.
+001301: 
+001302: SOCRATES: But we were saying that courage is one of the parts of virtue?
+001303: 
+001304: NICIAS: Yes, that was what we were saying.
+001305: 
+001306: SOCRATES: And that is in contradiction with our present view?
+001307: 
+001308: NICIAS: That appears to be the case.
+001309: 
+001310: SOCRATES: Then, Nicias, we have not discovered what courage is.
+001311: 
+001312: NICIAS: We have not.
+001313: 
+001314: LACHES: And yet, friend Nicias, I imagined that you would have made the
+001315: discovery, when you were so contemptuous of the answers which I made to
+001316: Socrates. I had very great hopes that you would have been enlightened by
+001317: the wisdom of Damon.
+001318: 
+001319: NICIAS: I perceive, Laches, that you think nothing of having displayed
+001320: your ignorance of the nature of courage, but you look only to see
+001321: whether I have not made a similar display; and if we are both equally
+001322: ignorant of the things which a man who is good for anything should know,
+001323: that, I suppose, will be of no consequence. You certainly appear to me
+001324: very like the rest of the world, looking at your neighbour and not at
+001325: yourself. I am of opinion that enough has been said on the subject which
+001326: we have been discussing; and if anything has been imperfectly said, that
+001327: may be hereafter corrected by the help of Damon, whom you think to laugh
+001328: down, although you have never seen him, and with the help of others. And
+001329: when I am satisfied myself, I will freely impart my satisfaction to you,
+001330: for I think that you are very much in want of knowledge.
+001331: 
+001332: LACHES: You are a philosopher, Nicias; of that I am aware: nevertheless
+001333: I would recommend Lysimachus and Melesias not to take you and me as
+001334: advisers about the education of their children; but, as I said at first,
+001335: they should ask Socrates and not let him off; if my own sons were old
+001336: enough, I would have asked him myself.
+001337: 
+001338: NICIAS: To that I quite agree, if Socrates is willing to take them
+001339: under his charge. I should not wish for any one else to be the tutor
+001340: of Niceratus. But I observe that when I mention the matter to him he
+001341: recommends to me some other tutor and refuses himself. Perhaps he may be
+001342: more ready to listen to you, Lysimachus.
+001343: 
+001344: LYSIMACHUS: He ought, Nicias: for certainly I would do things for him
+001345: which I would not do for many others. What do you say, Socrates--will
+001346: you comply? And are you ready to give assistance in the improvement of
+001347: the youths?
+001348: 
+001349: SOCRATES: Indeed, Lysimachus, I should be very wrong in refusing to aid
+001350: in the improvement of anybody. And if I had shown in this conversation
+001351: that I had a knowledge which Nicias and Laches have not, then I admit
+001352: that you would be right in inviting me to perform this duty; but as we
+001353: are all in the same perplexity, why should one of us be preferred
+001354: to another? I certainly think that no one should; and under these
+001355: circumstances, let me offer you a piece of advice (and this need not go
+001356: further than ourselves). I maintain, my friends, that every one of us
+001357: should seek out the best teacher whom he can find, first for ourselves,
+001358: who are greatly in need of one, and then for the youth, regardless of
+001359: expense or anything. But I cannot advise that we remain as we are. And
+001360: if any one laughs at us for going to school at our age, I would quote to
+001361: them the authority of Homer, who says, that
+001362: 
+001363: 'Modesty is not good for a needy man.'
+001364: 
+001365: Let us then, regardless of what may be said of us, make the education of
+001366: the youths our own education.
+001367: 
+001368: LYSIMACHUS: I like your proposal, Socrates; and as I am the oldest, I am
+001369: also the most eager to go to school with the boys. Let me beg a favour
+001370: of you: Come to my house to-morrow at dawn, and we will advise about
+001371: these matters. For the present, let us make an end of the conversation.
+001372: 
+001373: SOCRATES: I will come to you to-morrow, Lysimachus, as you propose, God
+001374: willing.

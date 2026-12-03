@@ -1,0 +1,41 @@
+query_id,category,question,original_result_count,source_aware_result_count,reused_exact_pair_labels,new_question_passage_pairs,new_pairs_missing_canonical_text,legacy_bm25_ms,source_aware_bm25_ms
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",4,4,0,4,4,4.053,3.566
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,4,4,0,4,4,4.092,1.176
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",4,4,1,3,3,1.696,0.347
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",4,4,1,3,3,3.195,0.536
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",4,4,3,1,1,3.391,1.217
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",4,4,2,2,2,3.24,0.833
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",4,4,0,4,4,1.458,0.342
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",4,4,0,4,4,1.743,1.654
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",4,4,2,2,2,2.739,0.326
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",4,4,0,4,2,3.474,0.677
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,4,4,1,3,1,2.197,2.405
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,4,4,0,4,3,1.823,0.616
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,4,4,2,2,2,2.495,1.144
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,4,4,1,3,2,2.061,1.781
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",4,4,1,3,3,2.097,1.325
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,4,4,1,3,3,2.907,1.636
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,4,4,1,3,1,2.141,1.037
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,4,4,2,2,2,2.067,0.896
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",4,4,2,2,1,3.341,1.106
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,4,4,0,4,2,2.401,1.466
+phase1_q21,unscoped,What makes someone genuinely wise?,4,4,4,0,0,1.445,1.479
+phase1_q22,unscoped,Is courage merely fearlessness?,4,4,4,0,0,1.205,1.176
+phase1_q23,unscoped,Can virtue be taught?,4,4,4,0,0,1.437,1.455
+phase1_q24,unscoped,Does popular approval determine justice?,4,4,4,0,0,1.392,1.385
+phase1_q25,unscoped,What distinguishes belief from knowledge?,4,4,4,0,0,1.229,1.251
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,4,4,4,0,0,1.723,1.689
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,4,4,4,0,0,2.208,2.158
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,4,4,4,0,0,2.518,2.521
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,4,4,4,0,0,1.926,1.942
+phase1_q30,unscoped,What is the difference between persuasion and proof?,4,4,4,0,0,1.4,1.387
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,4,4,4,0,0,2.562,2.527
+phase1_q32,ambiguous_followup,Why does he say that?,4,4,0,4,4,1.065,0.71
+phase1_q33,ambiguous_followup,What does this imply?,4,4,0,4,3,1.741,3.575
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,4,4,4,0,0,1.952,1.971
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,4,4,4,0,0,1.475,1.475
+phase1_q36,ambiguous_followup,Is that inference justified?,4,4,1,3,3,1.847,0.745
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,4,4,4,0,0,1.403,1.382
+phase1_q38,ambiguous_followup,What about his next objection?,4,4,0,4,2,1.676,1.344
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,0,4,0,0,0,0.862,0.617
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,4,4,4,0,0,2.14,2.142

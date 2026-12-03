@@ -1,0 +1,64 @@
+{
+  "arms": [
+    "S1",
+    "S3"
+  ],
+  "files": {
+    "mechanical_audit.json": "efcb0a10119866196afa1c7001f2dc67915a3f45af698be16deec038edbbb29e",
+    "run_metadata.json": "dd5e3d05186181b77d62ad2fe679debb988b1158a84c09faaf9121e39d6329a5",
+    "semantic_review.csv": "94017ee4ef43bab1533fc7a05027248fc88b04a1867922d42dd7cbcd8f8b4ac5",
+    "transcripts.jsonl": "3918a212fca761be7d3e40f09d88f9c541102fd974f8a69411d8949f1e87f2ab"
+  },
+  "finished_utc": "2026-11-30T03:51:12.304600+00:00",
+  "minimum_functional_candidates_present": true,
+  "probes": {
+    "S1": {
+      "adapter_loaded": false
+    },
+    "S3": {
+      "disabled_max_abs_delta": 0.0,
+      "enabled_max_abs_delta": 24.875,
+      "scaled_layers": 252
+    }
+  },
+  "scenarios_per_arm": 6,
+  "semantic_status": "PENDING",
+  "status": "S1_S3_GENERATED_AND_MECHANICALLY_AUDITED",
+  "summary": {
+    "S1": {
+      "attempts": 16,
+      "fallbacks": 3,
+      "generation_limits": 4,
+      "grounded_candidates": 3,
+      "inquiry_candidates": 1,
+      "normalizations": 0,
+      "partial_grounded": 1,
+      "turns": 8
+    },
+    "S3": {
+      "attempts": 11,
+      "fallbacks": 1,
+      "generation_limits": 0,
+      "grounded_candidates": 6,
+      "inquiry_candidates": 1,
+      "normalizations": 0,
+      "partial_grounded": 0,
+      "turns": 8
+    }
+  },
+  "total_turns": 16,
+  "turns_per_arm": 8,
+  "versions": {
+    "S1": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.17.0"
+    },
+    "S3": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "peft": "0.22.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.17.0"
+    }
+  }
+}

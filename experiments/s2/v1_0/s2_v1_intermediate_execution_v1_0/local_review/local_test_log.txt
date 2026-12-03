@@ -1,0 +1,15 @@
+test_approved_freeze_and_key_coverage (__main__.Tests.test_approved_freeze_and_key_coverage) ... ok
+test_hash_tamper (__main__.Tests.test_hash_tamper) ... ok
+test_individual_behavior_guardrail (__main__.Tests.test_individual_behavior_guardrail) ... ok
+test_no_truncation_and_bad_template (__main__.Tests.test_no_truncation_and_bad_template) ... ok
+test_reject_missing_or_invalid_score (__main__.Tests.test_reject_missing_or_invalid_score) ... ok
+test_score_freeze_and_selection_end_to_end (__main__.Tests.test_score_freeze_and_selection_end_to_end) ... ok
+test_selection_failures_and_serious_audit (__main__.Tests.test_selection_failures_and_serious_audit) ... ok
+test_token_mask_all_178_fake_template (__main__.Tests.test_token_mask_all_178_fake_template) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.360s
+
+OK
+CPU_CAUSAL_IGNORE_INDEX_PASS — torch 2.10.0+cpu, CUDA unavailable. Synthetic logits; masked causal target positions had zero gradient.
+Actual pinned tokenizer/transformers and GPU not available in local container; SOL preflight and GPU smoke remain required.

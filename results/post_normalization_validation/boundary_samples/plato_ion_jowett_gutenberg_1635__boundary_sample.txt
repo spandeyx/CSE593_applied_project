@@ -1,0 +1,170 @@
+SOURCE: plato_ion_jowett_gutenberg_1635
+
+=== APPROVED START ANCHOR MATCH ===
+SOCRATES: Welcome, Ion.
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+SOCRATES: Welcome, Ion. Are you from your native city of Ephesus?
+
+ION: No, Socrates; but from Epidaurus, where I attended the festival of
+Asclepius.
+
+SOCRATES: And do the Epidaurians have contests of rhapsodes at the
+festival?
+
+ION: O yes; and of all sorts of musical performers.
+
+SOCRATES: And were you one of the competitors--and did you succeed?
+
+ION: I obtained the first prize of all, Socrates.
+
+SOCRATES: Well done; and I hope that you will do the same for us at the
+Panathenaea.
+
+ION: And I will, please heaven.
+
+SOCRATES: I often envy the profession of a rhapsode, Ion; for you have
+always to wear fine clothes, and to look as beautiful as you can is a
+part of your art. Then, again, you are obliged to be continually in the
+company of many good poets; and especially of Homer, who is the best
+and most divine of them; and to understand him, and not merely learn
+his words by rote, is a thing greatly to be envied. And no man can be
+a rhapsode who does not understand the meaning of the poet. For the
+rhapsode ought to interpret the mind of the poet to his hearers, but
+how can he interpret him well unless he knows what he means? All this is
+greatly to be envied.
+
+ION: Very true, Socrates; interpretation has certainly been the most
+laborious part of my art; and I believe myself able to speak about
+Homer better than any man; and that neither Metrodorus of Lampsacus, nor
+Stesimbrotus of Thasos, nor Glaucon, nor any one else who ever was, had
+as good ideas about Homer as I have, or as many.
+
+SOCRATES: I am glad to hear you say so, Ion; I see that you will not
+refuse to acquaint me with them.
+
+ION: Certainly, Socrates; and you really ought to hear how exquisitely I
+render Homer. I think that the Homeridae should give me a golden crown.
+
+SOCRATES: I shall take an opportunity of hear
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+SOCRATES: Welcome, Ion. Are you from your native city of Ephesus?
+
+ION: No, Socrates; but from Epidaurus, where I attended the festival of
+Asclepius.
+
+SOCRATES: And do the Epidaurians have contests of rhapsodes at the
+festival?
+
+ION: O yes; and of all sorts of musical performers.
+
+SOCRATES: And were you one of the competitors--and did you succeed?
+
+ION: I obtained the first prize of all, Socrates.
+
+SOCRATES: Well done; and I hope that you will do the same for us at the
+Panathenaea.
+
+ION: And I will, please heaven.
+
+SOCRATES: I often envy the profession of a rhapsode, Ion; for you have
+always to wear fine clothes, and to look as beautiful as you can is a
+part of your art. Then, again, you are obliged to be continually in the
+company of many good poets; and especially of Homer, who is the best
+and most divine of them; and to understand him, and not merely learn
+his words by rote, is a thing greatly to be envied. And no man can be
+a rhapsode who does not understand the meaning of the poet. For the
+rhapsode ought to interpret the mind of the poet to his hearers, but
+how can he interpret him well unless he knows what he means? All this is
+greatly to be envied.
+
+ION: Very true, Socrates; interpretation has certainly been the most
+laborious part of my art; and I believe myself able to speak about
+Homer better than any man; and that neither Metrodorus of Lampsacus, nor
+Stesimbrotus of Thasos, nor Glaucon, nor any one else who ever was, had
+as good ideas about Homer as I have, or as many.
+
+SOCRATES: I am glad to hear you say so, Ion; I see that you will not
+refuse to acquaint me with them.
+
+ION: Certainly, Socrates; and you really ought to hear how exquisitely I
+render Homer. I think that the Homeridae should give me a golden crown.
+
+SOCRATES: I shall take an opportunity of hear
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+, though a foreigner, has often been chosen their
+general by the Athenians: and there is Phanosthenes of Andros, and
+Heraclides of Clazomenae, whom they have also appointed to the command
+of their armies and to other offices, although aliens, after they had
+shown their merit. And will they not choose Ion the Ephesian to be
+their general, and honour him, if he prove himself worthy? Were not
+the Ephesians originally Athenians, and Ephesus is no mean city? But,
+indeed, Ion, if you are correct in saying that by art and knowledge you
+are able to praise Homer, you do not deal fairly with me, and after
+all your professions of knowing many glorious things about Homer, and
+promises that you would exhibit them, you are only a deceiver, and so
+far from exhibiting the art of which you are a master, will not, even
+after my repeated entreaties, explain to me the nature of it. You have
+literally as many forms as Proteus; and now you go all manner of ways,
+twisting and turning, and, like Proteus, become all manner of people
+at once, and at last slip away from me in the disguise of a general, in
+order that you may escape exhibiting your Homeric lore. And if you have
+art, then, as I was saying, in falsifying your promise that you would
+exhibit Homer, you are not dealing fairly with me. But if, as I believe,
+you have no art, but speak all these beautiful words about Homer
+unconsciously under his inspiring influence, then I acquit you of
+dishonesty, and shall only say that you are inspired. Which do you
+prefer to be thought, dishonest or inspired?
+
+ION: There is a great difference, Socrates, between the two
+alternatives; and inspiration is by far the nobler.
+
+SOCRATES: Then, Ion, I shall assume the nobler alternative; and
+attribute to you in your praises of Homer inspiration, and not art.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+, though a foreigner, has often been chosen their
+general by the Athenians: and there is Phanosthenes of Andros, and
+Heraclides of Clazomenae, whom they have also appointed to the command
+of their armies and to other offices, although aliens, after they had
+shown their merit. And will they not choose Ion the Ephesian to be
+their general, and honour him, if he prove himself worthy? Were not
+the Ephesians originally Athenians, and Ephesus is no mean city? But,
+indeed, Ion, if you are correct in saying that by art and knowledge you
+are able to praise Homer, you do not deal fairly with me, and after
+all your professions of knowing many glorious things about Homer, and
+promises that you would exhibit them, you are only a deceiver, and so
+far from exhibiting the art of which you are a master, will not, even
+after my repeated entreaties, explain to me the nature of it. You have
+literally as many forms as Proteus; and now you go all manner of ways,
+twisting and turning, and, like Proteus, become all manner of people
+at once, and at last slip away from me in the disguise of a general, in
+order that you may escape exhibiting your Homeric lore. And if you have
+art, then, as I was saying, in falsifying your promise that you would
+exhibit Homer, you are not dealing fairly with me. But if, as I believe,
+you have no art, but speak all these beautiful words about Homer
+unconsciously under his inspiring influence, then I acquit you of
+dishonesty, and shall only say that you are inspired. Which do you
+prefer to be thought, dishonest or inspired?
+
+ION: There is a great difference, Socrates, between the two
+alternatives; and inspiration is by far the nobler.
+
+SOCRATES: Then, Ion, I shall assume the nobler alternative; and
+attribute to you in your praises of Homer inspiration, and not art.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

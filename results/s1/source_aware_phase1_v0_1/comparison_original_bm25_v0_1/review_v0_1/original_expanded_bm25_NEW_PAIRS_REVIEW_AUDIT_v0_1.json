@@ -1,0 +1,34 @@
+{
+  "review_schema_version": "S1_ORIGINAL_EXPANDED_BM25_NEW_PAIRS_AI_REVIEW_V0_1",
+  "review_status": "COMPLETED_AI_ASSISTED_PRELIMINARY_HUMAN_APPROVAL_PENDING",
+  "review_configuration": "A_ORIGINAL_EXPANDED_BM25",
+  "original_new_pairs_sha256": "1d801f4569536a2c008f0d85c1e5febd307b5561da437438a1f83b7440645c8a",
+  "original_full_comparison_sha256": "09dd1b9ee70603c674df2d330aa7f9cb2457aee0e8ab4cfdffc49e06b4e917b9",
+  "source_aware_review_reference_sha256": "f6ebe6853f38502ee73a4fb4b9089944f64d38d5627b72ffe732b1b2aa36765e",
+  "outputs": {
+    "original_expanded_bm25_NEW_PAIRS_AI_REVIEWED_v0_1.csv": "7fb422986a894c9143767e084b732c51317ddd27672a970578eef8b44d10ff1d",
+    "original_expanded_bm25_top4_AI_REVIEWED_v0_1.csv": "ef31850db3913796703e8b681e726010d7ad6c6b04b04bfee909c16d2690321c"
+  },
+  "new_pair_rows": 75,
+  "full_comparison_rows": 156,
+  "transferred_prior_judgments_preserved": 81,
+  "new_relevance_label_counts": {
+    "CONTEXT_REQUIRED": 15,
+    "0": 32,
+    "1": 21,
+    "2": 7
+  },
+  "new_graded_count": 60,
+  "new_ungraded_context_count": 15,
+  "new_context_queries": [
+    "32",
+    "33",
+    "36",
+    "38"
+  ],
+  "original_metadata_unchanged": true,
+  "all_new_text_hashes_verified": true,
+  "text_or_retrieval_modified": false,
+  "human_approvals_recorded_for_new_pairs": 0,
+  "note": "Labels are AI-assisted textual review, not new human approvals. Existing calibrated judgments retain their actual status. For defensible metrics, compare question-scoped relevance and exclude or separately resolve under-specified queries; judge new pairs independently."
+}

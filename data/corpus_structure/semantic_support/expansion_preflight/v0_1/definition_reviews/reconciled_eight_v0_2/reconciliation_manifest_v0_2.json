@@ -1,0 +1,70 @@
+{
+  "artifact": "P1A eight-theme definition review reconciliation",
+  "version": "v0.2",
+  "status": "FOUR_APPROVED_FOUR_PENDING",
+  "reconciled_worksheet": "eight_theme_definition_review_decisions_v0_2.md",
+  "reconciled_worksheet_sha256": "85d84004cb04807307effc6103bec0ac751758c5c4235b8a4d6406554f93a0bb",
+  "historical_worksheet": "eight_theme_definition_review_decisions_v0_1.md",
+  "signed_four_theme_source": "definition_reviews/four_flagged_v0_1/four_flagged_theme_definition_review_preverified_v0_1.md",
+  "signed_four_theme_validator": "definition_reviews/four_flagged_v0_1/validate_four_flagged_review_v0_1.py",
+  "signed_four_theme_manifest": "definition_reviews/four_flagged_v0_1/pre_review_manifest_v0_1.json",
+  "owner_confirmation_observed_from_terminal": "APPROVE_ALL_FOUR_AS_REVIEWED",
+  "owner_signoff_date_observed_from_terminal": "2026-11-21",
+  "owner_source_bytes_hash": "NOT_AVAILABLE_FROM_SCREENSHOT__REVALIDATE_ON_HOST",
+  "source_v0_4_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+  "source_v0_5_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "global_policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "approved": [
+    {
+      "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+      "decision": "REVISE_AS_SEPARATE_VERSION",
+      "original_definition": "A tension over whether belief in divine or abstract entities implies belief in gods, and whether such belief constitutes genuine knowledge or mere superstition",
+      "replacement_wording": "A philosophical inquiry into whether belief in divine or spiritual agencies entails belief in gods, and what, if anything, that inference establishes about the relationship between belief and knowledge.",
+      "boundary": "Keep the topic tied to the divine/spiritual agencies and implication-to-gods argument. Do not treat beliefs about mathematics or any other abstract object as belief in gods; do not equate mere belief with knowledge or superstition. This boundary would have to override the literal original, so revision is preferable."
+    },
+    {
+      "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+      "decision": "ACCEPT_UNCHANGED",
+      "original_definition": "The fundamental quality or essence of virtue that underlies moral excellence in various contexts, including courage, desire, and fear.",
+      "replacement_wording": null,
+      "boundary": "Require explicit discussion of virtue generally, its essence, definition, moral excellence, or the relation of courage to virtue. A passage that merely gives a soldier’s courageous act, mentions fear, or lists courageous contexts is insufficient for this broader theme. Treat “fundamental quality/essence” as the object under investigation, not as a demonstrated universal essence."
+    },
+    {
+      "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+      "decision": "REVISE_AS_SEPARATE_VERSION",
+      "original_definition": "The diverse manifestations of courage in different contexts—such as in battle, in poverty, in fear, and in resistance to desires—rather than a single, uniform trait.",
+      "replacement_wording": "An examination of the varied circumstances in which courage may be displayed—including battle, poverty, fear, and resistance to desires—without restricting courage to a single kind of action or situation.",
+      "boundary": "The topic is the range of contexts and modes of courage, not an assertion that no unified definition exists. Evidence for a common essence may be relevant but is not a prerequisite for showing that courage has multiple kinds of manifestations."
+    },
+    {
+      "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02",
+      "decision": "REVISE_AS_SEPARATE_VERSION",
+      "original_definition": "The tension between knowledge and belief as distinct states, and whether persuasion in arts like rhetoric produces true knowledge or only false belief without understanding",
+      "replacement_wording": "An inquiry into the distinction between knowledge and belief, which may be true or false, and whether rhetorical persuasion conveys knowledge or produces belief without knowledge.",
+      "boundary": "Distinguish epistemic outcome (belief versus knowledge) from the rhetorical art’s function or subject matter. Do not infer that all rhetorical beliefs are false, that all persuasion yields knowledge, or that any mention of rhetoric supports this specific contrast."
+    }
+  ],
+  "pending_candidate_ids": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01"
+  ],
+  "all_candidate_order": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02"
+  ],
+  "not_authorized": [
+    "editing source JSONL",
+    "editing frozen policy",
+    "editing frozen theme contracts",
+    "generating facet contracts",
+    "claims of passage-level accuracy"
+  ]
+}

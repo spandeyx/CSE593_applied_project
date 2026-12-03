@@ -1,0 +1,184 @@
+SOURCE: plato_gorgias_jowett_gutenberg_1672
+
+=== APPROVED START ANCHOR MATCH ===
+CALLICLES: The wise man, as the proverb says, is late for a fray
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+CALLICLES: The wise man, as the proverb says, is late for a fray, but
+not for a feast.
+
+SOCRATES: And are we late for a feast?
+
+CALLICLES: Yes, and a delightful feast; for Gorgias has just been
+exhibiting to us many fine things.
+
+SOCRATES: It is not my fault, Callicles; our friend Chaerephon is to
+blame; for he would keep us loitering in the Agora.
+
+CHAEREPHON: Never mind, Socrates; the misfortune of which I have been
+the cause I will also repair; for Gorgias is a friend of mine, and I
+will make him give the exhibition again either now, or, if you prefer,
+at some other time.
+
+CALLICLES: What is the matter, Chaerephon—does Socrates want to hear
+Gorgias?
+
+CHAEREPHON: Yes, that was our intention in coming.
+
+CALLICLES: Come into my house, then; for Gorgias is staying with me,
+and he shall exhibit to you.
+
+SOCRATES: Very good, Callicles; but will he answer our questions? for I
+want to hear from him what is the nature of his art, and what it is
+which he professes and teaches; he may, as you (Chaerephon) suggest,
+defer the exhibition to some other time.
+
+CALLICLES: There is nothing like asking him, Socrates; and indeed to
+answer questions is a part of his exhibition, for he was saying only
+just now, that any one in my house might put any question to him, and
+that he would answer.
+
+SOCRATES: How fortunate! will you ask him, Chaerephon—?
+
+CHAEREPHON: What shall I ask him?
+
+SOCRATES: Ask him who he is.
+
+CHAEREPHON: What do you mean?
+
+SOCRATES: I mean such a question as would elicit from him, if he had
+been a maker of shoes, the answer that he is a cobbler. Do you
+understand?
+
+CHAEREPHON: I understand, and will ask him: Tell me, Gorgias, is our
+friend Callicles right in saying that you undertake to answer any
+questions which you are asked?
+
+GORGIAS: Quite right, Chaerephon: I was 
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+CALLICLES: The wise man, as the proverb says, is late for a fray, but
+not for a feast.
+
+SOCRATES: And are we late for a feast?
+
+CALLICLES: Yes, and a delightful feast; for Gorgias has just been
+exhibiting to us many fine things.
+
+SOCRATES: It is not my fault, Callicles; our friend Chaerephon is to
+blame; for he would keep us loitering in the Agora.
+
+CHAEREPHON: Never mind, Socrates; the misfortune of which I have been
+the cause I will also repair; for Gorgias is a friend of mine, and I
+will make him give the exhibition again either now, or, if you prefer,
+at some other time.
+
+CALLICLES: What is the matter, Chaerephon—does Socrates want to hear
+Gorgias?
+
+CHAEREPHON: Yes, that was our intention in coming.
+
+CALLICLES: Come into my house, then; for Gorgias is staying with me,
+and he shall exhibit to you.
+
+SOCRATES: Very good, Callicles; but will he answer our questions? for I
+want to hear from him what is the nature of his art, and what it is
+which he professes and teaches; he may, as you (Chaerephon) suggest,
+defer the exhibition to some other time.
+
+CALLICLES: There is nothing like asking him, Socrates; and indeed to
+answer questions is a part of his exhibition, for he was saying only
+just now, that any one in my house might put any question to him, and
+that he would answer.
+
+SOCRATES: How fortunate! will you ask him, Chaerephon—?
+
+CHAEREPHON: What shall I ask him?
+
+SOCRATES: Ask him who he is.
+
+CHAEREPHON: What do you mean?
+
+SOCRATES: I mean such a question as would elicit from him, if he had
+been a maker of shoes, the answer that he is a cobbler. Do you
+understand?
+
+CHAEREPHON: I understand, and will ask him: Tell me, Gorgias, is our
+friend Callicles right in saying that you undertake to answer any
+questions which you are asked?
+
+GORGIAS: Quite right, Chaerephon: I was 
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+in another world as well as in this. And of all
+that has been said, nothing remains unshaken but the saying, that to do
+injustice is more to be avoided than to suffer injustice, and that the
+reality and not the appearance of virtue is to be followed above all
+things, as well in public as in private life; and that when any one has
+been wrong in anything, he is to be chastised, and that the next best
+thing to a man being just is that he should become just, and be
+chastised and punished; also that he should avoid all flattery of
+himself as well as of others, of the few or of the many: and rhetoric
+and any other art should be used by him, and all his actions should be
+done always, with a view to justice.
+
+Follow me then, and I will lead you where you will be happy in life and
+after death, as the argument shows. And never mind if some one despises
+you as a fool, and insults you, if he has a mind; let him strike you,
+by Zeus, and do you be of good cheer, and do not mind the insulting
+blow, for you will never come to any harm in the practice of virtue, if
+you are a really good and true man. When we have practised virtue
+together, we will apply ourselves to politics, if that seems desirable,
+or we will advise about whatever else may seem good to us, for we shall
+be better able to judge then. In our present condition we ought not to
+give ourselves airs, for even on the most important subjects we are
+always changing our minds; so utterly stupid are we! Let us, then, take
+the argument as our guide, which has revealed to us that the best way
+of life is to practise justice and every virtue in life and death. This
+way let us go; and in this exhort all men to follow, not in the way to
+which you trust and in which you exhort me to follow you; for that way,
+Callicles, is nothing worth.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+in another world as well as in this. And of all
+that has been said, nothing remains unshaken but the saying, that to do
+injustice is more to be avoided than to suffer injustice, and that the
+reality and not the appearance of virtue is to be followed above all
+things, as well in public as in private life; and that when any one has
+been wrong in anything, he is to be chastised, and that the next best
+thing to a man being just is that he should become just, and be
+chastised and punished; also that he should avoid all flattery of
+himself as well as of others, of the few or of the many: and rhetoric
+and any other art should be used by him, and all his actions should be
+done always, with a view to justice.
+
+Follow me then, and I will lead you where you will be happy in life and
+after death, as the argument shows. And never mind if some one despises
+you as a fool, and insults you, if he has a mind; let him strike you,
+by Zeus, and do you be of good cheer, and do not mind the insulting
+blow, for you will never come to any harm in the practice of virtue, if
+you are a really good and true man. When we have practised virtue
+together, we will apply ourselves to politics, if that seems desirable,
+or we will advise about whatever else may seem good to us, for we shall
+be better able to judge then. In our present condition we ought not to
+give ourselves airs, for even on the most important subjects we are
+always changing our minds; so utterly stupid are we! Let us, then, take
+the argument as our guide, which has revealed to us that the best way
+of life is to practise justice and every virtue in life and death. This
+way let us go; and in this exhort all men to follow, not in the way to
+which you trust and in which you exhort me to follow you; for that way,
+Callicles, is nothing worth.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

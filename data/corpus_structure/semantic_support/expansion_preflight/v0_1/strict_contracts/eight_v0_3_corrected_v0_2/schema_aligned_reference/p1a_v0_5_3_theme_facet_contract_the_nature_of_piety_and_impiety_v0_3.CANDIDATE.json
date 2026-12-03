@@ -1,0 +1,82 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_nature_of_piety_and_impiety",
+  "theme_label": "the nature of piety and impiety",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The philosophical inquiry into what makes an action pious or impious, particularly whether piety is defined by divine approval, divine disapproval, or a neutral standard of moral value.",
+  "source_candidate_reference": {
+    "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+    "source_id": "plato_euthyphro_jowett_gutenberg_1642",
+    "work": "Euthyphro",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "candidate_record_review_status": "UNREVIEWED",
+    "candidate_record_structural_validation": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Original v0.4 and refined v0.5 candidate records retain the same candidate ID, label and definition. Active definition is the exact original candidate definition."
+  },
+  "review_basis": {
+    "worksheet": "eight_theme_facet_owner_decisions_v0_1.md",
+    "worksheet_decision": "ACCEPT_DRAFT_AS_WRITTEN",
+    "worksheet_reviewer": "Sarthak Pandey",
+    "worksheet_review_date_as_recorded": "2026-11-22",
+    "implemented_revisions": [],
+    "review_summary": "Owner accepted the definition-side facet draft: F1 AND F2. The definition retains original v0.4 wording. The v0.3 global semantic policy remains unchanged; no passage-level semantic accuracy or freeze is claimed."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "P1A development and prior manual reviews may have exposed passages/themes. This is a definition-side calibrated candidate, not held-out or passage-level validation."
+  },
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_NATURE_OF_PIETY_AND_IMPIETY_F1",
+      "facet_text": "What makes an action pious or impious as a general defining criterion, not merely as an example.",
+      "review_note": "A single isolated purportedly pious deed does not establish a general definition."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_NATURE_OF_PIETY_AND_IMPIETY_F2",
+      "facet_text": "Whether divine approval, divine disapproval, or a moral criterion independent of divine preference can supply the relevant account.",
+      "review_note": "These are competing or qualifying possible criteria, not three mandatory findings and not a ONE_OF proof group by default."
+    }
+  ],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "scope_notes": [
+    "All decisive facets are REQUIRED; DIRECT_SUPPORT requires F1 AND F2.",
+    "For an INQUIRY, all facet relations are SUPPORTED or NOT_ESTABLISHED. Any CHALLENGES judgment is theme-level only and requires explicit cited challenge to necessary inquiry framing.",
+    "An isolated mention or an answer to only one required part cannot automatically yield DIRECT_SUPPORT.",
+    "A passage narrating one ostensibly pious act, without an attempt at a general criterion, does not establish F1.",
+    "Exact-span evidence, context escalation, workflow and deterministic six-label aggregation remain governed by the unchanged frozen global policy v0.3.",
+    "Development-set-informed definition-side calibration does not establish passage-level performance."
+  ],
+  "exclusion_notes": [
+    "Do not infer or require: Divine disapproval is automatically the proposed test for piety rather than impiety.",
+    "Do not infer or require: All three possible bases must each appear in one passage.",
+    "Do not infer or require: A passage about the relation between justice and piety alone necessarily defines piety."
+  ]
+}

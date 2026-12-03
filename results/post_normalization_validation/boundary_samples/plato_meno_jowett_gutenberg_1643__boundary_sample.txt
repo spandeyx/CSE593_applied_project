@@ -1,0 +1,162 @@
+SOURCE: plato_meno_jowett_gutenberg_1643
+
+=== APPROVED START ANCHOR MATCH ===
+MENO: Can you tell me, Socrates, whether virtue is acquired by teaching
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+MENO: Can you tell me, Socrates, whether virtue is acquired by teaching
+or by practice; or if neither by teaching nor by practice, then whether
+it comes to man by nature, or in what other way?
+
+SOCRATES: O Meno, there was a time when the Thessalians were famous
+among the other Hellenes only for their riches and their riding; but
+now, if I am not mistaken, they are equally famous for their wisdom,
+especially at Larisa, which is the native city of your friend
+Aristippus. And this is Gorgias' doing; for when he came there, the
+flower of the Aleuadae, among them your admirer Aristippus, and the
+other chiefs of the Thessalians, fell in love with his wisdom. And he
+has taught you the habit of answering questions in a grand and bold
+style, which becomes those who know, and is the style in which he
+himself answers all comers; and any Hellene who likes may ask him
+anything. How different is our lot! my dear Meno. Here at Athens there
+is a dearth of the commodity, and all wisdom seems to have emigrated
+from us to you. I am certain that if you were to ask any Athenian
+whether virtue was natural or acquired, he would laugh in your face,
+and say: 'Stranger, you have far too good an opinion of me, if you think
+that I can answer your question. For I literally do not know what virtue
+is, and much less whether it is acquired by teaching or not.' And I
+myself, Meno, living as I do in this region of poverty, am as poor as
+the rest of the world; and I confess with shame that I know literally
+nothing about virtue; and when I do not know the 'quid' of anything how
+can I know the 'quale'? How, if I knew nothing at all of Meno, could
+I tell if he was fair, or the opposite of fair; rich and noble, or the
+reverse of rich and noble? Do you think that I could?
+
+MENO: No, indeed. But are you in ear
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+MENO: Can you tell me, Socrates, whether virtue is acquired by teaching
+or by practice; or if neither by teaching nor by practice, then whether
+it comes to man by nature, or in what other way?
+
+SOCRATES: O Meno, there was a time when the Thessalians were famous
+among the other Hellenes only for their riches and their riding; but
+now, if I am not mistaken, they are equally famous for their wisdom,
+especially at Larisa, which is the native city of your friend
+Aristippus. And this is Gorgias' doing; for when he came there, the
+flower of the Aleuadae, among them your admirer Aristippus, and the
+other chiefs of the Thessalians, fell in love with his wisdom. And he
+has taught you the habit of answering questions in a grand and bold
+style, which becomes those who know, and is the style in which he
+himself answers all comers; and any Hellene who likes may ask him
+anything. How different is our lot! my dear Meno. Here at Athens there
+is a dearth of the commodity, and all wisdom seems to have emigrated
+from us to you. I am certain that if you were to ask any Athenian
+whether virtue was natural or acquired, he would laugh in your face,
+and say: 'Stranger, you have far too good an opinion of me, if you think
+that I can answer your question. For I literally do not know what virtue
+is, and much less whether it is acquired by teaching or not.' And I
+myself, Meno, living as I do in this region of poverty, am as poor as
+the rest of the world; and I confess with shame that I know literally
+nothing about virtue; and when I do not know the 'quid' of anything how
+can I know the 'quale'? How, if I knew nothing at all of Meno, could
+I tell if he was fair, or the opposite of fair; rich and noble, or the
+reverse of rich and noble? Do you think that I could?
+
+MENO: No, indeed. But are you in ear
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+ed and word?
+
+MENO: Certainly.
+
+SOCRATES: Then we shall also be right in calling divine those whom we
+were just now speaking of as diviners and prophets, including the whole
+tribe of poets. Yes, and statesmen above all may be said to be divine
+and illumined, being inspired and possessed of God, in which condition
+they say many grand things, not knowing what they say.
+
+MENO: Yes.
+
+SOCRATES: And the women too, Meno, call good men divine--do they not?
+and the Spartans, when they praise a good man, say 'that he is a divine
+man.'
+
+MENO: And I think, Socrates, that they are right; although very likely
+our friend Anytus may take offence at the word.
+
+SOCRATES: I do not care; as for Anytus, there will be another
+opportunity of talking with him. To sum up our enquiry--the result
+seems to be, if we are at all right in our view, that virtue is neither
+natural nor acquired, but an instinct given by God to the virtuous. Nor
+is the instinct accompanied by reason, unless there may be supposed to
+be among statesmen some one who is capable of educating statesmen. And
+if there be such an one, he may be said to be among the living
+what Homer says that Tiresias was among the dead, 'he alone has
+understanding; but the rest are flitting shades'; and he and his virtue
+in like manner will be a reality among shadows.
+
+MENO: That is excellent, Socrates.
+
+SOCRATES: Then, Meno, the conclusion is that virtue comes to the
+virtuous by the gift of God. But we shall never know the certain truth
+until, before asking how virtue is given, we enquire into the actual
+nature of virtue. I fear that I must go away, but do you, now that you
+are persuaded yourself, persuade our friend Anytus. And do not let him
+be so exasperated; if you can conciliate him, you will have done good
+service to the Athenian people.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+ed and word?
+
+MENO: Certainly.
+
+SOCRATES: Then we shall also be right in calling divine those whom we
+were just now speaking of as diviners and prophets, including the whole
+tribe of poets. Yes, and statesmen above all may be said to be divine
+and illumined, being inspired and possessed of God, in which condition
+they say many grand things, not knowing what they say.
+
+MENO: Yes.
+
+SOCRATES: And the women too, Meno, call good men divine--do they not?
+and the Spartans, when they praise a good man, say 'that he is a divine
+man.'
+
+MENO: And I think, Socrates, that they are right; although very likely
+our friend Anytus may take offence at the word.
+
+SOCRATES: I do not care; as for Anytus, there will be another
+opportunity of talking with him. To sum up our enquiry--the result
+seems to be, if we are at all right in our view, that virtue is neither
+natural nor acquired, but an instinct given by God to the virtuous. Nor
+is the instinct accompanied by reason, unless there may be supposed to
+be among statesmen some one who is capable of educating statesmen. And
+if there be such an one, he may be said to be among the living
+what Homer says that Tiresias was among the dead, 'he alone has
+understanding; but the rest are flitting shades'; and he and his virtue
+in like manner will be a reality among shadows.
+
+MENO: That is excellent, Socrates.
+
+SOCRATES: Then, Meno, the conclusion is that virtue comes to the
+virtuous by the gift of God. But we shall never know the certain truth
+until, before asking how virtue is given, we enquire into the actual
+nature of virtue. I fear that I must go away, but do you, now that you
+are persuaded yourself, persuade our friend Anytus. And do not let him
+be so exasperated; if you can conciliate him, you will have done good
+service to the Athenian people.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

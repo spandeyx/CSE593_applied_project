@@ -1,0 +1,4 @@
+PASS: unchanged selector reproduced preliminary selection (except timestamp).
+PASS: frozen audit template binding and all 26 flag dispositions.
+PASS: simulated approval in temporary fixture gives PRECISION_SELECTED_FOR_SWEEP / BF16.
+No real owner approval recorded. Simulated approval artifact not included.

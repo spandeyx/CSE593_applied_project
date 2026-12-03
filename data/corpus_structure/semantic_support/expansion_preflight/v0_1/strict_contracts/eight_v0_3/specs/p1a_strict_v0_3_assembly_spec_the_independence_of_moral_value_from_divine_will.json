@@ -1,0 +1,55 @@
+{
+  "artifact_kind": "P1A_V0_5_3_STRICT_V0_3_CONTRACT_ASSEMBLY_SPEC__NOT_YET_SCHEMA_CERTIFIED",
+  "schema_version_target": "v0.3",
+  "theme_id": "the_independence_of_moral_value_from_divine_will",
+  "source_theme_label": "the independence of moral value from divine will",
+  "source_work": "Euthyphro",
+  "original_candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+  "original_candidate_definition_exact": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+  "definition_choice": "ORIGINAL_V0_4_EXACT",
+  "active_definition_exact": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+  "replacement_candidate_id": null,
+  "definition_review_decision": "ACCEPT_UNCHANGED",
+  "theme_type": "INQUIRY",
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Divine approval as putative ground",
+      "facet_text": "The proposal that the divine approval or opinion of gods determines the moral status of an action or quality.",
+      "operational_boundary": "Mere mention that gods love a thing is not enough: the definitional or explanatory grounding is essential.",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Grounding versus independence",
+      "facet_text": "Whether goodness or badness obtains independently of divine opinion, or instead depends upon it.",
+      "operational_boundary": "Do not assume either side is the correct or settled answer, or inflate piety-specific debate into a general ethical theory.",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "direct_support_formula": "F1 AND F2",
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "negative_boundaries": [
+    "Moral independence is affirmed as a conclusion of the dialogue.",
+    "Bare divine approval without explanatory priority is sufficient.",
+    "A passage about whether piety is part of justice automatically answers the divine-will dilemma."
+  ],
+  "hypothetical_boundary_test": "“The gods approve this act” alone is insufficient without discussion of causal/explanatory grounding.",
+  "one_facet_architecture_gate": "NOT_APPLICABLE",
+  "policy_version": "v0.3",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "review_source_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "calibration_draft_sha256": "e4824995f0c48785faf2d79f269e15c9894242b08905f26056af14b8e5072834",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "calibration_owner_signoff_required": true,
+  "strict_schema_certification": "PENDING_LOCAL_MAC_SOL",
+  "passage_level_semantic_evaluation": "NOT_PERFORMED",
+  "freeze_state": "NOT_AUTHORIZED"
+}

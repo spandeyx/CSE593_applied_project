@@ -1,0 +1,200 @@
+SOURCE: plato_lysis_jowett_gutenberg_1579
+
+=== APPROVED START ANCHOR MATCH ===
+I was going from the Academy straight to the Lyceum
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+I was going from the Academy straight to the Lyceum, intending to
+take the outer road, which is close under the wall. When I came to the
+postern gate of the city, which is by the fountain of Panops, I fell in
+with Hippothales, the son of Hieronymus, and Ctesippus the Paeanian, and
+a company of young men who were standing with them. Hippothales, seeing
+me approach, asked whence I came and whither I was going.
+
+I am going, I replied, from the Academy straight to the Lyceum.
+
+Then come straight to us, he said, and put in here; you may as well.
+
+Who are you, I said; and where am I to come?
+
+He showed me an enclosed space and an open door over against the wall.
+And there, he said, is the building at which we all meet: and a goodly
+company we are.
+
+And what is this building, I asked; and what sort of entertainment have
+you?
+
+The building, he replied, is a newly erected Palaestra; and the
+entertainment is generally conversation, to which you are welcome.
+
+Thank you, I said; and is there any teacher there?
+
+Yes, he said, your old friend and admirer, Miccus.
+
+Indeed, I replied; he is a very eminent professor.
+
+Are you disposed, he said, to go with me and see them?
+
+Yes, I said; but I should like to know first, what is expected of me,
+and who is the favourite among you?
+
+Some persons have one favourite, Socrates, and some another, he said.
+
+And who is yours? I asked: tell me that, Hippothales.
+
+At this he blushed; and I said to him, O Hippothales, thou son of
+Hieronymus! do not say that you are, or that you are not, in love; the
+confession is too late; for I see that you are not only in love, but are
+already far gone in your love. Simple and foolish as I am, the Gods have
+given me the power of understanding affections of this kind.
+
+Whereupon he blushed more and more.
+
+Ctesippus 
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+I was going from the Academy straight to the Lyceum, intending to
+take the outer road, which is close under the wall. When I came to the
+postern gate of the city, which is by the fountain of Panops, I fell in
+with Hippothales, the son of Hieronymus, and Ctesippus the Paeanian, and
+a company of young men who were standing with them. Hippothales, seeing
+me approach, asked whence I came and whither I was going.
+
+I am going, I replied, from the Academy straight to the Lyceum.
+
+Then come straight to us, he said, and put in here; you may as well.
+
+Who are you, I said; and where am I to come?
+
+He showed me an enclosed space and an open door over against the wall.
+And there, he said, is the building at which we all meet: and a goodly
+company we are.
+
+And what is this building, I asked; and what sort of entertainment have
+you?
+
+The building, he replied, is a newly erected Palaestra; and the
+entertainment is generally conversation, to which you are welcome.
+
+Thank you, I said; and is there any teacher there?
+
+Yes, he said, your old friend and admirer, Miccus.
+
+Indeed, I replied; he is a very eminent professor.
+
+Are you disposed, he said, to go with me and see them?
+
+Yes, I said; but I should like to know first, what is expected of me,
+and who is the favourite among you?
+
+Some persons have one favourite, Socrates, and some another, he said.
+
+And who is yours? I asked: tell me that, Hippothales.
+
+At this he blushed; and I said to him, O Hippothales, thou son of
+Hieronymus! do not say that you are, or that you are not, in love; the
+confession is too late; for I see that you are not only in love, but are
+already far gone in your love. Simple and foolish as I am, the Gods have
+given me the power of understanding affections of this kind.
+
+Whereupon he blushed more and more.
+
+Ctesippus 
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+agreed to the latter alternative.
+
+Then, my boys, we have again fallen into the old discarded error; for
+the unjust will be the friend of the unjust, and the bad of the bad, as
+well as the good of the good.
+
+That appears to be the result.
+
+But again, if we say that the congenial is the same as the good, in that
+case the good and he only will be the friend of the good.
+
+True.
+
+But that too was a position of ours which, as you will remember, has
+been already refuted by ourselves.
+
+We remember.
+
+Then what is to be done? Or rather is there anything to be done? I can
+only, like the wise men who argue in courts, sum up the arguments:--If
+neither the beloved, nor the lover, nor the like, nor the unlike, nor
+the good, nor the congenial, nor any other of whom we spoke--for there
+were such a number of them that I cannot remember all--if none of these
+are friends, I know not what remains to be said.
+
+Here I was going to invite the opinion of some older person, when
+suddenly we were interrupted by the tutors of Lysis and Menexenus, who
+came upon us like an evil apparition with their brothers, and bade them
+go home, as it was getting late. At first, we and the by-standers drove
+them off; but afterwards, as they would not mind, and only went on
+shouting in their barbarous dialect, and got angry, and kept calling the
+boys--they appeared to us to have been drinking rather too much at the
+Hermaea, which made them difficult to manage--we fairly gave way and
+broke up the company.
+
+I said, however, a few words to the boys at parting: O Menexenus and
+Lysis, how ridiculous that you two boys, and I, an old boy, who would
+fain be one of you, should imagine ourselves to be friends--this is what
+the by-standers will go away and say--and as yet we have not been able
+to discover what is a friend!
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+agreed to the latter alternative.
+
+Then, my boys, we have again fallen into the old discarded error; for
+the unjust will be the friend of the unjust, and the bad of the bad, as
+well as the good of the good.
+
+That appears to be the result.
+
+But again, if we say that the congenial is the same as the good, in that
+case the good and he only will be the friend of the good.
+
+True.
+
+But that too was a position of ours which, as you will remember, has
+been already refuted by ourselves.
+
+We remember.
+
+Then what is to be done? Or rather is there anything to be done? I can
+only, like the wise men who argue in courts, sum up the arguments:--If
+neither the beloved, nor the lover, nor the like, nor the unlike, nor
+the good, nor the congenial, nor any other of whom we spoke--for there
+were such a number of them that I cannot remember all--if none of these
+are friends, I know not what remains to be said.
+
+Here I was going to invite the opinion of some older person, when
+suddenly we were interrupted by the tutors of Lysis and Menexenus, who
+came upon us like an evil apparition with their brothers, and bade them
+go home, as it was getting late. At first, we and the by-standers drove
+them off; but afterwards, as they would not mind, and only went on
+shouting in their barbarous dialect, and got angry, and kept calling the
+boys--they appeared to us to have been drinking rather too much at the
+Hermaea, which made them difficult to manage--we fairly gave way and
+broke up the company.
+
+I said, however, a few words to the boys at parting: O Menexenus and
+Lysis, how ridiculous that you two boys, and I, an old boy, who would
+fain be one of you, should imagine ourselves to be friends--this is what
+the by-standers will go away and say--and as yet we have not been able
+to discover what is a friend!
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

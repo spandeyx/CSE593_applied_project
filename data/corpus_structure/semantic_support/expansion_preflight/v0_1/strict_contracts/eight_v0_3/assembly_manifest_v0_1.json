@@ -1,0 +1,174 @@
+{
+  "package": "eight_strict_v0_3_candidate_assembly_preflight_v0_1",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "source_v0_4_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+  "source_v0_5_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "review_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "frozen_contract_shas": {
+    "rhetoric_vs_other_arts_in_function_and_scope": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "the_nature_of_human_wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic_basis_of_advice": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "the_relationship_between_justice_and_piety": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473"
+  },
+  "eight_draft_specs": [
+    {
+      "slug": "courage_as_multifaceted_quality",
+      "theme_label": "courage_as_multifaceted_quality",
+      "source_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_courage_as_multifaceted_quality.json",
+      "spec_sha256": "3b0dc91b780020d8e785c2303854d217b4e1e7cf792d7ae6cd188d97111d15e9",
+      "draft_filename": "p1a_facet_calibration_draft_courage_as_multifaceted_quality_v0_1.json",
+      "draft_sha256": "1707222bcf450fe3e8b2a3d8aa6a3c69eb8ace240529cca87fd51b65778d34d8",
+      "facets": 1,
+      "formula": "F1",
+      "definition_status": "REPLACEMENT_V0_1"
+    },
+    {
+      "slug": "knowledge_vs_belief_in_arts_and_discourse",
+      "theme_label": "knowledge_vs_belief_in_arts_and_discourse",
+      "source_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_knowledge_vs_belief_in_arts_and_discourse.json",
+      "spec_sha256": "e6bab9846986da281637b63b9577cff293d80ddcccf500f667c8c1df50bb7be2",
+      "draft_filename": "p1a_facet_calibration_draft_knowledge_vs_belief_in_arts_and_discourse_v0_1.json",
+      "draft_sha256": "cbab61bae7358a9a25c5130d88c254a28bca8ef0e5f2590ec0a7b6a66b9e73b8",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "REPLACEMENT_V0_1"
+    },
+    {
+      "slug": "nature_of_rhetoric_as_persuasive_art",
+      "theme_label": "nature_of_rhetoric_as_persuasive_art",
+      "source_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_nature_of_rhetoric_as_persuasive_art.json",
+      "spec_sha256": "6567b31a81ab7f82d670171118b03b8ee73160dfe8cf6a63a4dc84a2ee296e24",
+      "draft_filename": "p1a_facet_calibration_draft_nature_of_rhetoric_as_persuasive_art_v0_1.json",
+      "draft_sha256": "4d6b305734b21deca7fefc366c26edacb1de7a296b36b4f37507cb78d5fde3f9",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "ORIGINAL_V0_4_EXACT"
+    },
+    {
+      "slug": "nature_of_virtue",
+      "theme_label": "nature_of_virtue",
+      "source_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_nature_of_virtue.json",
+      "spec_sha256": "2974ad2015baebb4dd6f2bf4f43c4209164aaf13eaded8af832bee971c2f724c",
+      "draft_filename": "p1a_facet_calibration_draft_nature_of_virtue_v0_1.json",
+      "draft_sha256": "f263ab2147f98d77b46b56420b424c27c533f4402288830472b6f6c8baa58076",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "ORIGINAL_V0_4_EXACT"
+    },
+    {
+      "slug": "the_independence_of_moral_value_from_divine_will",
+      "theme_label": "the independence of moral value from divine will",
+      "source_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_the_independence_of_moral_value_from_divine_will.json",
+      "spec_sha256": "fc166ed611fdeef68dd8901af20206e7e2ae56bb7a7ec614a3a35ef112fdc017",
+      "draft_filename": "p1a_facet_calibration_draft_the_independence_of_moral_value_from_divine_will_v0_1.json",
+      "draft_sha256": "e4824995f0c48785faf2d79f269e15c9894242b08905f26056af14b8e5072834",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "ORIGINAL_V0_4_EXACT"
+    },
+    {
+      "slug": "the_nature_of_piety_and_impiety",
+      "theme_label": "the nature of piety and impiety",
+      "source_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_the_nature_of_piety_and_impiety.json",
+      "spec_sha256": "94451bf0d8e234e4ab521e6b22511bf5a478e1eb0b707861eae57edb05baee17",
+      "draft_filename": "p1a_facet_calibration_draft_the_nature_of_piety_and_impiety_v0_1.json",
+      "draft_sha256": "c2d525864b0ada88b283eb183be56a1708fd98ff414c4d1b0d2c89558f1c95e6",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "ORIGINAL_V0_4_EXACT"
+    },
+    {
+      "slug": "the_relationship_between_knowledge_and_belief",
+      "theme_label": "the relationship between knowledge and belief",
+      "source_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_the_relationship_between_knowledge_and_belief.json",
+      "spec_sha256": "5d22350162419b7d9ffee67df018cd671660d5cf5864fc3f44118775d24a1d8b",
+      "draft_filename": "p1a_facet_calibration_draft_the_relationship_between_knowledge_and_belief_v0_1.json",
+      "draft_sha256": "3c508fb7ec9b3a2e972894a7b6e5bc973705deec74b6ead3fc496b27dfdffc0e",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "REPLACEMENT_V0_1"
+    },
+    {
+      "slug": "the_role_of_inquiry_in_moral_and_intellectual_life",
+      "theme_label": "the role of inquiry in moral and intellectual life",
+      "source_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+      "spec_filename": "specs/p1a_strict_v0_3_assembly_spec_the_role_of_inquiry_in_moral_and_intellectual_life.json",
+      "spec_sha256": "1f8471dba48f6f117699e28c92c4996ec07eb51a68256d514f6dd4a3731eadb1",
+      "draft_filename": "p1a_facet_calibration_draft_the_role_of_inquiry_in_moral_and_intellectual_life_v0_1.json",
+      "draft_sha256": "79b911f477b7d25c85657d11cdf0f06d87a26de45d5c70957283b78cad76bb46",
+      "facets": 2,
+      "formula": "F1 AND F2",
+      "definition_status": "ORIGINAL_V0_4_EXACT"
+    }
+  ],
+  "strict_schema_exemplar_not_in_package": true,
+  "local_template_hydration_required": true,
+  "owner_signoff_not_embedded_in_package": true,
+  "deployment_status": "NOT_FROZEN_OR_SEMANTICALLY_EVALUATED",
+  "candidate_json_preview_files": [
+    {
+      "theme_id": "courage_as_multifaceted_quality",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_courage_as_multifaceted_quality_v0_3.CANDIDATE.json",
+      "sha256": "2d5a4a33a3a30c0d355601562931ebd902297f1ea8d9b555677c53a73e3cbe68",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 1
+    },
+    {
+      "theme_id": "knowledge_vs_belief_in_arts_and_discourse",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_knowledge_vs_belief_in_arts_and_discourse_v0_3.CANDIDATE.json",
+      "sha256": "6a2c0139c18ef96a243412da52e33f7c185b4ee1a984a9326118d1af96b08e90",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "nature_of_rhetoric_as_persuasive_art",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_nature_of_rhetoric_as_persuasive_art_v0_3.CANDIDATE.json",
+      "sha256": "d8c8429ac3f217304291e7fabc50ef3907997076edf87ca60c088fb99bf048e3",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "nature_of_virtue",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_nature_of_virtue_v0_3.CANDIDATE.json",
+      "sha256": "67946e61cf94f405749d55acf1f2e8c1ee7f81e9e0621c72e78e0f25bb7ce89c",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "the_independence_of_moral_value_from_divine_will",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_the_independence_of_moral_value_from_divine_will_v0_3.CANDIDATE.json",
+      "sha256": "8271dba73480142ab171e7ab883206eb1799f43e7c4eec8e46dce9a9692041f4",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "the_nature_of_piety_and_impiety",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_the_nature_of_piety_and_impiety_v0_3.CANDIDATE.json",
+      "sha256": "3815de36b8ac7b06e63c8fa34932797309dc4470ce3a12abe03b7259470ca665",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "the_relationship_between_knowledge_and_belief",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_the_relationship_between_knowledge_and_belief_v0_3.CANDIDATE.json",
+      "sha256": "5eba27072839bcff5a50af403cd28f525538df563d590a03c925b5594ecf5b7f",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    },
+    {
+      "theme_id": "the_role_of_inquiry_in_moral_and_intellectual_life",
+      "candidate_filename": "candidate_json/p1a_v0_5_3_theme_facet_contract_the_role_of_inquiry_in_moral_and_intellectual_life_v0_3.CANDIDATE.json",
+      "sha256": "92805d49ea9e43d92b89decb2238eefd7513e64b958b4728a02659cd92b693cf",
+      "strict_schema_status": "UNVERIFIED_AGAINST_FROZEN_POLICY_AND_FINAL_CONTRACT_SCHEMA",
+      "facet_count": 2
+    }
+  ],
+  "all_candidate_json_files_are_unverified_schema_targets": true
+}

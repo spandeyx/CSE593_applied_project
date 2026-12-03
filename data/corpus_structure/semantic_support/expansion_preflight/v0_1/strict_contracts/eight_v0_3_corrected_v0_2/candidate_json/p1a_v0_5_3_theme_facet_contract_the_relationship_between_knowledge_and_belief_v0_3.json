@@ -1,0 +1,84 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_relationship_between_knowledge_and_belief",
+  "theme_label": "the relationship between knowledge and belief",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "A philosophical inquiry into whether belief in divine or spiritual agencies entails belief in gods, and what, if anything, that inference establishes about the relationship between belief and knowledge.",
+  "source_candidate_reference": {
+    "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+    "source_id": "plato_apology_jowett_gutenberg_1656",
+    "work": "Apology",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "candidate_record_review_status": "UNREVIEWED",
+    "candidate_record_structural_validation": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Original v0.4 and refined v0.5 candidate records retain the same candidate ID, label and definition. Active definition is a separate owner-approved replacement candidate plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1; do not conflate its text with the original."
+  },
+  "review_basis": {
+    "worksheet": "eight_theme_facet_owner_decisions_v0_1.md",
+    "worksheet_decision": "ACCEPT_DRAFT_AS_WRITTEN",
+    "worksheet_reviewer": "Sarthak Pandey",
+    "worksheet_review_date_as_recorded": "2026-11-21",
+    "implemented_revisions": [
+      "Human-approved separately versioned definition replacement plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1; original candidate ID and v0.4/v0.5 definition remain unchanged."
+    ],
+    "review_summary": "Owner accepted the definition-side facet draft: F1 AND F2. The definition is a separately versioned approved replacement. The v0.3 global semantic policy remains unchanged; no passage-level semantic accuracy or freeze is claimed."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "P1A development and prior manual reviews may have exposed passages/themes. This is a definition-side calibrated candidate, not held-out or passage-level validation."
+  },
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_RELATIONSHIP_BETWEEN_KNOWLEDGE_AND_BELIEF_F1",
+      "facet_text": "Whether belief in divine or spiritual agencies entails belief in gods.",
+      "review_note": "Must concern the agency-to-gods implication; belief in arbitrary abstract objects does not qualify."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_RELATIONSHIP_BETWEEN_KNOWLEDGE_AND_BELIEF_F2",
+      "facet_text": "What, if anything, that entailment establishes about the relation between belief and knowledge.",
+      "review_note": "Do not infer that belief is already knowledge, that the inference is a proof of knowledge, or that contrary belief is superstition."
+    }
+  ],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "scope_notes": [
+    "All decisive facets are REQUIRED; DIRECT_SUPPORT requires F1 AND F2.",
+    "For an INQUIRY, all facet relations are SUPPORTED or NOT_ESTABLISHED. Any CHALLENGES judgment is theme-level only and requires explicit cited challenge to necessary inquiry framing.",
+    "An isolated mention or an answer to only one required part cannot automatically yield DIRECT_SUPPORT.",
+    "A passage arguing “belief in divine agencies implies belief in gods” without examining belief versus knowledge is F1-only, not full support.",
+    "Exact-span evidence, context escalation, workflow and deterministic six-label aggregation remain governed by the unchanged frozen global policy v0.3.",
+    "Development-set-informed definition-side calibration does not establish passage-level performance."
+  ],
+  "exclusion_notes": [
+    "Do not infer or require: Belief in any abstract object automatically implies the existence of gods.",
+    "Do not infer or require: The inference conclusively proves knowledge, or any form of belief is mere superstition.",
+    "Do not infer or require: The oracle episode or a fixed philosophical conclusion is mandatory."
+  ]
+}

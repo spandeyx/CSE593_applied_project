@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Avatar Persona SFT Example v0.1",
+  "type": "object",
+  "required": [
+    "example_id",
+    "family_id",
+    "split",
+    "messages",
+    "primary_behavior",
+    "secondary_behaviors",
+    "provenance",
+    "source_evidence",
+    "review"
+  ],
+  "properties": {
+    "example_id": {
+      "type": "string"
+    },
+    "family_id": {
+      "type": "string",
+      "description": "Groups paraphrases/variants/related examples; all members must remain in the same train/dev split."
+    },
+    "split": {
+      "enum": [
+        "train",
+        "development"
+      ]
+    },
+    "example_type": {
+      "enum": [
+        "source_derived_reformulation",
+        "behavior_transfer_scenario",
+        "epistemic_source_constraint",
+        "multi_turn_consistency"
+      ]
+    },
+    "messages": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "system",
+              "user",
+              "assistant"
+            ]
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "primary_behavior": {
+      "enum": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ]
+    },
+    "secondary_behaviors": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "behavior_rationale": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "creation_mode",
+        "human_reviewed"
+      ],
+      "properties": {
+        "creation_mode": {
+          "enum": [
+            "human_authored",
+            "source_reformulated",
+            "llm_assisted"
+          ]
+        },
+        "human_reviewed": {
+          "const": true
+        },
+        "generator_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "generator_prompt_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "work",
+          "candidate_id",
+          "evidence_text",
+          "evidence_sha256"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "work": {
+            "type": "string"
+          },
+          "candidate_id": {
+            "type": "string"
+          },
+          "evidence_text": {
+            "type": "string"
+          },
+          "evidence_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "speaker_role": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "style_checks": {
+      "type": "object",
+      "properties": {
+        "contemporary_english": {
+          "type": "boolean"
+        },
+        "translator_imitation_avoided": {
+          "type": "boolean"
+        },
+        "fabricated_historical_memory_absent": {
+          "type": "boolean"
+        },
+        "unsupported_historical_attribution_absent": {
+          "type": "boolean"
+        },
+        "modern_application_distinguished_from_historical_attribution": {
+          "type": "boolean"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "reviewer_notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "APPROVED",
+            "REJECTED",
+            "REVISION_REQUIRED"
+          ]
+        },
+        "reviewer_notes": {
+          "type": "string"
+        },
+        "review_round": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

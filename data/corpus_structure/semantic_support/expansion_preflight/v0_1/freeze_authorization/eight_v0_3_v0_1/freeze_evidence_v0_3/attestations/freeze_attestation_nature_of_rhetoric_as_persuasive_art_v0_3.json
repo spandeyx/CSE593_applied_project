@@ -1,0 +1,15 @@
+{
+  "attestation_version": "v0.1",
+  "consolidated_owner_signoff_sha256": "15831c11eccfa515948f238df83e5847a7be6a512fdddf2ce1559d7402e32a84",
+  "contract_sha256": "07a60ab781bcdcfbf711799a9b9efb0f6ebe8c502c938ee4a52e318462f42076",
+  "contract_version": "v0.3",
+  "decision": "FROZEN",
+  "freeze_readiness_report_sha256": "936a8c34ae4fe4aba47052d41b37e1d564a167d4d4dd4ad1ec38f7f46922867d",
+  "frozen_file": "data/corpus_structure/semantic_support/contracts/v0_3/themes/nature_of_rhetoric_as_persuasive_art/p1a_v0_5_3_theme_facet_contract_nature_of_rhetoric_as_persuasive_art_v0_3.json",
+  "held_out_semantic_accuracy_certified": false,
+  "note": "Exact-byte technical contract freeze; does not establish held-out semantic accuracy.",
+  "owner_confirmation": "Sarthak Pandey",
+  "owner_signoff_date": "2026-11-21",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "theme_id": "nature_of_rhetoric_as_persuasive_art"
+}

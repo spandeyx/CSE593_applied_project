@@ -1,0 +1,60 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_independence_of_moral_value_from_divine_will",
+  "theme_label": "the independence of moral value from divine will",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+  "source_candidate_reference": {
+    "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "source_work": "Euthyphro",
+    "original_candidate_definition_exact": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "refined_candidate_file_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "active_definition_kind": "ORIGINAL_V0_4_EXACT",
+    "replacement_candidate_id": null
+  },
+  "global_policy_reference": {
+    "policy_version": "v0.3",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Divine approval as putative ground",
+      "facet_text": "The proposal that the divine approval or opinion of gods determines the moral status of an action or quality.",
+      "operational_boundary": "Mere mention that gods love a thing is not enough: the definitional or explanatory grounding is essential.",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Grounding versus independence",
+      "facet_text": "Whether goodness or badness obtains independently of divine opinion, or instead depends upon it.",
+      "operational_boundary": "Do not assume either side is the correct or settled answer, or inflate piety-specific debate into a general ethical theory.",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "negative_boundaries": [
+    "Moral independence is affirmed as a conclusion of the dialogue.",
+    "Bare divine approval without explanatory priority is sufficient.",
+    "A passage about whether piety is part of justice automatically answers the divine-will dilemma."
+  ],
+  "review_basis": {
+    "definition_review_source_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+    "facet_calibration_draft_sha256": "e4824995f0c48785faf2d79f269e15c9894242b08905f26056af14b8e5072834",
+    "facet_owner_approval": "REQUIRES_HOST_VERIFICATION"
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "passage_level_validation": "NOT_PERFORMED"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "AI_ASSISTED_PRELIMINARY_NOT_HUMAN_APPROVED",
+  "scope_probe_report_status": "PASS_SCOPE_AND_LEGACY_PARITY_PROBES",
+  "scope_expectations_passed": 40,
+  "unscoped_parity_passed": 15,
+  "unscoped_parity_queries": 15,
+  "source_report_sha256": "8c5327e32a422d9564dfd1f0a692cb397621e2af63e5aa35d1513ba556a342b4",
+  "source_csv_sha256": "0133b78344c1e511573bc6f544bfcff9140d79a941ff733d863f163189a2d689",
+  "review_csv_sha256": "2182152e3db4e3db682f25e31488185a5fe9562b8590aadd200549f23f816cf2",
+  "source_corpus_sha256": "1954d485366b3015972b202ce9e4e3422727fc5d80e3709cf27e4e10618a3f3a",
+  "query_file_sha256": "f4f0378a43d10e82545e17569af01730c433755f0e14a68f9f4d852d5932519a",
+  "registry_sha256": "894457023bb4c31d31e020f1b3a2f1c02bf8ebee433cdeff97574cb858e37a52",
+  "queries_total": 40,
+  "queries_assessable": 32,
+  "queries_context_required": 8,
+  "passages_total": 160,
+  "passages_preliminarily_scored": 128,
+  "passages_context_required": 32,
+  "grade_counts": {
+    "2": 41,
+    "1": 44,
+    "0": 43
+  },
+  "average_relevant_fraction_at4_top4_only": 0.6641,
+  "average_direct_fraction_at4_top4_only": 0.3203,
+  "top1_direct_rate_top4_only": 0.375,
+  "mean_local_ndcg_at4_exploratory": 0.7575,
+  "cohorts": {
+    "explicit_single": {
+      "queries_scored": 10,
+      "passages_scored": 40,
+      "grade_counts": {
+        "2": 14,
+        "1": 22,
+        "0": 4
+      },
+      "mean_graded_precision_at4": 0.9,
+      "mean_direct_at4": 0.35,
+      "top1_direct_rate": 0.3,
+      "mean_local_ndcg_at4_exploratory": 0.8317,
+      "queries_with_no_grade2": 0
+    },
+    "comparison": {
+      "queries_scored": 10,
+      "passages_scored": 40,
+      "grade_counts": {
+        "2": 15,
+        "0": 15,
+        "1": 10
+      },
+      "mean_graded_precision_at4": 0.625,
+      "mean_direct_at4": 0.375,
+      "top1_direct_rate": 0.5,
+      "mean_local_ndcg_at4_exploratory": 0.7439,
+      "queries_with_no_grade2": 1
+    },
+    "unscoped": {
+      "queries_scored": 10,
+      "passages_scored": 40,
+      "grade_counts": {
+        "0": 21,
+        "2": 12,
+        "1": 7
+      },
+      "mean_graded_precision_at4": 0.475,
+      "mean_direct_at4": 0.3,
+      "top1_direct_rate": 0.4,
+      "mean_local_ndcg_at4_exploratory": 0.6485,
+      "queries_with_no_grade2": 4
+    },
+    "ambiguous_followup": {
+      "queries_scored": 2,
+      "passages_scored": 8,
+      "grade_counts": {
+        "1": 5,
+        "0": 3
+      },
+      "mean_graded_precision_at4": 0.625,
+      "mean_direct_at4": 0.0,
+      "top1_direct_rate": 0.0,
+      "mean_local_ndcg_at4_exploratory": 1.0,
+      "queries_with_no_grade2": 2
+    }
+  },
+  "context_required_query_ids": [
+    "phase1_q31",
+    "phase1_q32",
+    "phase1_q33",
+    "phase1_q34",
+    "phase1_q36",
+    "phase1_q38",
+    "phase1_q39",
+    "phase1_q40"
+  ],
+  "context_reason_codes": {
+    "phase1_q31": "LOCAL_DISCOURSE_DEPENDENCY",
+    "phase1_q32": "ANAPHORA_DEIXIS",
+    "phase1_q33": "ANAPHORA_DEIXIS",
+    "phase1_q34": "LOCAL_DISCOURSE_DEPENDENCY",
+    "phase1_q36": "ARGUMENT_DEPENDENCY",
+    "phase1_q38": "ANAPHORA_DEIXIS",
+    "phase1_q39": "ANAPHORA_DEIXIS",
+    "phase1_q40": "ARGUMENT_DEPENDENCY"
+  },
+  "caveats": [
+    "Preliminary AI-assisted reading of 128 displayed passages; requires independent human verification.",
+    "The 32 passages belonging to eight underspecified questions were not assigned relevance grades.",
+    "No legacy top4 relevance grades were available, so effectiveness deltas versus baseline cannot be calculated.",
+    "Local nDCG@4 normalizes only among judged new top4, not a fixed judged pool; not comparable with original nDCG@4.",
+    "Recall@4 and Recall@20 cannot be computed without judgment of additional candidates.",
+    "Scope correctness and 15/15 legacy parity are smoke test measures on development-authored queries.",
+    "Multi-dialogue grade2 is defined as strong evidence for the passage\u2019s own side of the comparison, not a full two-work answer."
+  ]
+}

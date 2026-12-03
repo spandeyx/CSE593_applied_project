@@ -1,0 +1,824 @@
+query_id,category,question,rank,passage_id,work,speaker_status,canonical_full_text,relevance_grade_0_1_2,reviewer_notes,review_status,context_reason_code,review_confidence
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",1,plato_apology_jowett_gutenberg_1656__p00010,Apology,UNVERIFIED_OR_MULTIPLE,"This inquisition has led to my having many enemies of the worst and
+most dangerous kind, and has given occasion also to many calumnies. And
+I am called wise, for my hearers always imagine that I myself possess
+the wisdom which I find wanting in others: but the truth is, O men of
+Athens, that God only is wise; and by his answer he intends to show
+that the wisdom of men is worth little or nothing; he is not speaking
+of Socrates, he is only using my name by way of illustration, as if he
+said, He, O men, is the wisest, who, like Socrates, knows that his
+wisdom is in truth worth nothing. And so I go about the world, obedient
+to the god, and search and make enquiry into the wisdom of any one,
+whether citizen or stranger, who appears to be wise; and if he is not
+wise, then in vindication of the oracle I show him that he is not wise;
+and my occupation quite absorbs me, and I have no time to give either
+to any public matter of interest or to any concern of my own, but I am
+in utter poverty by reason of my devotion to the god.",2,The oracle is interpreted as a lesson in recognizing the limits of human wisdom; the reputation arises because observers mistake the exposure of ignorance for possession of wisdom.,HUMAN_ACCEPTED_UNCHANGED,NONE,HIGH
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",2,plato_apology_jowett_gutenberg_1656__p00006,Apology,UNVERIFIED_OR_MULTIPLE,"I dare say, Athenians, that some one among you will reply, “Yes,
+Socrates, but what is the origin of these accusations which are brought
+against you; there must have been something strange which you have been
+doing? All these rumours and this talk about you would never have
+arisen if you had been like other men: tell us, then, what is the cause
+of them, for we should be sorry to judge hastily of you.” Now I regard
+this as a fair challenge, and I will endeavour to explain to you the
+reason why I am called wise and have such an evil fame. Please to
+attend then. And although some of you may think that I am joking, I
+declare that I will tell you the entire truth. Men of Athens, this
+reputation of mine has come of a certain sort of wisdom which I
+possess. If you ask me what kind of wisdom, I reply, wisdom such as may
+perhaps be attained by man, for to that extent I am inclined to believe
+that I am wise; whereas the persons of whom I was speaking have a
+superhuman wisdom which I may fail to describe, because I have it not
+myself; and he who says that I have, speaks falsely, and is taking away
+my character. And here, O men of Athens, I must beg you not to
+interrupt me, even if I seem to say something extravagant. For the word
+which I will speak is not mine. I will refer you to a witness who is
+worthy of credit; that witness shall be the God of Delphi—he will tell
+you about my wisdom, if I have any, and of what sort it is. You must
+have known Chaerephon; he was early a friend of mine, and also a friend
+of yours, for he shared in the recent exile of the people, and returned
+with you. Well, Chaerephon, as you know, was very impetuous in all his
+doings, and he went to Delphi and boldly asked the oracle to tell him
+whether—as I was saying, I must beg you not to interrupt—he asked the
+oracle to tell him whether anyone was wiser than I was, and the Pythian
+prophetess answered, that there was no man wiser. Chaerephon is dead
+himself; but his brother, who is in court, will confirm the truth of
+what I am saying.",2,"Distinguishes attainable human wisdom from the superhuman knowledge falsely attributed to him, and explains the origin of his reputation through the oracle.",HUMAN_ACCEPTED_UNCHANGED,NONE,HIGH
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",3,plato_apology_jowett_gutenberg_1656__p00007,Apology,UNVERIFIED_OR_MULTIPLE,"Why do I mention this? Because I am going to explain to you why I have
+such an evil name. When I heard the answer, I said to myself, What can
+the god mean? and what is the interpretation of his riddle? for I know
+that I have no wisdom, small or great. What then can he mean when he
+says that I am the wisest of men? And yet he is a god, and cannot lie;
+that would be against his nature. After long consideration, I thought
+of a method of trying the question. I reflected that if I could only
+find a man wiser than myself, then I might go to the god with a
+refutation in my hand. I should say to him, “Here is a man who is wiser
+than I am; but you said that I was the wisest.” Accordingly I went to
+one who had the reputation of wisdom, and observed him—his name I need
+not mention; he was a politician whom I selected for examination—and
+the result was as follows: When I began to talk with him, I could not
+help thinking that he was not really wise, although he was thought wise
+by many, and still wiser by himself; and thereupon I tried to explain
+to him that he thought himself wise, but was not really wise; and the
+consequence was that he hated me, and his enmity was shared by several
+who were present and heard me. So I left him, saying to myself, as I
+went away: Well, although I do not suppose that either of us knows
+anything really beautiful and good, I am better off than he is,—for he
+knows nothing, and thinks that he knows; I neither know nor think that
+I know. In this latter particular, then, I seem to have slightly the
+advantage of him. Then I went to another who had still higher
+pretensions to wisdom, and my conclusion was exactly the same.
+Whereupon I made another enemy of him, and of many others besides him.",2,The politician is reputed wise but cannot justify that reputation. Socrates identifies his own advantage as not claiming knowledge he lacks.,HUMAN_ACCEPTED_UNCHANGED,NONE,HIGH
+phase1_q01,explicit_single,"In Apology, why does Socrates distinguish genuine wisdom from reputation?",4,plato_apology_jowett_gutenberg_1656__p00063,Apology,UNVERIFIED_OR_MULTIPLE,"Well, Athenians, this and the like of this is all the defence which I
+have to offer. Yet a word more. Perhaps there may be some one who is
+offended at me, when he calls to mind how he himself on a similar, or
+even a less serious occasion, prayed and entreated the judges with many
+tears, and how he produced his children in court, which was a moving
+spectacle, together with a host of relations and friends; whereas I,
+who am probably in danger of my life, will do none of these things. The
+contrast may occur to his mind, and he may be set against me, and vote
+in anger because he is displeased at me on this account. Now if there
+be such a person among you,—mind, I do not say that there is,—to him I
+may fairly reply: My friend, I am a man, and like other men, a creature
+of flesh and blood, and not “of wood or stone,” as Homer says; and I
+have a family, yes, and sons, O Athenians, three in number, one almost
+a man, and two others who are still young; and yet I will not bring any
+of them hither in order to petition you for an acquittal. And why not?
+Not from any self-assertion or want of respect for you. Whether I am or
+am not afraid of death is another question, of which I will not now
+speak. But, having regard to public opinion, I feel that such conduct
+would be discreditable to myself, and to you, and to the whole state.
+One who has reached my years, and who has a name for wisdom, ought not
+to demean himself. Whether this opinion of me be deserved or not, at
+any rate the world has decided that Socrates is in some way superior to
+other men. And if those among you who are said to be superior in wisdom
+and courage, and any other virtue, demean themselves in this way, how
+shameful is their conduct! I have seen men of reputation, when they
+have been condemned, behaving in the strangest manner: they seemed to
+fancy that they were going to suffer something dreadful if they died,
+and that they could be immortal if you only allowed them to live; and I
+think that such are a dishonour to the state, and that any stranger
+coming in would have said of them that the most eminent men of Athens,
+to whom the Athenians themselves give honour and command, are no better
+than women. And I say that these things ought not to be done by those
+of us who have a reputation; and if they are done, you ought not to
+permit them; you ought rather to show that you are far more disposed to
+condemn the man who gets up a doleful scene and makes the city
+ridiculous, than him who holds his peace.",1,"He allows that his reputation for wisdom may be undeserved, but the main concern is dignified conduct before the judges, not what constitutes genuine wisdom.",HUMAN_ACCEPTED_UNCHANGED,NONE,MEDIUM
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,1,plato_crito_jowett_gutenberg_1657__p00074,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Nor when injured injure in return, as the many imagine; for we
+must injure no one at all?  (E.g. compare Rep.)",2,"Explicitly rejects injuring someone in return for an injury, on the ground that no one ought to be injured at all.",HUMAN_ACCEPTED_UNCHANGED,NONE,HIGH
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,2,plato_crito_jowett_gutenberg_1657__p00078,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And what of doing evil in return for evil, which is the morality
+of the many--is that just or not?",1,"Socrates asks whether returning evil for evil is just, contrasting it with popular morality. The question alone does not state his answer.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,3,plato_crito_jowett_gutenberg_1657__p00056,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And will life be worth having, if that higher part of man be
+destroyed, which is improved by justice and depraved by injustice?  Do we
+suppose that principle, whatever it may be in man, which has to do with
+justice and injustice, to be inferior to the body?",1,Justice improves and injustice damages the higher part of a person. This helps explain why wrongdoing matters but does not explicitly address retaliation.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q02,explicit_single,What is Socrates arguing in Crito about whether one should return injustice for injustice?,4,plato_crito_jowett_gutenberg_1657__p00070,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Are we to say that we are never intentionally to do wrong, or
+that in one way we ought and in another way we ought not to do wrong, or is
+doing wrong always evil and dishonorable, as I was just now saying, and as
+has been already acknowledged by us?  Are all our former admissions which
+were made within a few days to be thrown away?  And have we, at our age,
+been earnestly discoursing with one another all our life long only to
+discover that we are no better than children?  Or, in spite of the opinion
+of the many, and in spite of consequences whether better or worse, shall we
+insist on the truth of what was then said, that injustice is always an evil
+and dishonour to him who acts unjustly?  Shall we say so or not?",2,Socrates insists that intentional wrongdoing remains evil and dishonourable regardless of consequences or popular opinion. This supplies the central principle against retaliatory injustice.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",1,plato_laches_jowett_gutenberg_1584__p00245,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then, Nicias, we have not discovered what courage is.",0,Socrates reports that the inquiry has failed; Nicias' proposed definition is not stated.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",2,plato_laches_jowett_gutenberg_1584__p00162,Laches,EXPLICIT_PASSAGE_LABEL,"NICIAS: I mean to say, Laches, that courage is the knowledge of that
+which inspires fear or confidence in war, or in anything.",2,"Nicias defines courage as knowledge of what inspires fear or confidence, in war or any other setting.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",3,plato_laches_jowett_gutenberg_1584__p00209,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Yes, I do; but I must beg of you, Nicias, to begin again. You
+remember that we originally considered courage to be a part of virtue.",1,"The premise that courage is a part of virtue sets a constraint on Nicias' definition, but the content of his definition is absent.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q03,explicit_single,"In Laches, how does Nicias define courage?",4,plato_laches_jowett_gutenberg_1584__p00239,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: But then, Nicias, courage, according to this new definition of
+yours, instead of being a part of virtue only, will be all virtue?",1,Identifies a problem with Nicias' revised definition: it would make courage the whole of virtue. It does not state the definition itself.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",1,plato_euthyphro_jowett_gutenberg_1642__p00124,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And what do you say of piety, Euthyphro: is not piety,
+according to your definition, loved by all the gods?",1,Shows that the proposed definition is being tested in terms of what all the gods love; it does not explain the demand for a definition.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",2,plato_euthyphro_jowett_gutenberg_1642__p00040,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And what is piety, and what is impiety?",0,"The question asks what piety and impiety are, but supplies no reason for needing a definition.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",3,plato_euthyphro_jowett_gutenberg_1642__p00102,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: But they will be sure to listen if they find that you are a
+good speaker. There was a notion that came into my mind while you were
+speaking; I said to myself: 'Well, and what if Euthyphro does prove to
+me that all the gods regarded the death of the serf as unjust, how do I
+know anything more of the nature of piety and impiety? for granting that
+this action may be hateful to the gods, still piety and impiety are not
+adequately defined by these distinctions, for that which is hateful
+to the gods has been shown to be also pleasing and dear to them.' And
+therefore, Euthyphro, I do not ask you to prove this; I will suppose, if
+you like, that all the gods condemn and abominate such an action. But I
+will amend the definition so far as to say that what all the gods hate
+is impious, and what they love pious or holy; and what some of them
+love and others hate is both or neither. Shall this be our definition of
+piety and impiety?",2,Socrates explains why proving that the gods condemn one action would not reveal the nature of piety. A general definition is needed beyond the particular dispute.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q04,explicit_single,"In Euthyphro, why does Socrates demand a definition of piety?",4,plato_euthyphro_jowett_gutenberg_1642__p00208,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Upon this view, then, piety is a science of asking and giving?",0,The proposed account concerns asking and giving. It contains no reason why a definition of piety is needed.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",1,plato_gorgias_jowett_gutenberg_1672__p00145,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And which sort of persuasion does rhetoric create in courts
+of law and other assemblies about the just and unjust, the sort of
+persuasion which gives belief without knowledge, or that which gives
+knowledge?",2,"Distinguishes persuasion that produces belief without knowledge from persuasion that imparts knowledge, and applies the distinction to rhetoric in public assemblies. The reply is not included.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",2,plato_gorgias_jowett_gutenberg_1672__p00080,Gorgias,EXPLICIT_PASSAGE_LABEL,"GORGIAS: Because, Socrates, the knowledge of the other arts has only to
+do with some sort of external action, as of the hand; but there is no
+such action of the hand in rhetoric which works and takes effect only
+through the medium of discourse. And therefore I am justified in saying
+that rhetoric treats of discourse.",1,"Gorgias describes rhetoric as operating through discourse rather than manual action. This supplies his account of the art, not Socrates' distinction between belief and knowledge.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",3,plato_gorgias_jowett_gutenberg_1672__p00059,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: I am glad to hear it; answer me in like manner about
+rhetoric: with what is rhetoric concerned?",0,Asks what rhetoric concerns without stating any substantive distinction between rhetoric and knowledge.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q05,explicit_single,"In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",4,plato_gorgias_jowett_gutenberg_1672__p00042,Gorgias,EXPLICIT_PASSAGE_LABEL,"GORGIAS: Rhetoric, Socrates, is my art.",0,Gorgias names his art; nothing here describes its epistemic status.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",1,plato_meno_jowett_gutenberg_1643__p00413,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: I will try and tell you why, Meno. I do not retract the
+assertion that if virtue is knowledge it may be taught; but I fear that
+I have some reason in doubting whether virtue is knowledge: for consider
+now and say whether virtue, and not only virtue but anything that is
+taught, must not have teachers and disciples?",1,Revisits the hypothesis that virtue as knowledge is teachable and raises the need for teachers and pupils. It belongs to a later test of the question rather than its introduction.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",2,plato_meno_jowett_gutenberg_1643__p00365,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then now we have made a quick end of this question: if virtue
+is of such a nature, it will be taught; and if not, not?",1,"Indicates a conditional approach to teachability, but leaves the relevant nature of virtue unstated and does not give the original framing.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",3,plato_meno_jowett_gutenberg_1643__p00367,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: The next question is, whether virtue is knowledge or of
+another species?",1,"Frames the later inquiry around whether virtue is knowledge or something else. Relevant to the method, but not the initial alternatives for acquiring virtue.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q06,explicit_single,"Within Meno, how is the question whether virtue can be taught introduced?",4,plato_meno_jowett_gutenberg_1643__p00360,Meno,EXPLICIT_PASSAGE_LABEL,"MENO: By all means, Socrates. And yet I would much rather return to my
+original question, Whether in seeking to acquire virtue we should regard
+it as a thing to be taught, or as a gift of nature, or as coming to men
+in some other way?",2,"Meno explicitly returns to his original question: is virtue acquired through teaching, by nature, or in another way?",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",1,plato_charmides_jowett_gutenberg_1580__p00069,Charmides,UNVERIFIED_OR_MULTIPLE,And is temperance a good?,1,"The premise that temperance is good is used to test proposed accounts, but no particular account is identified in this passage.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",2,plato_charmides_jowett_gutenberg_1580__p00071,Charmides,UNVERIFIED_OR_MULTIPLE,"Then, in reference to the body, not quietness, but quickness will be the
+higher degree of temperance, if temperance is a good?",2,Challenges the identification of temperance with quietness by arguing that bodily quickness would be preferable if temperance is good.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",3,plato_charmides_jowett_gutenberg_1580__p00108,Charmides,UNVERIFIED_OR_MULTIPLE,"And the inference is that temperance cannot be modesty--if temperance is
+a good, and if modesty is as much an evil as a good?",2,"Explicitly challenges modesty as a definition: temperance is assumed good, whereas modesty can also be bad.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q07,explicit_single,"In Charmides, what account of temperance is challenged?",4,plato_charmides_jowett_gutenberg_1580__p00053,Charmides,UNVERIFIED_OR_MULTIPLE,"In order, then, that I may form a conjecture whether you have temperance
+abiding in you or not, tell me, I said, what, in your opinion, is
+Temperance?",0,Requests a definition of temperance but does not identify an account being challenged.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",1,plato_protagoras_jowett_gutenberg_1591__p00117,Protagoras,UNVERIFIED_OR_MULTIPLE,"You would not deny, then, that courage and wisdom are also parts of
+virtue?",1,"Places courage and wisdom among the parts of virtue, but does not establish how the parts relate to one another.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",2,plato_protagoras_jowett_gutenberg_1591__p00112,Protagoras,UNVERIFIED_OR_MULTIPLE,"There is no difficulty, Socrates, in answering that the qualities of
+which you are speaking are the parts of virtue which is one.",2,Explicitly presents virtue as one whole with the qualities under discussion as its parts. The identities of those qualities are not repeated here.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",3,plato_protagoras_jowett_gutenberg_1591__p00262,Protagoras,UNVERIFIED_OR_MULTIPLE,"'On the one hand, hardly can a man become good,
+     For the gods have made virtue the reward of toil,
+     But on the other hand, when you have climbed the height,
+     Then, to retain virtue, however difficult the acquisition, is easy
+     --(Works and Days).'",0,"The quotation concerns the difficulty of acquiring and retaining virtue, not whether the virtues form a unity.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q08,explicit_single,"In Protagoras, what is argued about the unity of the virtues?",4,plato_protagoras_jowett_gutenberg_1591__p00310,Protagoras,UNVERIFIED_OR_MULTIPLE,"In the next place, you would affirm virtue to be a good thing, of which
+good thing you assert yourself to be a teacher.",0,Concerns virtue's goodness and a claim to teach it; it says nothing about the unity of the virtues.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",1,plato_lysis_jowett_gutenberg_1579__p00226,Lysis,UNVERIFIED_OR_MULTIPLE,Then we are to say that the greatest friendship is of opposites?,2,"Tests the hypothesis that friendship is strongest between opposites. This is a concrete step in the investigation, not an established conclusion.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",2,plato_lysis_jowett_gutenberg_1579__p00234,Lysis,UNVERIFIED_OR_MULTIPLE,"And yet, I said, if friendship goes by contraries, the contraries must
+be friends.",2,"Draws out the consequence of explaining friendship through contraries, illustrating how the proposed account is tested.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",3,plato_lysis_jowett_gutenberg_1579__p00286,Lysis,UNVERIFIED_OR_MULTIPLE,"And so, Lysis and Menexenus, we have discovered the nature of
+friendship--there can be no doubt of it: Friendship is the love which
+by reason of the presence of evil the neither good nor evil has of the
+good, either in the soul, or in the body, or anywhere.",2,"Presents a specific working account: the neither good nor evil loves the good because of the presence of evil. This is evidence of the inquiry's development, not necessarily its final result.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q09,explicit_single,"In Lysis, how does Socrates investigate friendship?",4,plato_lysis_jowett_gutenberg_1579__p00359,Lysis,UNVERIFIED_OR_MULTIPLE,"But now our view is changed, and we conceive that there must be some
+other cause of friendship?",1,"Shows that an earlier account is being reconsidered and another cause sought, but does not identify either cause.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",1,plato_crito_jowett_gutenberg_1657__p00027,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  Yes; the meaning is only too clear.  But, oh! my beloved Socrates,
+let me entreat you once more to take my advice and escape.  For if you die
+I shall not only lose a friend who can never be replaced, but there is
+another evil:  people who do not know you and me will believe that I might
+have saved you if I had been willing to give money, but that I did not
+care.  Now, can there be a worse disgrace than this--that I should be
+thought to value money more than the life of a friend?  For the many will
+not be persuaded that I wanted you to escape, and that you refused.",1,"Crito urges escape on grounds of friendship and reputation. Useful as the opposing position, not as Socrates' own justification for staying.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",2,plato_crito_jowett_gutenberg_1657__p00044,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And he ought to act and train, and eat and drink in the way
+which seems good to his single master who has understanding, rather than
+according to the opinion of all other men put together?",1,"The example of following an informed trainer rather than the many supplies a premise about sound judgment, but does not itself address escape.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",3,plato_crito_jowett_gutenberg_1657__p00068,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Let us consider the matter together, and do you either refute me
+if you can, and I will be convinced; or else cease, my dear friend, from
+repeating to me that I ought to escape against the wishes of the Athenians:
+for I highly value your attempts to persuade me to do so, but I may not be
+persuaded against my own better judgment.  And now please to consider my
+first position, and try how you can best answer me.",2,Socrates refuses to be persuaded against his better judgment and invites Crito to refute his reasoning. This establishes a reasoned rather than merely persuasive basis for his decision.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q10,explicit_single,"According to the dialogue Crito, what grounds Socrates' refusal to escape?",4,plato_crito_jowett_gutenberg_1657__p00066,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  From these premisses I proceed to argue the question whether I
+ought or ought not to try and escape without the consent of the Athenians:
+and if I am clearly right in escaping, then I will make the attempt; but if
+not, I will abstain.  The other considerations which you mention, of money
+and loss of character and the duty of educating one's children, are, I
+fear, only the doctrines of the multitude, who would be as ready to restore
+people to life, if they were able, as they are to put them to death--and
+with as little reason.  But now, since the argument has thus far prevailed,
+the only question which remains to be considered is, whether we shall do
+rightly either in escaping or in suffering others to aid in our escape and
+paying them in money and thanks, or whether in reality we shall not do
+rightly; and if the latter, then death or any other calamity which may
+ensue on my remaining here must not be allowed to enter into the
+calculation.",2,"Makes the justice of escaping decisive, explicitly setting aside money, reputation, family concerns and even the prospect of death if escape is wrong.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,1,plato_apology_jowett_gutenberg_1656__p00064,Apology,UNVERIFIED_OR_MULTIPLE,"But, setting aside the question of public opinion, there seems to be
+something wrong in asking a favour of a judge, and thus procuring an
+acquittal, instead of informing and convincing him. For his duty is,
+not to make a present of justice, but to give judgment; and he has
+sworn that he will judge according to the laws, and not according to
+his own good pleasure; and we ought not to encourage you, nor should
+you allow yourselves to be encouraged, in this habit of perjury—there
+can be no piety in that. Do not then require me to do what I consider
+dishonourable and impious and wrong, especially now, when I am being
+tried for impiety on the indictment of Meletus. For if, O men of
+Athens, by force of persuasion and entreaty I could overpower your
+oaths, then I should be teaching you to believe that there are no gods,
+and in defending should simply convict myself of the charge of not
+believing in them. But that is not so—far otherwise. For I do believe
+that there are gods, and in a sense higher than that in which any of my
+accusers believe in them. And to you and to God I commit my cause, to
+be determined by you as is best for you and me.",2,"Sets public opinion aside and grounds the refusal to plead for favour in judicial duty, justice and piety. This directly shows that popularity is not the decisive standard.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,2,plato_crito_jowett_gutenberg_1657__p00020,Crito,EXPLICIT_PASSAGE_LABEL,CRITO:  Yes; that is what the authorities say.,0,"Crito acknowledges what the authorities say, without stating anything about the authority of public opinion.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,3,plato_apology_jowett_gutenberg_1656__p00059,Apology,UNVERIFIED_OR_MULTIPLE,"Some one may wonder why I go about in private giving advice and busying
+myself with the concerns of others, but do not venture to come forward
+in public and advise the state. I will tell you why. You have heard me
+speak at sundry times and in divers places of an oracle or sign which
+comes to me, and is the divinity which Meletus ridicules in the
+indictment. This sign, which is a kind of voice, first began to come to
+me when I was a child; it always forbids but never commands me to do
+anything which I am going to do. This is what deters me from being a
+politician. And rightly, as I think. For I am certain, O men of Athens,
+that if I had engaged in politics, I should have perished long ago, and
+done no good either to you or to myself. And do not be offended at my
+telling you the truth: for the truth is, that no man who goes to war
+with you or any other multitude, honestly striving against the many
+lawless and unrighteous deeds which are done in a state, will save his
+life; he who will fight for the right, if he would live even for a
+brief space, must have a private station and not a public one.",2,"The account of resisting the multitude's unlawful and unrighteous deeds shows that public opposition does not determine what is right, even when resistance is dangerous.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q11,comparison,Compare Apology and Crito on the authority of public opinion.,4,plato_crito_jowett_gutenberg_1657__p00038,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And the opinions of the wise are good, and the opinions of the
+unwise are evil?",2,Socrates distinguishes the opinions of the wise from those of the unwise on their merits rather than treating all opinions alike.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,1,plato_laches_jowett_gutenberg_1584__p00102,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then you would not admit that sort of endurance to be
+courage--for it is not noble, but courage is noble?",2,Rejects endurance that is not noble as courage. This supplies a concrete criterion used in the Laches discussion.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,2,plato_protagoras_jowett_gutenberg_1591__p00122,Protagoras,UNVERIFIED_OR_MULTIPLE,"Yes, Socrates, you are right in supposing that they differ.",0,An agreement that unspecified things differ; neither courage nor the relevant difference is identified.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,3,plato_laches_jowett_gutenberg_1584__p00082,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: That was my meaning when I said that I was to blame in having
+put my question badly, and that this was the reason of your answering
+badly. For I meant to ask you not only about the courage of heavy-armed
+soldiers, but about the courage of cavalry and every other style of
+soldier; and not only who are courageous in war, but who are courageous
+in perils by sea, and who in disease, or in poverty, or again in
+politics, are courageous; and not only who are courageous against pain
+or fear, but mighty to contend against desires and pleasures, either
+fixed in their rank or turning upon their enemy. There is this sort of
+courage--is there not, Laches?",2,"Expands the inquiry beyond military bravery to illness, poverty, politics, pain, fear and pleasure, showing the demand for an account that covers diverse instances of courage.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q12,comparison,How does Laches differ from Protagoras in their discussion of courage?,4,plato_protagoras_jowett_gutenberg_1591__p00345,Protagoras,UNVERIFIED_OR_MULTIPLE,"You ought to take the lead, he said; for you are the author of the
+discussion.",0,Allocates the lead in a discussion but says nothing about courage.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,1,plato_gorgias_jowett_gutenberg_1672__p00145,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And which sort of persuasion does rhetoric create in courts
+of law and other assemblies about the just and unjust, the sort of
+persuasion which gives belief without knowledge, or that which gives
+knowledge?",2,Directly distinguishes belief-producing from knowledge-producing persuasion and asks which kind rhetoric creates in courts and assemblies.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,2,plato_meno_jowett_gutenberg_1643__p00371,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Now, if there be any sort of good which is distinct from
+knowledge, virtue may be that good; but if knowledge embraces all good,
+then we shall be right in thinking that virtue is knowledge?",0,"Explores whether virtue is knowledge, without relating either to persuasion.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,3,plato_gorgias_jowett_gutenberg_1672__p00143,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Shall we then assume two sorts of persuasion,—one which is
+the source of belief without knowledge, as the other is of knowledge?",2,"Explicitly proposes two kinds of persuasion, one producing belief without knowledge and the other producing knowledge.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q13,comparison,Contrast Meno and Gorgias on the relationship between knowledge and persuasion.,4,plato_meno_jowett_gutenberg_1643__p00347,Meno,EXPLICIT_PASSAGE_LABEL,SOCRATES: And yet he has the knowledge?,0,"The isolated question mentions knowledge, but neither the person nor the relevant epistemic issue is identified, and persuasion is absent.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,1,plato_apology_jowett_gutenberg_1656__p00009,Apology,UNVERIFIED_OR_MULTIPLE,"At last I went to the artisans. I was conscious that I knew nothing at
+all, as I may say, and I was sure that they knew many fine things; and
+here I was not mistaken, for they did know many things of which I was
+ignorant, and in this they certainly were wiser than I was. But I
+observed that even the good artisans fell into the same error as the
+poets;—because they were good workmen they thought that they also knew
+all sorts of high matters, and this defect in them overshadowed their
+wisdom; and therefore I asked myself on behalf of the oracle, whether I
+would like to be as I was, neither having their knowledge nor their
+ignorance, or like them in both; and I made answer to myself and to the
+oracle that I was better off as I was.",1,"The artisans' genuine expertise and mistaken claims to broader wisdom are considered in response to the oracle. Useful for epistemic humility, but the limits of religious knowledge are not the main subject.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,2,plato_euthyphro_jowett_gutenberg_1642__p00035,Euthyphro,EXPLICIT_PASSAGE_LABEL,"EUTHYPHRO: The best of Euthyphro, and that which distinguishes him,
+Socrates, from other men, is his exact knowledge of all such matters.
+What should I be good for without it?",1,Euthyphro claims exact knowledge of unspecified matters. The missing referent prevents this passage alone from identifying those matters as religious knowledge.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,3,plato_apology_jowett_gutenberg_1656__p00072,Apology,UNVERIFIED_OR_MULTIPLE,"Let us reflect in another way, and we shall see that there is great
+reason to hope that death is a good; for one of two things—either death
+is a state of nothingness and utter unconsciousness, or, as men say,
+there is a change and migration of the soul from this world to another.
+Now if you suppose that there is no consciousness, but a sleep like the
+sleep of him who is undisturbed even by dreams, death will be an
+unspeakable gain. For if a person were to select the night in which his
+sleep was undisturbed even by dreams, and were to compare with this the
+other days and nights of his life, and then were to tell us how many
+days and nights he had passed in the course of his life better and more
+pleasantly than this one, I think that any man, I will not say a
+private man, but even the great king will not find many such days or
+nights, when compared with the others. Now if death be of such a
+nature, I say that to die is gain; for eternity is then only a single
+night. But if death is the journey to another place, and there, as men
+say, all the dead abide, what good, O my friends and judges, can be
+greater than this? If indeed when the pilgrim arrives in the world
+below, he is delivered from the professors of justice in this world,
+and finds the true judges who are said to give judgment there, Minos
+and Rhadamanthus and Aeacus and Triptolemus, and other sons of God who
+were righteous in their own life, that pilgrimage will be worth making.
+What would not a man give if he might converse with Orpheus and Musaeus
+and Hesiod and Homer? Nay, if this be true, let me die again and again.
+I myself, too, shall have a wonderful interest in there meeting and
+conversing with Palamedes, and Ajax the son of Telamon, and any other
+ancient hero who has suffered death through an unjust judgment; and
+there will be no small pleasure, as I think, in comparing my own
+sufferings with theirs. Above all, I shall then be able to continue my
+search into true and false knowledge; as in this world, so also in the
+next; and I shall find out who is wise, and who pretends to be wise,
+and is not. What would not a man give, O judges, to be able to examine
+the leader of the great Trojan expedition; or Odysseus or Sisyphus, or
+numberless others, men and women too! What infinite delight would there
+be in conversing with them and asking them questions! In another world
+they do not put a man to death for asking questions: assuredly not. For
+besides being happier than we are, they will be immortal, if what is
+said is true.",2,"Treats the afterlife as a possibility rather than certain knowledge, using conditional alternatives and explicitly qualifying the claims about the world below.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q14,comparison,Compare Euthyphro with Apology on claims about religious knowledge.,4,plato_euthyphro_jowett_gutenberg_1642__p00070,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: But what differences are there which cannot be thus decided,
+and which therefore make us angry and set us at enmity with one another?
+I dare say the answer does not occur to you at the moment, and therefore
+I will suggest that these enmities arise when the matters of difference
+are the just and unjust, good and evil, honourable and dishonourable.
+Are not these the points about which men differ, and about which when we
+are unable satisfactorily to decide our differences, you and I and all
+of us quarrel, when we do quarrel? (Compare Alcib.)",1,"Identifies moral disagreements that lack an agreed means of resolution. It can supply a premise for discussion of religious disagreement, but no gods or religious claims appear here.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",1,plato_apology_jowett_gutenberg_1656__p00009,Apology,UNVERIFIED_OR_MULTIPLE,"At last I went to the artisans. I was conscious that I knew nothing at
+all, as I may say, and I was sure that they knew many fine things; and
+here I was not mistaken, for they did know many things of which I was
+ignorant, and in this they certainly were wiser than I was. But I
+observed that even the good artisans fell into the same error as the
+poets;—because they were good workmen they thought that they also knew
+all sorts of high matters, and this defect in them overshadowed their
+wisdom; and therefore I asked myself on behalf of the oracle, whether I
+would like to be as I was, neither having their knowledge nor their
+ignorance, or like them in both; and I made answer to myself and to the
+oracle that I was better off as I was.",2,Acknowledges that artisans possess knowledge he lacks while rejecting their pretensions to knowledge beyond their craft. The limitation is stated explicitly.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",2,plato_meno_jowett_gutenberg_1643__p00090,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Well then, you are now in a condition to understand my
+definition of figure. I define figure to be that in which the solid
+ends; or, more concisely, the limit of solid.",0,Defines a geometrical figure; does not identify any limit on Socrates' knowledge.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",3,plato_apology_jowett_gutenberg_1656__p00005,Apology,UNVERIFIED_OR_MULTIPLE,"As little foundation is there for the report that I am a teacher, and
+take money; this accusation has no more truth in it than the other.
+Although, if a man were really able to instruct mankind, to receive
+money for giving instruction would, in my opinion, be an honour to him.
+There is Gorgias of Leontium, and Prodicus of Ceos, and Hippias of
+Elis, who go the round of the cities, and are able to persuade the
+young men to leave their own citizens by whom they might be taught for
+nothing, and come to them whom they not only pay, but are thankful if
+they may be allowed to pay them. There is at this time a Parian
+philosopher residing in Athens, of whom I have heard; and I came to
+hear of him in this way:—I came across a man who has spent a world of
+money on the Sophists, Callias, the son of Hipponicus, and knowing that
+he had sons, I asked him: “Callias,” I said, “if your two sons were
+foals or calves, there would be no difficulty in finding some one to
+put over them; we should hire a trainer of horses, or a farmer
+probably, who would improve and perfect them in their own proper virtue
+and excellence; but as they are human beings, whom are you thinking of
+placing over them? Is there any one who understands human and political
+virtue? You must have thought about the matter, for you have sons; is
+there any one?” “There is,” he said. “Who is he?” said I; “and of what
+country? and what does he charge?” “Evenus the Parian,” he replied; “he
+is the man, and his charge is five minæ.” Happy is Evenus, I said to
+myself, if he really has this wisdom, and teaches at such a moderate
+charge. Had I the same, I should have been very proud and conceited;
+but the truth is that I have no knowledge of the kind.",2,"Explicitly denies having the knowledge needed to teach human and political virtue, contrasting that limitation with the expertise attributed to professional teachers.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q15,comparison,"In Apology and Meno, what limits on Socratic knowledge are stated?",4,plato_meno_jowett_gutenberg_1643__p00371,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Now, if there be any sort of good which is distinct from
+knowledge, virtue may be that good; but if knowledge embraces all good,
+then we shall be right in thinking that virtue is knowledge?",1,The conditional argument leaves open whether virtue is knowledge. It shows an unresolved inquiry rather than an explicit statement about Socrates' own knowledge.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,1,plato_crito_jowett_gutenberg_1657__p00074,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Nor when injured injure in return, as the many imagine; for we
+must injure no one at all?  (E.g. compare Rep.)",2,"Explicitly says that even when injured, one must not injure in return.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,2,plato_gorgias_jowett_gutenberg_1672__p00993,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And what do you say of doing injustice? Is the will only
+sufficient, and will that prevent him from doing injustice, or must he
+have provided himself with power and art; and if he have not studied
+and practised, will he be unjust still? Surely you might say,
+Callicles, whether you think that Polus and I were right in admitting
+the conclusion that no one does wrong voluntarily, but that all do
+wrong against their will?",0,Examines whether wrongdoing is voluntary and what prevents it. It does not address doing wrong in response to an injury or the justification for such a response.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,3,plato_crito_jowett_gutenberg_1657__p00034,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Dear Crito, your zeal is invaluable, if a right one; but if
+wrong, the greater the zeal the greater the danger; and therefore we ought
+to consider whether I shall or shall not do as you say.  For I am and
+always have been one of those natures who must be guided by reason,
+whatever the reason may be which upon reflection appears to me to be the
+best; and now that this chance has befallen me, I cannot repudiate my own
+words:  the principles which I have hitherto honoured and revered I still
+honour, and unless we can at once find other and better principles, I am
+certain not to agree with you; no, not even if the power of the multitude
+could inflict many more imprisonments, confiscations, deaths, frightening
+us like children with hobgoblin terrors (compare Apol.).  What will be the
+fairest way of considering the question?  Shall I return to your old
+argument about the opinions of men?--we were saying that some of them are
+to be regarded, and others not.  Now were we right in maintaining this
+before I was condemned?  And has the argument which was once good now
+proved to be talk for the sake of talking--mere childish nonsense?  That is
+what I want to consider with your help, Crito:--whether, under my present
+circumstances, the argument appears to be in any way different or not; and
+is to be allowed by me or disallowed.  That argument, which, as I believe,
+is maintained by many persons of authority, was to the effect, as I was
+saying, that the opinions of some men are to be regarded, and of other men
+not to be regarded.  Now you, Crito, are not going to die to-morrow--at
+least, there is no human probability of this, and therefore you are
+disinterested and not liable to be deceived by the circumstances in which
+you are placed.  Tell me then, whether I am right in saying that some
+opinions, and the opinions of some men only, are to be valued, and that
+other opinions, and the opinions of other men, are not to be valued.  I ask
+you whether I was right in maintaining this?",1,"Socrates refuses to abandon reasoned principles under the threat of imprisonment or death. The general commitment is relevant, but retaliation is not expressly considered.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q16,comparison,Compare Crito and Gorgias on whether it is right to do wrong in return.,4,plato_gorgias_jowett_gutenberg_1672__p01084,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And he who removes injustice can be in no danger of being
+treated unjustly: he alone can safely leave the honorarium to his
+pupils, if he be really able to make them good—am I not right? (Compare
+Protag.)",0,Concerns the safety of someone who removes injustice and whether a teacher can trust pupils to pay. It offers no principle about returning wrong for wrong.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,1,plato_charmides_jowett_gutenberg_1580__p00107,Charmides,UNVERIFIED_OR_MULTIPLE,That appears to me to be as you say.,0,An isolated expression of assent; neither the proposition nor the method of inquiry is recoverable here.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,2,plato_lysis_jowett_gutenberg_1579__p00379,Lysis,UNVERIFIED_OR_MULTIPLE,"Here, intending to revise the argument, I said: Can we point out any
+difference between the congenial and the like? For if that is possible,
+then I think, Lysis and Menexenus, there may be some sense in our
+argument about friendship. But if the congenial is only the like, how
+will you get rid of the other argument, of the uselessness of like to
+like in as far as they are like; for to say that what is useless is
+dear, would be absurd? Suppose, then, that we agree to distinguish
+between the congenial and the like--in the intoxication of argument,
+that may perhaps be allowed.",2,Revises the friendship argument by testing whether the congenial differs from the like and confronting an earlier objection about usefulness.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,3,plato_charmides_jowett_gutenberg_1580__p00270,Charmides,UNVERIFIED_OR_MULTIPLE,"Then wisdom or being wise appears to be not the knowledge of the things
+which we do or do not know, but only the knowledge that we know or do
+not know?",2,Distinguishes knowledge of things from awareness of whether one knows them. This gives a specific example of the self-knowledge inquiry in Charmides.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q17,comparison,What differences appear between Lysis and Charmides in Socratic inquiry?,4,plato_lysis_jowett_gutenberg_1579__p00049,Lysis,UNVERIFIED_OR_MULTIPLE,"That is a matter of dispute between us, he said.",0,Mentions a dispute without stating its subject or the method used to resolve it.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,1,plato_laches_jowett_gutenberg_1584__p00165,Laches,EXPLICIT_PASSAGE_LABEL,"LACHES: Why, surely courage is one thing, and wisdom another.",2,"Laches explicitly treats courage and wisdom as distinct. This is his objection, not Socrates' own position.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,2,plato_protagoras_jowett_gutenberg_1591__p00117,Protagoras,UNVERIFIED_OR_MULTIPLE,"You would not deny, then, that courage and wisdom are also parts of
+virtue?",1,Identifies courage and wisdom as parts of virtue but does not establish their relation or whether they are identical.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,3,plato_laches_jowett_gutenberg_1584__p00152,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: I think that I understand him; and he appears to me to mean
+that courage is a sort of wisdom.",2,"Socrates interprets the other speaker's view as courage being a kind of wisdom; this is an interpretation of that definition, not a final endorsement.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q18,comparison,Compare Protagoras with Laches on the relationship of courage and wisdom.,4,plato_protagoras_jowett_gutenberg_1591__p00328,Protagoras,UNVERIFIED_OR_MULTIPLE,"And those, I said, who are thus confident without knowledge are really
+not courageous, but mad; and in that case the wisest are also the most
+confident, and being the most confident are also the bravest, and upon
+that view again wisdom will be courage.",2,Distinguishes confidence without knowledge from courage and develops an argument toward identifying wisdom with courage.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",1,plato_crito_jowett_gutenberg_1657__p00062,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And it is true; but still I find with surprise that the old
+argument is unshaken as ever.  And I should like to know whether I may say
+the same of another proposition--that not life, but a good life, is to be
+chiefly valued?",0,"States the value of a good life and refers to an earlier argument, but does not reproduce an analogy or show how one is used.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",2,plato_euthyphro_jowett_gutenberg_1642__p00002,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Not in a suit, Euthyphro; impeachment is the word which the
+Athenians use.",0,Corrects a legal term from suit to impeachment; no argument by analogy is made.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",3,plato_crito_jowett_gutenberg_1657__p00034,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Dear Crito, your zeal is invaluable, if a right one; but if
+wrong, the greater the zeal the greater the danger; and therefore we ought
+to consider whether I shall or shall not do as you say.  For I am and
+always have been one of those natures who must be guided by reason,
+whatever the reason may be which upon reflection appears to me to be the
+best; and now that this chance has befallen me, I cannot repudiate my own
+words:  the principles which I have hitherto honoured and revered I still
+honour, and unless we can at once find other and better principles, I am
+certain not to agree with you; no, not even if the power of the multitude
+could inflict many more imprisonments, confiscations, deaths, frightening
+us like children with hobgoblin terrors (compare Apol.).  What will be the
+fairest way of considering the question?  Shall I return to your old
+argument about the opinions of men?--we were saying that some of them are
+to be regarded, and others not.  Now were we right in maintaining this
+before I was condemned?  And has the argument which was once good now
+proved to be talk for the sake of talking--mere childish nonsense?  That is
+what I want to consider with your help, Crito:--whether, under my present
+circumstances, the argument appears to be in any way different or not; and
+is to be allowed by me or disallowed.  That argument, which, as I believe,
+is maintained by many persons of authority, was to the effect, as I was
+saying, that the opinions of some men are to be regarded, and of other men
+not to be regarded.  Now you, Crito, are not going to die to-morrow--at
+least, there is no human probability of this, and therefore you are
+disinterested and not liable to be deceived by the circumstances in which
+you are placed.  Tell me then, whether I am right in saying that some
+opinions, and the opinions of some men only, are to be valued, and that
+other opinions, and the opinions of other men, are not to be valued.  I ask
+you whether I was right in maintaining this?",0,"Socrates compares popular threats to frightening children, but this is illustrative language rather than an analogy used to establish the philosophical conclusion. The main argument concerns consistency of principles.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q19,comparison,"In Euthyphro and Crito, how does Socrates use an argument by analogy?",4,plato_euthyphro_jowett_gutenberg_1642__p00217,Euthyphro,EXPLICIT_PASSAGE_LABEL,"EUTHYPHRO: That is an expression which you may use, if you like.",0,Permits a choice of expression without giving an analogy or argument.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,1,plato_gorgias_jowett_gutenberg_1672__p01047,Gorgias,EXPLICIT_PASSAGE_LABEL,CALLICLES: And what difference does that make?,0,An isolated question about an unspecified difference; no claim about rhetoric is present.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,2,plato_meno_jowett_gutenberg_1643__p00415,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And conversely, may not the art of which neither teachers nor
+disciples exist be assumed to be incapable of being taught?",0,"Offers a criterion for whether an art is teachable, but neither rhetoric nor its relationship to teaching is identified.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,3,plato_gorgias_jowett_gutenberg_1672__p01080,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: I would rather say, why talk of men who profess to be rulers,
+and declare that they are devoted to the improvement of the city, and
+nevertheless upon occasion declaim against the utter vileness of the
+city:—do you think that there is any difference between one and the
+other? My good friend, the sophist and the rhetorician, as I was saying
+to Polus, are the same, or nearly the same; but you ignorantly fancy
+that rhetoric is a perfect thing, and sophistry a thing to be despised;
+whereas the truth is, that sophistry is as much superior to rhetoric as
+legislation is to the practice of law, or gymnastic to medicine. The
+orators and sophists, as I am inclined to think, are the only class who
+cannot complain of the mischief ensuing to themselves from that which
+they teach others, without in the same breath accusing themselves of
+having done no good to those whom they profess to benefit. Is not this
+a fact?",2,Explicitly compares rhetoric with sophistry and criticizes rhetoricians who claim to improve people but complain of their pupils' conduct.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q20,comparison,What similarities and differences exist between Gorgias and Meno on rhetoric?,4,plato_meno_jowett_gutenberg_1643__p00355,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And if the truth of all things always existed in the soul,
+then the soul is immortal. Wherefore be of good cheer, and try to
+recollect what you do not know, or rather what you do not remember.",0,"Discusses recollection and the immortality of the soul, not rhetoric or its function.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q21,unscoped,What makes someone genuinely wise?,1,plato_charmides_jowett_gutenberg_1580__p00116,Charmides,UNVERIFIED_OR_MULTIPLE,What makes you think so? he said.,0,"An isolated request for a reason, with no account of wisdom.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q21,unscoped,What makes someone genuinely wise?,2,plato_gorgias_jowett_gutenberg_1672__p00038,Gorgias,UNVERIFIED_OR_MULTIPLE,"POLUS: What makes you say so, Socrates?",0,"Polus asks Socrates for his grounds, without identifying a claim about genuine wisdom.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q21,unscoped,What makes someone genuinely wise?,3,plato_protagoras_jowett_gutenberg_1591__p00151,Protagoras,UNVERIFIED_OR_MULTIPLE,And temperance makes them temperate?,0,A question about temperance; does not establish what makes a person wise.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q21,unscoped,What makes someone genuinely wise?,4,plato_meno_jowett_gutenberg_1643__p00373,Meno,EXPLICIT_PASSAGE_LABEL,SOCRATES: And virtue makes us good?,0,Asks whether virtue makes us good but offers no criterion of genuine wisdom.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q22,unscoped,Is courage merely fearlessness?,1,plato_laches_jowett_gutenberg_1584__p00199,Laches,EXPLICIT_PASSAGE_LABEL,"NICIAS: Why, Laches, I do not call animals or any other things which
+have no fear of dangers, because they are ignorant of them, courageous,
+but only fearless and senseless. Do you imagine that I should call
+little children courageous, which fear no dangers because they know
+none? There is a difference, to my way of thinking, between fearlessness
+and courage. I am of opinion that thoughtful courage is a quality
+possessed by very few, but that rashness and boldness, and fearlessness,
+which has no forethought, are very common qualities possessed by many
+men, many women, many children, many animals. And you, and men in
+general, call by the term 'courageous' actions which I call rash;--my
+courageous actions are wise actions.",2,"Nicias explicitly distinguishes thoughtful courage from unreflective fearlessness, using children and animals as counterexamples and describing courageous actions as wise.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q22,unscoped,Is courage merely fearlessness?,2,plato_laches_jowett_gutenberg_1584__p00102,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then you would not admit that sort of endurance to be
+courage--for it is not noble, but courage is noble?",1,"Rules out ignoble endurance as courage, suggesting a further requirement, but does not directly distinguish courage from fearlessness.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q22,unscoped,Is courage merely fearlessness?,3,plato_protagoras_jowett_gutenberg_1591__p00326,Protagoras,UNVERIFIED_OR_MULTIPLE,Then who are the courageous? Are they not the confident?,1,"Raises a link between courage and confidence. The passage gives no reason to accept or reject the identification, and confidence is not explicitly equated with fearlessness.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q22,unscoped,Is courage merely fearlessness?,4,plato_protagoras_jowett_gutenberg_1591__p00388,Protagoras,UNVERIFIED_OR_MULTIPLE,"Then, I said, if the pleasant is the good, nobody does anything under
+the idea or conviction that some other thing would be better and is also
+attainable, when he might do the better. And this inferiority of a man
+to himself is merely ignorance, as the superiority of a man to himself
+is wisdom.",0,Discusses ignorance and wisdom in choices between better and worse actions. It does not address courage or fearlessness.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q23,unscoped,Can virtue be taught?,1,plato_meno_jowett_gutenberg_1643__p00363,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then if virtue is knowledge, virtue will be taught?",2,Gives a central conditional answer: virtue is teachable if it is knowledge. It does not settle whether the condition holds.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q23,unscoped,Can virtue be taught?,2,plato_meno_jowett_gutenberg_1643__p00559,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: But if virtue is not taught, neither is virtue knowledge.",2,"States the converse reasoning that if virtue is not taught, it is not knowledge. This supplies a central link in the teachability argument, not a final verdict.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q23,unscoped,Can virtue be taught?,3,plato_meno_jowett_gutenberg_1643__p00499,Meno,EXPLICIT_PASSAGE_LABEL,SOCRATES: Then virtue cannot be taught?,1,"Raises the negative conclusion as a question, but supplies neither the grounds for it nor an explicit answer.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q23,unscoped,Can virtue be taught?,4,plato_meno_jowett_gutenberg_1643__p00479,Meno,UNVERIFIED_OR_MULTIPLE,Do you observe that here he seems to imply that virtue can be taught?,1,"Reports an implication that virtue can be taught, but the supporting words and reasoning are absent; it does not establish that conclusion.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q24,unscoped,Does popular approval determine justice?,1,plato_crito_jowett_gutenberg_1657__p00046,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  And if he disobeys and disregards the opinion and approval of
+the one, and regards the opinion of the many who have no understanding,
+will he not suffer evil?",1,Contrasts informed judgment with approval by an ignorant majority and suggests harm from following the latter. The link to justice is not stated in this extract.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q24,unscoped,Does popular approval determine justice?,2,plato_protagoras_jowett_gutenberg_1591__p00082,Protagoras,UNVERIFIED_OR_MULTIPLE,"Whichever you please, I said; you shall determine when you have heard
+the purpose of our visit.",0,"A procedural exchange about hearing the purpose of a visit, not justice or popular approval.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q24,unscoped,Does popular approval determine justice?,3,plato_gorgias_jowett_gutenberg_1672__p00738,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Well, if you are willing to proceed, determine this question
+for me:—There is something, I presume, which you would call knowledge?",0,Introduces a question about knowledge; does not connect majority opinion with justice.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q24,unscoped,Does popular approval determine justice?,4,plato_charmides_jowett_gutenberg_1580__p00256,Charmides,UNVERIFIED_OR_MULTIPLE,"This is what I mean, I replied: I will admit that there is a science of
+science;--can this do more than determine that of two things one is and
+the other is not science or knowledge?",0,Concerns whether a science of science can distinguish knowledge from nonknowledge. No proposition about public approval or justice is present.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q25,unscoped,What distinguishes belief from knowledge?,1,plato_gorgias_jowett_gutenberg_1672__p00139,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: No, indeed; and this again proves that knowledge and belief
+differ.",1,Affirms that knowledge and belief differ but omits the preceding argument that would explain the distinction.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q25,unscoped,What distinguishes belief from knowledge?,2,plato_euthyphro_jowett_gutenberg_1642__p00035,Euthyphro,EXPLICIT_PASSAGE_LABEL,"EUTHYPHRO: The best of Euthyphro, and that which distinguishes him,
+Socrates, from other men, is his exact knowledge of all such matters.
+What should I be good for without it?",0,Euthyphro claims exact knowledge without distinguishing it from belief.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q25,unscoped,What distinguishes belief from knowledge?,3,plato_gorgias_jowett_gutenberg_1672__p00143,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Shall we then assume two sorts of persuasion,—one which is
+the source of belief without knowledge, as the other is of knowledge?",2,Separates persuasion that yields belief without knowledge from persuasion that yields knowledge. It directly establishes that belief can exist without knowledge.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q25,unscoped,What distinguishes belief from knowledge?,4,plato_gorgias_jowett_gutenberg_1672__p00145,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And which sort of persuasion does rhetoric create in courts
+of law and other assemblies about the just and unjust, the sort of
+persuasion which gives belief without knowledge, or that which gives
+knowledge?",2,Applies the distinction between belief without knowledge and knowledge to rhetorical persuasion in courts and assemblies.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,1,plato_euthyphro_jowett_gutenberg_1642__p00094,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And the gods are in the same case, if as you assert they
+quarrel about just and unjust, and some of them say while others deny
+that injustice is done among them. For surely neither God nor man will
+ever venture to say that the doer of injustice is not to be punished?",0,Discusses whether injustice deserves punishment. It does not address retaliation by the person wronged or whether retaliatory wrongdoing is permissible.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,2,plato_gorgias_jowett_gutenberg_1672__p00607,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Is it not a fact that injustice, and the doing of injustice,
+is the greatest of evils?",1,Describes doing injustice as the greatest evil. This is a relevant moral premise but does not settle whether retaliation can be justified.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,3,plato_gorgias_jowett_gutenberg_1672__p00993,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And what do you say of doing injustice? Is the will only
+sufficient, and will that prevent him from doing injustice, or must he
+have provided himself with power and art; and if he have not studied
+and practised, will he be unjust still? Surely you might say,
+Callicles, whether you think that Polus and I were right in admitting
+the conclusion that no one does wrong voluntarily, but that all do
+wrong against their will?",0,"The issue is voluntary wrongdoing and the means of preventing injustice, not the legitimacy of returning an injury.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q26,unscoped,Is retaliating against injustice ever justified?,4,plato_protagoras_jowett_gutenberg_1591__p00406,Protagoras,UNVERIFIED_OR_MULTIPLE,"Very true, I said. But I want to know against what do you say that
+the courageous are ready to go--against dangers, believing them to be
+dangers, or not against dangers?",0,Asks whether courageous people knowingly face dangers; unrelated to the justification of retaliation.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,1,plato_protagoras_jowett_gutenberg_1591__p00253,Protagoras,UNVERIFIED_OR_MULTIPLE,"Yes, I said, I think so (at the same time I could not help fearing that
+there might be something in what he said). And you think otherwise?",0,"A qualified assent and request for disagreement, without an identifiable claim about definitions or shared features.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,2,plato_gorgias_jowett_gutenberg_1672__p00489,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And will not the patient suffer that which the agent does,
+and will not the suffering have the quality of the action? I mean, for
+example, that if a man strikes, there must be something which is
+stricken?",0,Uses striking as an example of the relation between action and suffering. It is not an argument for finding a common property in a definition.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,3,plato_meno_jowett_gutenberg_1643__p00050,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: I mean as I might say about anything; that a round, for
+example, is 'a figure' and not simply 'figure,' and I should adopt this
+mode of speaking, because there are other figures.",2,"Distinguishes a particular figure, the round, from figure in general because other figures exist. This directly explains why naming one instance is insufficient.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q27,unscoped,Why might a definition need to identify something common to examples?,4,plato_laches_jowett_gutenberg_1584__p00108,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Or, for example, if a man is a physician, and his son, or some
+patient of his, has inflammation of the lungs, and begs that he may be
+allowed to eat or drink something, and the other is firm and refuses; is
+that courage?",1,"Tests courage using a physician's refusal, a case outside the usual military setting. Useful for examining the range of examples, but does not state the need for a common feature.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,1,plato_protagoras_jowett_gutenberg_1591__p00233,Protagoras,UNVERIFIED_OR_MULTIPLE,"But you see, Socrates, said Callias, that Protagoras may fairly claim to
+speak in his own way, just as you claim to speak in yours.",0,"Callias defends a speaker's choice of manner of speaking, not a method for assessing expertise.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,2,plato_laches_jowett_gutenberg_1584__p00206,Laches,EXPLICIT_PASSAGE_LABEL,"LACHES: Then examine for yourself, Socrates.",0,"Laches invites Socrates to examine something, but neither the claim nor the method of examining expertise is specified.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,3,plato_gorgias_jowett_gutenberg_1672__p00666,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Ho! my philosopher, is that your line?",0,A rhetorical form of address; supplies no procedure or criterion for examining expertise.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q28,unscoped,How should a philosopher examine claims of expertise?,4,plato_charmides_jowett_gutenberg_1580__p00110,Charmides,UNVERIFIED_OR_MULTIPLE,"You monster! I said; this is what Critias, or some philosopher has told
+you.",0,"Suspects that an answer was borrowed from Critias or another philosopher, but does not explain how a claim to expertise should be examined.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,1,plato_charmides_jowett_gutenberg_1580__p00252,Charmides,UNVERIFIED_OR_MULTIPLE,"I do not doubt, I said, that a man will know himself, when he possesses
+that which has self-knowledge: but what necessity is there that, having
+this, he should know what he knows and what he does not know?",2,Questions whether possessing self-knowledge entails knowing what one knows and does not know. This directly tests a central implication of the proposed account of temperance.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,2,plato_charmides_jowett_gutenberg_1580__p00254,Charmides,UNVERIFIED_OR_MULTIPLE,"Very likely, I said; but I remain as stupid as ever; for still I fail to
+comprehend how this knowing what you know and do not know is the same as
+the knowledge of self.",2,"Explicitly challenges the identification of knowing one's knowledge and ignorance with knowing oneself. It bears on the self-knowledge account, though temperance is not named here.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,3,plato_charmides_jowett_gutenberg_1580__p00201,Charmides,UNVERIFIED_OR_MULTIPLE,"Then the wise or temperate man, and he only, will know himself, and be
+able to examine what he knows or does not know, and to see what others
+know and think that they know and do really know; and what they do not
+know, and fancy that they know, when they do not. No other person
+will be able to do this. And this is wisdom and temperance and
+self-knowledge--for a man to know what he knows, and what he does not
+know. That is your meaning?",2,"States the proposed identification of wisdom, temperance and self-knowledge as knowing what one knows and does not know. The closing question makes clear that this is an account under examination.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q29,unscoped,Is temperance best understood as self-knowledge?,4,plato_charmides_jowett_gutenberg_1580__p00249,Charmides,UNVERIFIED_OR_MULTIPLE,"But in the case of hearing and sight, or in the power of self-motion,
+and the power of heat to burn, this relation to self will be regarded
+as incredible by some, but perhaps not by others. And some great man,
+my friend, is wanted, who will satisfactorily determine for us, whether
+there is nothing which has an inherent property of relation to self,
+or some things only and not others; and whether in this class of
+self-related things, if there be such a class, that science which is
+called wisdom or temperance is included. I altogether distrust my own
+power of determining these matters: I am not certain whether there is
+such a science of science at all; and even if there be, I should not
+acknowledge this to be wisdom or temperance, until I can also see
+whether such a science would or would not do us any good; for I have an
+impression that temperance is a benefit and a good. And therefore, O son
+of Callaeschrus, as you maintain that temperance or wisdom is a science
+of science, and also of the absence of science, I will request you to
+show in the first place, as I was saying before, the possibility, and in
+the second place, the advantage, of such a science; and then perhaps you
+may satisfy me that you are right in your view of temperance.",2,"Questions whether a science of science is possible and whether it is beneficial, withholding acceptance of it as temperance until both are established.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q30,unscoped,What is the difference between persuasion and proof?,1,plato_protagoras_jowett_gutenberg_1591__p00140,Protagoras,UNVERIFIED_OR_MULTIPLE,"He replied, I cannot simply agree, Socrates, to the proposition that
+justice is holy and that holiness is just, for there appears to me to be
+a difference between them. But what matter? if you please I please; and
+let us assume, if you will I, that justice is holy, and that holiness is
+just.",0,The speaker provisionally grants a claim about justice and holiness despite disagreement. Neither persuasion nor proof is discussed or distinguished.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q30,unscoped,What is the difference between persuasion and proof?,2,plato_gorgias_jowett_gutenberg_1672__p00119,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And if any one asks us what sort of persuasion, and about
+what,—we shall answer, persuasion which teaches the quantity of odd and
+even; and we shall be able to show that all the other arts of which we
+were just now speaking are artificers of persuasion, and of what sort,
+and about what.",1,"Arithmetic is offered as an example of persuasion that teaches, showing that persuasion is not confined to rhetoric. Proof itself is not distinguished here.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q30,unscoped,What is the difference between persuasion and proof?,3,plato_gorgias_jowett_gutenberg_1672__p01047,Gorgias,EXPLICIT_PASSAGE_LABEL,CALLICLES: And what difference does that make?,0,The difference referred to is unspecified; neither persuasion nor proof is mentioned.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q30,unscoped,What is the difference between persuasion and proof?,4,plato_gorgias_jowett_gutenberg_1672__p00121,Gorgias,EXPLICIT_PASSAGE_LABEL,SOCRATES: Then rhetoric is not the only artificer of persuasion?,1,Asks whether arts other than rhetoric produce persuasion. Relevant to the scope of persuasion but not its distinction from proof.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,1,plato_crito_jowett_gutenberg_1657__p00051,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  Certainly there is, Socrates.",,The claim by Crito that Socrates is supposed to agree with is not identified. The retrieved replies cannot establish agreement on an unspecified point.,CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,2,plato_crito_jowett_gutenberg_1657__p00077,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  Surely not, Socrates.",,The claim by Crito that Socrates is supposed to agree with is not identified. The retrieved replies cannot establish agreement on an unspecified point.,CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,3,plato_crito_jowett_gutenberg_1657__p00025,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  What a singular dream, Socrates!",,The claim by Crito that Socrates is supposed to agree with is not identified. The retrieved replies cannot establish agreement on an unspecified point.,CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q31,ambiguous_followup,Does Socrates agree with Crito?,4,plato_crito_jowett_gutenberg_1657__p00089,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  Very good, Socrates.",,The claim by Crito that Socrates is supposed to agree with is not identified. The retrieved replies cannot establish agreement on an unspecified point.,CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q32,ambiguous_followup,Why does he say that?,1,plato_crito_jowett_gutenberg_1657__p00099,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  I have nothing to say, Socrates.",,The speaker meant by “he” and the statement meant by “that” are missing. Knowing the dialogue is Crito does not resolve either referent.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q32,ambiguous_followup,Why does he say that?,2,plato_crito_jowett_gutenberg_1657__p00009,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Then why did you sit and say nothing, instead of at once
+awakening me?",,The speaker meant by “he” and the statement meant by “that” are missing. Knowing the dialogue is Crito does not resolve either referent.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q32,ambiguous_followup,Why does he say that?,3,plato_crito_jowett_gutenberg_1657__p00060,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  Then, my friend, we must not regard what the many say of us:
+but what he, the one man who has understanding of just and unjust, will
+say, and what the truth will say.  And therefore you begin in error when
+you advise that we should regard the opinion of the many about just and
+unjust, good and evil, honorable and dishonorable.--'Well,' some one will
+say, 'but the many can kill us.'",,The speaker meant by “he” and the statement meant by “that” are missing. Knowing the dialogue is Crito does not resolve either referent.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q32,ambiguous_followup,Why does he say that?,4,plato_crito_jowett_gutenberg_1657__p00020,Crito,EXPLICIT_PASSAGE_LABEL,CRITO:  Yes; that is what the authorities say.,,The speaker meant by “he” and the statement meant by “that” are missing. Knowing the dialogue is Crito does not resolve either referent.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q33,ambiguous_followup,What does this imply?,1,plato_apology_jowett_gutenberg_1656__p00010,Apology,UNVERIFIED_OR_MULTIPLE,"This inquisition has led to my having many enemies of the worst and
+most dangerous kind, and has given occasion also to many calumnies. And
+I am called wise, for my hearers always imagine that I myself possess
+the wisdom which I find wanting in others: but the truth is, O men of
+Athens, that God only is wise; and by his answer he intends to show
+that the wisdom of men is worth little or nothing; he is not speaking
+of Socrates, he is only using my name by way of illustration, as if he
+said, He, O men, is the wisest, who, like Socrates, knows that his
+wisdom is in truth worth nothing. And so I go about the world, obedient
+to the god, and search and make enquiry into the wisdom of any one,
+whether citizen or stranger, who appears to be wise; and if he is not
+wise, then in vindication of the oracle I show him that he is not wise;
+and my occupation quite absorbs me, and I have no time to give either
+to any public matter of interest or to any concern of my own, but I am
+in utter poverty by reason of my devotion to the god.",,The proposition referred to by “this” is missing. The inherited Apology scope does not identify which claim or implication is being asked about.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q33,ambiguous_followup,What does this imply?,2,plato_apology_jowett_gutenberg_1656__p00006,Apology,UNVERIFIED_OR_MULTIPLE,"I dare say, Athenians, that some one among you will reply, “Yes,
+Socrates, but what is the origin of these accusations which are brought
+against you; there must have been something strange which you have been
+doing? All these rumours and this talk about you would never have
+arisen if you had been like other men: tell us, then, what is the cause
+of them, for we should be sorry to judge hastily of you.” Now I regard
+this as a fair challenge, and I will endeavour to explain to you the
+reason why I am called wise and have such an evil fame. Please to
+attend then. And although some of you may think that I am joking, I
+declare that I will tell you the entire truth. Men of Athens, this
+reputation of mine has come of a certain sort of wisdom which I
+possess. If you ask me what kind of wisdom, I reply, wisdom such as may
+perhaps be attained by man, for to that extent I am inclined to believe
+that I am wise; whereas the persons of whom I was speaking have a
+superhuman wisdom which I may fail to describe, because I have it not
+myself; and he who says that I have, speaks falsely, and is taking away
+my character. And here, O men of Athens, I must beg you not to
+interrupt me, even if I seem to say something extravagant. For the word
+which I will speak is not mine. I will refer you to a witness who is
+worthy of credit; that witness shall be the God of Delphi—he will tell
+you about my wisdom, if I have any, and of what sort it is. You must
+have known Chaerephon; he was early a friend of mine, and also a friend
+of yours, for he shared in the recent exile of the people, and returned
+with you. Well, Chaerephon, as you know, was very impetuous in all his
+doings, and he went to Delphi and boldly asked the oracle to tell him
+whether—as I was saying, I must beg you not to interrupt—he asked the
+oracle to tell him whether anyone was wiser than I was, and the Pythian
+prophetess answered, that there was no man wiser. Chaerephon is dead
+himself; but his brother, who is in court, will confirm the truth of
+what I am saying.",,The proposition referred to by “this” is missing. The inherited Apology scope does not identify which claim or implication is being asked about.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q33,ambiguous_followup,What does this imply?,3,plato_apology_jowett_gutenberg_1656__p00007,Apology,UNVERIFIED_OR_MULTIPLE,"Why do I mention this? Because I am going to explain to you why I have
+such an evil name. When I heard the answer, I said to myself, What can
+the god mean? and what is the interpretation of his riddle? for I know
+that I have no wisdom, small or great. What then can he mean when he
+says that I am the wisest of men? And yet he is a god, and cannot lie;
+that would be against his nature. After long consideration, I thought
+of a method of trying the question. I reflected that if I could only
+find a man wiser than myself, then I might go to the god with a
+refutation in my hand. I should say to him, “Here is a man who is wiser
+than I am; but you said that I was the wisest.” Accordingly I went to
+one who had the reputation of wisdom, and observed him—his name I need
+not mention; he was a politician whom I selected for examination—and
+the result was as follows: When I began to talk with him, I could not
+help thinking that he was not really wise, although he was thought wise
+by many, and still wiser by himself; and thereupon I tried to explain
+to him that he thought himself wise, but was not really wise; and the
+consequence was that he hated me, and his enmity was shared by several
+who were present and heard me. So I left him, saying to myself, as I
+went away: Well, although I do not suppose that either of us knows
+anything really beautiful and good, I am better off than he is,—for he
+knows nothing, and thinks that he knows; I neither know nor think that
+I know. In this latter particular, then, I seem to have slightly the
+advantage of him. Then I went to another who had still higher
+pretensions to wisdom, and my conclusion was exactly the same.
+Whereupon I made another enemy of him, and of many others besides him.",,The proposition referred to by “this” is missing. The inherited Apology scope does not identify which claim or implication is being asked about.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q33,ambiguous_followup,What does this imply?,4,plato_apology_jowett_gutenberg_1656__p00009,Apology,UNVERIFIED_OR_MULTIPLE,"At last I went to the artisans. I was conscious that I knew nothing at
+all, as I may say, and I was sure that they knew many fine things; and
+here I was not mistaken, for they did know many things of which I was
+ignorant, and in this they certainly were wiser than I was. But I
+observed that even the good artisans fell into the same error as the
+poets;—because they were good workmen they thought that they also knew
+all sorts of high matters, and this defect in them overshadowed their
+wisdom; and therefore I asked myself on behalf of the oracle, whether I
+would like to be as I was, neither having their knowledge nor their
+ignorance, or like them in both; and I made answer to myself and to the
+oracle that I was better off as I was.",,The proposition referred to by “this” is missing. The inherited Apology scope does not identify which claim or implication is being asked about.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,1,plato_crito_jowett_gutenberg_1657__p00016,Crito,EXPLICIT_PASSAGE_LABEL,"CRITO:  No, the ship has not actually arrived, but she will probably be
+here to-day, as persons who have come from Sunium tell me that they have
+left her there; and therefore to-morrow, Socrates, will be the last day of
+your life.",,"The original use of the name Crito is missing, so its referent cannot be determined. This is a source-name interpretation task rather than a philosophical-evidence question.",CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,2,plato_crito_jowett_gutenberg_1657__p00028,Crito,EXPLICIT_PASSAGE_LABEL,"SOCRATES:  But why, my dear Crito, should we care about the opinion of the
+many?  Good men, and they are the only persons who are worth considering,
+will think of these things truly as they occurred.",,"The original use of the name Crito is missing, so its referent cannot be determined. This is a source-name interpretation task rather than a philosophical-evidence question.",CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,3,plato_gorgias_jowett_gutenberg_1672__p00951,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Yes, I do; and what is the name which you would give to the
+effect of harmony and order in the soul? Try and discover a name for
+this as well as for the other.",,"The original use of the name Crito is missing, so its referent cannot be determined. This is a source-name interpretation task rather than a philosophical-evidence question.",CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q34,ambiguous_followup,Does the name Crito refer to a dialogue or a person here?,4,plato_crito_jowett_gutenberg_1657__p00037,Crito,EXPLICIT_PASSAGE_LABEL,CRITO:  Yes.,,"The original use of the name Crito is missing, so its referent cannot be determined. This is a source-name interpretation task rather than a philosophical-evidence question.",CONTEXT_REQUIRED_NOT_SCORED,LOCAL_DISCOURSE_DEPENDENCY,NOT_ASSESSABLE
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,1,plato_laches_jowett_gutenberg_1584__p00245,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then, Nicias, we have not discovered what courage is.",0,Socrates says no definition was found; Nicias' actual view is missing.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,2,plato_laches_jowett_gutenberg_1584__p00145,Laches,EXPLICIT_PASSAGE_LABEL,"NICIAS: I have been thinking, Socrates, that you and Laches are not
+defining courage in the right way; for you have forgotten an excellent
+saying which I have heard from your own lips.",1,"Nicias rejects the definitions offered by Socrates and Laches and appeals to a saying of Socrates, but does not yet explain his own account of courage.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,3,plato_laches_jowett_gutenberg_1584__p00205,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Yes, my sweet friend, but a great statesman is likely to have
+a great intelligence. And I think that the view which is implied in
+Nicias' definition of courage is worthy of examination.",1,Socrates says Nicias' definition is worth examining and mentions a statesman's intelligence. The actual definition and its relation to courage remain unstated.,CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q35,ambiguous_followup,What does Nicias think of courage?,4,plato_laches_jowett_gutenberg_1584__p00196,Laches,EXPLICIT_PASSAGE_LABEL,NICIAS: I think not.,0,Nicias disagrees with an unspecified proposition. His view of courage cannot be recovered from this reply.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q36,ambiguous_followup,Is that inference justified?,1,plato_meno_jowett_gutenberg_1643__p00037,Meno,EXPLICIT_PASSAGE_LABEL,MENO: Such is the inference.,,"The inference and its premises are not supplied. Without them, the retrieved material cannot be assessed for whether the inference is justified.",CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q36,ambiguous_followup,Is that inference justified?,2,plato_meno_jowett_gutenberg_1643__p00378,Meno,EXPLICIT_PASSAGE_LABEL,MENO: That is the only inference.,,"The inference and its premises are not supplied. Without them, the retrieved material cannot be assessed for whether the inference is justified.",CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q36,ambiguous_followup,Is that inference justified?,3,plato_meno_jowett_gutenberg_1643__p00048,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Would you say 'virtue,' Meno, or 'a virtue'?",,"The inference and its premises are not supplied. Without them, the retrieved material cannot be assessed for whether the inference is justified.",CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q36,ambiguous_followup,Is that inference justified?,4,plato_meno_jowett_gutenberg_1643__p00363,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then if virtue is knowledge, virtue will be taught?",,"The inference and its premises are not supplied. Without them, the retrieved material cannot be assessed for whether the inference is justified.",CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,1,plato_laches_jowett_gutenberg_1584__p00016,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: What, Lysimachus, are you going to accept the opinion of the
+majority?",1,"Socrates questions acceptance of majority opinion. This illustrates scrutiny of the majority, but cannot settle whether Plato always criticizes it.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,2,plato_laches_jowett_gutenberg_1584__p00018,Laches,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And would you do so too, Melesias? If you were deliberating
+about the gymnastic training of your son, would you follow the advice of
+the majority of us, or the opinion of the one who had been trained and
+exercised under a skilful master?",2,"The example of a trained gymnastic adviser gives a concrete reason to prefer expertise to majority opinion in a particular decision. It supports a qualified account of criticism of the majority, not a universal claim about Plato.",CALIBRATED_REVIEW_COMPLETED,NONE,MEDIUM
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,3,plato_gorgias_jowett_gutenberg_1672__p00195,Gorgias,EXPLICIT_PASSAGE_LABEL,SOCRATES: And must not the just man always desire to do what is just?,0,"The word always refers to a just person's desire to act justly, not to Plato's treatment of majority opinion.",CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q37,ambiguous_followup,Does Plato always criticize the majority?,4,plato_protagoras_jowett_gutenberg_1591__p00415,Protagoras,UNVERIFIED_OR_MULTIPLE,That is true; and to that opinion I shall always adhere.,0,An unspecified opinion is endorsed; no majority or criticism of majority opinion is identified.,CALIBRATED_REVIEW_COMPLETED,NONE,HIGH
+phase1_q38,ambiguous_followup,What about his next objection?,1,plato_gorgias_jowett_gutenberg_1672__p00801,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Does not a man cease from his thirst and from his pleasure in
+drinking at the same time?",,The person referred to by “his” and the preceding objection are unspecified. A Gorgias source constraint alone cannot identify the next objection.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q38,ambiguous_followup,What about his next objection?,2,plato_gorgias_jowett_gutenberg_1672__p00527,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then he who is punished is delivered from the evil of his
+soul?",,The person referred to by “his” and the preceding objection are unspecified. A Gorgias source constraint alone cannot identify the next objection.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q38,ambiguous_followup,What about his next objection?,3,plato_gorgias_jowett_gutenberg_1672__p00623,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then rhetoric is of no use to us, Polus, in helping a man to
+excuse his own injustice, that of his parents or friends, or children
+or country; but may be of use to any one who holds that instead of
+excusing he ought to accuse—himself above all, and in the next degree
+his family or any of his friends who may be doing wrong; he should
+bring to light the iniquity and not conceal it, that so the wrong-doer
+may suffer and be made whole; and he should even force himself and
+others not to shrink, but with closed eyes like brave men to let the
+physician operate with knife or searing iron, not regarding the pain,
+in the hope of attaining the good and the honourable; let him who has
+done things worthy of stripes, allow himself to be scourged, if of
+bonds, to be bound, if of a fine, to be fined, if of exile, to be
+exiled, if of death, to die, himself being the first to accuse himself
+and his own relations, and using rhetoric to this end, that his and
+their unjust actions may be made manifest, and that they themselves may
+be delivered from injustice, which is the greatest evil. Then, Polus,
+rhetoric would indeed be useful. Do you say “Yes” or “No” to that?",,The person referred to by “his” and the preceding objection are unspecified. A Gorgias source constraint alone cannot identify the next objection.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q38,ambiguous_followup,What about his next objection?,4,plato_gorgias_jowett_gutenberg_1672__p00961,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: For in my opinion there is no profit in a man’s life if his
+body is in an evil plight—in that case his life also is evil: am I not
+right?",,The person referred to by “his” and the preceding objection are unspecified. A Gorgias source constraint alone cannot identify the next objection.,CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,1,plato_euthyphro_jowett_gutenberg_1642__p00212,Euthyphro,EXPLICIT_PASSAGE_LABEL,SOCRATES: Is not the right way of asking to ask of them what we want?,,"The speaker, original response and intended meaning of “elsewhere” are missing. Restricting retrieval to Euthyphro may also miss a cross-dialogue comparison; this is a query-design limitation, not a relevance failure.",CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,2,plato_euthyphro_jowett_gutenberg_1642__p00184,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Good: but I must still ask what is this attention to the gods
+which is called piety?",,"The speaker, original response and intended meaning of “elsewhere” are missing. Restricting retrieval to Euthyphro may also miss a cross-dialogue comparison; this is a query-design limitation, not a relevance failure.",CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,3,plato_euthyphro_jowett_gutenberg_1642__p00050,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Remember that I did not ask you to give me two or three
+examples of piety, but to explain the general idea which makes all pious
+things to be pious. Do you not recollect that there was one idea which
+made the impious impious, and the pious pious?",,"The speaker, original response and intended meaning of “elsewhere” are missing. Restricting retrieval to Euthyphro may also miss a cross-dialogue comparison; this is a query-design limitation, not a relevance failure.",CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q39,ambiguous_followup,How does he respond elsewhere?,4,plato_euthyphro_jowett_gutenberg_1642__p00084,Euthyphro,EXPLICIT_PASSAGE_LABEL,"SOCRATES: Then, my friend, I remark with surprise that you have not
+answered the question which I asked. For I certainly did not ask you
+to tell me what action is both pious and impious: but now it would seem
+that what is loved by the gods is also hated by them. And therefore,
+Euthyphro, in thus chastising your father you may very likely be doing
+what is agreeable to Zeus but disagreeable to Cronos or Uranus, and what
+is acceptable to Hephaestus but unacceptable to Here, and there may be
+other gods who have similar differences of opinion.",,"The speaker, original response and intended meaning of “elsewhere” are missing. Restricting retrieval to Euthyphro may also miss a cross-dialogue comparison; this is a query-design limitation, not a relevance failure.",CONTEXT_REQUIRED_NOT_SCORED,ANAPHORA_DEIXIS,NOT_ASSESSABLE
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,1,plato_meno_jowett_gutenberg_1643__p00237,Meno,EXPLICIT_PASSAGE_LABEL,"SOCRATES: But does not this line become doubled if we add another such
+line here?",,The original argument and the example to be added are not identified. It is therefore impossible to assess whether the example strengthens the argument.,CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,2,plato_gorgias_jowett_gutenberg_1672__p00652,Gorgias,EXPLICIT_PASSAGE_LABEL,"SOCRATES: And do you mean by the better the same as the superior? for I
+could not make out what you were saying at the time—whether you meant
+by the superior the stronger, and that the weaker must obey the
+stronger, as you seemed to imply when you said that great cities attack
+small ones in accordance with natural right, because they are superior
+and stronger, as though the superior and stronger and better were the
+same; or whether the better may be also the inferior and weaker, and
+the superior the worse, or whether better is to be defined in the same
+way as superior:—this is the point which I want to have cleared up. Are
+the superior and better and stronger the same or different?",,The original argument and the example to be added are not identified. It is therefore impossible to assess whether the example strengthens the argument.,CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,3,plato_protagoras_jowett_gutenberg_1591__p00145,Protagoras,UNVERIFIED_OR_MULTIPLE,"Well, I said, as you appear to have a difficulty about this, let us take
+another of the examples which you mentioned instead. Do you admit the
+existence of folly?",,The original argument and the example to be added are not identified. It is therefore impossible to assess whether the example strengthens the argument.,CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE
+phase1_q40,ambiguous_followup,Does the argument become stronger with another example?,4,plato_charmides_jowett_gutenberg_1580__p00117,Charmides,UNVERIFIED_OR_MULTIPLE,"Because, I said, he who uttered them seems to me to have meant one
+thing, and said another. Is the scribe, for example, to be regarded as
+doing nothing when he reads or writes?",,The original argument and the example to be added are not identified. It is therefore impossible to assess whether the example strengthens the argument.,CONTEXT_REQUIRED_NOT_SCORED,ARGUMENT_DEPENDENCY,NOT_ASSESSABLE

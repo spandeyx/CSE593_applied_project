@@ -1,0 +1,64 @@
+{
+  "arms": [
+    "BF16_000",
+    "BF16_100",
+    "NF4_000",
+    "NF4_100"
+  ],
+  "assistant_turns": 232,
+  "code_hashes": {
+    "recovery_common.py": "4e8caa35a74df7ced06e4510540c26e9956f3b53533d24b1761ad74f291e52b1",
+    "recovery_inference.py": "e3a3ebcc6026fe45deda0bd7cb922f1c8d0b9688fb69a5aec0b23ed3ea8685ca",
+    "recovery_score.py": "ce7d5060fa615c5a8bf2e33eee12e593f15f8c4f7dba2e20554a6d6b06925cc6",
+    "recovery_spec.json": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67"
+  },
+  "empty_responses": 0,
+  "files": {
+    "PRIVATE_arm_mapping.jsonl": "42899820c57ab4a307bdfcc4488665b9313dec1d43478666629c255dc0a6a9bb",
+    "blinded_review.jsonl": "07cea150d06efcacbebfe20be8ff06755959652fc80eb618a96d94799fe3f39a",
+    "raw_transcripts.jsonl": "551611e8365d3d55efce4b5d0325fbc14dfa0b31833d21d6ca83ecf1cfa01c7d",
+    "run_metadata.json": "86326b80706c8528feef969a7a8aacb04cd3b23b0cefa43f9a8cc7f81392d478"
+  },
+  "finished_utc": "2026-11-29T21:38:22.637304+00:00",
+  "generation_limits": 21,
+  "lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "parent": null,
+  "precision": null,
+  "probe_report": {
+    "BF16": {
+      "full_max_abs_delta": 25.125,
+      "scaled_layers": 252,
+      "zero_max_abs_delta": 0.0
+    },
+    "BF16_000": 0.0,
+    "BF16_100": 25.125,
+    "NF4": {
+      "full_max_abs_delta": 25.875,
+      "scaled_layers": 252,
+      "zero_max_abs_delta": 0.0
+    },
+    "NF4_000": 0.0,
+    "NF4_100": 25.875
+  },
+  "scenarios": 100,
+  "spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "stage": "precision",
+  "status": "RECOVERY_GENERATED_NOT_SCORED"
+}

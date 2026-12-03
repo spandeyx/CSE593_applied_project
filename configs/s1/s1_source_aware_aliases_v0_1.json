@@ -1,0 +1,5 @@
+{
+  "version": "S1_SOURCE_AWARE_BM25_V0_1",
+  "aliases": [],
+  "notes": "Intentionally empty: indexed work titles are authoritative; reviewed aliases may be added only in a NEW version with evaluation. No work-specific special cases."
+}

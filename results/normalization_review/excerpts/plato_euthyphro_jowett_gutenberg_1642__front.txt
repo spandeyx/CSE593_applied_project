@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: EUTHYPHRO
+000009: 
+000010: By Plato
+000011: 
+000012: 
+000013: Translated by Benjamin Jowett
+000014: 
+000015: 
+000016: 
+000017: 
+000018: INTRODUCTION.
+000019: 
+000020: In the Meno, Anytus had parted from Socrates with the significant words:
+000021: 'That in any city, and particularly in the city of Athens, it is easier
+000022: to do men harm than to do them good;' and Socrates was anticipating
+000023: another opportunity of talking with him. In the Euthyphro, Socrates is
+000024: awaiting his trial for impiety. But before the trial begins, Plato would
+000025: like to put the world on their trial, and convince them of ignorance in
+000026: that very matter touching which Socrates is accused. An incident which
+000027: may perhaps really have occurred in the family of Euthyphro, a
+000028: learned Athenian diviner and soothsayer, furnishes the occasion of the
+000029: discussion.
+000030: 
+000031: This Euthyphro and Socrates are represented as meeting in the porch of
+000032: the King Archon. (Compare Theaet.) Both have legal business in hand.
+000033: Socrates is defendant in a suit for impiety which Meletus has brought
+000034: against him (it is remarked by the way that he is not a likely man
+000035: himself to have brought a suit against another); and Euthyphro too is
+000036: plaintiff in an action for murder, which he has brought against his
+000037: own father. The latter has originated in the following manner:--A poor
+000038: dependant of the family had slain one of their domestic slaves in Naxos.
+000039: The guilty person was bound and thrown into a ditch by the command of
+000040: Euthyphro's father, who sent to the interpreters of religion at Athens
+000041: to ask what should be done with him. Before the messenger came back the
+000042: criminal had died from hunger and exposure.
+000043: 
+000044: This is the origin of the charge of murder which Euthyphro brings
+000045: against his father. Socrates is confident that before he could have
+000046: undertaken the responsibility of such a prosecution, he must have been
+000047: perfectly informed of the nature of piety and impiety; and as he is
+000048: going to be tried for impiety himself, he thinks that he cannot do
+000049: better than learn of Euthyphro (who will be admitted by everybody,
+000050: including the judges, to be an unimpeachable authority) what piety is,
+000051: and what is impiety. What then is piety?
+000052: 
+000053: Euthyphro, who, in the abundance of his knowledge, is very willing to
+000054: undertake all the responsibility, replies: That piety is doing as I do,
+000055: prosecuting your father (if he is guilty) on a charge of murder; doing
+000056: as the gods do--as Zeus did to Cronos, and Cronos to Uranus.
+000057: 
+000058: Socrates has a dislike to these tales of mythology, and he fancies that
+000059: this dislike of his may be the reason why he is charged with impiety.
+000060: 'Are they really true?' 'Yes, they are;' and Euthyphro will gladly tell
+000061: Socrates some more of them. But Socrates would like first of all to have
+000062: a more satisfactory answer to the question, 'What is piety?' 'Doing as
+000063: I do, charging a father with murder,' may be a single instance of piety,
+000064: but can hardly be regarded as a general definition.
+000065: 
+000066: Euthyphro replies, that 'Piety is what is dear to the gods, and impiety
+000067: is what is not dear to them.' But may there not be differences of
+000068: opinion, as among men, so also among the gods? Especially, about good
+000069: and evil, which have no fixed rule; and these are precisely the sort of
+000070: differences which give rise to quarrels. And therefore what may be dear
+000071: to one god may not be dear to another, and the same action may be both
+000072: pious and impious; e.g. your chastisement of your father, Euthyphro, may
+000073: be dear or pleasing to Zeus (who inflicted a similar chastisement on his
+000074: own father), but not equally pleasing to Cronos or Uranus (who suffered
+000075: at the hands of their sons).
+000076: 
+000077: Euthyphro answers that there is no difference of opinion, either among
+000078: gods or men, as to the propriety of punishing a murderer. Yes, rejoins
+000079: Socrates, when they know him to be a murderer; but you are assuming the
+000080: point at issue. If all the circumstances of the case are considered, are
+000081: you able to show that your father was guilty of murder, or that all the
+000082: gods are agreed in approving of our prosecution of him? And must you
+000083: not allow that what is hated by one god may be liked by another? Waiving
+000084: this last, however, Socrates proposes to amend the definition, and
+000085: say that 'what all the gods love is pious, and what they all hate is
+000086: impious.' To this Euthyphro agrees.
+000087: 
+000088: Socrates proceeds to analyze the new form of the definition. He shows
+000089: that in other cases the act precedes the state; e.g. the act of being
+000090: carried, loved, etc. precedes the state of being carried, loved, etc.,
+000091: and therefore that which is dear to the gods is dear to the gods because
+000092: it is first loved of them, not loved of them because it is dear to them.
+000093: But the pious or holy is loved by the gods because it is pious or holy,
+000094: which is equivalent to saying, that it is loved by them because it is
+000095: dear to them. Here then appears to be a contradiction,--Euthyphro has
+000096: been giving an attribute or accident of piety only, and not the essence.
+000097: Euthyphro acknowledges himself that his explanations seem to walk
+000098: away or go round in a circle, like the moving figures of Daedalus, the
+000099: ancestor of Socrates, who has communicated his art to his descendants.
+000100: 
+000101: Socrates, who is desirous of stimulating the indolent intelligence of
+000102: Euthyphro, raises the question in another manner: 'Is all the pious
+000103: just?' 'Yes.' 'Is all the just pious?' 'No.' 'Then what part of justice
+000104: is piety?' Euthyphro replies that piety is that part of justice which
+000105: 'attends' to the gods, as there is another part of justice which
+000106: 'attends' to men. But what is the meaning of 'attending' to the gods?
+000107: The word 'attending,' when applied to dogs, horses, and men, implies
+000108: that in some way they are made better. But how do pious or holy acts
+000109: make the gods any better? Euthyphro explains that he means by pious
+000110: acts, acts of service or ministration. Yes; but the ministrations of the
+000111: husbandman, the physician, and the builder have an end. To what end do
+000112: we serve the gods, and what do we help them to accomplish? Euthyphro
+000113: replies, that all these difficult questions cannot be resolved in a
+000114: short time; and he would rather say simply that piety is knowing how to
+000115: please the gods in word and deed, by prayers and sacrifices. In other
+000116: words, says Socrates, piety is 'a science of asking and giving'--asking
+000117: what we want and giving what they want; in short, a mode of doing
+000118: business between gods and men. But although they are the givers of all
+000119: good, how can we give them any good in return? 'Nay, but we give them
+000120: honour.' Then we give them not what is beneficial, but what is pleasing
+000121: or dear to them; and this is the point which has been already disproved.
+000122: 
+000123: Socrates, although weary of the subterfuges and evasions of Euthyphro,
+000124: remains unshaken in his conviction that he must know the nature of
+000125: piety, or he would never have prosecuted his old father. He is still
+000126: hoping that he will condescend to instruct him. But Euthyphro is in a
+000127: hurry and cannot stay. And Socrates' last hope of knowing the nature
+000128: of piety before he is prosecuted for impiety has disappeared. As in the
+000129: Euthydemus the irony is carried on to the end.
+000130: 
+000131: The Euthyphro is manifestly designed to contrast the real nature of
+000132: piety and impiety with the popular conceptions of them. But when the
+000133: popular conceptions of them have been overthrown, Socrates does not
+000134: offer any definition of his own: as in the Laches and Lysis, he prepares
+000135: the way for an answer to the question which he has raised; but true to
+000136: his own character, refuses to answer himself.
+000137: 
+000138: Euthyphro is a religionist, and is elsewhere spoken of, if he be the
+000139: same person, as the author of a philosophy of names, by whose 'prancing
+000140: steeds' Socrates in the Cratylus is carried away. He has the conceit and
+000141: self-confidence of a Sophist; no doubt that he is right in prosecuting
+000142: his father has ever entered into his mind. Like a Sophist too, he is
+000143: incapable either of framing a general definition or of following the
+000144: course of an argument. His wrong-headedness, one-sidedness, narrowness,
+000145: positiveness, are characteristic of his priestly office. His failure
+000146: to apprehend an argument may be compared to a similar defect which
+000147: is observable in the rhapsode Ion. But he is not a bad man, and he is
+000148: friendly to Socrates, whose familiar sign he recognizes with interest.
+000149: Though unable to follow him he is very willing to be led by him, and
+000150: eagerly catches at any suggestion which saves him from the trouble
+000151: of thinking. Moreover he is the enemy of Meletus, who, as he says, is
+000152: availing himself of the popular dislike to innovations in religion in
+000153: order to injure Socrates; at the same time he is amusingly confident
+000154: that he has weapons in his own armoury which would be more than a match
+000155: for him. He is quite sincere in his prosecution of his father, who has
+000156: accidentally been guilty of homicide, and is not wholly free from blame.
+000157: To purge away the crime appears to him in the light of a duty, whoever
+000158: may be the criminal.
+000159: 
+000160: Thus begins the contrast between the religion of the letter, or of the
+000161: narrow and unenlightened conscience, and the higher notion of religion
+000162: which Socrates vainly endeavours to elicit from him. 'Piety is doing
+000163: as I do' is the idea of religion which first occurs to him, and to many
+000164: others who do not say what they think with equal frankness. For men are
+000165: not easily persuaded that any other religion is better than their own;
+000166: or that other nations, e.g. the Greeks in the time of Socrates, were
+000167: equally serious in their religious beliefs and difficulties. The chief
+000168: difference between us and them is, that they were slowly learning what
+000169: we are in process of forgetting. Greek mythology hardly admitted of the
+000170: distinction between accidental homicide and murder: that the pollution
+000171: of blood was the same in both cases is also the feeling of the Athenian
+000172: diviner. He had not as yet learned the lesson, which philosophy was
+000173: teaching, that Homer and Hesiod, if not banished from the state, or
+000174: whipped out of the assembly, as Heracleitus more rudely proposed, at any
+000175: rate were not to be appealed to as authorities in religion; and he is
+000176: ready to defend his conduct by the examples of the gods. These are the
+000177: very tales which Socrates cannot abide; and his dislike of them, as he
+000178: suspects, has branded him with the reputation of impiety. Here is one
+000179: answer to the question, 'Why Socrates was put to death,' suggested by
+000180: the way. Another is conveyed in the words, 'The Athenians do not care
+000181: about any man being thought wise until he begins to make other men wise;
+000182: and then for some reason or other they are angry:' which may be said to
+000183: be the rule of popular toleration in most other countries, and not at
+000184: Athens only. In the course of the argument Socrates remarks that the
+000185: controversial nature of morals and religion arises out of the difficulty
+000186: of verifying them. There is no measure or standard to which they can be
+000187: referred.
+000188: 
+000189: The next definition, 'Piety is that which is loved of the gods,' is
+000190: shipwrecked on a refined distinction between the state and the act,
+000191: corresponding respectively to the adjective (philon) and the participle
+000192: (philoumenon), or rather perhaps to the participle and the verb
+000193: (philoumenon and phileitai). The act is prior to the state (as in
+000194: Aristotle the energeia precedes the dunamis); and the state of being
+000195: loved is preceded by the act of being loved. But piety or holiness is
+000196: preceded by the act of being pious, not by the act of being loved; and
+000197: therefore piety and the state of being loved are different. Through such
+000198: subtleties of dialectic Socrates is working his way into a deeper region
+000199: of thought and feeling. He means to say that the words 'loved of the
+000200: gods' express an attribute only, and not the essence of piety.
+000201: 
+000202: Then follows the third and last definition, 'Piety is a part of
+000203: justice.' Thus far Socrates has proceeded in placing religion on a
+000204: moral foundation. He is seeking to realize the harmony of religion and
+000205: morality, which the great poets Aeschylus, Sophocles, and Pindar had
+000206: unconsciously anticipated, and which is the universal want of all men.
+000207: To this the soothsayer adds the ceremonial element, 'attending upon the
+000208: gods.' When further interrogated by Socrates as to the nature of
+000209: this 'attention to the gods,' he replies, that piety is an affair of
+000210: business, a science of giving and asking, and the like. Socrates points
+000211: out the anthropomorphism of these notions, (compare Symp.; Republic;
+000212: Politicus.) But when we expect him to go on and show that the true
+000213: service of the gods is the service of the spirit and the co-operation
+000214: with them in all things true and good, he stops short; this was a lesson
+000215: which the soothsayer could not have been made to understand, and which
+000216: every one must learn for himself.
+000217: 
+000218: There seem to be altogether three aims or interests in this little
+000219: Dialogue: (1) the dialectical development of the idea of piety; (2) the
+000220: antithesis of true and false religion, which is carried to a certain
+000221: extent only; (3) the defence of Socrates.
+000222: 
+000223: The subtle connection with the Apology and the Crito; the holding back
+000224: of the conclusion, as in the Charmides, Lysis, Laches, Protagoras, and
+000225: other Dialogues; the deep insight into the religious world; the dramatic
+000226: power and play of the two characters; the inimitable irony, are reasons
+000227: for believing that the Euthyphro is a genuine Platonic writing. The
+000228: spirit in which the popular representations of mythology are denounced
+000229: recalls Republic II. The virtue of piety has been already mentioned
+000230: as one of five in the Protagoras, but is not reckoned among the four
+000231: cardinal virtues of Republic IV. The figure of Daedalus has occurred in
+000232: the Meno; that of Proteus in the Euthydemus and Io. The kingly science
+000233: has already appeared in the Euthydemus, and will reappear in the
+000234: Republic and Statesman. But neither from these nor any other indications
+000235: of similarity or difference, and still less from arguments respecting
+000236: the suitableness of this little work to aid Socrates at the time of his
+000237: trial or the reverse, can any evidence of the date be obtained.
+000238: 
+000239: 
+000240: 
+000241: 
+000242: EUTHYPHRO
+000243: 
+000244: 
+000245: PERSONS OF THE DIALOGUE: Socrates, Euthyphro.
+000246: 
+000247: SCENE: The Porch of the King Archon.
+000248: 
+000249: 
+000250: EUTHYPHRO: Why have you left the Lyceum, Socrates? and what are you
+000251: doing in the Porch of the King Archon? Surely you cannot be concerned in
+000252: a suit before the King, like myself?
+000253: 
+000254: SOCRATES: Not in a suit, Euthyphro; impeachment is the word which the
+000255: Athenians use.
+000256: 
+000257: EUTHYPHRO: What! I suppose that some one has been prosecuting you, for I
+000258: cannot believe that you are the prosecutor of another.
+000259: 
+000260: SOCRATES: Certainly not.
+000261: 
+000262: EUTHYPHRO: Then some one else has been prosecuting you?
+000263: 
+000264: SOCRATES: Yes.
+000265: 
+000266: EUTHYPHRO: And who is he?
+000267: 
+000268: SOCRATES: A young man who is little known, Euthyphro; and I hardly know
+000269: him: his name is Meletus, and he is of the deme of Pitthis. Perhaps you
+000270: may remember his appearance; he has a beak, and long straight hair, and
+000271: a beard which is ill grown.
+000272: 
+000273: EUTHYPHRO: No, I do not remember him, Socrates. But what is the charge
+000274: which he brings against you?
+000275: 
+000276: SOCRATES: What is the charge? Well, a very serious charge, which shows
+000277: a good deal of character in the young man, and for which he is certainly
+000278: not to be despised. He says he knows how the youth are corrupted and
+000279: who are their corruptors. I fancy that he must be a wise man, and seeing
+000280: that I am the reverse of a wise man, he has found me out, and is going
+000281: to accuse me of corrupting his young friends. And of this our mother the
+000282: state is to be the judge. Of all our political men he is the only one
+000283: who seems to me to begin in the right way, with the cultivation of
+000284: virtue in youth; like a good husbandman, he makes the young shoots his
+000285: first care, and clears away us who are the destroyers of them. This is
+000286: only the first step; he will afterwards attend to the elder branches;
+000287: and if he goes on as he has begun, he will be a very great public
+000288: benefactor.
+000289: 
+000290: EUTHYPHRO: I hope that he may; but I rather fear, Socrates, that the
+000291: opposite will turn out to be the truth. My opinion is that in attacking
+000292: you he is simply aiming a blow at the foundation of the state. But in
+000293: what way does he say that you corrupt the young?
+000294: 
+000295: SOCRATES: He brings a wonderful accusation against me, which at first
+000296: hearing excites surprise: he says that I am a poet or maker of gods, and
+000297: that I invent new gods and deny the existence of old ones; this is the
+000298: ground of his indictment.
+000299: 
+000300: EUTHYPHRO: I understand, Socrates; he means to attack you about the
+000301: familiar sign which occasionally, as you say, comes to you. He thinks
+000302: that you are a neologian, and he is going to have you up before the
+000303: court for this. He knows that such a charge is readily received by the
+000304: world, as I myself know too well; for when I speak in the assembly about
+000305: divine things, and foretell the future to them, they laugh at me and
+000306: think me a madman. Yet every word that I say is true. But they are
+000307: jealous of us all; and we must be brave and go at them.
+000308: 
+000309: SOCRATES: Their laughter, friend Euthyphro, is not a matter of much
+000310: consequence. For a man may be thought wise; but the Athenians, I
+000311: suspect, do not much trouble themselves about him until he begins to
+000312: impart his wisdom to others, and then for some reason or other, perhaps,
+000313: as you say, from jealousy, they are angry.
+000314: 
+000315: EUTHYPHRO: I am never likely to try their temper in this way.
+000316: 
+000317: SOCRATES: I dare say not, for you are reserved in your behaviour, and
+000318: seldom impart your wisdom. But I have a benevolent habit of pouring out
+000319: myself to everybody, and would even pay for a listener, and I am afraid
+000320: that the Athenians may think me too talkative. Now if, as I was saying,
+000321: they would only laugh at me, as you say that they laugh at you, the
+000322: time might pass gaily enough in the court; but perhaps they may be in
+000323: earnest, and then what the end will be you soothsayers only can predict.
+000324: 
+000325: EUTHYPHRO: I dare say that the affair will end in nothing, Socrates, and
+000326: that you will win your cause; and I think that I shall win my own.
+000327: 
+000328: SOCRATES: And what is your suit, Euthyphro? are you the pursuer or the
+000329: defendant?
+000330: 
+000331: EUTHYPHRO: I am the pursuer.
+000332: 
+000333: SOCRATES: Of whom?
+000334: 
+000335: EUTHYPHRO: You will think me mad when I tell you.
+000336: 
+000337: SOCRATES: Why, has the fugitive wings?
+000338: 
+000339: EUTHYPHRO: Nay, he is not very volatile at his time of life.
+000340: 
+000341: SOCRATES: Who is he?
+000342: 
+000343: EUTHYPHRO: My father.
+000344: 
+000345: SOCRATES: Your father! my good man?
+000346: 
+000347: EUTHYPHRO: Yes.
+000348: 
+000349: SOCRATES: And of what is he accused?
+000350: 
+000351: EUTHYPHRO: Of murder, Socrates.
+000352: 
+000353: SOCRATES: By the powers, Euthyphro! how little does the common herd know
+000354: of the nature of right and truth. A man must be an extraordinary man,
+000355: and have made great strides in wisdom, before he could have seen his way
+000356: to bring such an action.
+000357: 
+000358: EUTHYPHRO: Indeed, Socrates, he must.
+000359: 
+000360: SOCRATES: I suppose that the man whom your father murdered was one of
+000361: your relatives--clearly he was; for if he had been a stranger you would
+000362: never have thought of prosecuting him.
+000363: 
+000364: EUTHYPHRO: I am amused, Socrates, at your making a distinction between
+000365: one who is a relation and one who is not a relation; for surely the
+000366: pollution is the same in either case, if you knowingly associate with
+000367: the murderer when you ought to clear yourself and him by proceeding
+000368: against him. The real question is whether the murdered man has been
+000369: justly slain. If justly, then your duty is to let the matter alone; but
+000370: if unjustly, then even if the murderer lives under the same roof with
+000371: you and eats at the same table, proceed against him. Now the man who is
+000372: dead was a poor dependant of mine who worked for us as a field labourer
+000373: on our farm in Naxos, and one day in a fit of drunken passion he got
+000374: into a quarrel with one of our domestic servants and slew him. My father
+000375: bound him hand and foot and threw him into a ditch, and then sent to
+000376: Athens to ask of a diviner what he should do with him. Meanwhile he
+000377: never attended to him and took no care about him, for he regarded him as
+000378: a murderer; and thought that no great harm would be done even if he did
+000379: die. Now this was just what happened. For such was the effect of cold
+000380: and hunger and chains upon him, that before the messenger returned from
+000381: the diviner, he was dead. And my father and family are angry with me for
+000382: taking the part of the murderer and prosecuting my father. They say
+000383: that he did not kill him, and that if he did, the dead man was but a
+000384: murderer, and I ought not to take any notice, for that a son is impious
+000385: who prosecutes a father. Which shows, Socrates, how little they know
+000386: what the gods think about piety and impiety.
+000387: 
+000388: SOCRATES: Good heavens, Euthyphro! and is your knowledge of religion
+000389: and of things pious and impious so very exact, that, supposing the
+000390: circumstances to be as you state them, you are not afraid lest you too
+000391: may be doing an impious thing in bringing an action against your father?
+000392: 
+000393: EUTHYPHRO: The best of Euthyphro, and that which distinguishes him,
+000394: Socrates, from other men, is his exact knowledge of all such matters.
+000395: What should I be good for without it?
+000396: 
+000397: SOCRATES: Rare friend! I think that I cannot do better than be your
+000398: disciple. Then before the trial with Meletus comes on I shall challenge
+000399: him, and say that I have always had a great interest in religious
+000400: questions, and now, as he charges me with rash imaginations and
+000401: innovations in religion, I have become your disciple. You, Meletus, as
+000402: I shall say to him, acknowledge Euthyphro to be a great theologian, and
+000403: sound in his opinions; and if you approve of him you ought to approve of
+000404: me, and not have me into court; but if you disapprove, you should begin
+000405: by indicting him who is my teacher, and who will be the ruin, not of the
+000406: young, but of the old; that is to say, of myself whom he instructs,
+000407: and of his old father whom he admonishes and chastises. And if Meletus
+000408: refuses to listen to me, but will go on, and will not shift the
+000409: indictment from me to you, I cannot do better than repeat this challenge
+000410: in the court.
+000411: 
+000412: EUTHYPHRO: Yes, indeed, Socrates; and if he attempts to indict me I am
+000413: mistaken if I do not find a flaw in him; the court shall have a great
+000414: deal more to say to him than to me.
+000415: 
+000416: SOCRATES: And I, my dear friend, knowing this, am desirous of becoming
+000417: your disciple. For I observe that no one appears to notice you--not even
+000418: this Meletus; but his sharp eyes have found me out at once, and he has
+000419: indicted me for impiety. And therefore, I adjure you to tell me the
+000420: nature of piety and impiety, which you said that you knew so well, and
+000421: of murder, and of other offences against the gods. What are they? Is
+000422: not piety in every action always the same? and impiety, again--is it not
+000423: always the opposite of piety, and also the same with itself, having, as
+000424: impiety, one notion which includes whatever is impious?
+000425: 
+000426: EUTHYPHRO: To be sure, Socrates.
+000427: 
+000428: SOCRATES: And what is piety, and what is impiety?
+000429: 
+000430: EUTHYPHRO: Piety is doing as I am doing; that is to say, prosecuting any
+000431: one who is guilty of murder, sacrilege, or of any similar crime--whether
+000432: he be your father or mother, or whoever he may be--that makes no
+000433: difference; and not to prosecute them is impiety. And please to
+000434: consider, Socrates, what a notable proof I will give you of the truth
+000435: of my words, a proof which I have already given to others:--of the
+000436: principle, I mean, that the impious, whoever he may be, ought not to go
+000437: unpunished. For do not men regard Zeus as the best and most righteous of
+000438: the gods?--and yet they admit that he bound his father (Cronos) because
+000439: he wickedly devoured his sons, and that he too had punished his own
+000440: father (Uranus) for a similar reason, in a nameless manner. And yet when
+000441: I proceed against my father, they are angry with me. So inconsistent are
+000442: they in their way of talking when the gods are concerned, and when I am
+000443: concerned.
+000444: 
+000445: SOCRATES: May not this be the reason, Euthyphro, why I am charged with
+000446: impiety--that I cannot away with these stories about the gods? and
+000447: therefore I suppose that people think me wrong. But, as you who are well
+000448: informed about them approve of them, I cannot do better than assent to
+000449: your superior wisdom. What else can I say, confessing as I do, that
+000450: I know nothing about them? Tell me, for the love of Zeus, whether you
+000451: really believe that they are true.
+000452: 
+000453: EUTHYPHRO: Yes, Socrates; and things more wonderful still, of which the
+000454: world is in ignorance.
+000455: 
+000456: SOCRATES: And do you really believe that the gods fought with one
+000457: another, and had dire quarrels, battles, and the like, as the poets
+000458: say, and as you may see represented in the works of great artists?
+000459: The temples are full of them; and notably the robe of Athene, which is
+000460: carried up to the Acropolis at the great Panathenaea, is embroidered
+000461: with them. Are all these tales of the gods true, Euthyphro?
+000462: 
+000463: EUTHYPHRO: Yes, Socrates; and, as I was saying, I can tell you, if you
+000464: would like to hear them, many other things about the gods which would
+000465: quite amaze you.
+000466: 
+000467: SOCRATES: I dare say; and you shall tell me them at some other time when
+000468: I have leisure. But just at present I would rather hear from you a
+000469: more precise answer, which you have not as yet given, my friend, to the
+000470: question, What is 'piety'? When asked, you only replied, Doing as you
+000471: do, charging your father with murder.
+000472: 
+000473: EUTHYPHRO: And what I said was true, Socrates.
+000474: 
+000475: SOCRATES: No doubt, Euthyphro; but you would admit that there are many
+000476: other pious acts?
+000477: 
+000478: EUTHYPHRO: There are.
+000479: 
+000480: SOCRATES: Remember that I did not ask you to give me two or three
+000481: examples of piety, but to explain the general idea which makes all pious
+000482: things to be pious. Do you not recollect that there was one idea which
+000483: made the impious impious, and the pious pious?
+000484: 
+000485: EUTHYPHRO: I remember.
+000486: 
+000487: SOCRATES: Tell me what is the nature of this idea, and then I shall
+000488: have a standard to which I may look, and by which I may measure actions,
+000489: whether yours or those of any one else, and then I shall be able to say
+000490: that such and such an action is pious, such another impious.
+000491: 
+000492: EUTHYPHRO: I will tell you, if you like.
+000493: 
+000494: SOCRATES: I should very much like.
+000495: 
+000496: EUTHYPHRO: Piety, then, is that which is dear to the gods, and impiety
+000497: is that which is not dear to them.
+000498: 
+000499: SOCRATES: Very good, Euthyphro; you have now given me the sort of answer
+000500: which I wanted. But whether what you say is true or not I cannot as yet

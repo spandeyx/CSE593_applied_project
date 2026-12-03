@@ -1,0 +1,462 @@
+{
+  "validation_status": "PASS",
+  "contract_definition": "The requirement that sound judgment in matters of education and character must be grounded in personal knowledge, not mere opinion or majority consensus.",
+  "sha256": {
+    "policy": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+    "rhetoric": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "worksheet": "9fcb44f09cfb3b1e9ab27704a621ea5ef012b50b819612457b0392adc7cd17f0",
+    "canonical_v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "canonical_v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+  },
+  "validator_sha256": "9d559c2a1cd672a1368cd22f438bde418f469186eea35da450fcad66b29fef0c",
+  "check_counts": {
+    "passed": 71,
+    "failed": 0,
+    "total": 71
+  },
+  "test_counts": {
+    "global_aggregation": 198,
+    "global_one_of": 6,
+    "workflow": 7,
+    "epistemic_aggregation": 55,
+    "epistemic_context": 18,
+    "record_positive": 73,
+    "record_rejections": 43
+  },
+  "check_names": [
+    "required input file policy",
+    "pinned exact SHA256 policy",
+    "required input file rhetoric",
+    "pinned exact SHA256 rhetoric",
+    "required input file wisdom",
+    "pinned exact SHA256 wisdom",
+    "required input file epistemic",
+    "pinned exact SHA256 epistemic",
+    "required input file v04",
+    "pinned exact SHA256 v04",
+    "required input file v05",
+    "pinned exact SHA256 v05",
+    "required input file worksheet",
+    "required input file canonical_v04",
+    "canonical source exact SHA256 canonical_v04",
+    "required input file canonical_v05",
+    "canonical source exact SHA256 canonical_v05",
+    "checksum manifest policy",
+    "checksum manifest rhetoric",
+    "checksum manifest wisdom",
+    "checksum manifest epistemic",
+    "canonical v0.4 matches embedded source snapshot",
+    "canonical v0.5 matches embedded source snapshot",
+    "global v0.3 policy identity",
+    "frozen label vocabulary",
+    "PROPOSITION facet statuses exactly",
+    "INQUIRY facet statuses remain restricted",
+    "facet-level PROPOSITION challenges enabled",
+    "frozen context levels/reason codes",
+    "frozen context gate invariants",
+    "exact evidence spans for support and challenge",
+    "frozen precedence",
+    "frozen PROPOSITION challenge condition",
+    "deterministic labels only",
+    "frozen workflow states",
+    "freeze state external to JSON",
+    "frozen rhetoric and wisdom refer to frozen policy",
+    "candidate refers to correct pinned policy",
+    "contract identity/version/type",
+    "definition exactly preserved",
+    "candidate provenance IDs/status",
+    "candidate source references exact hashes/filenames",
+    "unique original candidate in v04",
+    "candidate identity and definition in v04",
+    "candidate source remains unreviewed/structurally valid v04",
+    "unique original candidate in v05",
+    "candidate identity and definition in v05",
+    "candidate source remains unreviewed/structurally valid v05",
+    "exactly three required facets F1-F3 in stable order",
+    "accepted facet wording and boundary F1",
+    "accepted facet wording and boundary F2",
+    "accepted facet wording and boundary F3",
+    "no ONE_OF or nondecisive obligations",
+    "exact three decisive obligations",
+    "strict F1 AND F2 AND F3 formula",
+    "development-informed provenance truthful",
+    "review basis metadata",
+    "manual worksheet exact definition and source ID",
+    "manual worksheet reviewed outcome/date",
+    "manual worksheet no longer marked pending",
+    "manual worksheet original definition verified",
+    "manual worksheet completed eleven policy checks",
+    "manual worksheet facet and logic acceptance",
+    "manual worksheet explicitly not a freeze",
+    "global frozen aggregation regression",
+    "ONE_OF policy regression; candidate uses none",
+    "workflow transitions regression",
+    "complete three-facet PROPOSITION aggregation",
+    "context gate at C0/C1/C2 for six frozen reason codes",
+    "valid synthetic output records accepted",
+    "invalid synthetic output records rejected"
+  ],
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "required input file policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 policy",
+      "status": "PASS",
+      "detail": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+    },
+    {
+      "name": "required input file rhetoric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 rhetoric",
+      "status": "PASS",
+      "detail": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674"
+    },
+    {
+      "name": "required input file wisdom",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 wisdom",
+      "status": "PASS",
+      "detail": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8"
+    },
+    {
+      "name": "required input file epistemic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 epistemic",
+      "status": "PASS",
+      "detail": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286"
+    },
+    {
+      "name": "required input file v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 v04",
+      "status": "PASS",
+      "detail": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    {
+      "name": "required input file v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pinned exact SHA256 v05",
+      "status": "PASS",
+      "detail": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    },
+    {
+      "name": "required input file worksheet",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "required input file canonical_v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical source exact SHA256 canonical_v04",
+      "status": "PASS",
+      "detail": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    {
+      "name": "required input file canonical_v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical source exact SHA256 canonical_v05",
+      "status": "PASS",
+      "detail": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    },
+    {
+      "name": "checksum manifest policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manifest rhetoric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manifest wisdom",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manifest epistemic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical v0.4 matches embedded source snapshot",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical v0.5 matches embedded source snapshot",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "global v0.3 policy identity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen label vocabulary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "PROPOSITION facet statuses exactly",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "INQUIRY facet statuses remain restricted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "facet-level PROPOSITION challenges enabled",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen context levels/reason codes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen context gate invariants",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact evidence spans for support and challenge",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen precedence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen PROPOSITION challenge condition",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "deterministic labels only",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen workflow states",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "freeze state external to JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen rhetoric and wisdom refer to frozen policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate refers to correct pinned policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "contract identity/version/type",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "definition exactly preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate provenance IDs/status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate source references exact hashes/filenames",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "unique original candidate in v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate identity and definition in v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate source remains unreviewed/structurally valid v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "unique original candidate in v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate identity and definition in v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate source remains unreviewed/structurally valid v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exactly three required facets F1-F3 in stable order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "accepted facet wording and boundary F1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "accepted facet wording and boundary F2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "accepted facet wording and boundary F3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no ONE_OF or nondecisive obligations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact three decisive obligations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "strict F1 AND F2 AND F3 formula",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "development-informed provenance truthful",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "review basis metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet exact definition and source ID",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet reviewed outcome/date",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet no longer marked pending",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet original definition verified",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet completed eleven policy checks",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet facet and logic acceptance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manual worksheet explicitly not a freeze",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "global frozen aggregation regression",
+      "status": "PASS",
+      "detail": "198 states; fails=0"
+    },
+    {
+      "name": "ONE_OF policy regression; candidate uses none",
+      "status": "PASS",
+      "detail": "6 cases"
+    },
+    {
+      "name": "workflow transitions regression",
+      "status": "PASS",
+      "detail": "7 cases"
+    },
+    {
+      "name": "complete three-facet PROPOSITION aggregation",
+      "status": "PASS",
+      "detail": "55 states; failures=0"
+    },
+    {
+      "name": "context gate at C0/C1/C2 for six frozen reason codes",
+      "status": "PASS",
+      "detail": "18 cases"
+    },
+    {
+      "name": "valid synthetic output records accepted",
+      "status": "PASS",
+      "detail": "73 cases; failures=0"
+    },
+    {
+      "name": "invalid synthetic output records rejected",
+      "status": "PASS",
+      "detail": "43 cases; missed=[]"
+    }
+  ],
+  "scope": "Exact-file structure/provenance; deterministic policy and synthetic record tests only. No actual passage-level semantic accuracy, LLM reliability, or freeze approval."
+}

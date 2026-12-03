@@ -1,0 +1,121 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "rhetoric_vs_other_arts_in_function_and_scope",
+  "theme_label": "Rhetoric vs. other arts in function and scope",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The philosophical question of how rhetoric differs from other arts in terms of function, method, and the nature of the things it addresses or produces.",
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "manual_v0_1_review_exposure": "PASSAGE_BLIND_AT_REVIEW_TIME",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "The completed manual v0.1 worksheet was reviewed without reopening target passages, previous model rationales, previous semantic labels, or outside philosophical sources. However, this theme and related Gorgias development examples had already been encountered during earlier v0.5.2 development. The contract is therefore valid for development/calibration but must not be represented as held-out generalization evidence."
+  },
+  "review_basis": {
+    "worksheet": "p1a_v0_5_3_manual_facet_calibration_rhetoric_vs_other_arts_in_function_and_scope_v0_1_completed.md",
+    "worksheet_decision": "ACCEPT_WITH_REVISIONS",
+    "implemented_revisions": [
+      "F3 wording revised to method/how rhetoric operates; rejected 'produces its effects' wording removed.",
+      "INQUIRY CHALLENGES behavior inherited from the global policy rather than encoded as facet-level challenge.",
+      "CONTEXT_REQUIRED behavior inherited from the stricter global context policy.",
+      "DIRECT_SUPPORT coverage explicitly retained as F1 AND F2 AND F3 AND (F4a OR F4b)."
+    ]
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "COMPARATIVE_FRAME",
+      "facet_text": "The theme requires a material comparison or contrast between rhetoric and another art or class of arts.",
+      "review_note": "The comparison must be textually established; literal contrast vocabulary is not required."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "FUNCTION",
+      "facet_text": "The theme requires characterization of rhetoric's function—what rhetoric does or is for.",
+      "review_note": "'Is for' is descriptive only and does not add an ethical, proper-purpose, or normative requirement."
+    },
+    {
+      "facet_id": "F3",
+      "facet_role": "REQUIRED",
+      "decision_scope": "METHOD",
+      "facet_text": "The theme requires characterization of rhetoric's method—how rhetoric is carried out or operates. Its medium counts as evidence of method only where the text uses that medium to characterize how rhetoric operates.",
+      "review_note": "Approved manual-calibration revision. An incidental reference to a medium is not automatically sufficient."
+    },
+    {
+      "facet_id": "F4a",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "OBJECT_ADDRESSED",
+      "facet_text": "The theme requires characterization of the kind of thing, subject matter, or object that rhetoric addresses.",
+      "review_note": "A bare mention of an object is insufficient; its nature or kind must be characterized."
+    },
+    {
+      "facet_id": "F4b",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "PRODUCT_PRODUCED",
+      "facet_text": "The theme requires characterization of the kind of thing or product that rhetoric produces.",
+      "review_note": "A bare mention of a product is insufficient; its nature or kind must be characterized."
+    }
+  ],
+  "alternative_groups": [
+    {
+      "group_id": "G1_OBJECT_OR_PRODUCT",
+      "members": [
+        "F4a",
+        "F4b"
+      ],
+      "group_role": "REQUIRED_ONE_OF",
+      "logic": "INCLUSIVE_OR",
+      "satisfaction_rule": "AT_LEAST_ONE_MEMBER_SUPPORTED"
+    }
+  ],
+  "nondecisive_facets": [],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    },
+    {
+      "obligation_id": "O3",
+      "type": "FACET",
+      "reference": "F3"
+    },
+    {
+      "obligation_id": "O4",
+      "type": "ALTERNATIVE_GROUP",
+      "reference": "G1_OBJECT_OR_PRODUCT"
+    }
+  ],
+  "direct_support_formula": "F1 AND F2 AND F3 AND (F4a OR F4b)",
+  "scope_notes": [
+    "This contract represents the semantic obligations of the frozen definition, not a complete theory of rhetoric in Gorgias.",
+    "DIRECT_SUPPORT for this INQUIRY means adequate textual coverage of the frozen inquiry; it does not mean that a philosophical proposition has been proved true.",
+    "One literal evidence span may support more than one distinct facet only when it independently establishes each."
+  ],
+  "exclusion_notes": [
+    "Do not add persuasion as a decisive requirement.",
+    "Do not add justice as a decisive requirement.",
+    "Do not add politics as a decisive requirement.",
+    "Do not add truth as a decisive requirement.",
+    "Do not add knowledge as a decisive requirement.",
+    "Do not add belief as a decisive requirement.",
+    "Do not add Socratic doctrine as a decisive requirement.",
+    "Do not add Gorgias' broader theory of rhetoric as a decisive requirement."
+  ]
+}

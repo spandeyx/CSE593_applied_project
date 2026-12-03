@@ -1,0 +1,37 @@
+# Tool configuration for the voice demo (not an installable package).
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["runtime_outputs"]
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle, import order, bugbear, modern syntax, simplifications,
+# ruff-specific checks, and blind-except detection (each deliberate
+# `except Exception` must carry a justified noqa comment).
+select = ["F", "E", "W", "I", "B", "UP", "SIM", "RUF", "BLE"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["avatar_demo"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["avatar_demo"]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+strict_equality = true
+
+# transformers' inline type hints mistype decorated factories such as
+# AutoModelForCausalLM.from_pretrained and GenerationMixin.generate, which
+# produces false errors on correct calls. Treat transformers and peft as
+# untyped (Any) instead of scattering `type: ignore` comments; their correct
+# use is covered by the real-model integration tests.
+[[tool.mypy.overrides]]
+module = ["transformers", "transformers.*", "peft", "peft.*"]
+follow_imports = "skip"
+follow_imports_for_stubs = true

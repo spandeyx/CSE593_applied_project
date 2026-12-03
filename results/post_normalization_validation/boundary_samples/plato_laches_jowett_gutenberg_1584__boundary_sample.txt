@@ -1,0 +1,148 @@
+SOURCE: plato_laches_jowett_gutenberg_1584
+
+=== APPROVED START ANCHOR MATCH ===
+LYSIMACHUS: You have seen the exhibition of the man fighting in armour
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+LYSIMACHUS: You have seen the exhibition of the man fighting in armour,
+Nicias and Laches, but we did not tell you at the time the reason why my
+friend Melesias and I asked you to go with us and see him. I think that
+we may as well confess what this was, for we certainly ought not to have
+any reserve with you. The reason was, that we were intending to ask your
+advice. Some laugh at the very notion of advising others, and when they
+are asked will not say what they think. They guess at the wishes of the
+person who asks them, and answer according to his, and not according to
+their own, opinion. But as we know that you are good judges, and will
+say exactly what you think, we have taken you into our counsels. The
+matter about which I am making all this preface is as follows: Melesias
+and I have two sons; that is his son, and he is named Thucydides,
+after his grandfather; and this is mine, who is also called after his
+grandfather, Aristides. Now, we are resolved to take the greatest care
+of the youths, and not to let them run about as they like, which is too
+often the way with the young, when they are no longer children, but to
+begin at once and do the utmost that we can for them. And knowing you
+to have sons of your own, we thought that you were most likely to have
+attended to their training and improvement, and, if perchance you have
+not attended to them, we may remind you that you ought to have done so,
+and would invite you to assist us in the fulfilment of a common duty. I
+will tell you, Nicias and Laches, even at the risk of being tedious,
+how we came to think of this. Melesias and I live together, and our sons
+live with us; and now, as I was saying at first, we are going to confess
+to you. Both of us often talk to the lads about the many noble deeds
+which our own father
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+LYSIMACHUS: You have seen the exhibition of the man fighting in armour,
+Nicias and Laches, but we did not tell you at the time the reason why my
+friend Melesias and I asked you to go with us and see him. I think that
+we may as well confess what this was, for we certainly ought not to have
+any reserve with you. The reason was, that we were intending to ask your
+advice. Some laugh at the very notion of advising others, and when they
+are asked will not say what they think. They guess at the wishes of the
+person who asks them, and answer according to his, and not according to
+their own, opinion. But as we know that you are good judges, and will
+say exactly what you think, we have taken you into our counsels. The
+matter about which I am making all this preface is as follows: Melesias
+and I have two sons; that is his son, and he is named Thucydides,
+after his grandfather; and this is mine, who is also called after his
+grandfather, Aristides. Now, we are resolved to take the greatest care
+of the youths, and not to let them run about as they like, which is too
+often the way with the young, when they are no longer children, but to
+begin at once and do the utmost that we can for them. And knowing you
+to have sons of your own, we thought that you were most likely to have
+attended to their training and improvement, and, if perchance you have
+not attended to them, we may remind you that you ought to have done so,
+and would invite you to assist us in the fulfilment of a common duty. I
+will tell you, Nicias and Laches, even at the risk of being tedious,
+how we came to think of this. Melesias and I live together, and our sons
+live with us; and now, as I was saying at first, we are going to confess
+to you. Both of us often talk to the lads about the many noble deeds
+which our own father
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+atus. But I observe that when I mention the matter to him he
+recommends to me some other tutor and refuses himself. Perhaps he may be
+more ready to listen to you, Lysimachus.
+
+LYSIMACHUS: He ought, Nicias: for certainly I would do things for him
+which I would not do for many others. What do you say, Socrates--will
+you comply? And are you ready to give assistance in the improvement of
+the youths?
+
+SOCRATES: Indeed, Lysimachus, I should be very wrong in refusing to aid
+in the improvement of anybody. And if I had shown in this conversation
+that I had a knowledge which Nicias and Laches have not, then I admit
+that you would be right in inviting me to perform this duty; but as we
+are all in the same perplexity, why should one of us be preferred
+to another? I certainly think that no one should; and under these
+circumstances, let me offer you a piece of advice (and this need not go
+further than ourselves). I maintain, my friends, that every one of us
+should seek out the best teacher whom he can find, first for ourselves,
+who are greatly in need of one, and then for the youth, regardless of
+expense or anything. But I cannot advise that we remain as we are. And
+if any one laughs at us for going to school at our age, I would quote to
+them the authority of Homer, who says, that
+
+'Modesty is not good for a needy man.'
+
+Let us then, regardless of what may be said of us, make the education of
+the youths our own education.
+
+LYSIMACHUS: I like your proposal, Socrates; and as I am the oldest, I am
+also the most eager to go to school with the boys. Let me beg a favour
+of you: Come to my house to-morrow at dawn, and we will advise about
+these matters. For the present, let us make an end of the conversation.
+
+SOCRATES: I will come to you to-morrow, Lysimachus, as you propose, God
+willing.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+atus. But I observe that when I mention the matter to him he
+recommends to me some other tutor and refuses himself. Perhaps he may be
+more ready to listen to you, Lysimachus.
+
+LYSIMACHUS: He ought, Nicias: for certainly I would do things for him
+which I would not do for many others. What do you say, Socrates--will
+you comply? And are you ready to give assistance in the improvement of
+the youths?
+
+SOCRATES: Indeed, Lysimachus, I should be very wrong in refusing to aid
+in the improvement of anybody. And if I had shown in this conversation
+that I had a knowledge which Nicias and Laches have not, then I admit
+that you would be right in inviting me to perform this duty; but as we
+are all in the same perplexity, why should one of us be preferred
+to another? I certainly think that no one should; and under these
+circumstances, let me offer you a piece of advice (and this need not go
+further than ourselves). I maintain, my friends, that every one of us
+should seek out the best teacher whom he can find, first for ourselves,
+who are greatly in need of one, and then for the youth, regardless of
+expense or anything. But I cannot advise that we remain as we are. And
+if any one laughs at us for going to school at our age, I would quote to
+them the authority of Homer, who says, that
+
+'Modesty is not good for a needy man.'
+
+Let us then, regardless of what may be said of us, make the education of
+the youths our own education.
+
+LYSIMACHUS: I like your proposal, Socrates; and as I am the oldest, I am
+also the most eager to go to school with the boys. Let me beg a favour
+of you: Come to my house to-morrow at dawn, and we will advise about
+these matters. For the present, let us make an end of the conversation.
+
+SOCRATES: I will come to you to-morrow, Lysimachus, as you propose, God
+willing.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

@@ -1,0 +1,82 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_independence_of_moral_value_from_divine_will",
+  "theme_label": "the independence of moral value from divine will",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+  "source_candidate_reference": {
+    "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "source_id": "plato_euthyphro_jowett_gutenberg_1642",
+    "work": "Euthyphro",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "candidate_record_review_status": "UNREVIEWED",
+    "candidate_record_structural_validation": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Original v0.4 and refined v0.5 candidate records retain the same candidate ID, label and definition. Active definition is the exact original candidate definition."
+  },
+  "review_basis": {
+    "worksheet": "eight_theme_facet_owner_decisions_v0_1.md",
+    "worksheet_decision": "ACCEPT_DRAFT_AS_WRITTEN",
+    "worksheet_reviewer": "Sarthak Pandey",
+    "worksheet_review_date_as_recorded": "2026-11-21",
+    "implemented_revisions": [],
+    "review_summary": "Owner accepted the definition-side facet draft: F1 AND F2. The definition retains original v0.4 wording. The v0.3 global semantic policy remains unchanged; no passage-level semantic accuracy or freeze is claimed."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "P1A development and prior manual reviews may have exposed passages/themes. This is a definition-side calibrated candidate, not held-out or passage-level validation."
+  },
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F1",
+      "facet_text": "The proposal that the divine approval or opinion of gods determines the moral status of an action or quality.",
+      "review_note": "Mere mention that gods love a thing is not enough: the definitional or explanatory grounding is essential."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "THE_INDEPENDENCE_OF_MORAL_VALUE_FROM_DIVINE_WILL_F2",
+      "facet_text": "Whether goodness or badness obtains independently of divine opinion, or instead depends upon it.",
+      "review_note": "Do not assume either side is the correct or settled answer, or inflate piety-specific debate into a general ethical theory."
+    }
+  ],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "scope_notes": [
+    "All decisive facets are REQUIRED; DIRECT_SUPPORT requires F1 AND F2.",
+    "For an INQUIRY, all facet relations are SUPPORTED or NOT_ESTABLISHED. Any CHALLENGES judgment is theme-level only and requires explicit cited challenge to necessary inquiry framing.",
+    "An isolated mention or an answer to only one required part cannot automatically yield DIRECT_SUPPORT.",
+    "“The gods approve this act” alone is insufficient without discussion of causal/explanatory grounding.",
+    "Exact-span evidence, context escalation, workflow and deterministic six-label aggregation remain governed by the unchanged frozen global policy v0.3.",
+    "Development-set-informed definition-side calibration does not establish passage-level performance."
+  ],
+  "exclusion_notes": [
+    "Do not infer or require: Moral independence is affirmed as a conclusion of the dialogue.",
+    "Do not infer or require: Bare divine approval without explanatory priority is sufficient.",
+    "Do not infer or require: A passage about whether piety is part of justice automatically answers the divine-will dilemma."
+  ]
+}

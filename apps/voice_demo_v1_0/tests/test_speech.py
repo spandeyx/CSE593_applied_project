@@ -1,0 +1,89 @@
+import unittest
+
+from avatar_demo.speech import SentenceChunker, clean_for_speech
+
+
+class CleanForSpeechTests(unittest.TestCase):
+    def test_removes_emphasis_and_code(self):
+        self.assertEqual(
+            clean_for_speech("Courage is *acting* despite **fear**, not `no_fear`."),
+            "Courage is acting despite fear, not no_fear.",
+        )
+
+    def test_keeps_underscores_inside_words(self):
+        self.assertEqual(clean_for_speech("snake_case and a_b_c stay"), "snake_case and a_b_c stay")
+
+    def test_underscore_emphasis_removed(self):
+        self.assertEqual(clean_for_speech("This is _really_ and __very__ true."), "This is really and very true.")
+
+    def test_list_items_become_sentences(self):
+        text = "Three points:\n- Courage faces fear\n- Lies erode trust\n1. Ask questions"
+        self.assertEqual(clean_for_speech(text), "Three points: Courage faces fear. Lies erode trust. Ask questions.")
+
+    def test_headings_links_and_fences_removed(self):
+        text = "## Summary\nSee [the dialogue](http://x.y) here.\n```python\nprint(1)\n```\nDone."
+        self.assertEqual(clean_for_speech(text), "Summary See the dialogue here. Done.")
+
+    def test_dashes_become_pauses(self):
+        self.assertEqual(clean_for_speech("Not fearlessness—but action."), "Not fearlessness, but action.")
+
+    def test_empty(self):
+        self.assertEqual(clean_for_speech("  \n "), "")
+
+
+class SentenceChunkerTests(unittest.TestCase):
+    def stream(self, text, step=3, **kw):
+        c = SentenceChunker(**kw)
+        out = []
+        for i in range(0, len(text), step):
+            out += c.feed(text[i : i + step])
+        return out + c.flush()
+
+    def test_splits_streamed_text_into_sentences(self):
+        text = "Courage is not the absence of fear. It is action despite fear! Do you agree?"
+        self.assertEqual(
+            self.stream(text), ["Courage is not the absence of fear.", "It is action despite fear!", "Do you agree?"]
+        )
+
+    def test_merges_short_fragments(self):
+        self.assertEqual(
+            self.stream("Yes. That is exactly the point I meant."), ["Yes. That is exactly the point I meant."]
+        )
+
+    def test_does_not_split_decimal_numbers(self):
+        self.assertEqual(
+            self.stream("The value is 3.14 in this example today. Next one here."),
+            ["The value is 3.14 in this example today.", "Next one here."],
+        )
+
+    def test_handles_closing_quotes_and_paragraphs(self):
+        text = 'He asked, "Is virtue knowledge?" Then he paused.\n\nA new paragraph starts here'
+        self.assertEqual(
+            self.stream(text, step=1),
+            ['He asked, "Is virtue knowledge?"', "Then he paused.", "A new paragraph starts here"],
+        )
+
+    def test_list_items_are_separate_chunks(self):
+        text = "Here is a summary of it:\n- first point is here\n- second point is here"
+        self.assertEqual(
+            self.stream(text), ["Here is a summary of it:", "- first point is here", "- second point is here"]
+        )
+
+    def test_flush_returns_remainder_once(self):
+        c = SentenceChunker()
+        self.assertEqual(c.feed("No ending punctuation"), [])
+        self.assertEqual(c.flush(), ["No ending punctuation"])
+        self.assertEqual(c.flush(), [])
+
+    def test_pending_is_text_not_yet_returned(self):
+        c = SentenceChunker()
+        self.assertEqual(
+            c.feed("The first sentence is long enough. And the sec"), ["The first sentence is long enough."]
+        )
+        self.assertEqual(c.pending, "And the sec")  # the boundary includes the space after the full stop
+        c.flush()
+        self.assertEqual(c.pending, "")
+
+
+if __name__ == "__main__":
+    unittest.main()

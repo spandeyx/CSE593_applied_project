@@ -1,0 +1,323 @@
+SOURCE: xenophon_memorabilia_dakyns_gutenberg_1177
+TOTAL EXTRACTED NOTE BLOCKS: 671
+SUSPICIOUS BLOCKS FLAGGED: 23
+
+The sample is deterministic: beginning, middle, end, plus flagged blocks.
+Human review should judge whether each sampled block is genuinely
+translator/editorial apparatus rather than primary philosophical text.
+
+==============================================================================
+NOTE INDEX: 1 / 671
+WORDS: 40
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) {oi grapsamenoi} = Meletus (below, IV. iv. 4, viii. 4; "Apol." 11,
+    19), Anytus ("Apol." 29), and Lycon. See Plat. "Apol." II. v. 18;
+    Diog. Laert. II. v. (Socr.); M. Schanz, "Plat. Apol. mit deutschen
+    Kemmentar, Einleitung," S. 5 foll.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 2 / 671
+WORDS: 39
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(2) Or, "A divine something." See "Encyc. Brit." "Socrates." Dr. H.
+    Jackason; "The Daemon of Socrates," F. W. H. Myers; K. Joel, "Der
+    echte und der Xenophontische Sokrates," i. p. 70 foll.; cf.
+    Aristot. "M. M." 1182 a 10.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 3 / 671
+WORDS: 31
+FLAGS: none
+------------------------------------------------------------------------------
+(3) See Aesch. "P. V." 487, {enodious te sombolous}, "and pathway
+    tokens," L. Campbell; Arist. "Birds," 721, {sombolon ornin}:
+    "Frogs," 196, {to sometukhon exion}; "Eccl." 792; Hor. "Od." iii.
+    27, 1-7.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 18 / 671
+WORDS: 16
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(18) Lit. "Epistates of the Ecclesia." See Grote, "H. G." viii. 271;
+    Plat. "Apol." 32 B.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 22 / 671
+WORDS: 26
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(3) i.e. staking the election of a magistrate on the colour of a bean.
+    See Aristot. "Ath. Pol." viii. 2, and Dr. Sandys ad loc.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 26 / 671
+WORDS: 41
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(7) In reference to some such tenet as that of Antisthenes ap. Diog.
+    Laert. VI. ix. 30, {areskei d' autois kai ten areten didakten
+    einai, katha phesin 'Antisthenes en to 'Rraklei kai anapobleton
+    uparkhein}. Cf. Plat. "Protag." 340 D, 344 D.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 108 / 671
+WORDS: 17
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(3) Or, "furniture of the finest," like Arion's in Herod. i. 24.
+    Schneid. cf. Demosth. 565. 6.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 171 / 671
+WORDS: 19
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(2) Or, "Nor had he failed to observe another striking contrast." Cf.
+    Cic. "Lael." 17; Diog. Laert. ii. 30.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 175 / 671
+WORDS: 28
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) Antisthenes, "cynicorum et stoicorum parens." Cic. "de Or." iii.
+    17; "ad Att." xii. 38. See below, III. iii. 17; "Symp." passim;
+    Diog. Laert. II. v.; VI. i.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 203 / 671
+WORDS: 34
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(25) Aspasia, daughter of Axiochus, of Miletus. See "Econ." iii. 14;
+    Plat. "Menex." 235 E; Aesch. Socrat. ap. Cic. "de Invent." I.
+    xxxi. 51. See Grote, "H. G." vi. 132 foll.; Cobet, "Pros. Xen."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 209 / 671
+WORDS: 15
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(4) For these articles of dress see Becker's "Charicles," Exc. i. to
+    Sc. xi. "Dress."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 223 / 671
+WORDS: 35
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(4) Reading {kai euphuesteros on}  (or {e os})... {apo sukophanton}
+     (or {sukophantion}), after Cobet, "P. X." s.v. Archedemus. The
+    MSS. give {kai ephe raston einai}--"nothing is easier," he said,
+    "than recovering from sycophants."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 282 / 671
+WORDS: 20
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(9) Cf. Solon in the matter of Salamis, Plut. "Sol." 8; Bergk. "Poet.
+    Lyr. Gr. Solon," SALAMIS, i. 2, 3.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 331 / 671
+WORDS: 17
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(10) Ernesti aptly cf. Cic. "ad Quint." iii. 6. See below, III. ix. 6;
+    IV. ii. 24.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 335 / 671
+WORDS: 8
+FLAGS: none
+------------------------------------------------------------------------------
+(4) See Grote, "Plato," ii. 585, on Philebus.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 336 / 671
+WORDS: 6
+FLAGS: none
+------------------------------------------------------------------------------
+(5) Or, "made the happiest answer."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 337 / 671
+WORDS: 19
+FLAGS: none
+------------------------------------------------------------------------------
+(6) See Grote, "H. G." x. 164, in reference to Epaminondas and his
+    gymnastic training; below, III. x. 6.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 359 / 671
+WORDS: 20
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(9) Or, "a man in his senses... a simpleton"; for the sentiment L.
+    Dind. cf. Isocr. "ad Demonic." 7 D.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 377 / 671
+WORDS: 28
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(9) An unknown artist. Coraes conj. {Kleona}. Cf. Plin. xxxiv. 19;
+    Paus. v. 17, vi. 3. He excelled in portrait statues. See Jowett,
+    "Plato," iv.; "Laws," p. 123.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 383 / 671
+WORDS: 43
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) For Theodote see Athen. v. 200 F, xiii. 574 F; Liban. i. 582. Some
+    say that it was Theodote who stood by Alcibiades to the last,
+    though there are apparently other better claimants to the honour.
+    Plut. "Alc." (Clough, ii. p. 50).
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 433 / 671
+WORDS: 39
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) Or, "not excellence of body in respect of beauty, but of the soul
+    as regards virtue; and this good natural disposition might be
+    detected by the readiness of its possessor to learn," etc. Cf.
+    Plat. "Rep." 535 B.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 501 / 671
+WORDS: 15
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(59) Or, "as people of dull intelligence and sluggish temperament."
+    Cf. Plat. "Gorg." 488 A.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 531 / 671
+WORDS: 20
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) L. Dindorf suspects  (SS. 1-6, {'Alla men... pollakis}), ed.
+    Lips. 1872. See also Praef. to Ox. ed. p. viii.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 535 / 671
+WORDS: 17
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(5) Leon of Salamis. See "Hell." II. iii. 39; Plat. "Apol." 32 C;
+    Andoc. "de Myst." 46.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 544 / 671
+WORDS: 14
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(14) Or, "such is the breadth of your learning," {polumathes}. Cf.
+    Plat. "Hipp. maj."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 587 / 671
+WORDS: 16
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(18) Or, "selecting the ore and repudiating the dross." Kuhner cf.
+    Plat. "Laws," v. 735 B.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 640 / 671
+WORDS: 32
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(6) {e ergon apodeixasthai}, or "and to explain the process." Cf.
+    Plat. "Rep." vii. 528 D. See R. Kuhner ad loc. for other
+    interpretations of the phrase. Cf. Max. Tyr. xxxvii. 7.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 669 / 671
+WORDS: 22
+FLAGS: none
+------------------------------------------------------------------------------
+(13) Or, "of such piety and religious devotedness... of such
+    rectitude... of such sobreity and self-control... of such
+    sound sense and wisdom..."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 670 / 671
+WORDS: 15
+FLAGS: none
+------------------------------------------------------------------------------
+(14) Or, "gifted with an ability logically to set forth and to define
+    moral subtleties."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 671 / 671
+WORDS: 15
+FLAGS: none
+------------------------------------------------------------------------------
+(15) Or, "I look upon him as at once the best and happiest of men."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain

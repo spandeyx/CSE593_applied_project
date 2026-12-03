@@ -1,0 +1,99 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "epistemic_basis_of_advice",
+  "theme_label": "epistemic_basis_of_advice",
+  "theme_type": "PROPOSITION",
+  "frozen_definition": "The requirement that sound judgment in matters of education and character must be grounded in personal knowledge, not mere opinion or majority consensus.",
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "source_candidate_reference": {
+    "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02",
+    "source_id": "plato_laches_jowett_gutenberg_1584",
+    "work": "Laches",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256_at_draft": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "refined_candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+    "refined_candidate_file_sha256_at_draft": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "candidate_record_review_status_at_draft": "UNREVIEWED",
+    "candidate_record_structural_validation_at_draft": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Original v0.4 and evidence-refined v0.5 records preserve the exact same candidate ID, label, source, work, and definition."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "Earlier P1A development involved Laches material. During this draft source check, v0.5 evidence-refinement metadata including model-generated support reasons was also inspected, though no original Laches passages were read. The proposed facets are justified by the candidate definition and frozen policy, but the process is DEVELOPMENT_SET_INFORMED and cannot be described as independently passage-blind or unseen held-out evidence."
+  },
+  "review_basis": {
+    "worksheet": "epistemic_basis_of_advice_manual_facet_calibration_v0_1.md",
+    "design_basis": "Proposed facet obligations justified from the exact candidate definition and frozen policy. The preparatory source check included exposure to prior v0.5 model-generated support-reason metadata; no new model passage inference was run. No human approval, final contract hash, or freeze is asserted.",
+    "implemented_revisions": []
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "PERSONAL_KNOWLEDGE_GROUNDS_SOUND_JUDGMENT",
+      "facet_text": "Sound judgment in matters of education and character must be grounded in the judging or advising person's own relevant knowledge.",
+      "review_note": "The requirement is about a basis for sound judgment, not a merely descriptive claim that someone possesses knowledge. Personal knowledge denotes knowledge actually possessed by the person judging or advising; it does not automatically require firsthand sensory experience, a formal qualification, or knowledge of every topic. A bare mention of education, character, skill, or knowledge is insufficient."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "MERE_OPINION_INSUFFICIENT",
+      "facet_text": "Mere opinion, without adequate relevant knowledge, is insufficient as the basis for sound judgment in matters of education and character.",
+      "review_note": "An explicit epistemic contrast or equivalent inference grounded in authorized text is necessary. The presence of opinion in discussion is not itself a violation, and the facet does not require that every opinion be false or useless. To mark CHALLENGED, the passage must affirmatively make mere opinion sufficient for sound judgment in the specified domain."
+    },
+    {
+      "facet_id": "F3",
+      "facet_role": "REQUIRED",
+      "decision_scope": "MAJORITY_CONSENSUS_INSUFFICIENT",
+      "facet_text": "Majority consensus or numerical agreement, without adequate relevant knowledge, is insufficient as the basis for sound judgment in matters of education and character.",
+      "review_note": "The facet distinguishes agreement by numbers from knowledge-grounded judgment. A passage reporting that many people agree is not by itself support or contradiction. Explicitly endorsing the majority's agreement as a sufficient substitute for relevant knowledge can challenge this facet; acknowledging that knowledgeable people may agree does not."
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    },
+    {
+      "obligation_id": "O3",
+      "type": "FACET",
+      "reference": "F3"
+    }
+  ],
+  "direct_support_formula": "F1 AND F2 AND F3",
+  "scope_notes": [
+    "This is a PROPOSITION: explicit, source-grounded contradiction of a decisive facet can yield CHALLENGES under the frozen global v0.3 policy, rather than only theme-level framing challenges.",
+    "F1 includes the domain (education and character) within the knowledge-grounding obligation; it is not an independent topical facet that could trigger support merely because education is mentioned.",
+    "Both 'mere opinion' and 'majority consensus' are named as insufficient substitutes for knowledge. The draft models those two negative requirements as separately REQUIRED rather than a ONE_OF group; this conservative interpretation requires human review.",
+    "Logically, rejecting 'opinion or majority consensus' as sufficient rejects both alternatives. A ONE_OF group would treat one rejected alternative as enough for complete coverage and, under the existing PROPOSITION group challenge rule, could fail to treat an explicit counterexample to one negative requirement as CHALLENGES.",
+    "Coverage of one or two decisive facets, without contradiction and with sufficient context, gives QUALIFIED_SUPPORT; only support for all three gives DIRECT_SUPPORT.",
+    "A text describing a voting process, reporting opinions, or stating that a person has expertise does not by itself establish any required normative judgment. Evidence must materially connect each asserted requirement to the defined domain.",
+    "The global context, exact-source-span, contradiction-precedence, relevance, deterministic-label, and escalation rules apply without modification.",
+    "This proposal is justified from the definition, but the preparation was development-set-informed, including exposure to earlier evidence-refinement metadata. Do not calibrate on Laches passage texts before human facet approval."
+  ],
+  "exclusion_notes": [
+    "Do not equate personal knowledge exclusively with direct sensory or firsthand experience.",
+    "Do not require a professional title, academic credential, reputation, or specific named expert.",
+    "Do not assume that opinions or majority consensus are always false, valueless, or forbidden as inputs; the definition denies their sufficiency as replacements for relevant knowledge.",
+    "Do not equate having majority agreement with having relevant knowledge, nor assume that the majority cannot also be knowledgeable.",
+    "Do not require a specific speaker, historical scene, pedagogical technique, definition of virtue, or Socratic conclusion.",
+    "Do not turn a mere mention of a vote or a dissenting opinion into CHALLENGES; source text must materially contradict the proposition or one of its decisive requirements.",
+    "Do not infer support for F2 solely from F3 (or vice versa) without textual warrant, even if opinions and majority agreement overlap in an ordinary-language example."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "audit": "S1_PHASE1_ORIGINAL_BM25_PACKAGING_AUDIT_V0_2",
+  "scope": "offline verification of v0.1 package and corrected v0.2 package; no SOL execution",
+  "status": "PASS_PACKAGE_STRUCTURE_AND_TRANSFER_JUDGMENTS",
+  "previous_hostname_error": "spande96@sol1.asu.edu",
+  "correct_hostname": "spande96@sol.asu.edu",
+  "corrections": [
+    "Correct ASU Sol hostname in transfer README",
+    "Release new v0.2 hydration script to avoid overwriting old script",
+    "Precheck all output artifact paths before writing",
+    "Verify all indexed text SHA-256, and on-disk source SHA if present",
+    "Stage all outputs before exclusive publish"
+  ],
+  "evidence_unchanged_sha256": {
+    "original_expanded_bm25_top4_REVIEW_QUEUE_v0_1.csv": "e80edb5eeada0a0785edc423c66d661098d556b7b160f6279e4cae19b3b3c64d",
+    "original_expanded_bm25_NEW_PAIRS_ONLY_v0_1.csv": "baa51007415e2896669bd5845fae64f616b9f2d3a3132d10158c77be59e26622",
+    "comparison_40_query_coverage_v0_1.csv": "7e33d22b676e798eacc8ce5a14988202b7bb5e872ad7cd0e4507ebe429cabbde",
+    "transfer_manifest_v0_1.json": "46432d27e8996567e6faf8aeef3cfaa67a0412fe234ec83f12a691bacd05c015",
+    "inputs/probe_40_scope_v0_1.json": "8c5327e32a422d9564dfd1f0a692cb397621e2af63e5aa35d1513ba556a342b4",
+    "inputs/probe_40_source_aware_review_original_v0_1.csv": "f6ebe6853f38502ee73a4fb4b9089944f64d38d5627b72ffe732b1b2aa36765e"
+  },
+  "query_count": 40,
+  "source_aware_review_rows": 160,
+  "original_returned_rows": 156,
+  "exact_pair_grade_transfers": 81,
+  "new_ungraded_pairs": 75,
+  "new_pairs_with_available_text": 14,
+  "new_pairs_needing_SOL_text": 61,
+  "zero_result_original_queries": [
+    "phase1_q39"
+  ],
+  "python_syntax": "PASS",
+  "bash_commands_syntax": "PASS",
+  "known_limitations": [
+    "SOL index not available for live execution; only source format cross-checked against earlier delivered S1 retrieval implementation and synthetic 3566-document test",
+    "Review statuses CALIBRATED_REVIEW_COMPLETED are not independent human approvals",
+    "An existing original-BM25 top10 ranking was not available; do not claim MRR@10",
+    "The v0.1 package remains an archived baseline; do not treat it as a corrected installation release"
+  ]
+}

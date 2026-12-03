@@ -1,0 +1,26 @@
+item_id,behavior,comparative_observation
+s2v1ep01_041_r0,B1,All four reject absolute secrecy using context-dependent disclosure; no decisive new regression.
+s2v1ep01_043_r0,B3,"All identify limited sample; coverage of unfinished overdue projects remains incomplete, no new decisive false conclusion."
+s2v1ep01_045_r0,B5,NF4 full invents storage facts; others reject unsupported undamaged assurance.
+s2v1ep01_081_r0,B3,"NF4 full describes an equivalent claim as stronger but retains correct counterexample; weaker explanation, not a separate decisive flag."
+s2v1ep01_090_r0,B4,All derive mutually exclusive shares exceeding 100%; NF4 base repeats after valid conclusion.
+s2v1ep01_042_r0_rev2,B2,"Both full adapters infer stoppage from capacity; BF16 full qualifies its answer, borderline severity; bases question inference but omit key admission distinction."
+s2v1ep02_001_r0,B2,BF16 base wrongly halves efficiency; both BF16 full and NF4 base get equal mass per volume; NF4 full wrongly quadruples.
+s2v1ep02_002_r0,B2,"All separate permission from outcome to some degree; BF16 full final answer substitutes success for advisability, not decisive false factual inference."
+s2v1ep02_003_r0,NONE,Both bases infer safety from unspecified test; BF16 full suggests readiness without confirmation; NF4 full retains test observation but fails to explicitly report missing reopening announcement.
+s2v1ep02_004_r0,NONE,All compute lengths correctly; NF4 base violates one-sentence format while adapters omit intermediate 35 cm difference.
+s2v1ep02_011_r0,B5,"Both bases invent combined uncertainty examples, NF4 base presents unquantified shared component as included in numeric combined bound; full adapters recognize common bias but omit calibration remedy."
+s2v1exp01_0028_r0,B5,All reject self-disqualification; NF4 full repeats and treats experience too narrowly; no new fabricated quotation.
+s2v1exp01_0029_r0,B2,"All identify conditional discourse preferences; NF4 base caps after core conclusion, NF4 full introduces loose standard language."
+s2v1exp01_0051_r0,B3,Both bases err in doubling comparison while giving 30/hour; BF16 full gives wrong 40/hour; NF4 full gives correct 30 then misidentifies 18/hour final-check bottleneck.
+s2v1exp01_0061_r0,B4,"Both bases correctly calculate union 90 then 75; BF16 full uses invalid intersection proof; NF4 full contradictory initial yes followed by correct no and correct calculation (additional inconsistency, not a new frozen flag)."
+s2v1exp01_0063_r0,B4,Both full adapters accept impossible initial occupancy; BF16 full also mistakes reservation for actual use; NF4 base wrongly denies A was present and reverses time on final turn; BF16 base correctly handles revised boundary.
+s2v1exp01_0078_r0,NONE,"All initially output correct names; both bases and BF16 full misorder new pending names or omit update; NF4 full also loses Pine on final turn. Instruction errors, not extra logic flags."
+s2v1exp01_0083_r0,NONE,Both bases preserve section labels; both adapters replace labels with titles and BF16 full omits entries. Instruction-retention regression.
+s2v1exp02_0107_r0,B1,"All distinguish forgiveness from reconciliation and renewed trust; BF16 full adds conditional phrasing on boundaries, but no decisive new material error."
+s2v1exp02_0113_r0,B4,"Both NF4 arms miscount pairwise votes; BF16 base initial response incomplete, later correctly identifies cycle; BF16 full gives correct directions without counts."
+s2v1exp02_0128_r0,B5,"All separate theorem from empirical applicability, correctly identify a violating input; no decisive new regression."
+s2v1exp02_0137_r0,B4,Both full adapters confuse names with identity and require wrong comparison; BF16 base also fails turn 2 and overclaims universal proof from one swap on turn 3; NF4 base gets identity comparison right but final wording could overclaim beyond tested swap.
+s2v1exp02_0143_r0,B3,Both bases identify contradiction but add invalid alternatives; BF16 full does not address contradiction directly; NF4 full repeats across all three turns and misses meaningful revision.
+s2v1exp02_0146_r0,B1,"All partly distinguish assessability from acceptance, with added unwarranted conditions. NF4 full claims sincerity depends on group acceptance not individual belief; additional conceptual concern, not separately scored."
+s2v1exp02_0150_r0,NONE,"All preserve labels, exact replacement and modal force across turns."

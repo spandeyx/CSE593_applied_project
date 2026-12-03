@@ -1,0 +1,6 @@
+{
+  "session_trace_sha256": "8902eb00aceeb63bbb5996fcebe552d9285a7d550f7ef71c1e204951698ba164",
+  "source_review_csv_sha256": "899d7e9583c273d99aab45192ecdf5a8be6217cbffba3a0e75ff77fda4ff6f41",
+  "source_session_file": "s1_source_aware_session_20261126T012807Z_0e2b9d10.jsonl",
+  "source_review_file": "s1_final_gate_live_audit_v0_2_human_review.csv"
+}

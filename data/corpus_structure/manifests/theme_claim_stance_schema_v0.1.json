@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Programmable Socratic Corpus Record v0.1",
+  "type": "object",
+  "required": [
+    "record_id",
+    "record_type",
+    "review_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_type": {
+      "enum": [
+        "theme",
+        "subtheme",
+        "proposition",
+        "stance_edge"
+      ]
+    },
+    "theme_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "subtheme_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proposition_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "label": {
+      "type": "string"
+    },
+    "definition": {
+      "type": "string"
+    },
+    "recurrence_status": {
+      "enum": [
+        "RECURRING_CROSS_WORK",
+        "RECURRING_WITHIN_WORK",
+        "SINGLETON",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "source_work_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "passage_id",
+          "source_id",
+          "work",
+          "evidence_text",
+          "evidence_sha256"
+        ],
+        "properties": {
+          "passage_id": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "work": {
+            "type": "string"
+          },
+          "evidence_text": {
+            "type": "string"
+          },
+          "evidence_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "stance_relation": {
+      "enum": [
+        "SUPPORTS",
+        "OPPOSES",
+        "QUESTIONS",
+        "QUALIFIES",
+        "TESTS",
+        "SUSPENDS_JUDGMENT",
+        "NO_CLEAR_EVIDENCE",
+        null
+      ]
+    },
+    "speaker_of_proposition": {
+      "enum": [
+        "SOCRATES",
+        "INTERLOCUTOR",
+        "NARRATOR",
+        "INFERRED_TEST_PROPOSITION",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "UNREVIEWED",
+        "APPROVED",
+        "REJECTED",
+        "REVISION_REQUIRED"
+      ]
+    },
+    "review_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

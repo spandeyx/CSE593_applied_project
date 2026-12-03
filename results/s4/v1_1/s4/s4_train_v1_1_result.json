@@ -1,0 +1,55 @@
+{
+  "arm": "s4",
+  "baseline_dev_loss": 2.405948759611358,
+  "baseline_end_of_turn": {
+    "end_positions": 58,
+    "end_recall": 0.0,
+    "other_positions": 2509,
+    "premature_end_rate": 0.0
+  },
+  "checkpoints": [
+    {
+      "adapter_hash_manifest_sha256": "40e5aba773610c900939b94d54d74eec2241a89904b9e7eff2d14c6bb3f37228",
+      "dev_loss": 1.868779764780256,
+      "end_of_turn": {
+        "end_positions": 58,
+        "end_recall": 0.8621,
+        "other_positions": 2509,
+        "premature_end_rate": 0.00478
+      },
+      "epoch": 1,
+      "name": "epoch-01"
+    },
+    {
+      "adapter_hash_manifest_sha256": "7c809b3fcde4a0c3a50db61deb72d90ae7e49296c5e3af28b55c97c03b7f62b0",
+      "dev_loss": 1.8310264364003925,
+      "end_of_turn": {
+        "end_positions": 58,
+        "end_recall": 0.9138,
+        "other_positions": 2509,
+        "premature_end_rate": 0.00319
+      },
+      "epoch": 2,
+      "name": "epoch-02"
+    }
+  ],
+  "parameter_updated": true,
+  "selection": "NONE: development NLL is recorded, not used to choose an adapter",
+  "status": "TRAIN_COMPLETE",
+  "steps": 78,
+  "token_rows": {
+    "final_norms": [
+      0.4053,
+      0.4296
+    ],
+    "initial_norms": [
+      0.3566,
+      0.3566
+    ],
+    "learning_rate": 0.0005,
+    "token_ids": [
+      151644,
+      151645
+    ]
+  }
+}

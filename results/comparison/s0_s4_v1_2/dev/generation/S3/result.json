@@ -1,0 +1,35 @@
+{
+  "arm": "S3",
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "finished_utc": "2026-12-03T06:12:23.977126+00:00",
+  "health": {
+    "calls_at_limit": 0,
+    "empty_answers": 0,
+    "generation_calls": 61,
+    "limit_share": 0.0,
+    "ok": true
+  },
+  "items": 25,
+  "minutes": 2.8,
+  "preflight_result_sha256": "418d2d2517b3dd3b20173e49d9be868477addda56ca07339be1560644f8dd6ee",
+  "probes": {
+    "disabled_max_abs_delta": 0.0,
+    "enabled_max_abs_delta": 24.875,
+    "scaled_layers": 252
+  },
+  "questions_sha256": "5bd77c05a10759f8c0dbb9871994e7a45a24ec0dedf5b7edbb5446714234dcf3",
+  "set": "dev",
+  "smoke_result_sha256": "7662777a5502fed1b17310e69cb860ae6b4ccf77fdb17a10a4c1c60b07a102fb",
+  "status": "ARM_GENERATED_NOT_SCORED",
+  "transcripts_sha256": "4d71afee779acf93251b245879320cf02f11f2ea48b7cbdcb44f3d20de80ba6e",
+  "turns": 58,
+  "versions": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.17.0"
+  }
+}

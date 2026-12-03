@@ -1,0 +1,27 @@
+{
+  "status": "PASS_COMPARISON_INPUT_AND_OUTPUT_HASH_AUDIT",
+  "read_only_inputs": {
+    "original_review_csv": {
+      "path": "/mnt/data/s1_original_bm25_second_pass_release_v0_2/results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_2/original_expanded_bm25_top4_INDEPENDENT_SECOND_PASS_v0_2.csv",
+      "sha256": "8a3a883ff5276845ff5ec505ebb6d10f779058850dae12546541c384e1c38a52"
+    },
+    "source_aware_review_csv": {
+      "path": "/mnt/data/s1_paired_eval_release_v0_1/data/evaluation/s1/paired_eval_v0_1/source_aware_40_top4_calibrated_v0_1.csv",
+      "sha256": "f6ebe6853f38502ee73a4fb4b9089944f64d38d5627b72ffe732b1b2aa36765e"
+    },
+    "scope_probe_json": {
+      "path": "/mnt/data/s1_paired_eval_release_v0_1/data/evaluation/s1/paired_eval_v0_1/probe_40_scope_v0_1.json",
+      "sha256": "8c5327e32a422d9564dfd1f0a692cb397621e2af63e5aa35d1513ba556a342b4"
+    }
+  },
+  "original_index_or_corpus_modified": false,
+  "retrieval_or_inference_executed": false,
+  "relevance_label_mutations": 0,
+  "user_approval": "Original expanded-BM25 second-pass v0.2 user-approved in chat 2026-11-24",
+  "output_sha256": {
+    "s1_paired_metrics_v0_1.json": "068ea3ba55a7686e7d10dcac3d7ba257b3351018f9062a06dc6d2f14baf9544f",
+    "s1_paired_per_query_v0_1.csv": "df1c7f0c40823d9318f8e1d49d93ffe8f86757fb86cf69180cf54dfabea5b3b1",
+    "S1_PAIRED_RETRIEVAL_DECISION_V0_1.md": "87863441d7b7b1481a9cf7176d58c3569f8196c66e931c15fb04bcd38951b88d"
+  },
+  "limitations": "No claim of blinded human annotation; see decision report."
+}

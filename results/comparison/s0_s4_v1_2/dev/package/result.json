@@ -1,0 +1,44 @@
+{
+  "arm_results_sha256": {
+    "S0": "cd82d25ff8cfe01e5cebb382757cd12104854db498e1f2669df6620037eb5d71",
+    "S1": "95fb4bc2b97ac88d2636893f7ca909c713a808315d67c4e34494caaa47eddadd",
+    "S2": "4c12a7f876fce9b4538082282f3af108c29a88ecd32117691048ee4cef011c0b",
+    "S3": "39d6148c356e0a1695c999603d9023c710604ff7ed83d7325845e54ed4d200ae",
+    "S4": "46b3563b5bcdcb90f07a6adaa9bc647c7fc0c8273feec713ff18dda1bb3878cb",
+    "S4_control": "d9410fc5f739790346986d662297003394315ea422b55914a18ebe9cff0c0c4b"
+  },
+  "assistant_turns": 348,
+  "batches": [
+    54,
+    48,
+    48
+  ],
+  "conversations": 150,
+  "files": {
+    "DEV_REVIEWER_INSTRUCTIONS_v1_2.md": "cbea3ac849c244fca63243f73a56cbf35b18785389fd34185ca602c8049561be",
+    "PRIVATE_arm_mapping.jsonl": "14ad034505715e475554b1f23f416959491c74f168e8e414e0aec1ec1a72affa",
+    "blinded_review.jsonl": "570c9051cfed73cfdb9285bae744852f6efcfb585498fe27d5de832d19da046d",
+    "mechanical_summary.json": "91d0c956f5acae5aa6d299076f726479779a0a6ff3ec3b9ff96e32e75aa2dbf4",
+    "review_batches/batch_1.jsonl": "de9ff20a23653600123129cc3c81f343c06571fd67c24f30dcb38bc22da3eea6",
+    "review_batches/batch_2.jsonl": "a44a13c6722f844b30f2317c8bceb414518ddb71d12e9526a74acf07548aae91",
+    "review_batches/batch_3.jsonl": "4b846a19b9b163a061ac462422412ccf754470f8a282a3eefd3d28677804036d"
+  },
+  "finished_utc": "2026-12-03T06:38:54.903193+00:00",
+  "health_gate_failed": [],
+  "never_send": [
+    "PRIVATE_arm_mapping.jsonl",
+    "mechanical_summary.json",
+    "the arm folders"
+  ],
+  "preflight_result_sha256": "418d2d2517b3dd3b20173e49d9be868477addda56ca07339be1560644f8dd6ee",
+  "questions_sha256": "5bd77c05a10759f8c0dbb9871994e7a45a24ec0dedf5b7edbb5446714234dcf3",
+  "send_to_reviewer": [
+    "blinded_review.jsonl",
+    "DEV_REVIEWER_INSTRUCTIONS_v1_2.md",
+    "review_batches/batch_1.jsonl",
+    "review_batches/batch_2.jsonl",
+    "review_batches/batch_3.jsonl"
+  ],
+  "set": "dev",
+  "status": "COMPARISON_GENERATED_NOT_SCORED"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "knowledge_vs_belief_in_arts_and_discourse",
+  "theme_label": "knowledge_vs_belief_in_arts_and_discourse",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "An inquiry into the distinction between knowledge and belief, which may be true or false, and whether rhetorical persuasion conveys knowledge or produces belief without knowledge.",
+  "source_candidate_reference": {
+    "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02",
+    "source_work": "Gorgias",
+    "original_candidate_definition_exact": "The tension between knowledge and belief as distinct states, and whether persuasion in arts like rhetoric produces true knowledge or only false belief without understanding",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "refined_candidate_file_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "active_definition_kind": "REPLACEMENT_V0_1",
+    "replacement_candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1"
+  },
+  "global_policy_reference": {
+    "policy_version": "v0.3",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Knowledge versus belief distinction",
+      "facet_text": "Belief and knowledge are distinct epistemic states; belief may be true or false without itself being knowledge.",
+      "operational_boundary": "Do not treat non-knowledge as synonymous with falsity or claim all beliefs are false.",
+      "decision_scope": "KNOWLEDGE_VS_BELIEF_IN_ARTS_AND_DISCOURSE_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Persuasion’s epistemic outcome",
+      "facet_text": "Whether rhetorical persuasion conveys knowledge or produces belief without knowledge.",
+      "operational_boundary": "A definition of rhetoric’s subject matter alone is not enough; assess what kind of cognitive state it produces.",
+      "decision_scope": "KNOWLEDGE_VS_BELIEF_IN_ARTS_AND_DISCOURSE_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "direct_support_formula": "F1 AND F2",
+  "negative_boundaries": [
+    "All belief produced by rhetoric is false.",
+    "Persuasion necessarily produces knowledge.",
+    "The epistemic question is identical to the definition of rhetoric’s persuasive role or object."
+  ],
+  "review_basis": {
+    "definition_review_source_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+    "facet_calibration_draft_sha256": "cbab61bae7358a9a25c5130d88c254a28bca8ef0e5f2590ec0a7b6a66b9e73b8",
+    "facet_owner_approval": "REQUIRES_HOST_VERIFICATION"
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "passage_level_validation": "NOT_PERFORMED"
+  }
+}

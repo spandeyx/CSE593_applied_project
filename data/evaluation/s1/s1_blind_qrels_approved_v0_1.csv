@@ -1,0 +1,661 @@
+query_id,query,passage_id,work,speaker_label,full_canonical_passage,text_sha256,relevance_0_1_2,reviewer_notes
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_gorgias_jowett_gutenberg_1672__p00932,Gorgias,CALLICLES,"CALLICLES: I must distinguish. There are some who have a real care of
+the public in what they say, while others are such as you describe.",229eb46a0b83cdca47ba86a4045504a9cf5e0e5ecf162904535390c8c8cc1245,0,"Callicles distinguishes types of public speakers, not fearlessness from courage."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_protagoras_jowett_gutenberg_1591__p00406,Protagoras,UNVERIFIED,"Very true, I said. But I want to know against what do you say that
+the courageous are ready to go--against dangers, believing them to be
+dangers, or not against dangers?",1b0e3c523e2fa0e7b25a3f73ac57d92f9709e4fad5192e0c22e7f8ba4de00add,0,Asks about facing danger in Protagoras; does not establish Nicias's position.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00197,Laches,SOCRATES,"SOCRATES: Clearly not, Nicias; not even such a big pig as the
+Crommyonian sow would be called by you courageous. And this I say not as
+a joke, but because I think that he who assents to your doctrine, that
+courage is the knowledge of the grounds of fear and hope, cannot allow
+that any wild beast is courageous, unless he admits that a lion, or a
+leopard, or perhaps a boar, or any other animal, has such a degree of
+wisdom that he knows things which but a few human beings ever know
+by reason of their difficulty. He who takes your view of courage must
+affirm that a lion, and a stag, and a bull, and a monkey, have equally
+little pretensions to courage.",8dbbe5391746f76e11eff43b630700339fdc02798a014a4c0fd15105ed2910d1,1,Socrates draws out the implication that animals lacking knowledge cannot count as courageous on Nicias's account.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_protagoras_jowett_gutenberg_1591__p00307,Protagoras,UNVERIFIED,"I answer, Socrates, he said, that all these qualities are parts of
+virtue, and that four out of the five are to some extent similar, and
+that the fifth of them, which is courage, is very different from the
+other four, as I prove in this way: You may observe that many men are
+utterly unrighteous, unholy, intemperate, ignorant, who are nevertheless
+remarkable for their courage.",160102f52dec416df1b25c4307072bc85170c12dcdaeb5ef53166490a394acef,0,"Discusses courage as distinct from other virtues in Protagoras, not Nicias's distinction."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00201,Laches,NICIAS,"NICIAS: Not so, Laches, but do not be alarmed; for I am quite willing to
+say of you and also of Lamachus, and of many other Athenians, that you
+are courageous and therefore wise.",9cf1017de56e7260f1c95667a8d94a0cbc9633c44ef17c10367703109dfc18c2,1,"Nicias associates courage with wisdom, but does not address fearlessness explicitly."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_meno_jowett_gutenberg_1643__p00012,Meno,SOCRATES,"SOCRATES: How fortunate I am, Meno! When I ask you for one virtue, you
+present me with a swarm of them (Compare Theaet.), which are in your
+keeping. Suppose that I carry on the figure of the swarm, and ask of
+you, What is the nature of the bee? and you answer that there are many
+kinds of bees, and I reply: But do bees differ as bees, because there
+are many and different kinds of them; or are they not rather to be
+distinguished by some other quality, as for example beauty, size, or
+shape? How would you answer me?",04e9f55f3d737dc4ead1947f5e5e89425932e349083a4bbb4a22d63493e23389,0,"The bee analogy concerns a common definition of virtue, not Nicias's account of courage."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00245,Laches,SOCRATES,"SOCRATES: Then, Nicias, we have not discovered what courage is.",9a02240bf39db82bfb6bf975ef36b80a207f3dfd71ad58c1ef006ac50a68ad9a,0,Reports failure to define courage without specifying why fearlessness differs from it.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00182,Laches,LACHES,"LACHES: Yes; I suppose that, in his way of speaking, the soothsayers are
+courageous. For who but one of them can know to whom to die or to live
+is better? And yet Nicias, would you allow that you are yourself a
+soothsayer, or are you neither a soothsayer nor courageous?",5692c260d15ea3f66ca3ee300f937c443d7e92ffb6259b28196a2eb55829dfec,1,Laches tests the knowledge criterion through the example of soothsayers; the contrast with fearlessness is not stated.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00170,Laches,LACHES,"LACHES: Very true, Nicias; and you are talking nonsense, as I shall
+endeavour to show. Let me ask you a question: Do not physicians know
+the dangers of disease? or do the courageous know them? or are the
+physicians the same as the courageous?",bdfc35580ecc5bd56c7c4f32d28ec40abd0727f45dea905f9b3120e88f8656b3,1,Laches questions whether knowing the dangers of disease makes physicians courageous; this tests Nicias's knowledge criterion.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00205,Laches,SOCRATES,"SOCRATES: Yes, my sweet friend, but a great statesman is likely to have
+a great intelligence. And I think that the view which is implied in
+Nicias' definition of courage is worthy of examination.",08a1a7f08d2e5f8eb082d1abe73fb313b375ad4fb39e9cbd4ad1b3e24fcdbe02,0,Socrates recommends examining the definition but gives no substantive account of it.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00209,Laches,SOCRATES,"SOCRATES: Yes, I do; but I must beg of you, Nicias, to begin again. You
+remember that we originally considered courage to be a part of virtue.",03431188e509018cc5098eb9620e6a0bf1f904b0a61bb2c1fecc905c51d731dc,0,"Establishes courage as a part of virtue, not its distinction from fearlessness."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_gorgias_jowett_gutenberg_1672__p00937,Gorgias,SOCRATES,"SOCRATES: Yes, Callicles, they were good men, if, as you said at first,
+true virtue consists only in the satisfaction of our own desires and
+those of others; but if not, and if, as we were afterwards compelled to
+acknowledge, the satisfaction of some desires makes us better, and of
+others, worse, and we ought to gratify the one and not the other, and
+there is an art in distinguishing them,—can you tell me of any of these
+statesmen who did distinguish them?",153b4b0965db4c4937de7fbcfc8cce666bed107b6235f7a31459a53bd67a9aff,0,Concerns distinguishing beneficial and harmful desires in public life.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00180,Laches,NICIAS,"NICIAS: And do you suppose that the physician or any other artist knows
+this, or any one indeed, except he who is skilled in the grounds of fear
+and hope? And him I call the courageous.",b67393bc82d27e69054620c789cd75663b4a8ef88a565adad49d0584aa677ae4,1,Nicias identifies the courageous person by knowledge of the grounds of fear and hope; fearlessness is not explicitly contrasted.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00198,Laches,LACHES,"LACHES: Capital, Socrates; by the gods, that is truly good. And I hope,
+Nicias, that you will tell us whether these animals, which we all admit
+to be courageous, are really wiser than mankind; or whether you will
+have the boldness, in the face of universal opinion, to deny their
+courage.",318824a4ee7978143106fcb113119facf97723f22f59b2d7cf9f7c0e06ab2526,1,The animal example challenges the implication of Nicias's knowledge criterion without stating his answer.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00235,Laches,SOCRATES,"SOCRATES: Then the answer which you have given, Nicias, includes only a
+third part of courage; but our question extended to the whole nature of
+courage: and according to your view, that is, according to your present
+view, courage is not only the knowledge of the hopeful and the fearful,
+but seems to include nearly every good and evil without reference to
+time. What do you say to that alteration in your statement?",9d82469f12d754531a926e5b1e2743be4ffa7a55f86178e0a58f545d83ce0b86,1,Socrates examines the scope of Nicias's knowledge-based definition; the distinction from fearlessness remains unstated.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_charmides_jowett_gutenberg_1580__p00282,Charmides,UNVERIFIED,"And medicine is distinguished from other sciences as having the
+subject-matter of health and disease?",5c00c4d9eb6bbb8b3e20e3d9742aa1f0e3d08961dde023d53ad0c270f5c522fe,0,"Distinguishes medicine by its subject matter, not kinds of courage."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00145,Laches,NICIAS,"NICIAS: I have been thinking, Socrates, that you and Laches are not
+defining courage in the right way; for you have forgotten an excellent
+saying which I have heard from your own lips.",4e021d8b446816dee9a6e86fdbfe501e42c7996a8ce361899f89243792788de1,0,Nicias objects to the preceding definitions without supplying his own in this passage.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00239,Laches,SOCRATES,"SOCRATES: But then, Nicias, courage, according to this new definition of
+yours, instead of being a part of virtue only, will be all virtue?",475f7a716c0048db3c659050ce335b1c7d7bc1225e6908bd9252a78119a421d3,0,Questions whether the revised definition encompasses all virtue; does not address fearlessness.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00162,Laches,NICIAS,"NICIAS: I mean to say, Laches, that courage is the knowledge of that
+which inspires fear or confidence in war, or in anything.",fff154122690a519e0c0d5c6bddf06e7aa2ff9f5d853f710af95775f02365dff,1,Nicias defines courage as knowledge of what inspires fear or confidence; the contrast with mere fearlessness is implicit.
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_laches_jowett_gutenberg_1584__p00199,Laches,NICIAS,"NICIAS: Why, Laches, I do not call animals or any other things which
+have no fear of dangers, because they are ignorant of them, courageous,
+but only fearless and senseless. Do you imagine that I should call
+little children courageous, which fear no dangers because they know
+none? There is a difference, to my way of thinking, between fearlessness
+and courage. I am of opinion that thoughtful courage is a quality
+possessed by very few, but that rashness and boldness, and fearlessness,
+which has no forethought, are very common qualities possessed by many
+men, many women, many children, many animals. And you, and men in
+general, call by the term 'courageous' actions which I call rash;--my
+courageous actions are wise actions.",4100eb984f655e01a60515dbc8a85cc6ced5194a04a23e353b5f670ba4cdd5e1,2,"Nicias explicitly distinguishes thoughtful, wise courage from unreflective fearlessness, rashness and boldness."
+dev_r01,"Does Nicias distinguish fearlessness from courage, or does he equate them?",plato_protagoras_jowett_gutenberg_1591__p00326,Protagoras,UNVERIFIED,Then who are the courageous? Are they not the confident?,3f2cb6b4f49c50ae47b2a9c1d08f214e34aa0531eb0ca7af089c28c1857b63e7,0,Asks whether courageous people are confident in Protagoras; does not identify Nicias's view.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_charmides_jowett_gutenberg_1580__p00168,Charmides,UNVERIFIED,"Yes, he acts wisely.",0d6dc5d0083ad602df2228f380e23f9e1e52510128653b581865d7aac6306d3e,0,The brief reply about acting wisely gives no account of courage.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_euthyphro_jowett_gutenberg_1642__p00048,Euthyphro,SOCRATES,"SOCRATES: No doubt, Euthyphro; but you would admit that there are many
+other pious acts?",2ba12990496af302f1c7499181184851d1fb997b7586f8e3efa42d4cbf6118de,0,"Asks about multiple pious acts, without identifying a shared quality of courage."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00090,Laches,SOCRATES,"SOCRATES: And suppose I were to be asked by some one: What is that
+common quality, Socrates, which, in all these uses of the word, you call
+quickness? I should say the quality which accomplishes much in a little
+time--whether in running, speaking, or in any other sort of action.",97368599520113a440fee0e095dfb08077bac4030dfad1cc6e179bd1417cfca7,1,The quickness analogy illustrates how one quality can apply across different activities; courage is not yet explicitly addressed.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_charmides_jowett_gutenberg_1580__p00324,Charmides,UNVERIFIED,"Yet I should like to know one thing more: which of the different kinds
+of knowledge makes him happy? or do all equally make him happy?",1b850287259b0a526c2410bbeb2f0f255149830715e2f95ea3bdacd58cf465a0,0,Concerns the kinds of knowledge that produce happiness.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_gorgias_jowett_gutenberg_1672__p00063,Gorgias,SOCRATES,SOCRATES: Then rhetoric does not treat of all kinds of discourse?,9239a29518014e43f7faeac425264dbbb1f528a7ca4979b65ff42d8581659707,0,"Concerns the scope of rhetoric, not the unity of courage."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_protagoras_jowett_gutenberg_1591__p00307,Protagoras,UNVERIFIED,"I answer, Socrates, he said, that all these qualities are parts of
+virtue, and that four out of the five are to some extent similar, and
+that the fifth of them, which is courage, is very different from the
+other four, as I prove in this way: You may observe that many men are
+utterly unrighteous, unholy, intemperate, ignorant, who are nevertheless
+remarkable for their courage.",160102f52dec416df1b25c4307072bc85170c12dcdaeb5ef53166490a394acef,0,Distinguishes courage from other virtues rather than identifying a common quality across courageous acts.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00092,Laches,SOCRATES,"SOCRATES: And now, Laches, do you try and tell me in like manner, What
+is that common quality which is called courage, and which includes all
+the various uses of the term when applied both to pleasure and pain, and
+in all the cases to which I was just now referring?",91e8648a092052e6fe082317601e116055c5022dbf2b3d0dca1ea8028dd60fe4,2,"Socrates explicitly seeks a common quality called courage across pleasure, pain and the other cases discussed."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00199,Laches,NICIAS,"NICIAS: Why, Laches, I do not call animals or any other things which
+have no fear of dangers, because they are ignorant of them, courageous,
+but only fearless and senseless. Do you imagine that I should call
+little children courageous, which fear no dangers because they know
+none? There is a difference, to my way of thinking, between fearlessness
+and courage. I am of opinion that thoughtful courage is a quality
+possessed by very few, but that rashness and boldness, and fearlessness,
+which has no forethought, are very common qualities possessed by many
+men, many women, many children, many animals. And you, and men in
+general, call by the term 'courageous' actions which I call rash;--my
+courageous actions are wise actions.",4100eb984f655e01a60515dbc8a85cc6ced5194a04a23e353b5f670ba4cdd5e1,1,"Nicias proposes a distinction applicable across many examples of apparent courage, but this is his account rather than Socrates's question."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00070,Laches,SOCRATES,"SOCRATES: Then, Laches, suppose that we first set about determining the
+nature of courage, and in the second place proceed to enquire how the
+young men may attain this quality by the help of studies and pursuits.
+Tell me, if you can, what is courage.",1e478852771ae92f72777412ac89a6068acdbafab136c7ee9650e79eef752e25,1,"Socrates asks for the nature of courage in general, without explicitly linking different courageous acts."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_gorgias_jowett_gutenberg_1672__p00511,Gorgias,SOCRATES,SOCRATES: And therefore he acts justly?,9206d97730def695374b5c3c097fcace71991b32f21618b8b4bf0fe273c223c8,0,"Asks about acting justly, not courage across different situations."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00126,Laches,SOCRATES,SOCRATES: Whereas courage was acknowledged to be a noble quality.,95d285a84cc760bc73e4502c7fc89ce36c7701429deb9ba16233e60764b31c2b,0,Calls courage noble without establishing a common nature across its manifestations.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00086,Laches,SOCRATES,"SOCRATES: Now I was asking about courage and cowardice in general. And I
+will begin with courage, and once more ask, What is that common quality,
+which is the same in all these cases, and which is called courage? Do
+you now understand what I mean?",573d0c37d81f0d72c448a9f1f1ebabda5d79bdd7abf7c0c510da05326ff98adc,2,Socrates expressly asks what quality is shared by all the cases called courage.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_meno_jowett_gutenberg_1643__p00012,Meno,SOCRATES,"SOCRATES: How fortunate I am, Meno! When I ask you for one virtue, you
+present me with a swarm of them (Compare Theaet.), which are in your
+keeping. Suppose that I carry on the figure of the swarm, and ask of
+you, What is the nature of the bee? and you answer that there are many
+kinds of bees, and I reply: But do bees differ as bees, because there
+are many and different kinds of them; or are they not rather to be
+distinguished by some other quality, as for example beauty, size, or
+shape? How would you answer me?",04e9f55f3d737dc4ead1947f5e5e89425932e349083a4bbb4a22d63493e23389,1,"The bee analogy in Meno illustrates Socrates's search for a common essence, but does not concern courage itself."
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_gorgias_jowett_gutenberg_1672__p00742,Gorgias,SOCRATES,"SOCRATES: And you were speaking of courage and knowledge as two things
+different from one another?",5f320585bcc8b5fa62c708dfb8b3e120da57a205a40b704964885b9ebb569c4d,0,Distinguishes courage from knowledge without addressing its common nature across acts.
+dev_r02,Does Socrates treat courage as a quality common to different kinds of courageous acts?,plato_laches_jowett_gutenberg_1584__p00094,Laches,SOCRATES,"SOCRATES: But that is what we must do if we are to answer the question.
+And yet I cannot say that every kind of endurance is, in my opinion,
+to be deemed courage. Hear my reason: I am sure, Laches, that you would
+consider courage to be a very noble quality.",97c5dd30141c65ae123c65175abcff1c9b11909cde99a6a26b721d803c13ba23,1,Socrates tests endurance as a general definition of courage; he does not explicitly state the shared-quality question here.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_lysis_jowett_gutenberg_1579__p00204,Lysis,UNVERIFIED,And can he who is not loved be a friend?,53cfc9e9a54ca15184f9c6a9e338b2ce0a0cad0a718cad141047226f50d6256d,0,"Concerns friendship and being loved, not divine love as a definition of piety."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00055,Euthyphro,EUTHYPHRO,"EUTHYPHRO: Piety, then, is that which is dear to the gods, and impiety
+is that which is not dear to them.",3a9d6ee82de2c63fe470362f51cc363cfc9a8ac2feaa3da3ff7cc4437178abd8,1,Euthyphro supplies the definition that Socrates tests; the direction of explanation is not addressed.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_apology_jowett_gutenberg_1656__p00041,Apology,UNVERIFIED,"Then, by the gods, Meletus, of whom we are speaking, tell me and the
+court, in somewhat plainer terms, what you mean! for I do not as yet
+understand whether you affirm that I teach other men to acknowledge
+some gods, and therefore that I do believe in gods, and am not an
+entire atheist—this you do not lay to my charge,—but only you say that
+they are not the same gods which the city recognizes—the charge is that
+they are different gods. Or, do you mean that I am an atheist simply,
+and a teacher of atheism?",047507c14107a206f1590f25ecf93d34f479747d5d8173ab6c3794a759a39b1c,0,Concerns the charges of atheism and belief in different gods in Apology.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_gorgias_jowett_gutenberg_1672__p00646,Gorgias,SOCRATES,"SOCRATES: If my soul, Callicles, were made of gold, should I not
+rejoice to discover one of those stones with which they test gold, and
+the very best possible one to which I might bring my soul; and if the
+stone and I agreed in approving of her training, then I should know
+that I was in a satisfactory state, and that no other test was needed
+by me.",f0c2da6dd513346bf789135043729cb824177465360de6882c507b8adb0c6a2a,0,"The gold-testing analogy concerns evaluating the soul, not piety and divine love."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_lysis_jowett_gutenberg_1579__p00155,Lysis,UNVERIFIED,"Then which is the friend of which? Is the lover the friend of the
+beloved, whether he be loved in return, or hated; or is the beloved the
+friend; or is there no friendship at all on either side, unless they
+both love one another?",fc59b4668b2a6775b431f9db3cbb9f3af2539a9b67bb10b97a0c3500ece1b516,0,"Examines reciprocal friendship, not whether divine love explains holiness."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00108,Euthyphro,SOCRATES,"SOCRATES: We shall know better, my good friend, in a little while. The
+point which I should first wish to understand is whether the pious or
+holy is beloved by the gods because it is holy, or holy because it is
+beloved of the gods.",58165cd799d20dce5d18a8eb70e37482b279be2ce201e613e25da69a1bc01f89,2,"Socrates explicitly poses the two competing directions of explanation: loved because holy, or holy because loved."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_apology_jowett_gutenberg_1656__p00053,Apology,UNVERIFIED,"But this is what I call the facetious riddle invented by you: the
+demigods or spirits are gods, and you say first that I do not believe
+in gods, and then again that I do believe in gods; that is, if I
+believe in demigods. For if the demigods are the illegitimate sons of
+gods, whether by the nymphs or by any other mothers, of whom they are
+said to be the sons—what human being will ever believe that there are
+no gods if they are the sons of gods? You might as well affirm the
+existence of mules, and deny that of horses and asses. Such nonsense,
+Meletus, could only have been intended by you to make trial of me. You
+have put this into the indictment because you had nothing real of which
+to accuse me. But no one who has a particle of understanding will ever
+be convinced by you that the same men can believe in divine and
+superhuman things, and yet not believe that there are gods and demigods
+and heroes.",0d0a6a9e368de7c565bb43f0231e770509288a6ea6726db75ac6fb85f83bd8f3,0,"Addresses the consistency of accusations about gods and demigods, not the definition of piety."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00130,Euthyphro,SOCRATES,"SOCRATES: And that which is dear to the gods is loved by them, and is in
+a state to be loved of them because it is loved of them?",75fbca310959a9f2ec33867d837258604d7734a793e06557a1f8d87195df2686,1,Tests whether being dear to the gods depends on being loved; the corresponding claim about holiness is missing.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00102,Euthyphro,SOCRATES,"SOCRATES: But they will be sure to listen if they find that you are a
+good speaker. There was a notion that came into my mind while you were
+speaking; I said to myself: 'Well, and what if Euthyphro does prove to
+me that all the gods regarded the death of the serf as unjust, how do I
+know anything more of the nature of piety and impiety? for granting that
+this action may be hateful to the gods, still piety and impiety are not
+adequately defined by these distinctions, for that which is hateful
+to the gods has been shown to be also pleasing and dear to them.' And
+therefore, Euthyphro, I do not ask you to prove this; I will suppose, if
+you like, that all the gods condemn and abominate such an action. But I
+will amend the definition so far as to say that what all the gods hate
+is impious, and what they love pious or holy; and what some of them
+love and others hate is both or neither. Shall this be our definition of
+piety and impiety?",518d29866498aaa58944d4e99959de7789791f608b10b4d7bf0123fa21cc8e60,1,Introduces the amended definition based on unanimous divine approval before the causal distinction is tested.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_laches_jowett_gutenberg_1584__p00198,Laches,LACHES,"LACHES: Capital, Socrates; by the gods, that is truly good. And I hope,
+Nicias, that you will tell us whether these animals, which we all admit
+to be courageous, are really wiser than mankind; or whether you will
+have the boldness, in the face of universal opinion, to deny their
+courage.",318824a4ee7978143106fcb113119facf97723f22f59b2d7cf9f7c0e06ab2526,0,"Challenges Nicias about the courage of animals, not the nature of piety."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00124,Euthyphro,SOCRATES,"SOCRATES: And what do you say of piety, Euthyphro: is not piety,
+according to your definition, loved by all the gods?",1d320545d9cea104e07cdd4818a39819f1ff777125ec383213f7d52b678e52df,1,"Checks that all gods love the pious on Euthyphro's definition, without testing the direction of dependence."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00132,Euthyphro,SOCRATES,"SOCRATES: Then that which is dear to the gods, Euthyphro, is not holy,
+nor is that which is holy loved of God, as you affirm; but they are two
+different things.",b542510abb4e64583fd681b9e3364435c6cf72dc0ae8b73114283cd1896cd455,2,Distinguishes holiness itself from the property of being dear to the gods; these are not identical concepts.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00128,Euthyphro,SOCRATES,"SOCRATES: It is loved because it is holy, not holy because it is loved?",a31f2d0bb434dbdd79780d0b86d03a5e1dec1832a0977d887c89aec6cd5ca1e5,2,"Explicitly tests the direction of explanation: being loved because holy, rather than being holy because loved."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00136,Euthyphro,SOCRATES,"SOCRATES: But that which is dear to the gods is dear to them because it
+is loved by them, not loved by them because it is dear to them.",bdf277d434b6878de959b65be3c2fabbc487fe64233bd8a5e5c134677071ce6f,1,Establishes the direction of dependence for what is dear to the gods; the parallel claim about holiness is not stated here.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00172,Euthyphro,SOCRATES,"SOCRATES: In like manner holiness or piety is the art of attending to
+the gods?--that would be your meaning, Euthyphro?",a69aea78b26439ca79c9a97886fddd454f405c9f69fa981a723ab0af0b6001f5,0,"Introduces a later definition of piety as attending to the gods, not the divine-love test."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00156,Euthyphro,SOCRATES,"SOCRATES: That was the sort of question which I meant to raise when
+I asked whether the just is always the pious, or the pious always the
+just; and whether there may not be justice where there is not piety; for
+justice is the more extended notion of which piety is only a part. Do
+you dissent?",27973cb704f715e8db6b5dd5de092692b75c68a240d2b4bc1a3dfba94bbf52ca,0,Examines the relationship between justice and piety rather than divine love.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00161,Euthyphro,EUTHYPHRO,"EUTHYPHRO: Piety or holiness, Socrates, appears to me to be that part of
+justice which attends to the gods, as there is the other part of justice
+which attends to men.",78551c0e4160059cf094ff2eff6e9ef41cb0b9b2957057944c48e33f4b08bcf8,0,"Defines piety as the part of justice concerned with the gods, not the causal relation under review."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00224,Euthyphro,SOCRATES,"SOCRATES: Then once more the assertion is repeated that piety is dear to
+the gods?",1e3dee91c5d1d4513f3c9f143c14be47160ab066bb6d6d35d327e067da96c6c4,1,Restates the definition in terms of divine love but does not distinguish cause from attribute.
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00134,Euthyphro,SOCRATES,"SOCRATES: I mean to say that the holy has been acknowledged by us to be
+loved of God because it is holy, not to be holy because it is loved.",3242b45439cf2dea7dc6eea57233ca2c462b9e60a0ccb49ae0c1ba77691f240f,2,"Socrates states the agreed direction explicitly: holiness explains why the holy is loved, not the reverse."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_protagoras_jowett_gutenberg_1591__p00205,Protagoras,UNVERIFIED,"Whichever you please, if you will only answer me and say whether you
+are of their opinion or not. My object is to test the validity of the
+argument; and yet the result may be that I who ask and you who answer
+may both be put on our trial.",4621489728d46b7fc7a36690b7971ac972511a0c437a7323633bf1e62c0afc15,0,"Describes testing an argument in Protagoras, without addressing piety."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00138,Euthyphro,SOCRATES,"SOCRATES: But, friend Euthyphro, if that which is holy is the same with
+that which is dear to God, and is loved because it is holy, then that
+which is dear to God would have been loved as being dear to God; but if
+that which is dear to God is dear to him because loved by him, then that
+which is holy would have been holy because loved by him. But now you see
+that the reverse is the case, and that they are quite different from
+one another. For one (theophiles) is of a kind to be loved cause it
+is loved, and the other (osion) is loved because it is of a kind to
+be loved. Thus you appear to me, Euthyphro, when I ask you what is
+the essence of holiness, to offer an attribute only, and not the
+essence--the attribute of being loved by all the gods. But you still
+refuse to explain to me the nature of holiness. And therefore, if you
+please, I will ask you not to hide your treasure, but to tell me once
+more what holiness or piety really is, whether dear to the gods or not
+(for that is a matter about which we will not quarrel); and what is
+impiety?",19bc2fdd02c51d8dd8a47ef22697e610eb657a77f3adcb319004cb26674ffb29,2,"Socrates tests the proposed identity by comparing the two directions of dependence and concludes that divine love is an attribute, not the essence of holiness."
+dev_r03,"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?",plato_euthyphro_jowett_gutenberg_1642__p00216,Euthyphro,SOCRATES,"SOCRATES: Then piety, Euthyphro, is an art which gods and men have of
+doing business with one another?",b79cd014a05971f285cf4f4d5e496af621241526a4996dd57f4d2f1c075f874f,0,"Examines piety as exchange between gods and humans, a different proposed definition."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00102,Gorgias,GORGIAS,"GORGIAS: No: the definition seems to me very fair, Socrates; for
+persuasion is the chief end of rhetoric.",6cabe06c6570cfb1667d4ee109c71e0d5860dada62e1b6730e07da0daada1f3e,1,Identifies persuasion as the chief end of rhetoric but does not distinguish its two forms.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00147,Gorgias,SOCRATES,"SOCRATES: Then rhetoric, as would appear, is the artificer of a
+persuasion which creates belief about the just and unjust, but gives no
+instruction about them?",f50c272490454b343cc63cd2d1abf439707a137aa2fa1247d4431519a317d323,2,Socrates identifies rhetorical persuasion as producing belief about justice without imparting instruction.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_laches_jowett_gutenberg_1584__p00160,Laches,SOCRATES,"SOCRATES: But what is this knowledge then, and of what?",04da2430975bf30808ebf92210b10628a3066ccb07cdcb3912365e84bfecf06a,0,Asks about the subject matter of knowledge without discussing persuasion.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_laches_jowett_gutenberg_1584__p00237,Laches,SOCRATES,"SOCRATES: But then, my dear friend, if a man knew all good and evil,
+and how they are, and have been, and will be produced, would he not be
+perfect, and wanting in no virtue, whether justice, or temperance,
+or holiness? He would possess them all, and he would know which were
+dangers and which were not, and guard against them whether they were
+supernatural or natural; and he would provide the good, as he would know
+how to deal both with gods or men.",79202ba7bca342f9a8b78c648221c12bd3b552dadc75419014c0e6427241fde0,0,Concerns comprehensive knowledge of good and evil and its relation to virtue.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00231,Gorgias,SOCRATES,"SOCRATES: An experience in producing a sort of delight and
+gratification.",8b50299bd51c6c6ebf8449696282c6cab97623c363d1acaba0d707a8034fd2e4,0,"Characterizes an experience of gratification, not belief-producing or knowledge-producing persuasion."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_charmides_jowett_gutenberg_1580__p00280,Charmides,UNVERIFIED,"Then the wise man may indeed know that the physician has some kind of
+science or knowledge; but when he wants to discover the nature of this
+he will ask, What is the subject-matter? For the several sciences are
+distinguished not by the mere fact that they are sciences, but by the
+nature of their subjects. Is not that true?",8cc2542c97cfcdf7c6d98d9a50c82ac802293f5e9369452d4c9d721e46183d6a,0,"Distinguishes sciences by subject matter, not kinds of persuasion."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_meno_jowett_gutenberg_1643__p00347,Meno,SOCRATES,SOCRATES: And yet he has the knowledge?,10560c7115de4d4cf245c5bcd399c3e987f9a35df07711490478069a1c8280aa,0,The question about possessing knowledge does not identify any kind of persuasion.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00101,Gorgias,SOCRATES,"SOCRATES: Now I think, Gorgias, that you have very accurately explained
+what you conceive to be the art of rhetoric; and you mean to say, if I
+am not mistaken, that rhetoric is the artificer of persuasion, having
+this and no other business, and that this is her crown and end. Do you
+know any other effect of rhetoric over and above that of producing
+persuasion?",0f11d3c2a9e799614efab945a5b5f771043d8fd55ade933ffa9fdc2b039a35a6,1,Identifies rhetoric as an art of persuasion but leaves the resulting belief or knowledge unspecified.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00139,Gorgias,SOCRATES,"SOCRATES: No, indeed; and this again proves that knowledge and belief
+differ.",8f55d4a57038e4f8bccbe358a4514561ee1af747f1d6760177a559eefe64dca9,1,"Explicitly distinguishes knowledge from belief, but not how persuasion produces either."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_meno_jowett_gutenberg_1643__p00117,Meno,MENO,"MENO: Well then, Socrates, virtue, as I take it, is when he, who desires
+the honourable, is able to provide it for himself; so the poet says, and
+I say too--",0625d03ad31ef9c1880e209515425ccb81aa063da21b208add835f5f11e1dfd5,0,"Proposes a definition of virtue, unrelated to the distinction between forms of persuasion."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_charmides_jowett_gutenberg_1580__p00272,Charmides,UNVERIFIED,"Then he who has this knowledge will not be able to examine whether a
+pretender knows or does not know that which he says that he knows: he
+will only know that he has a knowledge of some kind; but wisdom will not
+show him of what the knowledge is?",dd4750eb635de39c445c4600167ba666958f104b9f25bec20f1a62316bfac721,0,"Concerns second-order knowledge and identifying expertise, not persuasion."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_charmides_jowett_gutenberg_1580__p00274,Charmides,UNVERIFIED,"Neither will he be able to distinguish the pretender in medicine from
+the true physician, nor between any other true and false professor of
+knowledge. Let us consider the matter in this way: If the wise man or
+any other man wants to distinguish the true physician from the false,
+how will he proceed? He will not talk to him about medicine; and that,
+as we were saying, is the only thing which the physician understands.",ace168dec6434eb7ad6e8c056ca82f36d2fde406d499cb7bf0afde121bfd81c6,0,"Concerns identifying genuine expertise, without addressing the two types of persuasion."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00146,Gorgias,GORGIAS,"GORGIAS: Clearly, Socrates, that which only gives belief.",d8f26a39d273d79143b42950e1e991d2176707d75c497a4801af956f4a6de524,1,Gorgias identifies the belief-only kind in a brief reply; the contrast with instruction is not contained in the passage.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00243,Gorgias,SOCRATES,"SOCRATES: An experience in producing a sort of delight and
+gratification, Polus.",2622312f74a9bacca721447cbf8277b569473c19b36e2664ac3522b1e2393c05,0,Describes gratification rather than the epistemic effects of persuasion.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00123,Gorgias,SOCRATES,"SOCRATES: Seeing, then, that not only rhetoric works by persuasion, but
+that other arts do the same, as in the case of the painter, a question
+has arisen which is a very fair one: Of what persuasion is rhetoric the
+artificer, and about what?—is not that a fair way of putting the
+question?",190e583b53751b890f5ec170f4ab8baf5ba4addb5f20843f3fe9ea3fc1535059,1,"Socrates asks what kind of persuasion rhetoric produces, preparing the distinction without stating it."
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00145,Gorgias,SOCRATES,"SOCRATES: And which sort of persuasion does rhetoric create in courts
+of law and other assemblies about the just and unjust, the sort of
+persuasion which gives belief without knowledge, or that which gives
+knowledge?",7e5793bd5ca38af4e8fd119d55052fa196ca9f53ad9d2aa7065a3b4a3113b616,2,Socrates explicitly contrasts persuasion that gives belief without knowledge with persuasion that gives knowledge.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00143,Gorgias,SOCRATES,"SOCRATES: Shall we then assume two sorts of persuasion,—one which is
+the source of belief without knowledge, as the other is of knowledge?",066004eee51f73fdb1a215f8b80fecd9cac96333683748f93ed089c5748f1292,2,States the two kinds of persuasion and distinguishes them by their epistemic results.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00169,Gorgias,SOCRATES,"SOCRATES: You mean to say, with the ignorant; for with those who know
+he cannot be supposed to have greater powers of persuasion.",9606accc544a69a88650a667160f86a5240b375725d2fc090c8b75e2b0b719c6,1,Distinguishes audiences that know from those that do not; this contextualizes persuasion without defining its two forms.
+dev_r04,How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?,plato_gorgias_jowett_gutenberg_1672__p00119,Gorgias,SOCRATES,"SOCRATES: And if any one asks us what sort of persuasion, and about
+what,—we shall answer, persuasion which teaches the quantity of odd and
+even; and we shall be able to show that all the other arts of which we
+were just now speaking are artificers of persuasion, and of what sort,
+and about what.",d49f929d886dda23bb5a34093862708ca47dfbf7b51cc72452228c93ea4c9b3a,1,Uses mathematical teaching as an example of instructional persuasion; the belief-only counterpart is absent.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00002,Meno,SOCRATES,"SOCRATES: O Meno, there was a time when the Thessalians were famous
+among the other Hellenes only for their riches and their riding; but
+now, if I am not mistaken, they are equally famous for their wisdom,
+especially at Larisa, which is the native city of your friend
+Aristippus. And this is Gorgias' doing; for when he came there, the
+flower of the Aleuadae, among them your admirer Aristippus, and the
+other chiefs of the Thessalians, fell in love with his wisdom. And he
+has taught you the habit of answering questions in a grand and bold
+style, which becomes those who know, and is the style in which he
+himself answers all comers; and any Hellene who likes may ask him
+anything. How different is our lot! my dear Meno. Here at Athens there
+is a dearth of the commodity, and all wisdom seems to have emigrated
+from us to you. I am certain that if you were to ask any Athenian
+whether virtue was natural or acquired, he would laugh in your face,
+and say: 'Stranger, you have far too good an opinion of me, if you think
+that I can answer your question. For I literally do not know what virtue
+is, and much less whether it is acquired by teaching or not.' And I
+myself, Meno, living as I do in this region of poverty, am as poor as
+the rest of the world; and I confess with shame that I know literally
+nothing about virtue; and when I do not know the 'quid' of anything how
+can I know the 'quale'? How, if I knew nothing at all of Meno, could
+I tell if he was fair, or the opposite of fair; rich and noble, or the
+reverse of rich and noble? Do you think that I could?",46039f45d1086dc98277e3a2fcb58d4c858ba370af560afd7c60d8e2d6468dbf,2,"Socrates addresses whether virtue is acquired through teaching and admits that he does not know what virtue is, much less how it is acquired."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_gorgias_jowett_gutenberg_1672__p00380,Gorgias,UNVERIFIED,"POLUS: I would rather, Socrates, that you should answer as well as ask
+that question.",27ecec8ab10e553a58f71d69738f630a61e4f74550211cc76949dbf41b491d66,0,"Concerns who should ask and answer questions in Gorgias, not whether virtue is teachable."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00413,Meno,SOCRATES,"SOCRATES: I will try and tell you why, Meno. I do not retract the
+assertion that if virtue is knowledge it may be taught; but I fear that
+I have some reason in doubting whether virtue is knowledge: for consider
+now and say whether virtue, and not only virtue but anything that is
+taught, must not have teachers and disciples?",75a762cdbe77ab35b309db38a71b63514744075865543a695aa57b182d0df5df,1,Socrates makes teachability conditional on virtue being knowledge and expresses doubt about that premise; Meno's opening question is absent.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00445,Meno,SOCRATES,"SOCRATES: Yes, certainly, Anytus; and many good statesmen also there
+always have been and there are still, in the city of Athens. But
+the question is whether they were also good teachers of their own
+virtue;--not whether there are, or have been, good men in this part of
+the world, but whether virtue can be taught, is the question which we
+have been discussing. Now, do we mean to say that the good men of our
+own and of other times knew how to impart to others that virtue
+which they had themselves; or is virtue a thing incapable of being
+communicated or imparted by one man to another? That is the question
+which I and Meno have been arguing. Look at the matter in your own way:
+Would you not admit that Themistocles was a good man?",18695ffe83dd12a49ab9109e37b65d79c9eedc1657310fa5fa6254048aac4810,1,Socrates identifies teachability as the question discussed with Meno and tests it through possible teachers; he does not state his initial admission of ignorance.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_protagoras_jowett_gutenberg_1591__p00233,Protagoras,UNVERIFIED,"But you see, Socrates, said Callias, that Protagoras may fairly claim to
+speak in his own way, just as you claim to speak in yours.",84c43024c27e770f430c57a96d75327e9d7ac804399752e513cd0f10b0e93cdf,0,"Concerns the conversational procedure in Protagoras, not teachability or Socrates's knowledge of it."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00408,Meno,MENO,"MENO: There appears to be no other alternative, Socrates. On the
+supposition that virtue is knowledge, there can be no doubt that virtue
+is taught.",b2e514fdcf9fdb253244f639f7e3005f2637577738ea5ce3c7c9d75520550f4e,1,Meno accepts teachability conditionally on virtue being knowledge; Socrates's epistemic position is not stated.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_protagoras_jowett_gutenberg_1591__p00205,Protagoras,UNVERIFIED,"Whichever you please, if you will only answer me and say whether you
+are of their opinion or not. My object is to test the validity of the
+argument; and yet the result may be that I who ask and you who answer
+may both be put on our trial.",4621489728d46b7fc7a36690b7971ac972511a0c437a7323633bf1e62c0afc15,0,"Discusses testing arguments generally, not the teachability of virtue."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00363,Meno,SOCRATES,"SOCRATES: Then if virtue is knowledge, virtue will be taught?",13322e13b8e25004dd3b894839fae9bbc354e7b3019340a1431f84b7f976b7d5,1,"Socrates asks whether virtue is teachable if it is knowledge; this is conditional, not a claim to know the answer."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00499,Meno,SOCRATES,SOCRATES: Then virtue cannot be taught?,e96382e04296d847aed8230b3d3de69bb4f61bb7ce71ea71a3381654e96e9e17,1,"Socrates raises the possibility that virtue cannot be taught, without establishing his epistemic position or Meno's opening question."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_gorgias_jowett_gutenberg_1672__p00217,Gorgias,SOCRATES,"SOCRATES: And you, like him, invite any one to ask you about anything
+which he pleases, and you will know how to answer him?",0930a37faad9dbc7102cc9c8c00c521a655fa449dc8440b9c4feb21a03c10aa7,0,"Concerns answering questions in Gorgias, not virtue or its teachability."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_charmides_jowett_gutenberg_1580__p00203,Charmides,UNVERIFIED,"Now then, I said, making an offering of the third or last argument
+to Zeus the Saviour, let us begin again, and ask, in the first place,
+whether it is or is not possible for a person to know that he knows and
+does not know what he knows and does not know; and in the second place,
+whether, if perfectly possible, such knowledge is of any use.",bdee5e889e08721b6127a7e1d7952cf69b6f0cce922481770be3ed24597b5189,0,Examines knowledge of knowledge and ignorance rather than the specific question of teaching virtue.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00472,Meno,MENO,"MENO: I often wonder, Socrates, that Gorgias is never heard promising to
+teach virtue: and when he hears others promising he only laughs at them;
+but he thinks that men should be taught to speak.",a6c71939fb956bf9b18ae171642191ea04a387b6cd19d5c1e0c2a76a095ca917,1,"Meno discusses Gorgias's refusal to promise instruction in virtue, relevant to the inquiry about teachers but not a complete answer."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00543,Meno,SOCRATES,"SOCRATES: If virtue was wisdom (or knowledge), then, as we thought, it
+was taught?",ddd2008f0149aa1204e82f761f8f347ac9c905fce31ff78ff8ce62048a29a661,1,Socrates revisits the hypothesis connecting knowledge and teachability; it does not establish his initial position.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00001,Meno,MENO,"MENO: Can you tell me, Socrates, whether virtue is acquired by teaching
+or by practice; or if neither by teaching nor by practice, then whether
+it comes to man by nature, or in what other way?",41faa275dbdd1bbfd278ef0376d5ca4ee7096b471ba955cd92e0dfef053a3e4d,1,"Meno explicitly asks whether virtue is acquired by teaching, practice, nature or otherwise; Socrates's answer is absent."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00475,Meno,SOCRATES,"SOCRATES: And are you aware that not you only and other politicians have
+doubts whether virtue can be taught or not, but that Theognis the poet
+says the very same thing?",892613a7fc00a0481b02e7e4882d42390412aa9d89c7c3b729450868ef14d6d9,1,Socrates points to disagreement about teachability among politicians and poets; his own knowledge stance is not explicit.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00468,Meno,MENO,"MENO: No indeed, Socrates, they are anything but agreed; you may hear
+them saying at one time that virtue can be taught, and then again the
+reverse.",c6ba795a068cea4c403b33b153d68c0e37869a6eb624e33f3a2f3180f40b2e2d,1,Meno describes disagreement about teaching virtue; the passage does not contain Socrates's answer.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00360,Meno,MENO,"MENO: By all means, Socrates. And yet I would much rather return to my
+original question, Whether in seeking to acquire virtue we should regard
+it as a thing to be taught, or as a gift of nature, or as coming to men
+in some other way?",a4bc80adfbb22765e77942e5f4cc073167949dc32ab40c2562da9dfce8c56d7b,1,Meno returns explicitly to his original question about the acquisition of virtue; Socrates's response is not included.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_protagoras_jowett_gutenberg_1591__p00456,Protagoras,UNVERIFIED,"My only object, I said, in continuing the discussion, has been the
+desire to ascertain the nature and relations of virtue; for if this were
+clear, I am very sure that the other controversy which has been carried
+on at great length by both of us--you affirming and I denying that
+virtue can be taught--would also become clear. The result of our
+discussion appears to me to be singular. For if the argument had a human
+voice, that voice would be heard laughing at us and saying: 'Protagoras
+and Socrates, you are strange beings; there are you, Socrates, who were
+saying that virtue cannot be taught, contradicting yourself now by your
+attempt to prove that all things are knowledge, including justice, and
+temperance, and courage,--which tends to show that virtue can certainly
+be taught; for if virtue were other than knowledge, as Protagoras
+attempted to prove, then clearly virtue cannot be taught; but if virtue
+is entirely knowledge, as you are seeking to show, then I cannot but
+suppose that virtue is capable of being taught. Protagoras, on the other
+hand, who started by saying that it might be taught, is now eager to
+prove it to be anything rather than knowledge; and if this is true, it
+must be quite incapable of being taught.' Now I, Protagoras, perceiving
+this terrible confusion of our ideas, have a great desire that they
+should be cleared up. And I should like to carry on the discussion until
+we ascertain what virtue is, whether capable of being taught or not,
+lest haply Epimetheus should trip us up and deceive us in the argument,
+as he forgot us in the story; I prefer your Prometheus to your
+Epimetheus, for of him I make use, whenever I am busy about these
+questions, in Promethean care of my own life. And if you have no
+objection, as I said at first, I should like to have your help in the
+enquiry.",98c9a5edba9d80a8c66583d25d2492ce244e645816555af45c5472508b148a8c,1,"Socrates revisits the unresolved teachability of virtue in Protagoras; a close philosophical parallel, not evidence of Meno's exchange."
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_meno_jowett_gutenberg_1643__p00559,Meno,SOCRATES,"SOCRATES: But if virtue is not taught, neither is virtue knowledge.",d87f94ada48bea872acfe4345c7be541a1b2fa11e1dbfbff66ac9046c8d8713d,1,Socrates draws a conditional inference from the absence of teaching to virtue not being knowledge; the original exchange is not supplied.
+dev_r05,"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?",plato_gorgias_jowett_gutenberg_1672__p00219,Gorgias,SOCRATES,"SOCRATES: And now, which will you do, ask or answer?",5c98203ab7d92b06d72b04e2fa01cb52bf4a6660f9e9793a4deb09b82322db42,0,"Concerns conversational roles, not the acquisition of virtue."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_laches_jowett_gutenberg_1584__p00094,Laches,SOCRATES,"SOCRATES: But that is what we must do if we are to answer the question.
+And yet I cannot say that every kind of endurance is, in my opinion,
+to be deemed courage. Hear my reason: I am sure, Laches, that you would
+consider courage to be a very noble quality.",97c5dd30141c65ae123c65175abcff1c9b11909cde99a6a26b721d803c13ba23,0,Tests endurance as courage rather than public opinion or moral advice.
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00619,Gorgias,SOCRATES,"SOCRATES: Well, Polus, but if this is true, where is the great use of
+rhetoric? If we admit what has been just now said, every man ought in
+every way to guard himself against doing wrong, for he will thereby
+suffer great evil?",820cd4f6ee42b46c18abc58ed282faa5000bb0fedfec6f3a8d59bdf30b0fb203,0,"Argues against doing wrong, but does not distinguish public opinion from reasoned advice."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_protagoras_jowett_gutenberg_1591__p00240,Protagoras,UNVERIFIED,"I am of opinion, Socrates, he said, that skill in poetry is the
+principal part of education; and this I conceive to be the power of
+knowing what compositions of the poets are correct, and what are not,
+and how they are to be distinguished, and of explaining when asked the
+reason of the difference. And I propose to transfer the question which
+you and I have been discussing to the domain of poetry; we will speak as
+before of virtue, but in reference to a passage of a poet. Now Simonides
+says to Scopas the son of Creon the Thessalian:",3805189c2da9f60523916906eac12f1708598ce32cf0c6bee4b09f869ed6edf4,0,"Concerns evaluating poetry and explaining its merits, not advice about wrongdoing."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_laches_jowett_gutenberg_1584__p00018,Laches,SOCRATES,"SOCRATES: And would you do so too, Melesias? If you were deliberating
+about the gymnastic training of your son, would you follow the advice of
+the majority of us, or the opinion of the one who had been trained and
+exercised under a skilful master?",a285489afc33fe87f09727fb73a0a62352d51e224fe52eb91050b9bf27e69764,1,"Socrates contrasts majority advice with trained expertise in Laches; a close analogy, but not the moral argument in Crito."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00459,Gorgias,SOCRATES,"SOCRATES: Then, if doing wrong is more disgraceful than suffering, the
+more disgraceful must be more painful and must exceed in pain or in
+evil or both: does not that also follow?",58ba445e36ea548b9ddf3ccf5ca840eeb90946945d3c8b50f95c56829b564498,0,"Compares the disgrace, pain and evil of doing and suffering wrong, without distinguishing sources of advice."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00993,Gorgias,SOCRATES,"SOCRATES: And what do you say of doing injustice? Is the will only
+sufficient, and will that prevent him from doing injustice, or must he
+have provided himself with power and art; and if he have not studied
+and practised, will he be unjust still? Surely you might say,
+Callicles, whether you think that Polus and I were right in admitting
+the conclusion that no one does wrong voluntarily, but that all do
+wrong against their will?",7c0db8c7fae717632ee3530d83433111986895f4a8eb859ebac3a8127d2643a2,0,"Asks what prevents wrongdoing and whether it is voluntary, not whose advice should guide conduct."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00732,Gorgias,SOCRATES,"SOCRATES: Then we are both doing wrong. Still, my dear friend, I would
+ask you to consider whether pleasure, from whatever source derived, is
+the good; for, if this be true, then the disagreeable consequences
+which have been darkly intimated must follow, and many others.",56d27e573f29451cc442a71e1cdf578e55bf725ba9e65c183d94e2de873b9cb1,0,Examines whether pleasure is good; the reference to wrongdoing does not establish the requested distinction.
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00457,Gorgias,SOCRATES,"SOCRATES: But then again, what was the observation which you just now
+made, about doing and suffering wrong? Did you not say, that suffering
+wrong was more evil, and doing wrong more disgraceful?",c2f836ca19df811c00e8b2542ae34ebfcf602455a2ea99d772bf186bfc19817c,0,Compares doing and suffering wrong without addressing public opinion or reasoned advice.
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p01011,Gorgias,SOCRATES,"SOCRATES: But will he also escape from doing injury? Must not the very
+opposite be true,—if he is to be like the tyrant in his injustice, and
+to have influence with him? Will he not rather contrive to do as much
+wrong as possible, and not be punished?",f211bbdb608cee497ef6f28774771adb04a2f1858c915a51c145d283bf1c2b63,0,"Concerns injustice committed through association with a tyrant, not the authority of public opinion."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_euthyphro_jowett_gutenberg_1642__p00230,Euthyphro,SOCRATES,"SOCRATES: Then either we were wrong in our former assertion; or, if we
+were right then, we are wrong now.",165fed29c12d58134e8a3b753cb1dd0eda43bbbd95528b03e221c78d21b4266f,0,"Notes inconsistency between assertions, without specifying advice or wrongdoing."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00613,Gorgias,SOCRATES,"SOCRATES: To do wrong, then, is second only in the scale of evils; but
+to do wrong and not to be punished, is first and greatest of all?",e45dcbb67716f143c25493e7e18a7456942a964638548467603724d60f80ce59,0,"Ranks wrongdoing and impunity among evils, not majority opinion against reasoned judgment."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_charmides_jowett_gutenberg_1580__p00149,Charmides,UNVERIFIED,"No objection on my part, I said, but there may be a difficulty on his
+who proposes as a definition of temperance, 'doing one's own business,'
+and then says that there is no reason why those who do the business of
+others should not be temperate.",311c8d7efd8759177f36f2ef4f36a147c9e6031ec56d8cf343b3bad6a8db1672,0,"Concerns a proposed definition of temperance, not the moral authority of public opinion."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_gorgias_jowett_gutenberg_1672__p00932,Gorgias,CALLICLES,"CALLICLES: I must distinguish. There are some who have a real care of
+the public in what they say, while others are such as you describe.",229eb46a0b83cdca47ba86a4045504a9cf5e0e5ecf162904535390c8c8cc1245,0,"Distinguishes public-minded speakers from others, not the authority of majority versus reasoned moral advice."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_lysis_jowett_gutenberg_1579__p00043,Lysis,UNVERIFIED,"Assuredly not, he said; such a poet would be a fool. And this is the
+reason why I take you into my counsels, Socrates, and I shall be glad of
+any further advice which you may have to offer. Will you tell me by what
+words or actions I may become endeared to my love?",f23c3dadc02e40fac90541487e38578824e859100ebc6b6ff3b80051ca3f2afa,0,"Requests advice about a personal relationship, not whether doing wrong is justified."
+dev_r06,"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?",plato_meno_jowett_gutenberg_1643__p00519,Meno,SOCRATES,"SOCRATES: What do you mean? Can he be wrong who has right opinion, so
+long as he has right opinion?",46e8a04ca873d605babf1ba14a9ac8bbf81822e23d056031cc94f970968a4ac9,0,Asks whether right opinion can be wrong; no contrast with majority opinion or advice on wrongdoing is stated.
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_charmides_jowett_gutenberg_1580__p00300,Charmides,UNVERIFIED,"May we assume then, I said, that wisdom, viewed in this new light merely
+as a knowledge of knowledge and ignorance, has this advantage:--that he
+who possesses such knowledge will more easily learn anything which he
+learns; and that everything will be clearer to him, because, in addition
+to the knowledge of individuals, he sees the science, and this also will
+better enable him to test the knowledge which others have of what he
+knows himself; whereas the enquirer who is without this knowledge may be
+supposed to have a feebler and weaker insight? Are not these, my friend,
+the real advantages which are to be gained from wisdom? And are not we
+looking and seeking after something more than is to be found in her?",ba8e1ce9724d52a7ece575b98c56eb118257da1057b7050c8506e4b2127bba83,1,"Charmides explores wisdom as knowledge of knowledge and ignorance; related context, but not Socrates's personal account in Apology."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_meno_jowett_gutenberg_1643__p00090,Meno,SOCRATES,"SOCRATES: Well then, you are now in a condition to understand my
+definition of figure. I define figure to be that in which the solid
+ends; or, more concisely, the limit of solid.",f1d463c46f10969684fe058d727ac49bb0f0138b85cc03ad29345c45c94e0be4,0,"Defines a geometrical figure, not the limits of Socratic wisdom."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_euthyphro_jowett_gutenberg_1642__p00014,Euthyphro,SOCRATES,"SOCRATES: Their laughter, friend Euthyphro, is not a matter of much
+consequence. For a man may be thought wise; but the Athenians, I
+suspect, do not much trouble themselves about him until he begins to
+impart his wisdom to others, and then for some reason or other, perhaps,
+as you say, from jealousy, they are angry.",c9d4347e79f3781c2dd9fdd6c0364a27e60ab0ad60c41a57455047635f6a65b7,0,"Discusses the Athenians' reaction to people thought wise, not Socrates's acknowledgment of his own limits."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_laches_jowett_gutenberg_1584__p00227,Laches,SOCRATES,"SOCRATES: And courage, my friend, is, as you say, a knowledge of the
+fearful and of the hopeful?",e3fe22a061c6801b26c94026d2e7481c362efca9a557292d6960442187e31c61,0,"Defines courage through knowledge of fear and hope, not personal wisdom or ignorance."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_charmides_jowett_gutenberg_1580__p00272,Charmides,UNVERIFIED,"Then he who has this knowledge will not be able to examine whether a
+pretender knows or does not know that which he says that he knows: he
+will only know that he has a knowledge of some kind; but wisdom will not
+show him of what the knowledge is?",dd4750eb635de39c445c4600167ba666958f104b9f25bec20f1a62316bfac721,0,Tests whether second-order knowledge can identify another person's expertise; does not address Socrates's own knowledge.
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_laches_jowett_gutenberg_1584__p00114,Laches,SOCRATES,"SOCRATES: Then you would say that he who in an engagement of cavalry
+endures, having the knowledge of horsemanship, is not so courageous as
+he who endures, having no such knowledge?",2e68168ab81ee39d522e723dbf357ceec5a2b7615a3079736962e9400b331c0f,0,"Compares knowledgeable and unknowledgeable endurance in cavalry, not Socrates's wisdom."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_charmides_jowett_gutenberg_1580__p00270,Charmides,UNVERIFIED,"Then wisdom or being wise appears to be not the knowledge of the things
+which we do or do not know, but only the knowledge that we know or do
+not know?",f6323a5d508c411f1d32c578597fd45931302d4fffdeba75cd28f956a4221f97,1,"Distinguishes knowing what one knows or does not know from possessing substantive knowledge in Charmides; a close parallel, not Apology evidence."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_charmides_jowett_gutenberg_1580__p00340,Charmides,UNVERIFIED,"And will wisdom give health? I said; is not this rather the effect of
+medicine? Or does wisdom do the work of any of the other arts,--do they
+not each of them do their own work? Have we not long ago asseverated
+that wisdom is only the knowledge of knowledge and of ignorance, and of
+nothing else?",3a50193cdcb78753e7a274caa7113feb95a5ef9f70ee7ea4fcefcf5f52a0ca24,1,Limits wisdom to knowledge of knowledge and ignorance in Charmides; does not establish Socrates's personal claim in Apology.
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_gorgias_jowett_gutenberg_1672__p00744,Gorgias,SOCRATES,"SOCRATES: And would you say that pleasure and knowledge are the same,
+or not the same?",46032609ad1f963d33427ede9fd1344b642f554b17bbe47200ca70d4f6c74382,0,"Asks whether pleasure and knowledge are identical, not what Socrates knows."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_charmides_jowett_gutenberg_1580__p00266,Charmides,UNVERIFIED,"How will wisdom, regarded only as a knowledge of knowledge or science of
+science, ever teach him that he knows health, or that he knows building?",7364dda0d497f8ce2cdfa02955e505b269fe3a2e610958936a2cd965cf68c350,0,"Questions whether second-order wisdom provides practical expertise, not Socrates's personal acknowledgment of ignorance."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_meno_jowett_gutenberg_1643__p00339,Meno,SOCRATES,"SOCRATES: Without any one teaching him he will recover his knowledge for
+himself, if he is only asked questions?",e846cd92003b9de26bf34beb729a1209ce037e28c8468c04056504dc1d50deba,0,"Concerns recollection through questioning, not the limits of Socrates's own wisdom."
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_laches_jowett_gutenberg_1584__p00161,Laches,LACHES,"LACHES: I think that you put the question to him very well, Socrates;
+and I would like him to say what is the nature of this knowledge or
+wisdom.",efde5db253df141c66eff02d15888e169c326f8680741bc4db0a820d061e7382,0,Requests clarification of knowledge or wisdom in a discussion of courage.
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_protagoras_jowett_gutenberg_1591__p00347,Protagoras,UNVERIFIED,"I agree with you, Socrates, said Protagoras; and not only so, but I,
+above all other men, am bound to say that wisdom and knowledge are the
+highest of human things.",6cb5de6ad10bb6ea63e4a733bf25f0670ffdf105d6e10024a26a99438eb4fff5,0,Protagoras praises wisdom and knowledge; this is not Socrates's statement about their limits.
+dev_r07,What does Socrates say in Apology about the limits of his wisdom and knowledge?,plato_meno_jowett_gutenberg_1643__p00543,Meno,SOCRATES,"SOCRATES: If virtue was wisdom (or knowledge), then, as we thought, it
+was taught?",ddd2008f0149aa1204e82f761f8f347ac9c905fce31ff78ff8ce62048a29a661,0,Discusses the teachability of virtue on the hypothesis that it is knowledge.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00128,Laches,SOCRATES,"SOCRATES: And now on the contrary we are saying that the foolish
+endurance, which was before held in dishonour, is courage.",e862befa51db5dc35ec3815fd35d3c7749e96a1b98ad917702970e1a52424a5c,2,Socrates exposes the contradiction between rejecting foolish endurance as dishonorable and subsequently calling it courage.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00102,Laches,SOCRATES,"SOCRATES: Then you would not admit that sort of endurance to be
+courage--for it is not noble, but courage is noble?",ffeb44e08acc5d53194e624fe20635e1edeb635b46ff7d3601d2bef26dc09a72,2,Socrates rejects an ignoble form of endurance because courage must be noble.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00138,Laches,SOCRATES,"SOCRATES: The principle of endurance. We too must endure and persevere
+in the enquiry, and then courage will not laugh at our faint-heartedness
+in searching for courage; which after all may, very likely, be
+endurance.",70fe3fdd8845d95f0ea5ed8593f8581e12b37c36ef3c538e5a4931d00bea4c97,1,"Uses endurance as a principle for continuing the inquiry, without presenting a counterexample to the definition."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00106,Laches,SOCRATES,"SOCRATES: But as to the epithet 'wise,'--wise in what? In all things
+small as well as great? For example, if a man shows the quality of
+endurance in spending his money wisely, knowing that by spending he will
+acquire more in the end, do you call him courageous?",13c21d97b2da6cb7f68a4b4f15d377709ad46704c0d046fe014df44c05beb930,2,"Socrates tests wise endurance through prudent spending, asking whether such conduct really counts as courage."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00165,Laches,LACHES,"LACHES: Why, surely courage is one thing, and wisdom another.",deef8c953c80a6b35fbbcf91da7faab5a2abaf37efcaf0a7d25d4f0e446a57f6,0,Distinguishes courage from wisdom without testing the endurance definition.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00093,Laches,LACHES,"LACHES: I should say that courage is a sort of endurance of the soul, if
+I am to speak of the universal nature which pervades them all.",401928adc0170560e07ebeb97c99916479c51354d84bdd9ebdd562e84831a3e5,1,Laches states the original definition of courage as endurance of the soul; the challenge is not included.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_meno_jowett_gutenberg_1643__p00153,Meno,SOCRATES,"SOCRATES: Then, according to your definition, virtue would appear to be
+the power of attaining good?",9ada08cab564cc0cab70d739a934ba594151405d49fb756b44aaef9af782ca2b,0,"Tests a definition of virtue in Meno, not endurance as courage."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00104,Laches,SOCRATES,"SOCRATES: Then, according to you, only the wise endurance is courage?",690e41edfb56363d74138a9cf5a73ab8b5e9266e459e236083f4982604a4e128,2,Socrates directly tests the proposed restriction of courage to wise endurance.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_charmides_jowett_gutenberg_1580__p00142,Charmides,UNVERIFIED,"I entirely agree, said Critias, and accept the definition.",ab3a5cb999ea7400314aa7e135edfce5c8869db18f83b16b5e05779ee7aba53e,0,Critias accepts an unspecified definition in Charmides; no challenge to endurance appears.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00109,Laches,LACHES,"LACHES: No; that is not courage at all, any more than the last.",54d8b46c0b9c022497bfaab9e935c1c57f631d9303f685ed1bdfa39444ef3115,0,The brief rejection does not identify the example or the definition being challenged.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00094,Laches,SOCRATES,"SOCRATES: But that is what we must do if we are to answer the question.
+And yet I cannot say that every kind of endurance is, in my opinion,
+to be deemed courage. Hear my reason: I am sure, Laches, that you would
+consider courage to be a very noble quality.",97c5dd30141c65ae123c65175abcff1c9b11909cde99a6a26b721d803c13ba23,2,Socrates explicitly rejects the idea that every kind of endurance is courageous and introduces nobility as the test.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_meno_jowett_gutenberg_1643__p00323,Meno,SOCRATES,SOCRATES: And from what line do you get this figure?,fc0934e854888bb27014843a662f548c2416da7497a428016f475aea3140acd9,0,"Asks about a geometrical figure, not courage or endurance."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00239,Laches,SOCRATES,"SOCRATES: But then, Nicias, courage, according to this new definition of
+yours, instead of being a part of virtue only, will be all virtue?",475f7a716c0048db3c659050ce335b1c7d7bc1225e6908bd9252a78119a421d3,0,"Tests Nicias's later knowledge-based account against the whole of virtue, not Laches's endurance account."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_meno_jowett_gutenberg_1643__p00041,Meno,MENO,MENO: Will you have one definition of them all?,d569ae55d667a65202e4e78024a8c1eb3ad200fba0593bda667fdcadfe2ac172,0,"Concerns a common definition of virtue in Meno, not the challenge to endurance."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00070,Laches,SOCRATES,"SOCRATES: Then, Laches, suppose that we first set about determining the
+nature of courage, and in the second place proceed to enquire how the
+young men may attain this quality by the help of studies and pursuits.
+Tell me, if you can, what is courage.",1e478852771ae92f72777412ac89a6068acdbafab136c7ee9650e79eef752e25,0,Introduces the inquiry into courage without proposing or testing endurance.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_gorgias_jowett_gutenberg_1672__p00984,Gorgias,CALLICLES,"CALLICLES: My good fellow, never mind me, but get on.",40edbb7ff42d8e31d4f57c4a86e373edc5fe214b3a4b795b0b463c990635d951,0,A conversational prompt with no philosophical evidence about courage.
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_euthyphro_jowett_gutenberg_1642__p00124,Euthyphro,SOCRATES,"SOCRATES: And what do you say of piety, Euthyphro: is not piety,
+according to your definition, loved by all the gods?",1d320545d9cea104e07cdd4818a39819f1ff777125ec383213f7d52b678e52df,0,"Concerns piety and divine approval, not courage."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00205,Laches,SOCRATES,"SOCRATES: Yes, my sweet friend, but a great statesman is likely to have
+a great intelligence. And I think that the view which is implied in
+Nicias' definition of courage is worthy of examination.",08a1a7f08d2e5f8eb082d1abe73fb313b375ad4fb39e9cbd4ad1b3e24fcdbe02,0,"Recommends examining Nicias's definition, without testing endurance."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_gorgias_jowett_gutenberg_1672__p00102,Gorgias,GORGIAS,"GORGIAS: No: the definition seems to me very fair, Socrates; for
+persuasion is the chief end of rhetoric.",6cabe06c6570cfb1667d4ee109c71e0d5860dada62e1b6730e07da0daada1f3e,0,"Defines the aim of rhetoric, unrelated to endurance."
+dev_r08,How does a definition of courage as endurance get challenged in Laches?,plato_laches_jowett_gutenberg_1584__p00162,Laches,NICIAS,"NICIAS: I mean to say, Laches, that courage is the knowledge of that
+which inspires fear or confidence in war, or in anything.",fff154122690a519e0c0d5c6bddf06e7aa2ff9f5d853f710af95775f02365dff,0,States Nicias's alternative knowledge-based definition without showing how endurance is challenged.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00535,Gorgias,SOCRATES,"SOCRATES: And this you would call injustice and ignorance and
+cowardice, and the like?",d4e9921af5794daabd4326b1355c9392f6a02edef13e5057a4cda6e92d77d8c4,0,Names injustice among other vices but does not relate it to harm.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_meno_jowett_gutenberg_1643__p00285,Meno,SOCRATES,"SOCRATES: If we have made him doubt, and given him the 'torpedo's
+shock,' have we done him any harm?",5fc214b368dd10f3b4ff542dc7af6b519cf7b35e4b35a75681c0a90d10649e75,0,"Asks whether inducing doubt harms a learner, not whether injustice causes harm."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00220,Gorgias,UNVERIFIED,"POLUS: I will ask; and do you answer me, Socrates, the same question
+which Gorgias, as you suppose, is unable to answer: What is rhetoric?",ca0409fbb3a5ecd4e0cec2c7377731d944f65a4a14a1c377124f2f86ad97b694,0,"Asks for a definition of rhetoric, not the relation of injustice to harm."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00561,Gorgias,SOCRATES,"SOCRATES: And what from vice and injustice? If you are not able to
+answer at once, ask yourself whither we go with the sick, and to whom
+we take them.",caa3eb1e947656219bf40387fc7bc3bc976b167b845b4d761e490f31aa4defcf,1,Uses treatment of the sick as an analogy for addressing vice and injustice; comparative harm is not explicit.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_lysis_jowett_gutenberg_1579__p00049,Lysis,UNVERIFIED,"That is a matter of dispute between us, he said.",c261caa5b52dc4cae99b6c31df7ec4a29c474b74f25c8bf3004b2e2c4afda493,0,Reports a dispute without identifying the issue or any relation between injustice and harm.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00201,Gorgias,SOCRATES,SOCRATES: And will therefore never be willing to do injustice?,abc134718f51d07f017ae7566c05c9cd9da356307cdcb11cb3932bec6bf1d314,0,"Asks whether a person would willingly do injustice, not whether injustice is harmful."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_meno_jowett_gutenberg_1643__p00381,Meno,SOCRATES,"SOCRATES: And yet these things may also sometimes do us harm: would you
+not think so?",9f6a90515366fa763981b9eaa950c22cbf380f7c1b2dd4246f651c95eb4da0d1,0,Mentions possible harm without identifying injustice as its cause.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_lysis_jowett_gutenberg_1579__p00045,Lysis,UNVERIFIED,"There will be no difficulty in bringing him, he replied; if you will
+only go with Ctesippus into the Palaestra, and sit down and talk,
+I believe that he will come of his own accord; for he is fond of
+listening, Socrates. And as this is the festival of the Hermaea, the
+young men and boys are all together, and there is no separation between
+them. He will be sure to come: but if he does not, Ctesippus with whom
+he is familiar, and whose relation Menexenus is his great friend, shall
+call him.",0eb77a119d936c70f858794dfe5a9b4e1b429fe76c000c6c6887e94899e6d7cd,0,"Describes arranging a conversation with a boy during a festival, not wrongdoing or harm."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_protagoras_jowett_gutenberg_1591__p00298,Protagoras,UNVERIFIED,"Nay, Hippias, said Alcibiades; not now, but at some other time. At
+present we must abide by the compact which was made between Socrates and
+Protagoras, to the effect that as long as Protagoras is willing to ask,
+Socrates should answer; or that if he would rather answer, then that
+Socrates should ask.",df585d409bb2f71a96124b5cc85e81cfab448ff013b76f72ae187ae26be3ff83,0,Concerns the agreed procedure for dialogue between Socrates and Protagoras.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00664,Gorgias,SOCRATES,"SOCRATES: Then not only custom but nature also affirms that to do is
+more disgraceful than to suffer injustice, and that justice is
+equality; so that you seem to have been wrong in your former assertion,
+when accusing me you said that nature and custom are opposed, and that
+I, knowing this, was dishonestly playing between them, appealing to
+custom when the argument is about nature, and to nature when the
+argument is about custom?",e88bd1571b5ac416f5676f5cac17bb55035c524dd0f084dbb226ce60a94c3584,1,Compares doing and suffering injustice in terms of disgrace; the comparison in terms of evil or harm is not explicit here.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_charmides_jowett_gutenberg_1580__p00288,Charmides,UNVERIFIED,"He will consider whether what he says is true, and whether what he does
+is right, in relation to health and disease?",1626bfc2405db603e666a09cd3944ee8c278d12ce77a5a0ecb01c54d6d0c879e,0,"Concerns truth and correctness in medicine, not injustice as a source of harm."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00471,Gorgias,SOCRATES,"SOCRATES: Then doing injustice will have an excess of evil, and will
+therefore be a greater evil than suffering injustice?",61c6e2765a964e4aa3210dfbbbd0d5b48cf489e371ad256c7b14bd8ea849e44c,2,Socrates asks whether doing injustice exceeds suffering it in evil.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00409,Gorgias,SOCRATES,"SOCRATES: I shall try to make you agree with me, O my friend, for as a
+friend I regard you. Then these are the points at issue between us—are
+they not? I was saying that to do is worse than to suffer injustice?",1a704792d3d0ceee6a261051b9b86afcaf44a9be95116e6036e65b7374035aa6,2,Socrates identifies his claim directly: doing injustice is worse than suffering it.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00806,Gorgias,CALLICLES,"CALLICLES: Well, then, Socrates, you shall ask these little peddling
+questions, since Gorgias wishes to have them.",e95152ae7de6189e301f6993557d3c3b19049a2f42dfd297fbcb601cc90eaa91,0,Callicles comments on the questioning rather than the moral issue itself.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00991,Gorgias,SOCRATES,"SOCRATES: Seeing then that there are these two evils, the doing
+injustice and the suffering injustice—and we affirm that to do
+injustice is a greater, and to suffer injustice a lesser evil—by what
+devices can a man succeed in obtaining the two advantages, the one of
+not doing and the other of not suffering injustice? must he have the
+power, or only the will to obtain them? I mean to ask whether a man
+will escape injustice if he has only the will to escape, or must he
+have provided himself with the power?",732364ab3e20c74cb0da022a61143b1885aab0a2daf8dd8642b2af57b6938277,2,Socrates explicitly identifies doing injustice as the greater evil and asks how both doing and suffering injustice can be avoided.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00036,Gorgias,GORGIAS,GORGIAS: Then why not ask him yourself?,10e9e083a1f994d0ae15b8b1547e0cdd4dd2e8539c157072cd945c867b387b28,0,"Asks who should question whom, without addressing injustice or harm."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_meno_jowett_gutenberg_1643__p00131,Meno,SOCRATES,"SOCRATES: And does he think that the evils will do good to him who
+possesses them, or does he know that they will do him harm?",541e4d92587e3e64c4ac149d4e83514bdb77b121707e6a71f37f476da103ca82,0,"Asks whether evils harm their possessors, but does not identify injustice or compare doing and suffering it."
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00481,Gorgias,SOCRATES,"SOCRATES: Then I said truly, Polus, that neither you, nor I, nor any
+man, would rather do than suffer injustice; for to do injustice is the
+greater evil of the two.",b55b8292b667422766a97ba9ed5a21b4fb2c9179aab80881474903f38865dc48,2,Socrates expressly states that doing injustice is a greater evil than suffering it.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00607,Gorgias,SOCRATES,"SOCRATES: Is it not a fact that injustice, and the doing of injustice,
+is the greatest of evils?",15bf8c9881ddc022c6ae68d92c40aaeb15caa189a919d0603d92cfa80a030fa1,2,Socrates asks whether injustice and its commission constitute the greatest evil.
+dev_r09,What does Socrates ask about the relation between injustice and harm in Gorgias?,plato_gorgias_jowett_gutenberg_1672__p00197,Gorgias,SOCRATES,"SOCRATES: Surely, then, the just man will never consent to do
+injustice?",7a9bae0ee5c4c066194f859e4a4e66caf881817dd50c467e42a847a68e6d3502,0,"Asks whether a just person would consent to injustice, not what harm injustice produces."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_laches_jowett_gutenberg_1584__p00235,Laches,SOCRATES,"SOCRATES: Then the answer which you have given, Nicias, includes only a
+third part of courage; but our question extended to the whole nature of
+courage: and according to your view, that is, according to your present
+view, courage is not only the knowledge of the hopeful and the fearful,
+but seems to include nearly every good and evil without reference to
+time. What do you say to that alteration in your statement?",9d82469f12d754531a926e5b1e2743be4ffa7a55f86178e0a58f545d83ce0b86,1,"Laches presents a knowledge-based account of courage attributed to Nicias; relevant comparison, not evidence of attribution in Protagoras."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_laches_jowett_gutenberg_1584__p00219,Laches,SOCRATES,SOCRATES: And the knowledge of these things you call courage?,3a385009f9081d437ac778e63b1ffe2d5ec4a8975c0d03d23ebcfc9c96d640c7,0,The unspecified referent of 'these things' prevents establishing the particular knowledge at issue; the passage is also from Laches.
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00328,Protagoras,UNVERIFIED,"And those, I said, who are thus confident without knowledge are really
+not courageous, but mad; and in that case the wisest are also the most
+confident, and being the most confident are also the bravest, and upon
+that view again wisdom will be courage.",2b136d653d6c7350f6dacc3a5a6c6ca9a2b3c4f27b4c1e446a2d13752b3bb5a6,1,"Explicitly connects wisdom, knowledge, confidence and courage in Protagoras; the first-person speaker is not identified in this excerpt."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_charmides_jowett_gutenberg_1580__p00270,Charmides,UNVERIFIED,"Then wisdom or being wise appears to be not the knowledge of the things
+which we do or do not know, but only the knowledge that we know or do
+not know?",f6323a5d508c411f1d32c578597fd45931302d4fffdeba75cd28f956a4221f97,0,"Discusses wisdom as knowledge of knowledge and ignorance, without relating it to courage."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_laches_jowett_gutenberg_1584__p00152,Laches,SOCRATES,"SOCRATES: I think that I understand him; and he appears to me to mean
+that courage is a sort of wisdom.",cac29ac23206b68e9cea048d0273c66aa4f00b47909e4bdf4fce5f37246865fe,1,"Socrates interprets courage as a kind of wisdom in Laches; a close parallel, but does not identify the claim in Protagoras."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_meno_jowett_gutenberg_1643__p00543,Meno,SOCRATES,"SOCRATES: If virtue was wisdom (or knowledge), then, as we thought, it
+was taught?",ddd2008f0149aa1204e82f761f8f347ac9c905fce31ff78ff8ce62048a29a661,0,"Connects virtue generally with knowledge and teaching, without specifically addressing courage."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00233,Protagoras,UNVERIFIED,"But you see, Socrates, said Callias, that Protagoras may fairly claim to
+speak in his own way, just as you claim to speak in yours.",84c43024c27e770f430c57a96d75327e9d7ac804399752e513cd0f10b0e93cdf,0,"Callias discusses conversational procedure, not the relation of courage to knowledge."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00117,Protagoras,UNVERIFIED,"You would not deny, then, that courage and wisdom are also parts of
+virtue?",786245a84d8aa70301ded0eb82bb0c1078f0453510d8b7b056fc23a227192f0f,1,Identifies courage and wisdom as parts of virtue in Protagoras; neither their equivalence nor the speaker's identity is established here.
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_laches_jowett_gutenberg_1584__p00042,Laches,SOCRATES,"SOCRATES: And at present we have in view some knowledge, of which the
+end is the soul of youth?",27f7781eea18d1086af9e7abf50824b9ef231bcc772296fbd6114e75e7869d69,0,"Concerns knowledge directed toward educating young people, not courage as wisdom."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_laches_jowett_gutenberg_1584__p00165,Laches,LACHES,"LACHES: Why, surely courage is one thing, and wisdom another.",deef8c953c80a6b35fbbcf91da7faab5a2abaf37efcaf0a7d25d4f0e446a57f6,1,"Laches explicitly distinguishes courage from wisdom; a contrasting position from another dialogue, not attribution in Protagoras."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00347,Protagoras,UNVERIFIED,"I agree with you, Socrates, said Protagoras; and not only so, but I,
+above all other men, am bound to say that wisdom and knowledge are the
+highest of human things.",6cb5de6ad10bb6ea63e4a733bf25f0670ffdf105d6e10024a26a99438eb4fff5,0,"Protagoras explicitly praises wisdom and knowledge, but does not connect them to courage."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_gorgias_jowett_gutenberg_1672__p00740,Gorgias,SOCRATES,"SOCRATES: And were you not saying just now, that some courage implied
+knowledge?",8835d557014d5ecdf0f4dea283408a46ad6bc1f2ffc93c02e49b31ae0c9cd574,1,"Socrates asks whether some courage implies knowledge in Gorgias; a related argument, but not the claim in Protagoras."
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_meno_jowett_gutenberg_1643__p00053,Meno,MENO,"MENO: Courage and temperance and wisdom and magnanimity are virtues; and
+there are many others.",36f5451f24e20cba6767470f349d62c5832ae46349d9454d5e0c96fec3adef2d,0,Lists courage and wisdom as virtues in Meno without establishing their relationship.
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00033,Protagoras,UNVERIFIED,"I, who knew the very courageous madness of the man, said: What is the
+matter? Has Protagoras robbed you of anything?",334be79ca66dfb96796c84ed7db91ac14a169b37d9bf5f94d73b8685a860a3cd,0,Uses courageous madness descriptively without advancing a philosophical claim about courage and knowledge.
+dev_r10,"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?",plato_protagoras_jowett_gutenberg_1591__p00450,Protagoras,UNVERIFIED,"And the knowledge of that which is and is not dangerous is courage, and
+is opposed to the ignorance of these things?",65c91abb5244b385a9bcc79276f5cdc9dedb82f501c84c4fd8f8900ac7daf801,1,Presents courage as knowledge of what is and is not dangerous in Protagoras; the speaking character is not identified in the excerpt.

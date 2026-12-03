@@ -1,0 +1,4 @@
+# Development tools for the voice demo (lint, format, type check).
+-r requirements.txt
+ruff==0.17.6
+mypy==2.4.1

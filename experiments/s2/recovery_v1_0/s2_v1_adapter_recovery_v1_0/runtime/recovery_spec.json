@@ -1,0 +1,60 @@
+{
+  "checkpoint": "epoch-02",
+  "generation": {
+    "do_sample": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 384,
+    "retrieval": false,
+    "seed": 20261123
+  },
+  "historical_lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "historical_result_sha256": "11340f3bd7c4fbbcf4f78d14a8264c1608b63f26514af445d861473c3913d356",
+  "max_guardrail_regression": 0.25,
+  "original_execution_manifest_sha256": "9ef001b6bb049d3142e27e83c5a335bfd99282bb25a0a1b99aff13f04dc45160",
+  "original_reviewer_sha256": "ec1a2d0d1da2a7f72222307271624006c17e2b60dba0c16908d5846f9a5c2239",
+  "original_runtime_files": {
+    "common.py": "77e4e18a36daa7448ae74c1dedc5d82fc6b4a9938dd7dd41253721aa9000b0ad",
+    "development_inference.py": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "local_snapshot_v0_5_1.py": "3e899624e934cc4793f52d572f99e1362748ce0c9abdda1d16ee0cd492a2d552",
+    "train_qlora.py": "5db6e0e05d9a63b8adc6a55e2ad773fa6c38b2566f0b6b7765f67efd42b88332"
+  },
+  "original_scoring_sha256": "68bc230990091cc5da6210ae4aff489167effaf4333b5523716dc50d488ef0b2",
+  "precision_arms": [
+    "BF16_000",
+    "BF16_100",
+    "NF4_000",
+    "NF4_100"
+  ],
+  "precision_rule": "Prefer BF16 unless NF4 baseline preserves BF16 baseline on primary and every guardrail within 0.25, NF4 full improves strictly over both baselines and BF16 full on primary, passes every guardrail against both baselines, and audit clears NF4 baseline and full relative to BF16 controls and matched NF4 baseline. Otherwise BF16.",
+  "reproduction_items": [
+    "s2v1ep01_041_r0",
+    "s2v1ep01_043_r0"
+  ],
+  "status": "PROPOSED_FIXED_PLAN_OWNER_CONFIRM_AT_LAUNCH",
+  "strengths": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "sweep_rule": "Fresh blinded scoring of matched zero/full endpoints (reused exact precision transcripts) and three newly generated strengths. If NF4 chosen include BF16 zero as global reference. Strict primary improvement and guardrails relative to both zero baselines where applicable, no material audited regression. Select highest family-weighted primary; exact tie lower nonzero strength. No scaled NLL tie-break because not measured. If none qualifies retain BF16 S0. Development selection only; fresh independent confirmation required before deployment or final evaluation.",
+  "version": "s2_v1_adapter_recovery_v1_0"
+}

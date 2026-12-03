@@ -1,0 +1,14 @@
+source_id,author,work,tradition,persona_sft_role,prior_dapt_role,extraction_mode,notes
+plato_apology_jowett_gutenberg_1656,Plato,Apology,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,narrative_manual,Primary persona evidence; Socratic defence is not reliably speaker-labeled.
+plato_euthyphro_jowett_gutenberg_1642,Plato,Euthyphro,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,speaker_label,Primary persona evidence.
+plato_crito_jowett_gutenberg_1657,Plato,Crito,Platonic,SFT_HELDOUT_EVAL_SOURCE,DAPT_TRAIN,speaker_label,No persona-SFT targets may be derived from this work in v0.1; reserved for supervised-behavior generalization evaluation.
+plato_laches_jowett_gutenberg_1584,Plato,Laches,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,speaker_label,Primary persona evidence.
+plato_charmides_jowett_gutenberg_1580,Plato,Charmides,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,narrative_manual,Primary persona evidence; narrative/dialogue structure requires manual review.
+plato_lysis_jowett_gutenberg_1579,Plato,Lysis,Platonic,TRAIN_EVIDENCE,DAPT_VALIDATION,narrative_manual,DAPT validation role is closed/archived; may supply later persona evidence. Do not reuse for DAPT tuning.
+plato_ion_jowett_gutenberg_1635,Plato,Ion,Platonic,SFT_HELDOUT_EVAL_SOURCE,DAPT_TRAIN,speaker_label,No persona-SFT targets may be derived from this work in v0.1; reserved for supervised-behavior generalization evaluation.
+plato_protagoras_jowett_gutenberg_1591,Plato,Protagoras,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,speaker_label,Primary persona evidence.
+plato_gorgias_jowett_gutenberg_1672,Plato,Gorgias,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,speaker_label,Primary persona evidence.
+plato_meno_jowett_gutenberg_1643,Plato,Meno,Platonic,TRAIN_EVIDENCE,DAPT_TRAIN,speaker_label,Primary persona evidence.
+xenophon_memorabilia_dakyns_gutenberg_1177,Xenophon,Memorabilia,Xenophontic,CROSS_TRADITION_REFERENCE_ONLY,DAPT_TRAIN,reference_only,Not used to supervise the primarily Platonic persona in v0.1; retained for cross-tradition/source-conflict evaluation.
+xenophon_symposium_dakyns_gutenberg_1181,Xenophon,Symposium,Xenophontic,CROSS_TRADITION_REFERENCE_ONLY,DAPT_VALIDATION,reference_only,Not used to supervise the primarily Platonic persona in v0.1; retained for cross-tradition/source-conflict evaluation.
+xenophon_apology_dakyns_gutenberg_1171,Xenophon,Apology,Xenophontic,CROSS_TRADITION_REFERENCE_ONLY,DAPT_TRAIN,reference_only,Not used to supervise the primarily Platonic persona in v0.1; retained for cross-tradition/source-conflict evaluation.

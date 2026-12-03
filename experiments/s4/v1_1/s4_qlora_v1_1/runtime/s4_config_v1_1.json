@@ -1,0 +1,88 @@
+{
+ "package": "s4_qlora_v1_1",
+ "purpose": "S4 (DAPT checkpoint -> S2 QLoRA recipe + trainable chat-token rows) and S4-control (Qwen3-4B-Base -> identical). Only the starting weights differ.",
+ "change_from_v1_0": "In Qwen3-4B-Base and the DAPT checkpoint the embedding rows of <|im_start|> and <|im_end|> are untrained (norm 0.357, bottom 0.2 % of rows; <|im_end|> ranks 22,621 against its own row, Instruct: 1). The model ties its output layer to these rows and LoRA does not change them, so the v1.0 adapters could not end a turn: in the comparison smoke test all 16 S4/S4-control answers ran to the token limit, emitting junk tokens where <|im_end|> belongs. v1.1 trains these two rows (PEFT trainable_token_indices; the tied output layer uses the same rows) and adds an end-of-turn gate. Everything else is S2's recipe.",
+ "recipe": {
+  "source": "S2 v1.0 frozen package (experiments/s2/v1_0/s2_v1_intermediate_execution_v1_0/runtime)",
+  "s2_config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+  "s2_approved_manifest_sha256": "84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4",
+  "train_examples": 153,
+  "development_examples": 25
+ },
+ "chat_template": {
+  "file": "s2_chat_template_v1_0.jinja",
+  "sha256": "9215cee970b5c8d15c7f9c6e257082068c1899a46634824ce3809ffd67f42cab",
+  "origin": "tokenizer_config.json chat_template of Qwen/Qwen3-4B-Instruct-2507 @ abcc171021d4f320b2e7f47c6f0deca67ded870c (the template S2 trained with)"
+ },
+ "reference_tokenizer": {
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c"
+ },
+ "base_model": {
+  "model_id": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+ },
+ "dapt_checkpoint": {
+  "expected_weight_file": "model.safetensors",
+  "expected_weight_bytes": 8044982080,
+  "origin": "results/dapt/qwen3_4b_dapt_pilot_v0.1/pilot/best_model on Sol (DAPT pilot v0.1 from Qwen3-4B-Base; best checkpoint-160)"
+ },
+ "special_token_ids": {
+  "<|im_start|>": 151644,
+  "<|im_end|>": 151645,
+  "<|endoftext|>": 151643
+ },
+ "generation_stop_token_ids": [
+  151645,
+  151643
+ ],
+ "architecture_fields": [
+  "model_type",
+  "hidden_size",
+  "num_hidden_layers",
+  "num_attention_heads",
+  "num_key_value_heads",
+  "head_dim",
+  "intermediate_size",
+  "vocab_size",
+  "max_position_embeddings",
+  "rms_norm_eps",
+  "tie_word_embeddings"
+ ],
+ "token_rows": {
+  "token_ids": [
+   151644,
+   151645
+  ],
+  "tokens": [
+   "<|im_start|>",
+   "<|im_end|>"
+  ],
+  "why_these": "The only special tokens in S2's 178 training sequences (864 each in the inputs; <|im_end|> ends all 343 supervised spans). <|endoftext|> never occurs and its row is trained in Base.",
+  "learning_rate": 0.0005,
+  "learning_rate_rule": "Adam moves a coordinate by at most about the learning rate per update; with S2's schedule (78 updates, multipliers summing to 40.9) 5e-4 lets each coordinate move by at most about the per-coordinate RMS of a median Base row (1.162/sqrt(2560) = 0.023), i.e. a row by at most about one row length (1.04). S2's 3e-5 would allow 0.06.",
+  "schedule": "S2's warm-up and cosine multipliers, applied to this group's rate",
+  "weight_decay": 0.0,
+  "weight_decay_reason": "The trainable values are the rows themselves, not deltas; decay would shrink them towards zero.",
+  "max_grad_norm": 1.0,
+  "clipping": "separately from the LoRA parameters, so the LoRA update is clipped exactly as in S2",
+  "tested_versions": {
+   "peft": "0.22.0",
+   "transformers": "5.17.0"
+  }
+ },
+ "end_of_turn_gate": {
+  "adapter": "epoch-02",
+  "loading": "BF16 base weights + adapter through PeftModel.from_pretrained, stop tokens 151645/151643 (as the comparison loads S4)",
+  "prompts": "the first user turn of each of S2's 25 development dialogues, with S2's matched system prompt",
+  "max_new_tokens": 384,
+  "max_limit_share": 0.25,
+  "max_empty_answers": 0,
+  "diagnostics": [
+   "teacher-forced end-of-turn recall and premature-end rate on the 25 development dialogues",
+   "answers containing CJK or Cyrillic characters (the v1.0 junk signature)",
+   "mean words",
+   "stop token counts"
+  ]
+ }
+}

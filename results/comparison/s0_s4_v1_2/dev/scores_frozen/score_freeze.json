@@ -1,0 +1,17 @@
+{
+  "blinded_sha256": "570c9051cfed73cfdb9285bae744852f6efcfb585498fe27d5de832d19da046d",
+  "count": 150,
+  "keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+  "limitation": "Freezing proves the scores were fixed before unblinding here; blindness of the reviewer depends on the mapping never having been sent.",
+  "package_result_sha256": "f5f6166d2f549edbd6b1f492b8c3d93ce77be781f3d7bfbd11045eea59885319",
+  "provenance_sha256": "838f800a269313e56828235f2ab752958e68ffd2464d0a70ca959be3d33e3133",
+  "returned_files_sha256": {
+    "dev_blind_scores_batch_1.jsonl": "be4ff174b38e00ae05b4b36a98aff0136b995bed8581396a9069943077997d4b",
+    "dev_blind_scores_batch_2.jsonl": "dd7ab3e6e36a075890c25e6ee67cf3303b5edc124783c27750e2e3573148d4fb",
+    "dev_blind_scores_batch_3.jsonl": "41757a7deaa70e0c009a02e5e5a6e49242db418d19a4b52b8be7bb0026ee5d91"
+  },
+  "scores_sha256": "d8ac5b537b3df8306597639a5655873671107d88e9d7ff0dc5584ec0e705b187",
+  "scoring_code_sha256": "d144c5e6fbffe52e13ca110958c781def31ce6d60a4b89bf83ecccfdbfa31b7d",
+  "set": "dev",
+  "status": "BLINDED_SCORES_FROZEN_BEFORE_UNBLIND"
+}

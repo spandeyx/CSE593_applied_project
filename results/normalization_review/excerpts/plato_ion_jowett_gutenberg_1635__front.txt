@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: ION
+000009: 
+000010: By Plato
+000011: 
+000012: 
+000013: Translated by Benjamin Jowett
+000014: 
+000015: 
+000016: 
+000017: 
+000018: INTRODUCTION.
+000019: 
+000020: The Ion is the shortest, or nearly the shortest, of all the writings
+000021: which bear the name of Plato, and is not authenticated by any early
+000022: external testimony. The grace and beauty of this little work supply the
+000023: only, and perhaps a sufficient, proof of its genuineness. The plan is
+000024: simple; the dramatic interest consists entirely in the contrast
+000025: between the irony of Socrates and the transparent vanity and childlike
+000026: enthusiasm of the rhapsode Ion. The theme of the Dialogue may possibly
+000027: have been suggested by the passage of Xenophon's Memorabilia in which
+000028: the rhapsodists are described by Euthydemus as 'very precise about the
+000029: exact words of Homer, but very idiotic themselves.' (Compare Aristotle,
+000030: Met.)
+000031: 
+000032: Ion the rhapsode has just come to Athens; he has been exhibiting in
+000033: Epidaurus at the festival of Asclepius, and is intending to exhibit
+000034: at the festival of the Panathenaea. Socrates admires and envies the
+000035: rhapsode's art; for he is always well dressed and in good company--in
+000036: the company of good poets and of Homer, who is the prince of them. In
+000037: the course of conversation the admission is elicited from Ion that his
+000038: skill is restricted to Homer, and that he knows nothing of inferior
+000039: poets, such as Hesiod and Archilochus;--he brightens up and is wide
+000040: awake when Homer is being recited, but is apt to go to sleep at the
+000041: recitations of any other poet. 'And yet, surely, he who knows the
+000042: superior ought to know the inferior also;--he who can judge of the good
+000043: speaker is able to judge of the bad. And poetry is a whole; and he
+000044: who judges of poetry by rules of art ought to be able to judge of
+000045: all poetry.' This is confirmed by the analogy of sculpture, painting,
+000046: flute-playing, and the other arts. The argument is at last brought home
+000047: to the mind of Ion, who asks how this contradiction is to be solved. The
+000048: solution given by Socrates is as follows:--
+000049: 
+000050: The rhapsode is not guided by rules of art, but is an inspired person
+000051: who derives a mysterious power from the poet; and the poet, in like
+000052: manner, is inspired by the God. The poets and their interpreters may be
+000053: compared to a chain of magnetic rings suspended from one another, and
+000054: from a magnet. The magnet is the Muse, and the ring which immediately
+000055: follows is the poet himself; from him are suspended other poets; there
+000056: is also a chain of rhapsodes and actors, who also hang from the Muses,
+000057: but are let down at the side; and the last ring of all is the spectator.
+000058: The poet is the inspired interpreter of the God, and this is the reason
+000059: why some poets, like Homer, are restricted to a single theme, or,
+000060: like Tynnichus, are famous for a single poem; and the rhapsode is
+000061: the inspired interpreter of the poet, and for a similar reason some
+000062: rhapsodes, like Ion, are the interpreters of single poets.
+000063: 
+000064: Ion is delighted at the notion of being inspired, and acknowledges that
+000065: he is beside himself when he is performing;--his eyes rain tears and his
+000066: hair stands on end. Socrates is of opinion that a man must be mad who
+000067: behaves in this way at a festival when he is surrounded by his friends
+000068: and there is nothing to trouble him. Ion is confident that Socrates
+000069: would never think him mad if he could only hear his embellishments
+000070: of Homer. Socrates asks whether he can speak well about everything
+000071: in Homer. 'Yes, indeed he can.' 'What about things of which he has no
+000072: knowledge?' Ion answers that he can interpret anything in Homer. But,
+000073: rejoins Socrates, when Homer speaks of the arts, as for example, of
+000074: chariot-driving, or of medicine, or of prophecy, or of navigation--will
+000075: he, or will the charioteer or physician or prophet or pilot be the
+000076: better judge? Ion is compelled to admit that every man will judge of
+000077: his own particular art better than the rhapsode. He still maintains,
+000078: however, that he understands the art of the general as well as any one.
+000079: 'Then why in this city of Athens, in which men of merit are always being
+000080: sought after, is he not at once appointed a general?' Ion replies that
+000081: he is a foreigner, and the Athenians and Spartans will not appoint a
+000082: foreigner to be their general. 'No, that is not the real reason; there
+000083: are many examples to the contrary. But Ion has long been playing tricks
+000084: with the argument; like Proteus, he transforms himself into a variety of
+000085: shapes, and is at last about to run away in the disguise of a general.
+000086: Would he rather be regarded as inspired or dishonest?' Ion, who has no
+000087: suspicion of the irony of Socrates, eagerly embraces the alternative of
+000088: inspiration.
+000089: 
+000090: The Ion, like the other earlier Platonic Dialogues, is a mixture of jest
+000091: and earnest, in which no definite result is obtained, but some Socratic
+000092: or Platonic truths are allowed dimly to appear.
+000093: 
+000094: The elements of a true theory of poetry are contained in the notion
+000095: that the poet is inspired. Genius is often said to be unconscious, or
+000096: spontaneous, or a gift of nature: that 'genius is akin to madness' is a
+000097: popular aphorism of modern times. The greatest strength is observed to
+000098: have an element of limitation. Sense or passion are too much for
+000099: the 'dry light' of intelligence which mingles with them and becomes
+000100: discoloured by them. Imagination is often at war with reason and fact.
+000101: The concentration of the mind on a single object, or on a single aspect
+000102: of human nature, overpowers the orderly perception of the whole. Yet the
+000103: feelings too bring truths home to the minds of many who in the way of
+000104: reason would be incapable of understanding them. Reflections of this
+000105: kind may have been passing before Plato's mind when he describes the
+000106: poet as inspired, or when, as in the Apology, he speaks of poets as the
+000107: worst critics of their own writings--anybody taken at random from the
+000108: crowd is a better interpreter of them than they are of themselves. They
+000109: are sacred persons, 'winged and holy things' who have a touch of madness
+000110: in their composition (Phaedr.), and should be treated with every sort
+000111: of respect (Republic), but not allowed to live in a well-ordered state.
+000112: Like the Statesmen in the Meno, they have a divine instinct, but they
+000113: are narrow and confused; they do not attain to the clearness of ideas,
+000114: or to the knowledge of poetry or of any other art as a whole.
+000115: 
+000116: In the Protagoras the ancient poets are recognized by Protagoras himself
+000117: as the original sophists; and this family resemblance may be traced in
+000118: the Ion. The rhapsode belongs to the realm of imitation and of opinion:
+000119: he professes to have all knowledge, which is derived by him from Homer,
+000120: just as the sophist professes to have all wisdom, which is contained
+000121: in his art of rhetoric. Even more than the sophist he is incapable of
+000122: appreciating the commonest logical distinctions; he cannot explain the
+000123: nature of his own art; his great memory contrasts with his inability
+000124: to follow the steps of the argument. And in his highest moments of
+000125: inspiration he has an eye to his own gains.
+000126: 
+000127: The old quarrel between philosophy and poetry, which in the Republic
+000128: leads to their final separation, is already working in the mind of
+000129: Plato, and is embodied by him in the contrast between Socrates and Ion.
+000130: Yet here, as in the Republic, Socrates shows a sympathy with the poetic
+000131: nature. Also, the manner in which Ion is affected by his own recitations
+000132: affords a lively illustration of the power which, in the Republic,
+000133: Socrates attributes to dramatic performances over the mind of the
+000134: performer. His allusion to his embellishments of Homer, in which
+000135: he declares himself to have surpassed Metrodorus of Lampsacus and
+000136: Stesimbrotus of Thasos, seems to show that, like them, he belonged to
+000137: the allegorical school of interpreters. The circumstance that nothing
+000138: more is known of him may be adduced in confirmation of the argument that
+000139: this truly Platonic little work is not a forgery of later times.
+000140: 
+000141: 
+000142: 
+000143: 
+000144: ION
+000145: 
+000146: 
+000147: PERSONS OF THE DIALOGUE: Socrates, Ion.
+000148: 
+000149: 
+000150: SOCRATES: Welcome, Ion. Are you from your native city of Ephesus?
+000151: 
+000152: ION: No, Socrates; but from Epidaurus, where I attended the festival of
+000153: Asclepius.
+000154: 
+000155: SOCRATES: And do the Epidaurians have contests of rhapsodes at the
+000156: festival?
+000157: 
+000158: ION: O yes; and of all sorts of musical performers.
+000159: 
+000160: SOCRATES: And were you one of the competitors--and did you succeed?
+000161: 
+000162: ION: I obtained the first prize of all, Socrates.
+000163: 
+000164: SOCRATES: Well done; and I hope that you will do the same for us at the
+000165: Panathenaea.
+000166: 
+000167: ION: And I will, please heaven.
+000168: 
+000169: SOCRATES: I often envy the profession of a rhapsode, Ion; for you have
+000170: always to wear fine clothes, and to look as beautiful as you can is a
+000171: part of your art. Then, again, you are obliged to be continually in the
+000172: company of many good poets; and especially of Homer, who is the best
+000173: and most divine of them; and to understand him, and not merely learn
+000174: his words by rote, is a thing greatly to be envied. And no man can be
+000175: a rhapsode who does not understand the meaning of the poet. For the
+000176: rhapsode ought to interpret the mind of the poet to his hearers, but
+000177: how can he interpret him well unless he knows what he means? All this is
+000178: greatly to be envied.
+000179: 
+000180: ION: Very true, Socrates; interpretation has certainly been the most
+000181: laborious part of my art; and I believe myself able to speak about
+000182: Homer better than any man; and that neither Metrodorus of Lampsacus, nor
+000183: Stesimbrotus of Thasos, nor Glaucon, nor any one else who ever was, had
+000184: as good ideas about Homer as I have, or as many.
+000185: 
+000186: SOCRATES: I am glad to hear you say so, Ion; I see that you will not
+000187: refuse to acquaint me with them.
+000188: 
+000189: ION: Certainly, Socrates; and you really ought to hear how exquisitely I
+000190: render Homer. I think that the Homeridae should give me a golden crown.
+000191: 
+000192: SOCRATES: I shall take an opportunity of hearing your embellishments
+000193: of him at some other time. But just now I should like to ask you a
+000194: question: Does your art extend to Hesiod and Archilochus, or to Homer
+000195: only?
+000196: 
+000197: ION: To Homer only; he is in himself quite enough.
+000198: 
+000199: SOCRATES: Are there any things about which Homer and Hesiod agree?
+000200: 
+000201: ION: Yes; in my opinion there are a good many.
+000202: 
+000203: SOCRATES: And can you interpret better what Homer says, or what Hesiod
+000204: says, about these matters in which they agree?
+000205: 
+000206: ION: I can interpret them equally well, Socrates, where they agree.
+000207: 
+000208: SOCRATES: But what about matters in which they do not agree?--for
+000209: example, about divination, of which both Homer and Hesiod have something
+000210: to say,--
+000211: 
+000212: ION: Very true:
+000213: 
+000214: SOCRATES: Would you or a good prophet be a better interpreter of what
+000215: these two poets say about divination, not only when they agree, but when
+000216: they disagree?
+000217: 
+000218: ION: A prophet.
+000219: 
+000220: SOCRATES: And if you were a prophet, would you not be able to interpret
+000221: them when they disagree as well as when they agree?
+000222: 
+000223: ION: Clearly.
+000224: 
+000225: SOCRATES: But how did you come to have this skill about Homer only, and
+000226: not about Hesiod or the other poets? Does not Homer speak of the same
+000227: themes which all other poets handle? Is not war his great argument? and
+000228: does he not speak of human society and of intercourse of men, good and
+000229: bad, skilled and unskilled, and of the gods conversing with one another
+000230: and with mankind, and about what happens in heaven and in the world
+000231: below, and the generations of gods and heroes? Are not these the themes
+000232: of which Homer sings?
+000233: 
+000234: ION: Very true, Socrates.
+000235: 
+000236: SOCRATES: And do not the other poets sing of the same?
+000237: 
+000238: ION: Yes, Socrates; but not in the same way as Homer.
+000239: 
+000240: SOCRATES: What, in a worse way?
+000241: 
+000242: ION: Yes, in a far worse.
+000243: 
+000244: SOCRATES: And Homer in a better way?
+000245: 
+000246: ION: He is incomparably better.
+000247: 
+000248: SOCRATES: And yet surely, my dear friend Ion, in a discussion about
+000249: arithmetic, where many people are speaking, and one speaks better than
+000250: the rest, there is somebody who can judge which of them is the good
+000251: speaker?
+000252: 
+000253: ION: Yes.
+000254: 
+000255: SOCRATES: And he who judges of the good will be the same as he who
+000256: judges of the bad speakers?
+000257: 
+000258: ION: The same.
+000259: 
+000260: SOCRATES: And he will be the arithmetician?
+000261: 
+000262: ION: Yes.
+000263: 
+000264: SOCRATES: Well, and in discussions about the wholesomeness of food, when
+000265: many persons are speaking, and one speaks better than the rest, will
+000266: he who recognizes the better speaker be a different person from him who
+000267: recognizes the worse, or the same?
+000268: 
+000269: ION: Clearly the same.
+000270: 
+000271: SOCRATES: And who is he, and what is his name?
+000272: 
+000273: ION: The physician.
+000274: 
+000275: SOCRATES: And speaking generally, in all discussions in which the
+000276: subject is the same and many men are speaking, will not he who knows the
+000277: good know the bad speaker also? For if he does not know the bad, neither
+000278: will he know the good when the same topic is being discussed.
+000279: 
+000280: ION: True.
+000281: 
+000282: SOCRATES: Is not the same person skilful in both?
+000283: 
+000284: ION: Yes.
+000285: 
+000286: SOCRATES: And you say that Homer and the other poets, such as Hesiod and
+000287: Archilochus, speak of the same things, although not in the same way; but
+000288: the one speaks well and the other not so well?
+000289: 
+000290: ION: Yes; and I am right in saying so.
+000291: 
+000292: SOCRATES: And if you knew the good speaker, you would also know the
+000293: inferior speakers to be inferior?
+000294: 
+000295: ION: That is true.
+000296: 
+000297: SOCRATES: Then, my dear friend, can I be mistaken in saying that Ion
+000298: is equally skilled in Homer and in other poets, since he himself
+000299: acknowledges that the same person will be a good judge of all those who
+000300: speak of the same things; and that almost all poets do speak of the same
+000301: things?
+000302: 
+000303: ION: Why then, Socrates, do I lose attention and go to sleep and have
+000304: absolutely no ideas of the least value, when any one speaks of any
+000305: other poet; but when Homer is mentioned, I wake up at once and am all
+000306: attention and have plenty to say?
+000307: 
+000308: SOCRATES: The reason, my friend, is obvious. No one can fail to see that
+000309: you speak of Homer without any art or knowledge. If you were able to
+000310: speak of him by rules of art, you would have been able to speak of all
+000311: other poets; for poetry is a whole.
+000312: 
+000313: ION: Yes.
+000314: 
+000315: SOCRATES: And when any one acquires any other art as a whole, the same
+000316: may be said of them. Would you like me to explain my meaning, Ion?
+000317: 
+000318: ION: Yes, indeed, Socrates; I very much wish that you would: for I love
+000319: to hear you wise men talk.
+000320: 
+000321: SOCRATES: O that we were wise, Ion, and that you could truly call us so;
+000322: but you rhapsodes and actors, and the poets whose verses you sing, are
+000323: wise; whereas I am a common man, who only speak the truth. For consider
+000324: what a very commonplace and trivial thing is this which I have said--a
+000325: thing which any man might say: that when a man has acquired a knowledge
+000326: of a whole art, the enquiry into good and bad is one and the same. Let
+000327: us consider this matter; is not the art of painting a whole?
+000328: 
+000329: ION: Yes.
+000330: 
+000331: SOCRATES: And there are and have been many painters good and bad?
+000332: 
+000333: ION: Yes.
+000334: 
+000335: SOCRATES: And did you ever know any one who was skilful in pointing
+000336: out the excellences and defects of Polygnotus the son of Aglaophon, but
+000337: incapable of criticizing other painters; and when the work of any other
+000338: painter was produced, went to sleep and was at a loss, and had no ideas;
+000339: but when he had to give his opinion about Polygnotus, or whoever the
+000340: painter might be, and about him only, woke up and was attentive and had
+000341: plenty to say?
+000342: 
+000343: ION: No indeed, I have never known such a person.
+000344: 
+000345: SOCRATES: Or did you ever know of any one in sculpture, who was skilful
+000346: in expounding the merits of Daedalus the son of Metion, or of Epeius
+000347: the son of Panopeus, or of Theodorus the Samian, or of any individual
+000348: sculptor; but when the works of sculptors in general were produced, was
+000349: at a loss and went to sleep and had nothing to say?
+000350: 
+000351: ION: No indeed; no more than the other.
+000352: 
+000353: SOCRATES: And if I am not mistaken, you never met with any one among
+000354: flute-players or harp-players or singers to the harp or rhapsodes who
+000355: was able to discourse of Olympus or Thamyras or Orpheus, or Phemius the
+000356: rhapsode of Ithaca, but was at a loss when he came to speak of Ion of
+000357: Ephesus, and had no notion of his merits or defects?
+000358: 
+000359: ION: I cannot deny what you say, Socrates. Nevertheless I am conscious
+000360: in my own self, and the world agrees with me in thinking that I do speak
+000361: better and have more to say about Homer than any other man. But I do not
+000362: speak equally well about others--tell me the reason of this.
+000363: 
+000364: SOCRATES: I perceive, Ion; and I will proceed to explain to you what I
+000365: imagine to be the reason of this. The gift which you possess of speaking
+000366: excellently about Homer is not an art, but, as I was just saying, an
+000367: inspiration; there is a divinity moving you, like that contained in the
+000368: stone which Euripides calls a magnet, but which is commonly known as
+000369: the stone of Heraclea. This stone not only attracts iron rings, but also
+000370: imparts to them a similar power of attracting other rings; and sometimes
+000371: you may see a number of pieces of iron and rings suspended from one
+000372: another so as to form quite a long chain: and all of them derive their
+000373: power of suspension from the original stone. In like manner the Muse
+000374: first of all inspires men herself; and from these inspired persons a
+000375: chain of other persons is suspended, who take the inspiration. For all
+000376: good poets, epic as well as lyric, compose their beautiful poems not by
+000377: art, but because they are inspired and possessed. And as the Corybantian
+000378: revellers when they dance are not in their right mind, so the lyric
+000379: poets are not in their right mind when they are composing their
+000380: beautiful strains: but when falling under the power of music and metre
+000381: they are inspired and possessed; like Bacchic maidens who draw milk and
+000382: honey from the rivers when they are under the influence of Dionysus but
+000383: not when they are in their right mind. And the soul of the lyric poet
+000384: does the same, as they themselves say; for they tell us that they bring
+000385: songs from honeyed fountains, culling them out of the gardens and dells
+000386: of the Muses; they, like the bees, winging their way from flower to
+000387: flower. And this is true. For the poet is a light and winged and holy
+000388: thing, and there is no invention in him until he has been inspired and
+000389: is out of his senses, and the mind is no longer in him: when he has
+000390: not attained to this state, he is powerless and is unable to utter his
+000391: oracles. Many are the noble words in which poets speak concerning the
+000392: actions of men; but like yourself when speaking about Homer, they do
+000393: not speak of them by any rules of art: they are simply inspired to utter
+000394: that to which the Muse impels them, and that only; and when inspired,
+000395: one of them will make dithyrambs, another hymns of praise, another
+000396: choral strains, another epic or iambic verses--and he who is good at
+000397: one is not good at any other kind of verse: for not by art does the poet
+000398: sing, but by power divine. Had he learned by rules of art, he would have
+000399: known how to speak not of one theme only, but of all; and therefore God
+000400: takes away the minds of poets, and uses them as his ministers, as he
+000401: also uses diviners and holy prophets, in order that we who hear them
+000402: may know them to be speaking not of themselves who utter these priceless
+000403: words in a state of unconsciousness, but that God himself is the
+000404: speaker, and that through them he is conversing with us. And Tynnichus
+000405: the Chalcidian affords a striking instance of what I am saying: he wrote
+000406: nothing that any one would care to remember but the famous paean which
+000407: is in every one's mouth, one of the finest poems ever written, simply
+000408: an invention of the Muses, as he himself says. For in this way the
+000409: God would seem to indicate to us and not allow us to doubt that these
+000410: beautiful poems are not human, or the work of man, but divine and the
+000411: work of God; and that the poets are only the interpreters of the Gods by
+000412: whom they are severally possessed. Was not this the lesson which the God
+000413: intended to teach when by the mouth of the worst of poets he sang the
+000414: best of songs? Am I not right, Ion?
+000415: 
+000416: ION: Yes, indeed, Socrates, I feel that you are; for your words touch
+000417: my soul, and I am persuaded that good poets by a divine inspiration
+000418: interpret the things of the Gods to us.
+000419: 
+000420: SOCRATES: And you rhapsodists are the interpreters of the poets?
+000421: 
+000422: ION: There again you are right.
+000423: 
+000424: SOCRATES: Then you are the interpreters of interpreters?
+000425: 
+000426: ION: Precisely.
+000427: 
+000428: SOCRATES: I wish you would frankly tell me, Ion, what I am going to ask
+000429: of you: When you produce the greatest effect upon the audience in the
+000430: recitation of some striking passage, such as the apparition of Odysseus
+000431: leaping forth on the floor, recognized by the suitors and casting his
+000432: arrows at his feet, or the description of Achilles rushing at Hector,
+000433: or the sorrows of Andromache, Hecuba, or Priam,--are you in your right
+000434: mind? Are you not carried out of yourself, and does not your soul in
+000435: an ecstasy seem to be among the persons or places of which you are
+000436: speaking, whether they are in Ithaca or in Troy or whatever may be the
+000437: scene of the poem?
+000438: 
+000439: ION: That proof strikes home to me, Socrates. For I must frankly confess
+000440: that at the tale of pity my eyes are filled with tears, and when I speak
+000441: of horrors, my hair stands on end and my heart throbs.
+000442: 
+000443: SOCRATES: Well, Ion, and what are we to say of a man who at a sacrifice
+000444: or festival, when he is dressed in holiday attire, and has golden
+000445: crowns upon his head, of which nobody has robbed him, appears weeping
+000446: or panic-stricken in the presence of more than twenty thousand friendly
+000447: faces, when there is no one despoiling or wronging him;--is he in his
+000448: right mind or is he not?
+000449: 
+000450: ION: No indeed, Socrates, I must say that, strictly speaking, he is not
+000451: in his right mind.
+000452: 
+000453: SOCRATES: And are you aware that you produce similar effects on most of
+000454: the spectators?
+000455: 
+000456: ION: Only too well; for I look down upon them from the stage, and behold
+000457: the various emotions of pity, wonder, sternness, stamped upon their
+000458: countenances when I am speaking: and I am obliged to give my very best
+000459: attention to them; for if I make them cry I myself shall laugh, and if I
+000460: make them laugh I myself shall cry when the time of payment arrives.
+000461: 
+000462: SOCRATES: Do you know that the spectator is the last of the rings
+000463: which, as I am saying, receive the power of the original magnet from
+000464: one another? The rhapsode like yourself and the actor are intermediate
+000465: links, and the poet himself is the first of them. Through all these the
+000466: God sways the souls of men in any direction which he pleases, and makes
+000467: one man hang down from another. Thus there is a vast chain of dancers
+000468: and masters and under-masters of choruses, who are suspended, as if from
+000469: the stone, at the side of the rings which hang down from the Muse. And
+000470: every poet has some Muse from whom he is suspended, and by whom he is
+000471: said to be possessed, which is nearly the same thing; for he is taken
+000472: hold of. And from these first rings, which are the poets, depend others,
+000473: some deriving their inspiration from Orpheus, others from Musaeus; but
+000474: the greater number are possessed and held by Homer. Of whom, Ion, you
+000475: are one, and are possessed by Homer; and when any one repeats the words
+000476: of another poet you go to sleep, and know not what to say; but when any
+000477: one recites a strain of Homer you wake up in a moment, and your
+000478: soul leaps within you, and you have plenty to say; for not by art or
+000479: knowledge about Homer do you say what you say, but by divine inspiration
+000480: and by possession; just as the Corybantian revellers too have a quick
+000481: perception of that strain only which is appropriated to the God by whom
+000482: they are possessed, and have plenty of dances and words for that, but
+000483: take no heed of any other. And you, Ion, when the name of Homer is
+000484: mentioned have plenty to say, and have nothing to say of others. You
+000485: ask, 'Why is this?' The answer is that you praise Homer not by art but
+000486: by divine inspiration.
+000487: 
+000488: ION: That is good, Socrates; and yet I doubt whether you will ever have
+000489: eloquence enough to persuade me that I praise Homer only when I am mad
+000490: and possessed; and if you could hear me speak of him I am sure you would
+000491: never think this to be the case.
+000492: 
+000493: SOCRATES: I should like very much to hear you, but not until you have
+000494: answered a question which I have to ask. On what part of Homer do you
+000495: speak well?--not surely about every part.
+000496: 
+000497: ION: There is no part, Socrates, about which I do not speak well: of
+000498: that I can assure you.
+000499: 
+000500: SOCRATES: Surely not about things in Homer of which you have no

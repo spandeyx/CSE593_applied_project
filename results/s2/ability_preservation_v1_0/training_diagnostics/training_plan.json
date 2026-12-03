@@ -1,0 +1,230 @@
+{
+  "assistant_turns_per_arm": {
+    "ability_recovery": 77,
+    "persona_control": 38
+  },
+  "control_behavior_counts": {
+    "B1": 4,
+    "B2": 6,
+    "B3": 5,
+    "B4": 2,
+    "B5": 3,
+    "NONE": 2
+  },
+  "control_behavior_tokens": {
+    "B1": 393,
+    "B2": 506,
+    "B3": 551,
+    "B4": 298,
+    "B5": 247,
+    "NONE": 115
+  },
+  "control_supervised_tokens": 2110,
+  "dialogues_per_arm": {
+    "ability_recovery": 45,
+    "persona_control": 22
+  },
+  "groups": [
+    {
+      "ability_recovery": [
+        "s2v1ap_028_r0",
+        "s2v1ap_014_r0",
+        "s2v1ap_038_r0",
+        "s2v1ap_035_r0"
+      ],
+      "control_tokens": 180,
+      "group": 1,
+      "persona_control": [
+        "s2v1ep01_053_r0",
+        "s2v1exp01_0044_r0"
+      ],
+      "recovery_tokens": 180
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_006_r0",
+        "s2v1ap_016_r0",
+        "s2v1ap_043_r0",
+        "s2v1ap_039_r0"
+      ],
+      "control_tokens": 178,
+      "group": 2,
+      "persona_control": [
+        "s2v1ep01_024_r0",
+        "s2v1exp01_0022_r1"
+      ],
+      "recovery_tokens": 178
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_003_r0",
+        "s2v1ap_011_r0",
+        "s2v1ap_044_r0",
+        "s2v1ap_031_r0"
+      ],
+      "control_tokens": 178,
+      "group": 3,
+      "persona_control": [
+        "s2v1exp01_0043_r0",
+        "s2v1ep01_073_r0"
+      ],
+      "recovery_tokens": 178
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_009_r0",
+        "s2v1ap_023_r0",
+        "s2v1ap_034_r0"
+      ],
+      "control_tokens": 166,
+      "group": 4,
+      "persona_control": [
+        "s2v1ep02_005_r0",
+        "s2v1exp01_0084_r0"
+      ],
+      "recovery_tokens": 166
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_010_r0",
+        "s2v1ap_029_r0",
+        "s2v1ap_045_r0"
+      ],
+      "control_tokens": 167,
+      "group": 5,
+      "persona_control": [
+        "s2v1ep01_027_r0",
+        "s2v1exp02_0134_r1"
+      ],
+      "recovery_tokens": 167
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_008_r0",
+        "s2v1ap_025_r0",
+        "s2v1ap_047_r0",
+        "s2v1ap_033_r0"
+      ],
+      "control_tokens": 178,
+      "group": 6,
+      "persona_control": [
+        "s2v1stage_s2v1qg_005_a",
+        "s2v1exp01_0036_r0"
+      ],
+      "recovery_tokens": 178
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_022_r0",
+        "s2v1ap_015_r0",
+        "s2v1ap_037_r0"
+      ],
+      "control_tokens": 164,
+      "group": 7,
+      "persona_control": [
+        "s2v1ep02_010_r0"
+      ],
+      "recovery_tokens": 164
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_030_r0",
+        "s2v1ap_002_r0",
+        "s2v1ap_007_r0",
+        "s2v1ap_032_r0"
+      ],
+      "control_tokens": 183,
+      "group": 8,
+      "persona_control": [
+        "s2v1exp02_0115_r0"
+      ],
+      "recovery_tokens": 183
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_024_r0",
+        "s2v1ap_017_r0",
+        "s2v1ap_046_r0",
+        "s2v1ap_050_r0"
+      ],
+      "control_tokens": 179,
+      "group": 9,
+      "persona_control": [
+        "s2v1ep01_047_r0",
+        "s2v1exp02_0014_r0"
+      ],
+      "recovery_tokens": 179
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_026_r0",
+        "s2v1ap_012_r0",
+        "s2v1ap_041_r0",
+        "s2v1ap_049_r0"
+      ],
+      "control_tokens": 178,
+      "group": 10,
+      "persona_control": [
+        "s2v1exp02_0053_r0",
+        "s2v1exp01_0007_r0"
+      ],
+      "recovery_tokens": 178
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_001_r0",
+        "s2v1ap_018_r0",
+        "s2v1ap_042_r0",
+        "s2v1ap_036_r0"
+      ],
+      "control_tokens": 177,
+      "group": 11,
+      "persona_control": [
+        "s2v1ep01_011_r0",
+        "s2v1exp02_0027_r0"
+      ],
+      "recovery_tokens": 177
+    },
+    {
+      "ability_recovery": [
+        "s2v1ap_021_r0",
+        "s2v1ap_004_r0",
+        "s2v1ap_048_r0",
+        "s2v1ap_040_r0"
+      ],
+      "control_tokens": 182,
+      "group": 12,
+      "persona_control": [
+        "s2v1ep02_008_r0",
+        "s2v1ep01_050_r0_rev2"
+      ],
+      "recovery_tokens": 182
+    }
+  ],
+  "max_group_relative_difference": 0.0,
+  "max_sequence_tokens": {
+    "ability_recovery": 766,
+    "persona_control": 879
+  },
+  "non_supervised_input_tokens": {
+    "ability_recovery": 28169,
+    "persona_control": 13773
+  },
+  "recovery_category_tokens": {
+    "compatibility": 360,
+    "counterexample": 162,
+    "deduction": 280,
+    "instruction": 129,
+    "numerical": 425,
+    "quantification": 218,
+    "retention": 204,
+    "revision": 332
+  },
+  "recovery_supervised_tokens": 2110,
+  "steps_per_arm": 12,
+  "total_input_tokens": {
+    "ability_recovery": 30279,
+    "persona_control": 15883
+  },
+  "total_relative_difference": 0.0
+}

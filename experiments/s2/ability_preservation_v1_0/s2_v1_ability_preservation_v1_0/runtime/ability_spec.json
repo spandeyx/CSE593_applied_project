@@ -1,0 +1,87 @@
+{
+  "arms": [
+    "S0_matched",
+    "epoch-02",
+    "persona_control",
+    "ability_recovery"
+  ],
+  "candidate_count": 50,
+  "candidate_sha256": "d3722e0e3dc625c28cf31e44598a11084b6938a2e246702b95d9e42f2011268d",
+  "generation": {
+    "do_sample": false,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 384,
+    "retrieval": false,
+    "seed": 20261123
+  },
+  "historical_lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "historical_result_sha256": "11340f3bd7c4fbbcf4f78d14a8264c1608b63f26514af445d861473c3913d356",
+  "original_recovery_spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "original_reviewer_sha256": "ec1a2d0d1da2a7f72222307271624006c17e2b60dba0c16908d5846f9a5c2239",
+  "original_runtime_files": {
+    "common.py": "77e4e18a36daa7448ae74c1dedc5d82fc6b4a9938dd7dd41253721aa9000b0ad",
+    "development_inference.py": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "local_snapshot_v0_5_1.py": "3e899624e934cc4793f52d572f99e1362748ce0c9abdda1d16ee0cd492a2d552",
+    "train_qlora.py": "5db6e0e05d9a63b8adc6a55e2ad773fa6c38b2566f0b6b7765f67efd42b88332"
+  },
+  "original_scoring_sha256": "68bc230990091cc5da6210ae4aff489167effaf4333b5523716dc50d488ef0b2",
+  "parent": "epoch-02",
+  "selection": {
+    "guardrails": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "NONE",
+      "instruction_compliance",
+      "conversation_consistency"
+    ],
+    "max_regression": 0.25,
+    "primary": "family_weighted_primary",
+    "rule": "Both trained arms compared against matched S0; strict primary improvement, guardrails and no material serious-error regression. Select highest eligible primary, exact tie favors persona_control (no new supervision). Recovery-specific benefit requires primary improvement over persona_control and all comparative guardrails and audit clearance. Development selection only; new independently prepared development confirmation required before S2/S3/S4 lock."
+  },
+  "status": "PROPOSED_BOUNDED_CONTINUATION_OWNER_APPROVAL_REQUIRED",
+  "sweep_audit_sha256": "97b739dad91dd53e3af9f8dba37317d94e1635f89686195bdd94f26a73ccf95e",
+  "sweep_freeze_sha256": "55d809b9a39287d4753f85047171641a0a9e244deb427ff62eca25325884bd5f",
+  "sweep_result_sha256": "88f50a3efaee9032454ed52e8afc5d5d20040b0b9d1b950d3e6e9232ba439e3c",
+  "training": {
+    "control_sampling": "1–4 whole control dialogues per update, deterministic subset matching without replacement; dialogue counts may differ to match supervised token budget and optimizer updates",
+    "epochs": 1,
+    "learning_rate": 1e-05,
+    "max_grad_norm": 1.0,
+    "max_group_size": 4,
+    "max_group_token_relative_difference": 0.05,
+    "max_seq_length": 2048,
+    "max_total_token_relative_difference": 0.01,
+    "micro_batch_size": 1,
+    "min_instruction": 12,
+    "min_per_reasoning_category": 3,
+    "min_reasoning": 24,
+    "min_selected": 36,
+    "optimizer": "fresh AdamW, constant LR, no optimizer state inherited",
+    "precision": "NF4_double_quant_BF16",
+    "seed": 20261130,
+    "smoke_steps": 2,
+    "trainable_parameters": 33030144,
+    "weight_decay": 0.01
+  },
+  "version": "s2_v1_ability_preservation_v1_0"
+}

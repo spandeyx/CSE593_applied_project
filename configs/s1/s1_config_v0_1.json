@@ -1,0 +1,19 @@
+{
+  "experiment_id": "s1_s0v02_plus_canonical_bm25_v0_1",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "s0_config_sha256": "ff615ba24e3422d110cbe25814ce90416307336a10e6e35cfa7aaf518b21b54a",
+  "s0_prompt_sha256": "94e6a320e6fa672a1e82ec8191fe7fef7f47b8e2de5025872d5e9be75cf1bb79",
+  "s0_script_sha256": "8d203cfa5f3af66ff9a2df1c7f9027e838378b5d9491c79a0b5b9d6642d29ed8",
+  "do_sample": false,
+  "seed": 20261123,
+  "max_input_tokens": 4096,
+  "max_new_tokens": 384,
+  "use_retrieval": true,
+  "use_dapt": false,
+  "use_sft": false,
+  "retriever": "BM25_CANONICAL_V0_1",
+  "top_k": 4,
+  "tradition": "PLATO",
+  "max_excerpt_chars": 900
+}

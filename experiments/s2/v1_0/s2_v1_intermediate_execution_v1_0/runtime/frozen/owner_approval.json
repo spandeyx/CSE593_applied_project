@@ -1,0 +1,12 @@
+{
+  "approval_text": "I approve the S2 v1.0 intermediate dataset containing 153 training and 25 development examples, bound to the eligible manifest SHA-256:\n\n84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4\n\nI accept the documented dataset limitations, proposed QLoRA configuration and behavioral checkpoint-selection criteria.\n\nProceed with implementing and validating the dataset-freeze procedure, updated trainer, development scoring contract and comparative evaluation pipeline.\n\nPreserve all previous experimental artifacts and the frozen private benchmark. Do not include the withheld mask-dependent examples.\n\nProceed towards the intermediate S2 training experiment on SOL after the required implementation and smoke tests pass.",
+  "approval_type": "explicit user approval in project conversation; AI-assisted review, not independent human annotation",
+  "approved_configuration_and_development_protocol": true,
+  "approved_manifest_sha256": "84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4",
+  "counts": {
+    "development": 25,
+    "train": 153
+  },
+  "status": "PROJECT_OWNER_APPROVED",
+  "withhold_mask_dependent": true
+}

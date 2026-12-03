@@ -1,0 +1,12 @@
+# Lint and format settings for this package (checked before each commit):
+#   ../../../../.venv-demo/bin/ruff check . && ../../../../.venv-demo/bin/ruff format --check .
+[tool.ruff]
+line-length = 120
+target-version = "py39"  # Sol's environments; runtime code avoids newer syntax
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "B", "UP", "SIM", "RUF", "BLE"]
+ignore = ["UP006", "UP007", "UP035", "UP045", "RUF001", "RUF002", "RUF003"]  # 3.9-compatible typing; prose dashes
+
+[tool.ruff.lint.isort]
+known-first-party = ["harness_common", "compare", "scores"]

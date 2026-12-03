@@ -1,0 +1,194 @@
+SOURCE: plato_charmides_jowett_gutenberg_1580
+
+=== APPROVED START ANCHOR MATCH ===
+Yesterday evening I returned from the army at Potidaea
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+Yesterday evening I returned from the army at Potidaea, and having been
+a good while away, I thought that I should like to go and look at my old
+haunts. So I went into the palaestra of Taureas, which is over against
+the temple adjoining the porch of the King Archon, and there I found
+a number of persons, most of whom I knew, but not all. My visit was
+unexpected, and no sooner did they see me entering than they saluted me
+from afar on all sides; and Chaerephon, who is a kind of madman, started
+up and ran to me, seizing my hand, and saying, How did you escape,
+Socrates?--(I should explain that an engagement had taken place at
+Potidaea not long before we came away, of which the news had only just
+reached Athens.)
+
+You see, I replied, that here I am.
+
+There was a report, he said, that the engagement was very severe, and
+that many of our acquaintance had fallen.
+
+That, I replied, was not far from the truth.
+
+I suppose, he said, that you were present.
+
+I was.
+
+Then sit down, and tell us the whole story, which as yet we have only
+heard imperfectly.
+
+I took the place which he assigned to me, by the side of Critias the son
+of Callaeschrus, and when I had saluted him and the rest of the
+company, I told them the news from the army, and answered their several
+enquiries.
+
+Then, when there had been enough of this, I, in my turn, began to make
+enquiries about matters at home--about the present state of philosophy,
+and about the youth. I asked whether any of them were remarkable for
+wisdom or beauty, or both. Critias, glancing at the door, invited my
+attention to some youths who were coming in, and talking noisily to
+one another, followed by a crowd. Of the beauties, Socrates, he said, I
+fancy that you will soon be able to form a judgment. For those who
+are just entering are the advanc
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+Yesterday evening I returned from the army at Potidaea, and having been
+a good while away, I thought that I should like to go and look at my old
+haunts. So I went into the palaestra of Taureas, which is over against
+the temple adjoining the porch of the King Archon, and there I found
+a number of persons, most of whom I knew, but not all. My visit was
+unexpected, and no sooner did they see me entering than they saluted me
+from afar on all sides; and Chaerephon, who is a kind of madman, started
+up and ran to me, seizing my hand, and saying, How did you escape,
+Socrates?--(I should explain that an engagement had taken place at
+Potidaea not long before we came away, of which the news had only just
+reached Athens.)
+
+You see, I replied, that here I am.
+
+There was a report, he said, that the engagement was very severe, and
+that many of our acquaintance had fallen.
+
+That, I replied, was not far from the truth.
+
+I suppose, he said, that you were present.
+
+I was.
+
+Then sit down, and tell us the whole story, which as yet we have only
+heard imperfectly.
+
+I took the place which he assigned to me, by the side of Critias the son
+of Callaeschrus, and when I had saluted him and the rest of the
+company, I told them the news from the army, and answered their several
+enquiries.
+
+Then, when there had been enough of this, I, in my turn, began to make
+enquiries about matters at home--about the present state of philosophy,
+and about the youth. I asked whether any of them were remarkable for
+wisdom or beauty, or both. Critias, glancing at the door, invited my
+attention to some youths who were coming in, and talking noisily to
+one another, followed by a crowd. Of the beauties, Socrates, he said, I
+fancy that you will soon be able to form a judgment. For those who
+are just entering are the advanc
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+e I believe to
+be really a great good; and happy are you, Charmides, if you certainly
+possess it. Wherefore examine yourself, and see whether you have this
+gift and can do without the charm; for if you can, I would rather
+advise you to regard me simply as a fool who is never able to reason out
+anything; and to rest assured that the more wise and temperate you are,
+the happier you will be.
+
+Charmides said: I am sure that I do not know, Socrates, whether I have
+or have not this gift of wisdom and temperance; for how can I know
+whether I have a thing, of which even you and Critias are, as you say,
+unable to discover the nature?--(not that I believe you.) And further,
+I am sure, Socrates, that I do need the charm, and as far as I am
+concerned, I shall be willing to be charmed by you daily, until you say
+that I have had enough.
+
+Very good, Charmides, said Critias; if you do this I shall have a proof
+of your temperance, that is, if you allow yourself to be charmed by
+Socrates, and never desert him at all.
+
+You may depend on my following and not deserting him, said Charmides: if
+you who are my guardian command me, I should be very wrong not to obey
+you.
+
+And I do command you, he said.
+
+Then I will do as you say, and begin this very day.
+
+You sirs, I said, what are you conspiring about?
+
+We are not conspiring, said Charmides, we have conspired already.
+
+And are you about to use violence, without even going through the forms
+of justice?
+
+Yes, I shall use violence, he replied, since he orders me; and therefore
+you had better consider well.
+
+But the time for consideration has passed, I said, when violence is
+employed; and you, when you are determined on anything, and in the mood
+of violence, are irresistible.
+
+Do not you resist me then, he said.
+
+I will not resist you, I replied.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+e I believe to
+be really a great good; and happy are you, Charmides, if you certainly
+possess it. Wherefore examine yourself, and see whether you have this
+gift and can do without the charm; for if you can, I would rather
+advise you to regard me simply as a fool who is never able to reason out
+anything; and to rest assured that the more wise and temperate you are,
+the happier you will be.
+
+Charmides said: I am sure that I do not know, Socrates, whether I have
+or have not this gift of wisdom and temperance; for how can I know
+whether I have a thing, of which even you and Critias are, as you say,
+unable to discover the nature?--(not that I believe you.) And further,
+I am sure, Socrates, that I do need the charm, and as far as I am
+concerned, I shall be willing to be charmed by you daily, until you say
+that I have had enough.
+
+Very good, Charmides, said Critias; if you do this I shall have a proof
+of your temperance, that is, if you allow yourself to be charmed by
+Socrates, and never desert him at all.
+
+You may depend on my following and not deserting him, said Charmides: if
+you who are my guardian command me, I should be very wrong not to obey
+you.
+
+And I do command you, he said.
+
+Then I will do as you say, and begin this very day.
+
+You sirs, I said, what are you conspiring about?
+
+We are not conspiring, said Charmides, we have conspired already.
+
+And are you about to use violence, without even going through the forms
+of justice?
+
+Yes, I shall use violence, he replied, since he orders me; and therefore
+you had better consider well.
+
+But the time for consideration has passed, I said, when violence is
+employed; and you, when you are determined on anything, and in the mood
+of violence, are irresistible.
+
+Do not you resist me then, he said.
+
+I will not resist you, I replied.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

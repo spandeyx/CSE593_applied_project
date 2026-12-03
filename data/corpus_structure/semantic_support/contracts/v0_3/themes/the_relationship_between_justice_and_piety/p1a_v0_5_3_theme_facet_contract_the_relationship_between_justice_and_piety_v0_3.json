@@ -1,0 +1,93 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_relationship_between_justice_and_piety",
+  "theme_label": "the relationship between justice and piety",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The question of whether piety is a subset of justice or a distinct moral domain, and whether actions that are just may or may not be pious.",
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "source_candidate_reference": {
+    "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_02",
+    "source_id": "plato_euthyphro_jowett_gutenberg_1642",
+    "work": "Euthyphro",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "refined_candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+    "refined_candidate_file_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "candidate_record_review_status": "UNREVIEWED",
+    "candidate_record_structural_validation": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Original v0.4 and evidence-refined v0.5 records preserve exact candidate ID, label, source ID, work, and definition. The historic source candidate remains UNREVIEWED."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "Earlier P1A development included Euthyphro and semantic calibration. The contract preparer checked the source record and its v0.5 metadata, but did not use target passages to tune the facets in this definition-side review. This is development-set-informed design, not held-out validation or blind contract construction."
+  },
+  "review_basis": {
+    "worksheet": "the_relationship_between_justice_and_piety_manual_facet_calibration_v0_1.md",
+    "worksheet_decision": "ACCEPT_DRAFT_AS_WRITTEN",
+    "worksheet_reviewer": "Sarthak Pandey",
+    "worksheet_review_date_as_recorded": "2026-11-21",
+    "review_confirmation_source": "Owner explicitly approved the preverified calibration as written in conversation on 2026-11-21.",
+    "implemented_revisions": [],
+    "review_summary": "Both independently assessable REQUIRED INQUIRY facets, F1 AND F2, no ONE_OF, theme-level challenge conditions, eight exclusions, eleven global-policy checks, and eight hypothetical rows were accepted without substantive revision.",
+    "review_scope": "Definition-side calibration acceptance only; this is not freeze authorization, held-out validation, or passage-level performance evidence."
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "DOMAIN_RELATION_PIETY_AND_JUSTICE",
+      "facet_text": "The inquiry asks whether piety is a subset of justice or constitutes a distinct moral domain.",
+      "review_note": "Evidence must materially examine piety's domain-level relation to justice, including whether piety falls within justice or is distinguishable from it. The passage need not endorse exactly one answer or treat subset and distinctness as disjoint possibilities. A bare joint mention of piety and justice is insufficient."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "JUST_ACTION_TO_PIETY_RELATION",
+      "facet_text": "The inquiry asks whether being a just action necessarily makes an action pious, or whether just actions may differ as to piety.",
+      "review_note": "Evidence must materially address the action-level implication from a just action to its piety, or the possibility of just actions being pious or not. The passage need not produce separate examples of both types or settle the question. A bare claim that an act is just or pious without examining the relation is insufficient."
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    }
+  ],
+  "direct_support_formula": "F1 AND F2",
+  "scope_notes": [
+    "For this INQUIRY, DIRECT_SUPPORT means textually grounded engagement with both domain-level and action-level questions, not proof of one doctrine about justice or piety.",
+    "The two occurrences of whether and the answer-alternative expressions (or, may or may not) do not automatically create a ONE_OF support obligation. No ONE_OF group is present, as accepted in the human facet-calibration review.",
+    "The first clause asks about possible domain-level relations; the two named answers need not be logically exclusive, and a legitimate discussion need not reach one preferred conclusion.",
+    "The second clause asks about the status of just actions with respect to piety; it must not silently reverse the implication and substitute an assertion about all pious actions being just.",
+    "A passage can establish both distinct facets with one authorized literal evidence span only if that span independently grounds both judgments.",
+    "A disagreement with one answer (for example, that piety is not a subset of justice) is not automatically CHALLENGES for an INQUIRY. The frozen policy permits only an explicit theme-level challenge to a framing or presupposition indispensable to the inquiry.",
+    "The global v0.3 context gate, exact-evidence-span requirements, six-label deterministic aggregation, C0 to C2 escalation, and human-review workflow remain unchanged.",
+    "The two questions are related, but the contract does not assume a formal logical entailment from support for one facet to support for the other without textual warrant."
+  ],
+  "exclusion_notes": [
+    "Do not demand the answer that piety is a subset of justice.",
+    "Do not demand the answer that piety is wholly independent of, mutually exclusive with, or disjoint from justice.",
+    "Do not require an explicit example of both a just-and-pious action and a just-but-not-pious action; the inquiry can be materially addressed without such examples.",
+    "Do not require a predefined conclusion that all just actions are pious or that some just actions are not pious.",
+    "Do not assume that the converse implication, every pious action is just, independently answers F2 (which concerns just actions and their piety).",
+    "Do not add a mandatory doctrine about the gods, divine commands, the gods’ approval, a specific Socratic exchange, or a historical character.",
+    "Do not treat isolated mentions of justice, piety, a named person, or an action as decisive evidence.",
+    "Do not treat disagreement with a proposed answer, mere negative wording, or missing facet evidence as a theme-level CHALLENGES decision."
+  ]
+}

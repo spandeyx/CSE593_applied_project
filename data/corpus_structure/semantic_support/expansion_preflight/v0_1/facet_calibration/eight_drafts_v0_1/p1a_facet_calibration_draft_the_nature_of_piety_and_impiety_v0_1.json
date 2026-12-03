@@ -1,0 +1,54 @@
+{
+  "artifact_kind": "DRAFT_FACET_DECOMPOSITION_FOR_HUMAN_CALIBRATION__NOT_FINAL_CONTRACT",
+  "draft_version": "v0.1",
+  "review_state": "ANALYST_PRE_REVIEWED__OWNER_DECISION_PENDING",
+  "theme_label": "the nature of piety and impiety",
+  "source_work": "Euthyphro",
+  "original_candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+  "original_candidate_definition_exact": "The philosophical inquiry into what makes an action pious or impious, particularly whether piety is defined by divine approval, divine disapproval, or a neutral standard of moral value.",
+  "approved_definition_choice": "ORIGINAL_V0_4_EXACT",
+  "active_definition_exact": "The philosophical inquiry into what makes an action pious or impious, particularly whether piety is defined by divine approval, divine disapproval, or a neutral standard of moral value.",
+  "replacement_candidate_id": null,
+  "definition_review_decision": "ACCEPT_UNCHANGED",
+  "global_policy_reference": {
+    "version": "v0.3",
+    "sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+    "no_policy_changes_authorized": true
+  },
+  "proposed_theme_type": "INQUIRY",
+  "proposed_facets": [
+    {
+      "facet_id": "F1",
+      "proposed_role": "REQUIRED",
+      "facet_name": "Definitional inquiry",
+      "proposed_facet_text": "What makes an action pious or impious as a general defining criterion, not merely as an example.",
+      "operational_boundary": "A single isolated purportedly pious deed does not establish a general definition.",
+      "owner_decision": "PENDING"
+    },
+    {
+      "facet_id": "F2",
+      "proposed_role": "REQUIRED",
+      "facet_name": "Basis of definition",
+      "proposed_facet_text": "Whether divine approval, divine disapproval, or a moral criterion independent of divine preference can supply the relevant account.",
+      "operational_boundary": "These are competing or qualifying possible criteria, not three mandatory findings and not a ONE_OF proof group by default.",
+      "owner_decision": "PENDING"
+    }
+  ],
+  "proposed_direct_support_formula": "F1 AND F2",
+  "proposed_alternative_groups": [],
+  "proposed_nondecisive_facets": [],
+  "negative_boundaries": [
+    "Divine disapproval is automatically the proposed test for piety rather than impiety.",
+    "All three possible bases must each appear in one passage.",
+    "A passage about the relation between justice and piety alone necessarily defines piety."
+  ],
+  "hypothetical_boundary_test": "A passage narrating one ostensibly pious act, without an attempt at a general criterion, does not establish F1.",
+  "open_architectural_question": null,
+  "theme_type_owner_approval": "PENDING",
+  "formula_owner_approval": "PENDING",
+  "development_exposure": "DEVELOPMENT_SET_INFORMED",
+  "synthetic_examples_are_not_primary_source_evidence": true,
+  "requires_pins_and_structural_validation_before_final_contract": true,
+  "passage_level_semantic_validation": "NOT_PERFORMED",
+  "freeze_state": "NOT_ELIGIBLE"
+}

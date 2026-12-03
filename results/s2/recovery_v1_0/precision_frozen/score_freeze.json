@@ -1,0 +1,19 @@
+{
+  "blind_sha256": "07cea150d06efcacbebfe20be8ff06755959652fc80eb618a96d94799fe3f39a",
+  "code_hashes": {
+    "recovery_common.py": "4e8caa35a74df7ced06e4510540c26e9956f3b53533d24b1761ad74f291e52b1",
+    "recovery_inference.py": "e3a3ebcc6026fe45deda0bd7cb922f1c8d0b9688fb69a5aec0b23ed3ea8685ca",
+    "recovery_score.py": "ce7d5060fa615c5a8bf2e33eee12e593f15f8c4f7dba2e20554a6d6b06925cc6",
+    "recovery_spec.json": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67"
+  },
+  "count": 100,
+  "frozen_utc": "2026-11-29T22:09:57.339473+00:00",
+  "keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+  "limitation": "No mapping opened by freeze code; reviewer process separation is required.",
+  "provenance_sha256": "37dc7dd776292decbb0cd4866d92791d8dc814b786da478544bef00cd863560c",
+  "result_sha256": "0360f4dd8eba227096a3ffe7bca1c729cd747e8751d0061227c39e23efb4c7c4",
+  "score_sha256": "9490826d8fb8bb0acd2a74dfbed94d18dfc758745d06e27e09c9d98e56fb3378",
+  "spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "stage": "precision",
+  "status": "RECOVERY_BLINDED_SCORES_FROZEN"
+}

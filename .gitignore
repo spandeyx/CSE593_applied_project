@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv
+.venv-*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system and IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Model weights and caches (downloaded at pinned revisions, never versioned)
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Restricted review material: blinding mappings, scoring keys and private
+# screens never enter version control. ZIP packets may bundle them.
+**/PRIVATE_arm_mapping*
+**/arm_mapping_keep_separate.json
+**/development_keys.jsonl
+**/*private_screen*
+results/dialogue_foundation/
+*.zip
+
+# Demo runtime outputs (session logs, benchmarks)
+apps/*/runtime_outputs/
+
+# Local tool configuration
+.claude/

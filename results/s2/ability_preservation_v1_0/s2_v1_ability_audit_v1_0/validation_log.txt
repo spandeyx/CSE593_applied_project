@@ -1,0 +1,9 @@
+Actual unchanged ability_score.py executed on submitted diagnostics with pristine original archive.
+Pending selection reproduced exactly except selected_utc. Paired scores, flags and audit template byte-identical.
+All 100 canonical score/transcript bindings and raw/blind alignment passed original validator.
+Training result, plan, metrics, metadata hashes matched. Sweep result hash matched; all 50 reused endpoint turns arrays equal byte-content/JSON values.
+Simulated terminal approval only, temporary output removed. No actual owner approval granted.
+Expected final status: NO_QUALIFYING_ADAPTER
+Expected selected: S0_matched
+Recovery-specific benefit under frozen gate: False
+Confirmation required by scorer: False

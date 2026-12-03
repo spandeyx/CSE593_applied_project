@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-09-24T04:38:47.486375+00:00",
+  "model_requested": "Qwen/Qwen3-4B-Base",
+  "revision_requested": null,
+  "tokenizer_class": "Qwen2Tokenizer",
+  "tokenizer_name_or_path": "Qwen/Qwen3-4B-Base",
+  "transformers_version": "5.17.0",
+  "add_special_tokens": false,
+  "number_of_sources": 13,
+  "total_exact_tokens": 282032,
+  "tokens_by_tradition": {
+    "Platonic": 174903,
+    "Xenophontic": 107129
+  },
+  "note": "Counts are exact for the loaded tokenizer and corpus bytes. Pin the Hugging Face revision before the final experiment."
+}

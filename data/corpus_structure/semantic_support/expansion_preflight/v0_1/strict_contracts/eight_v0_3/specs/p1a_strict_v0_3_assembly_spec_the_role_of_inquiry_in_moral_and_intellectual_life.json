@@ -1,0 +1,55 @@
+{
+  "artifact_kind": "P1A_V0_5_3_STRICT_V0_3_CONTRACT_ASSEMBLY_SPEC__NOT_YET_SCHEMA_CERTIFIED",
+  "schema_version_target": "v0.3",
+  "theme_id": "the_role_of_inquiry_in_moral_and_intellectual_life",
+  "source_theme_label": "the role of inquiry in moral and intellectual life",
+  "source_work": "Apology",
+  "original_candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+  "original_candidate_definition_exact": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+  "definition_choice": "ORIGINAL_V0_4_EXACT",
+  "active_definition_exact": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+  "replacement_candidate_id": null,
+  "definition_review_decision": "ACCEPT_UNCHANGED",
+  "theme_type": "INQUIRY",
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Practice of examination",
+      "facet_text": "Questioning, examining, or exposing ignorance as an intellectual practice and its purpose.",
+      "operational_boundary": "A random interrogative sentence or a procedural question is insufficient.",
+      "decision_scope": "THE_ROLE_OF_INQUIRY_IN_MORAL_AND_INTELLECTUAL_LIFE_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Moral-intellectual value of inquiry",
+      "facet_text": "Whether and why such examination bears on virtue, justice, the soul, or ethically/intellectually worthwhile living.",
+      "operational_boundary": "Do not assert every act of questioning is automatically just or virtuous.",
+      "decision_scope": "THE_ROLE_OF_INQUIRY_IN_MORAL_AND_INTELLECTUAL_LIFE_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "direct_support_formula": "F1 AND F2",
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "negative_boundaries": [
+    "A bare question or the word “ignorance” proves the moral purpose of inquiry.",
+    "Every act of questioning is always virtuous and just.",
+    "The theme is reducible to the separate nature-of-human-wisdom inquiry."
+  ],
+  "hypothetical_boundary_test": "A passage showing Socrates asks someone a question without explaining its moral/intellectual purpose is not full support.",
+  "one_facet_architecture_gate": "NOT_APPLICABLE",
+  "policy_version": "v0.3",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "review_source_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "calibration_draft_sha256": "79b911f477b7d25c85657d11cdf0f06d87a26de45d5c70957283b78cad76bb46",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "calibration_owner_signoff_required": true,
+  "strict_schema_certification": "PENDING_LOCAL_MAC_SOL",
+  "passage_level_semantic_evaluation": "NOT_PERFORMED",
+  "freeze_state": "NOT_AUTHORIZED"
+}

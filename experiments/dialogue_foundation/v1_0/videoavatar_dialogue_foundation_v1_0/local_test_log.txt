@@ -1,0 +1,23 @@
+test_adapter_manifest_and_preflight (__main__.Tests.test_adapter_manifest_and_preflight) ... ok
+test_bad_history (__main__.Tests.test_bad_history) ... ok
+test_budget_boundary (__main__.Tests.test_budget_boundary) ... ok
+test_budget_overflow (__main__.Tests.test_budget_overflow) ... ok
+test_context_overflow (__main__.Tests.test_context_overflow) ... ok
+test_control_tokens (__main__.Tests.test_control_tokens) ... ok
+test_empty_logged (__main__.Tests.test_empty_logged) ... ok
+test_empty_user (__main__.Tests.test_empty_user) ... ok
+test_failure_preserved (__main__.Tests.test_failure_preserved) ... ok
+test_full_history_exact (__main__.Tests.test_full_history_exact) ... ok
+test_history_second_turn (__main__.Tests.test_history_second_turn) ... ok
+test_limit_preserved (__main__.Tests.test_limit_preserved) ... ok
+test_native_template_contract (__main__.Tests.test_native_template_contract) ... ok
+test_one_call_no_repair (__main__.Tests.test_one_call_no_repair) ... ok
+test_paired_audit (__main__.Tests.test_paired_audit) ... ok
+test_prompt_pin_detects_tamper (__main__.Tests.test_prompt_pin_detects_tamper) ... ok
+test_review_export (__main__.Tests.test_review_export) ... ok
+test_static_pins (__main__.Tests.test_static_pins) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.142s
+
+OK

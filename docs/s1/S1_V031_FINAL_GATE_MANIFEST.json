@@ -1,0 +1,42 @@
+{
+  "release": "S1_FINAL_GATE_DIAGNOSTIC_FIX_V0_3_1",
+  "status": "CPU_ONLY_REGRESSION_TESTED_LIVE_QWEN_UNTESTED",
+  "input_evidence_zip_sha256": "06fda59efb0b4e3af3ca4bdba4964b3569b8c9b3c10edf21e386de45e4545c7e",
+  "preserved_s1_v03_runtime_sha256": "a0797b5f5596290d8ff08f61d9849576a08573123238289aa61b0f4f2c0aeb85",
+  "preserved_s1_v02_runtime_sha256": "12b0c259f685f64e2092b7951461a0c50cc6e4275ee9e61affb65786ec78b1d4",
+  "preserved_quote_retry_sha256": "25399cc49006d81d19e30ed6a493fa0312900f132d4ec95671ba38b6a65eb010",
+  "preserved_risk_guard_sha256": "c671448367051d7a419b2e6244fdcf7365b7298d8eacc8f86f959e691e8c8165",
+  "run_evidence_trace_sha256": "ed20a6f7bc59587d4a45b687ebdbafe14449e85ed1b82be903a669a4562fdb09",
+  "previous_failures": [
+    "runtime_sha256_pin_compared_against_v02",
+    "rejected_final_verified_refs_compared_unconditionally",
+    "v03_quality_retry_universal_claim",
+    "v03_quote_validator_rejects_user_term_quotes",
+    "v03_interrogative_as_asserted_stance"
+  ],
+  "scope": [
+    "audit_hash_and_ref_accounting",
+    "third_attempt_prompt_refinement_only"
+  ],
+  "unchanged": [
+    "frozen_v01_and_v02_and_v03_scripts",
+    "strict_v01_citation_validator",
+    "risk_guard_v03",
+    "BM25_index_and_registry",
+    "Qwen_weights_and_system_prompt_and_decoding",
+    "DAPT_SFT_and_retrieval_evaluations"
+  ],
+  "limitations": [
+    "Six CPU-only tests are not live model validation",
+    "No change guarantees philosophically correct generation",
+    "Independent claim audit is mandatory for freeze"
+  ],
+  "file_sha256": {
+    "docs/s1/S1_V031_FINAL_GATE_RUNBOOK.md": "a405f08c1ffbcc3b894082942bb727ac50179def956351acbf94fc261445a9ef",
+    "docs/s1/S1_V03_FAILURE_FORENSIC_FINDINGS_AND_V031_DECISION.md": "252ef4ebfa3ce88df8e7d3e1045ba7956cedeb533839d708138c535422ea9552",
+    "src/evaluation/s1_final_gate_audit_v0_3_1.py": "bf36b8a068241c68e61094e36289c701a0ed0a4ab7a073b8920f082c1d4b79d9",
+    "src/inference/s1_quality_retry_v0_3_1.py": "7f5029b1b3968766ef972c549cc2d417095fdcd39e0ba1d4f79a411948dea20e",
+    "src/inference/s1_source_aware_chat_v0_3_1.py": "115c989a7f6a48eaeeb5a50ee81224de34d83487cafcd76752fc572a6ea74d7a",
+    "tests/test_s1_final_gate_v0_3_1.py": "f8bf0a7142b9dfa6ec47c7680158b836c9ebc7646244150dc991c6a4fb3718b8"
+  }
+}

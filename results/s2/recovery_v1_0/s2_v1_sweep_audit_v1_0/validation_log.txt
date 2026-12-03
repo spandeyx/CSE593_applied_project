@@ -1,0 +1,2 @@
+Original scorer reproduced pending output except timestamp; flags, template, paired case score files byte-identical.
+Simulated approval in isolated container only: NO_QUALIFYING_ADAPTER; selected BF16_000. This is a test fixture, not owner approval.

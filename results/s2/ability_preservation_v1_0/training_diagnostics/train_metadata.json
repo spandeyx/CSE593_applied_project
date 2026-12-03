@@ -1,0 +1,64 @@
+{
+  "code_hashes": {
+    "ability_common.py": "cd2f9f912b343cde1e1225ed78122d882daced06c6e7fad1834098650d1dd96d",
+    "ability_eval.py": "c86dab981e211642b583e52e775802fd3b3e5555d20b9334c108c065fe686854",
+    "ability_score.py": "14e848701abddeb4f6d3da268661bd41e85edc96b885311dd5b2442e5ad6cce2",
+    "ability_spec.json": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+    "ability_train.py": "975ae1cb48371cdc5c9a52991b80d72491cf8f269ebb374c5a761213a3f52fd0"
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "mode": "train",
+  "optimizer_state": "fresh, not resumed",
+  "parent_adapter_manifest_sha256": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae",
+  "plan_sha256": "caad5006006934bcbcfb001673db731d8adddcd71400c4834fa1d21cba515ebe",
+  "release_manifest_sha256": "8911f547140673b13b79eb72b1ba9e9bb1c738440da77ae547a7a8931a64d877",
+  "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "started_utc": "2026-11-30T01:04:32.160725+00:00",
+  "training": {
+    "control_sampling": "1–4 whole control dialogues per update, deterministic subset matching without replacement; dialogue counts may differ to match supervised token budget and optimizer updates",
+    "epochs": 1,
+    "learning_rate": 1e-05,
+    "max_grad_norm": 1.0,
+    "max_group_size": 4,
+    "max_group_token_relative_difference": 0.05,
+    "max_seq_length": 2048,
+    "max_total_token_relative_difference": 0.01,
+    "micro_batch_size": 1,
+    "min_instruction": 12,
+    "min_per_reasoning_category": 3,
+    "min_reasoning": 24,
+    "min_selected": 36,
+    "optimizer": "fresh AdamW, constant LR, no optimizer state inherited",
+    "precision": "NF4_double_quant_BF16",
+    "seed": 20261130,
+    "smoke_steps": 2,
+    "trainable_parameters": 33030144,
+    "weight_decay": 0.01
+  },
+  "versions": {
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.17.0"
+  }
+}

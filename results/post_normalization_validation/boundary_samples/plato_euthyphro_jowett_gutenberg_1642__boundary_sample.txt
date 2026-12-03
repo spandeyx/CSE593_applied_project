@@ -1,0 +1,186 @@
+SOURCE: plato_euthyphro_jowett_gutenberg_1642
+
+=== APPROVED START ANCHOR MATCH ===
+EUTHYPHRO: Why have you left the Lyceum, Socrates?
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+EUTHYPHRO: Why have you left the Lyceum, Socrates? and what are you
+doing in the Porch of the King Archon? Surely you cannot be concerned in
+a suit before the King, like myself?
+
+SOCRATES: Not in a suit, Euthyphro; impeachment is the word which the
+Athenians use.
+
+EUTHYPHRO: What! I suppose that some one has been prosecuting you, for I
+cannot believe that you are the prosecutor of another.
+
+SOCRATES: Certainly not.
+
+EUTHYPHRO: Then some one else has been prosecuting you?
+
+SOCRATES: Yes.
+
+EUTHYPHRO: And who is he?
+
+SOCRATES: A young man who is little known, Euthyphro; and I hardly know
+him: his name is Meletus, and he is of the deme of Pitthis. Perhaps you
+may remember his appearance; he has a beak, and long straight hair, and
+a beard which is ill grown.
+
+EUTHYPHRO: No, I do not remember him, Socrates. But what is the charge
+which he brings against you?
+
+SOCRATES: What is the charge? Well, a very serious charge, which shows
+a good deal of character in the young man, and for which he is certainly
+not to be despised. He says he knows how the youth are corrupted and
+who are their corruptors. I fancy that he must be a wise man, and seeing
+that I am the reverse of a wise man, he has found me out, and is going
+to accuse me of corrupting his young friends. And of this our mother the
+state is to be the judge. Of all our political men he is the only one
+who seems to me to begin in the right way, with the cultivation of
+virtue in youth; like a good husbandman, he makes the young shoots his
+first care, and clears away us who are the destroyers of them. This is
+only the first step; he will afterwards attend to the elder branches;
+and if he goes on as he has begun, he will be a very great public
+benefactor.
+
+EUTHYPHRO: I hope that he may; but I rather fear, Socrates, that the
+opposit
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+EUTHYPHRO: Why have you left the Lyceum, Socrates? and what are you
+doing in the Porch of the King Archon? Surely you cannot be concerned in
+a suit before the King, like myself?
+
+SOCRATES: Not in a suit, Euthyphro; impeachment is the word which the
+Athenians use.
+
+EUTHYPHRO: What! I suppose that some one has been prosecuting you, for I
+cannot believe that you are the prosecutor of another.
+
+SOCRATES: Certainly not.
+
+EUTHYPHRO: Then some one else has been prosecuting you?
+
+SOCRATES: Yes.
+
+EUTHYPHRO: And who is he?
+
+SOCRATES: A young man who is little known, Euthyphro; and I hardly know
+him: his name is Meletus, and he is of the deme of Pitthis. Perhaps you
+may remember his appearance; he has a beak, and long straight hair, and
+a beard which is ill grown.
+
+EUTHYPHRO: No, I do not remember him, Socrates. But what is the charge
+which he brings against you?
+
+SOCRATES: What is the charge? Well, a very serious charge, which shows
+a good deal of character in the young man, and for which he is certainly
+not to be despised. He says he knows how the youth are corrupted and
+who are their corruptors. I fancy that he must be a wise man, and seeing
+that I am the reverse of a wise man, he has found me out, and is going
+to accuse me of corrupting his young friends. And of this our mother the
+state is to be the judge. Of all our political men he is the only one
+who seems to me to begin in the right way, with the cultivation of
+virtue in youth; like a good husbandman, he makes the young shoots his
+first care, and clears away us who are the destroyers of them. This is
+only the first step; he will afterwards attend to the elder branches;
+and if he goes on as he has begun, he will be a very great public
+benefactor.
+
+EUTHYPHRO: I hope that he may; but I rather fear, Socrates, that the
+opposit
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+s yourself; for the argument, as you will perceive,
+comes round to the same point. Were we not saying that the holy or
+pious was not the same with that which is loved of the gods? Have you
+forgotten?
+
+EUTHYPHRO: I quite remember.
+
+SOCRATES: And are you not saying that what is loved of the gods is holy;
+and is not this the same as what is dear to them--do you see?
+
+EUTHYPHRO: True.
+
+SOCRATES: Then either we were wrong in our former assertion; or, if we
+were right then, we are wrong now.
+
+EUTHYPHRO: One of the two must be true.
+
+SOCRATES: Then we must begin again and ask, What is piety? That is an
+enquiry which I shall never be weary of pursuing as far as in me lies;
+and I entreat you not to scorn me, but to apply your mind to the utmost,
+and tell me the truth. For, if any man knows, you are he; and therefore
+I must detain you, like Proteus, until you tell. If you had not
+certainly known the nature of piety and impiety, I am confident that
+you would never, on behalf of a serf, have charged your aged father with
+murder. You would not have run such a risk of doing wrong in the sight
+of the gods, and you would have had too much respect for the opinions
+of men. I am sure, therefore, that you know the nature of piety and
+impiety. Speak out then, my dear Euthyphro, and do not hide your
+knowledge.
+
+EUTHYPHRO: Another time, Socrates; for I am in a hurry, and must go now.
+
+SOCRATES: Alas! my companion, and will you leave me in despair? I was
+hoping that you would instruct me in the nature of piety and impiety;
+and then I might have cleared myself of Meletus and his indictment. I
+would have told him that I had been enlightened by Euthyphro, and had
+given up rash innovations and speculations, in which I indulged only
+through ignorance, and that now I am about to lead a better life.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+s yourself; for the argument, as you will perceive,
+comes round to the same point. Were we not saying that the holy or
+pious was not the same with that which is loved of the gods? Have you
+forgotten?
+
+EUTHYPHRO: I quite remember.
+
+SOCRATES: And are you not saying that what is loved of the gods is holy;
+and is not this the same as what is dear to them--do you see?
+
+EUTHYPHRO: True.
+
+SOCRATES: Then either we were wrong in our former assertion; or, if we
+were right then, we are wrong now.
+
+EUTHYPHRO: One of the two must be true.
+
+SOCRATES: Then we must begin again and ask, What is piety? That is an
+enquiry which I shall never be weary of pursuing as far as in me lies;
+and I entreat you not to scorn me, but to apply your mind to the utmost,
+and tell me the truth. For, if any man knows, you are he; and therefore
+I must detain you, like Proteus, until you tell. If you had not
+certainly known the nature of piety and impiety, I am confident that
+you would never, on behalf of a serf, have charged your aged father with
+murder. You would not have run such a risk of doing wrong in the sight
+of the gods, and you would have had too much respect for the opinions
+of men. I am sure, therefore, that you know the nature of piety and
+impiety. Speak out then, my dear Euthyphro, and do not hide your
+knowledge.
+
+EUTHYPHRO: Another time, Socrates; for I am in a hurry, and must go now.
+
+SOCRATES: Alas! my companion, and will you leave me in despair? I was
+hoping that you would instruct me in the nature of piety and impiety;
+and then I might have cleared myself of Meletus and his indictment. I
+would have told him that I had been enlightened by Euthyphro, and had
+given up rash innovations and speculations, in which I indulged only
+through ignorance, and that now I am about to lead a better life.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

@@ -1,0 +1,500 @@
+000001: 
+000002: GORGIAS
+000003: 
+000004: by Plato
+000005: 
+000006: Translated by Benjamin Jowett
+000007: 
+000008: 
+000009: Contents
+000010: 
+000011:  INTRODUCTION
+000012:  GORGIAS
+000013: 
+000014: 
+000015: 
+000016: 
+000017: INTRODUCTION
+000018: 
+000019: 
+000020: In several of the dialogues of Plato, doubts have arisen among his
+000021: interpreters as to which of the various subjects discussed in them is
+000022: the main thesis. The speakers have the freedom of conversation; no
+000023: severe rules of art restrict them, and sometimes we are inclined to
+000024: think, with one of the dramatis personae in the Theaetetus, that the
+000025: digressions have the greater interest. Yet in the most irregular of the
+000026: dialogues there is also a certain natural growth or unity; the
+000027: beginning is not forgotten at the end, and numerous allusions and
+000028: references are interspersed, which form the loose connecting links of
+000029: the whole. We must not neglect this unity, but neither must we attempt
+000030: to confine the Platonic dialogue on the Procrustean bed of a single
+000031: idea. (Compare Introduction to the Phaedrus.)
+000032: 
+000033: Two tendencies seem to have beset the interpreters of Plato in this
+000034: matter. First, they have endeavoured to hang the dialogues upon one
+000035: another by the slightest threads; and have thus been led to opposite
+000036: and contradictory assertions respecting their order and sequence. The
+000037: mantle of Schleiermacher has descended upon his successors, who have
+000038: applied his method with the most various results. The value and use of
+000039: the method has been hardly, if at all, examined either by him or them.
+000040: Secondly, they have extended almost indefinitely the scope of each
+000041: separate dialogue; in this way they think that they have escaped all
+000042: difficulties, not seeing that what they have gained in generality they
+000043: have lost in truth and distinctness. Metaphysical conceptions easily
+000044: pass into one another; and the simpler notions of antiquity, which we
+000045: can only realize by an effort, imperceptibly blend with the more
+000046: familiar theories of modern philosophers. An eye for proportion is
+000047: needed (his own art of measuring) in the study of Plato, as well as of
+000048: other great artists. We may hardly admit that the moral antithesis of
+000049: good and pleasure, or the intellectual antithesis of knowledge and
+000050: opinion, being and appearance, are never far off in a Platonic
+000051: discussion. But because they are in the background, we should not bring
+000052: them into the foreground, or expect to discern them equally in all the
+000053: dialogues.
+000054: 
+000055: There may be some advantage in drawing out a little the main outlines
+000056: of the building; but the use of this is limited, and may be easily
+000057: exaggerated. We may give Plato too much system, and alter the natural
+000058: form and connection of his thoughts. Under the idea that his dialogues
+000059: are finished works of art, we may find a reason for everything, and
+000060: lose the highest characteristic of art, which is simplicity. Most great
+000061: works receive a new light from a new and original mind. But whether
+000062: these new lights are true or only suggestive, will depend on their
+000063: agreement with the spirit of Plato, and the amount of direct evidence
+000064: which can be urged in support of them. When a theory is running away
+000065: with us, criticism does a friendly office in counselling moderation,
+000066: and recalling us to the indications of the text.
+000067: 
+000068: Like the Phaedrus, the Gorgias has puzzled students of Plato by the
+000069: appearance of two or more subjects. Under the cover of rhetoric higher
+000070: themes are introduced; the argument expands into a general view of the
+000071: good and evil of man. After making an ineffectual attempt to obtain a
+000072: sound definition of his art from Gorgias, Socrates assumes the
+000073: existence of a universal art of flattery or simulation having several
+000074: branches:—this is the genus of which rhetoric is only one, and not the
+000075: highest species. To flattery is opposed the true and noble art of life
+000076: which he who possesses seeks always to impart to others, and which at
+000077: last triumphs, if not here, at any rate in another world. These two
+000078: aspects of life and knowledge appear to be the two leading ideas of the
+000079: dialogue. The true and the false in individuals and states, in the
+000080: treatment of the soul as well as of the body, are conceived under the
+000081: forms of true and false art. In the development of this opposition
+000082: there arise various other questions, such as the two famous paradoxes
+000083: of Socrates (paradoxes as they are to the world in general, ideals as
+000084: they may be more worthily called): (1) that to do is worse than to
+000085: suffer evil; and (2) that when a man has done evil he had better be
+000086: punished than unpunished; to which may be added (3) a third Socratic
+000087: paradox or ideal, that bad men do what they think best, but not what
+000088: they desire, for the desire of all is towards the good. That pleasure
+000089: is to be distinguished from good is proved by the simultaneousness of
+000090: pleasure and pain, and by the possibility of the bad having in certain
+000091: cases pleasures as great as those of the good, or even greater. Not
+000092: merely rhetoricians, but poets, musicians, and other artists, the whole
+000093: tribe of statesmen, past as well as present, are included in the class
+000094: of flatterers. The true and false finally appear before the
+000095: judgment-seat of the gods below.
+000096: 
+000097: The dialogue naturally falls into three divisions, to which the three
+000098: characters of Gorgias, Polus, and Callicles respectively correspond;
+000099: and the form and manner change with the stages of the argument.
+000100: Socrates is deferential towards Gorgias, playful and yet cutting in
+000101: dealing with the youthful Polus, ironical and sarcastic in his
+000102: encounter with Callicles. In the first division the question is
+000103: asked—What is rhetoric? To this there is no answer given, for Gorgias
+000104: is soon made to contradict himself by Socrates, and the argument is
+000105: transferred to the hands of his disciple Polus, who rushes to the
+000106: defence of his master. The answer has at last to be given by Socrates
+000107: himself, but before he can even explain his meaning to Polus, he must
+000108: enlighten him upon the great subject of shams or flatteries. When Polus
+000109: finds his favourite art reduced to the level of cookery, he replies
+000110: that at any rate rhetoricians, like despots, have great power. Socrates
+000111: denies that they have any real power, and hence arise the three
+000112: paradoxes already mentioned. Although they are strange to him, Polus is
+000113: at last convinced of their truth; at least, they seem to him to follow
+000114: legitimately from the premises. Thus the second act of the dialogue
+000115: closes. Then Callicles appears on the scene, at first maintaining that
+000116: pleasure is good, and that might is right, and that law is nothing but
+000117: the combination of the many weak against the few strong. When he is
+000118: confuted he withdraws from the argument, and leaves Socrates to arrive
+000119: at the conclusion by himself. The conclusion is that there are two
+000120: kinds of statesmanship, a higher and a lower—that which makes the
+000121: people better, and that which only flatters them, and he exhorts
+000122: Callicles to choose the higher. The dialogue terminates with a mythus
+000123: of a final judgment, in which there will be no more flattery or
+000124: disguise, and no further use for the teaching of rhetoric.
+000125: 
+000126: The characters of the three interlocutors also correspond to the parts
+000127: which are assigned to them. Gorgias is the great rhetorician, now
+000128: advanced in years, who goes from city to city displaying his talents,
+000129: and is celebrated throughout Greece. Like all the Sophists in the
+000130: dialogues of Plato, he is vain and boastful, yet he has also a certain
+000131: dignity, and is treated by Socrates with considerable respect. But he
+000132: is no match for him in dialectics. Although he has been teaching
+000133: rhetoric all his life, he is still incapable of defining his own art.
+000134: When his ideas begin to clear up, he is unwilling to admit that
+000135: rhetoric can be wholly separated from justice and injustice, and this
+000136: lingering sentiment of morality, or regard for public opinion, enables
+000137: Socrates to detect him in a contradiction. Like Protagoras, he is
+000138: described as of a generous nature; he expresses his approbation of
+000139: Socrates’ manner of approaching a question; he is quite “one of
+000140: Socrates’ sort, ready to be refuted as well as to refute,” and very
+000141: eager that Callicles and Socrates should have the game out. He knows by
+000142: experience that rhetoric exercises great influence over other men, but
+000143: he is unable to explain the puzzle how rhetoric can teach everything
+000144: and know nothing.
+000145: 
+000146: Polus is an impetuous youth, a runaway “colt,” as Socrates describes
+000147: him, who wanted originally to have taken the place of Gorgias under the
+000148: pretext that the old man was tired, and now avails himself of the
+000149: earliest opportunity to enter the lists. He is said to be the author of
+000150: a work on rhetoric, and is again mentioned in the Phaedrus, as the
+000151: inventor of balanced or double forms of speech (compare Gorg.; Symp.).
+000152: At first he is violent and ill-mannered, and is angry at seeing his
+000153: master overthrown. But in the judicious hands of Socrates he is soon
+000154: restored to good-humour, and compelled to assent to the required
+000155: conclusion. Like Gorgias, he is overthrown because he compromises; he
+000156: is unwilling to say that to do is fairer or more honourable than to
+000157: suffer injustice. Though he is fascinated by the power of rhetoric, and
+000158: dazzled by the splendour of success, he is not insensible to higher
+000159: arguments. Plato may have felt that there would be an incongruity in a
+000160: youth maintaining the cause of injustice against the world. He has
+000161: never heard the other side of the question, and he listens to the
+000162: paradoxes, as they appear to him, of Socrates with evident
+000163: astonishment. He can hardly understand the meaning of Archelaus being
+000164: miserable, or of rhetoric being only useful in self-accusation. When
+000165: the argument with him has fairly run out.
+000166: 
+000167: Callicles, in whose house they are assembled, is introduced on the
+000168: stage: he is with difficulty convinced that Socrates is in earnest; for
+000169: if these things are true, then, as he says with real emotion, the
+000170: foundations of society are upside down. In him another type of
+000171: character is represented; he is neither sophist nor philosopher, but
+000172: man of the world, and an accomplished Athenian gentleman. He might be
+000173: described in modern language as a cynic or materialist, a lover of
+000174: power and also of pleasure, and unscrupulous in his means of attaining
+000175: both. There is no desire on his part to offer any compromise in the
+000176: interests of morality; nor is any concession made by him. Like
+000177: Thrasymachus in the Republic, though he is not of the same weak and
+000178: vulgar class, he consistently maintains that might is right. His great
+000179: motive of action is political ambition; in this he is
+000180: characteristically Greek. Like Anytus in the Meno, he is the enemy of
+000181: the Sophists; but favours the new art of rhetoric, which he regards as
+000182: an excellent weapon of attack and defence. He is a despiser of mankind
+000183: as he is of philosophy, and sees in the laws of the state only a
+000184: violation of the order of nature, which intended that the stronger
+000185: should govern the weaker (compare Republic). Like other men of the
+000186: world who are of a speculative turn of mind, he generalizes the bad
+000187: side of human nature, and has easily brought down his principles to his
+000188: practice. Philosophy and poetry alike supply him with distinctions
+000189: suited to his view of human life. He has a good will to Socrates, whose
+000190: talents he evidently admires, while he censures the puerile use which
+000191: he makes of them. He expresses a keen intellectual interest in the
+000192: argument. Like Anytus, again, he has a sympathy with other men of the
+000193: world; the Athenian statesmen of a former generation, who showed no
+000194: weakness and made no mistakes, such as Miltiades, Themistocles,
+000195: Pericles, are his favourites. His ideal of human character is a man of
+000196: great passions and great powers, which he has developed to the utmost,
+000197: and which he uses in his own enjoyment and in the government of others.
+000198: Had Critias been the name instead of Callicles, about whom we know
+000199: nothing from other sources, the opinions of the man would have seemed
+000200: to reflect the history of his life.
+000201: 
+000202: And now the combat deepens. In Callicles, far more than in any sophist
+000203: or rhetorician, is concentrated the spirit of evil against which
+000204: Socrates is contending, the spirit of the world, the spirit of the many
+000205: contending against the one wise man, of which the Sophists, as he
+000206: describes them in the Republic, are the imitators rather than the
+000207: authors, being themselves carried away by the great tide of public
+000208: opinion. Socrates approaches his antagonist warily from a distance,
+000209: with a sort of irony which touches with a light hand both his personal
+000210: vices (probably in allusion to some scandal of the day) and his
+000211: servility to the populace. At the same time, he is in most profound
+000212: earnest, as Chaerephon remarks. Callicles soon loses his temper, but
+000213: the more he is irritated, the more provoking and matter of fact does
+000214: Socrates become. A repartee of his which appears to have been really
+000215: made to the “omniscient” Hippias, according to the testimony of
+000216: Xenophon (Mem.), is introduced. He is called by Callicles a popular
+000217: declaimer, and certainly shows that he has the power, in the words of
+000218: Gorgias, of being “as long as he pleases,” or “as short as he pleases”
+000219: (compare Protag.). Callicles exhibits great ability in defending
+000220: himself and attacking Socrates, whom he accuses of trifling and
+000221: word-splitting; he is scandalized that the legitimate consequences of
+000222: his own argument should be stated in plain terms; after the manner of
+000223: men of the world, he wishes to preserve the decencies of life. But he
+000224: cannot consistently maintain the bad sense of words; and getting
+000225: confused between the abstract notions of better, superior, stronger, he
+000226: is easily turned round by Socrates, and only induced to continue the
+000227: argument by the authority of Gorgias. Once, when Socrates is describing
+000228: the manner in which the ambitious citizen has to identify himself with
+000229: the people, he partially recognizes the truth of his words.
+000230: 
+000231: The Socrates of the Gorgias may be compared with the Socrates of the
+000232: Protagoras and Meno. As in other dialogues, he is the enemy of the
+000233: Sophists and rhetoricians; and also of the statesmen, whom he regards
+000234: as another variety of the same species. His behaviour is governed by
+000235: that of his opponents; the least forwardness or egotism on their part
+000236: is met by a corresponding irony on the part of Socrates. He must speak,
+000237: for philosophy will not allow him to be silent. He is indeed more
+000238: ironical and provoking than in any other of Plato’s writings: for he is
+000239: “fooled to the top of his bent” by the worldliness of Callicles. But he
+000240: is also more deeply in earnest. He rises higher than even in the Phaedo
+000241: and Crito: at first enveloping his moral convictions in a cloud of dust
+000242: and dialectics, he ends by losing his method, his life, himself, in
+000243: them. As in the Protagoras and Phaedrus, throwing aside the veil of
+000244: irony, he makes a speech, but, true to his character, not until his
+000245: adversary has refused to answer any more questions. The presentiment of
+000246: his own fate is hanging over him. He is aware that Socrates, the single
+000247: real teacher of politics, as he ventures to call himself, cannot safely
+000248: go to war with the whole world, and that in the courts of earth he will
+000249: be condemned. But he will be justified in the world below. Then the
+000250: position of Socrates and Callicles will be reversed; all those things
+000251: “unfit for ears polite” which Callicles has prophesied as likely to
+000252: happen to him in this life, the insulting language, the box on the
+000253: ears, will recoil upon his assailant. (Compare Republic, and the
+000254: similar reversal of the position of the lawyer and the philosopher in
+000255: the Theaetetus).
+000256: 
+000257: There is an interesting allusion to his own behaviour at the trial of
+000258: the generals after the battle of Arginusae, which he ironically
+000259: attributes to his ignorance of the manner in which a vote of the
+000260: assembly should be taken. This is said to have happened “last year”
+000261: (B.C. 406), and therefore the assumed date of the dialogue has been
+000262: fixed at 405 B.C., when Socrates would already have been an old man.
+000263: The date is clearly marked, but is scarcely reconcilable with another
+000264: indication of time, viz. the “recent” usurpation of Archelaus, which
+000265: occurred in the year 413; and still less with the “recent” death of
+000266: Pericles, who really died twenty-four years previously (429 B.C.) and
+000267: is afterwards reckoned among the statesmen of a past age; or with the
+000268: mention of Nicias, who died in 413, and is nevertheless spoken of as a
+000269: living witness. But we shall hereafter have reason to observe, that
+000270: although there is a general consistency of times and persons in the
+000271: Dialogues of Plato, a precise dramatic date is an invention of his
+000272: commentators (Preface to Republic).
+000273: 
+000274: The conclusion of the Dialogue is remarkable, (1) for the truly
+000275: characteristic declaration of Socrates that he is ignorant of the true
+000276: nature and bearing of these things, while he affirms at the same time
+000277: that no one can maintain any other view without being ridiculous. The
+000278: profession of ignorance reminds us of the earlier and more exclusively
+000279: Socratic Dialogues. But neither in them, nor in the Apology, nor in the
+000280: Memorabilia of Xenophon, does Socrates express any doubt of the
+000281: fundamental truths of morality. He evidently regards this “among the
+000282: multitude of questions” which agitate human life “as the principle
+000283: which alone remains unshaken.” He does not insist here, any more than
+000284: in the Phaedo, on the literal truth of the myth, but only on the
+000285: soundness of the doctrine which is contained in it, that doing wrong is
+000286: worse than suffering, and that a man should be rather than seem; for
+000287: the next best thing to a man’s being just is that he should be
+000288: corrected and become just; also that he should avoid all flattery,
+000289: whether of himself or of others; and that rhetoric should be employed
+000290: for the maintenance of the right only. The revelation of another life
+000291: is a recapitulation of the argument in a figure.
+000292: 
+000293: (2) Socrates makes the singular remark, that he is himself the only
+000294: true politician of his age. In other passages, especially in the
+000295: Apology, he disclaims being a politician at all. There he is convinced
+000296: that he or any other good man who attempted to resist the popular will
+000297: would be put to death before he had done any good to himself or others.
+000298: Here he anticipates such a fate for himself, from the fact that he is
+000299: “the only man of the present day who performs his public duties at
+000300: all.” The two points of view are not really inconsistent, but the
+000301: difference between them is worth noticing: Socrates is and is not a
+000302: public man. Not in the ordinary sense, like Alcibiades or Pericles, but
+000303: in a higher one; and this will sooner or later entail the same
+000304: consequences on him. He cannot be a private man if he would; neither
+000305: can he separate morals from politics. Nor is he unwilling to be a
+000306: politician, although he foresees the dangers which await him; but he
+000307: must first become a better and wiser man, for he as well as Callicles
+000308: is in a state of perplexity and uncertainty. And yet there is an
+000309: inconsistency: for should not Socrates too have taught the citizens
+000310: better than to put him to death?
+000311: 
+000312: And now, as he himself says, we will “resume the argument from the
+000313: beginning.”
+000314: 
+000315: Socrates, who is attended by his inseparable disciple, Chaerephon,
+000316: meets Callicles in the streets of Athens. He is informed that he has
+000317: just missed an exhibition of Gorgias, which he regrets, because he was
+000318: desirous, not of hearing Gorgias display his rhetoric, but of
+000319: interrogating him concerning the nature of his art. Callicles proposes
+000320: that they shall go with him to his own house, where Gorgias is staying.
+000321: There they find the great rhetorician and his younger friend and
+000322: disciple Polus.
+000323: 
+000324: SOCRATES: Put the question to him, Chaerephon.
+000325: 
+000326: CHAEREPHON: What question?
+000327: 
+000328: SOCRATES: Who is he?—such a question as would elicit from a man the
+000329: answer, “I am a cobbler.”
+000330: 
+000331: Polus suggests that Gorgias may be tired, and desires to answer for
+000332: him. “Who is Gorgias?” asks Chaerephon, imitating the manner of his
+000333: master Socrates. “One of the best of men, and a proficient in the best
+000334: and noblest of experimental arts,” etc., replies Polus, in rhetorical
+000335: and balanced phrases. Socrates is dissatisfied at the length and
+000336: unmeaningness of the answer; he tells the disconcerted volunteer that
+000337: he has mistaken the quality for the nature of the art, and remarks to
+000338: Gorgias, that Polus has learnt how to make a speech, but not how to
+000339: answer a question. He wishes that Gorgias would answer him. Gorgias is
+000340: willing enough, and replies to the question asked by Chaerephon,—that
+000341: he is a rhetorician, and in Homeric language, “boasts himself to be a
+000342: good one.” At the request of Socrates he promises to be brief; for “he
+000343: can be as long as he pleases, and as short as he pleases.” Socrates
+000344: would have him bestow his length on others, and proceeds to ask him a
+000345: number of questions, which are answered by him to his own great
+000346: satisfaction, and with a brevity which excites the admiration of
+000347: Socrates. The result of the discussion may be summed up as follows:—
+000348: 
+000349: Rhetoric treats of discourse; but music and medicine, and other
+000350: particular arts, are also concerned with discourse; in what way then
+000351: does rhetoric differ from them? Gorgias draws a distinction between the
+000352: arts which deal with words, and the arts which have to do with external
+000353: actions. Socrates extends this distinction further, and divides all
+000354: productive arts into two classes: (1) arts which may be carried on in
+000355: silence; and (2) arts which have to do with words, or in which words
+000356: are coextensive with action, such as arithmetic, geometry, rhetoric.
+000357: But still Gorgias could hardly have meant to say that arithmetic was
+000358: the same as rhetoric. Even in the arts which are concerned with words
+000359: there are differences. What then distinguishes rhetoric from the other
+000360: arts which have to do with words? “The words which rhetoric uses relate
+000361: to the best and greatest of human things.” But tell me, Gorgias, what
+000362: are the best? “Health first, beauty next, wealth third,” in the words
+000363: of the old song, or how would you rank them? The arts will come to you
+000364: in a body, each claiming precedence and saying that her own good is
+000365: superior to that of the rest—How will you choose between them? “I
+000366: should say, Socrates, that the art of persuasion, which gives freedom
+000367: to all men, and to individuals power in the state, is the greatest
+000368: good.” But what is the exact nature of this persuasion?—is the
+000369: persevering retort: You could not describe Zeuxis as a painter, or even
+000370: as a painter of figures, if there were other painters of figures;
+000371: neither can you define rhetoric simply as an art of persuasion, because
+000372: there are other arts which persuade, such as arithmetic, which is an
+000373: art of persuasion about odd and even numbers. Gorgias is made to see
+000374: the necessity of a further limitation, and he now defines rhetoric as
+000375: the art of persuading in the law courts, and in the assembly, about the
+000376: just and unjust. But still there are two sorts of persuasion: one which
+000377: gives knowledge, and another which gives belief without knowledge; and
+000378: knowledge is always true, but belief may be either true or false,—there
+000379: is therefore a further question: which of the two sorts of persuasion
+000380: does rhetoric effect in courts of law and assemblies? Plainly that
+000381: which gives belief and not that which gives knowledge; for no one can
+000382: impart a real knowledge of such matters to a crowd of persons in a few
+000383: minutes. And there is another point to be considered:—when the assembly
+000384: meets to advise about walls or docks or military expeditions, the
+000385: rhetorician is not taken into counsel, but the architect, or the
+000386: general. How would Gorgias explain this phenomenon? All who intend to
+000387: become disciples, of whom there are several in the company, and not
+000388: Socrates only, are eagerly asking:—About what then will rhetoric teach
+000389: us to persuade or advise the state?
+000390: 
+000391: Gorgias illustrates the nature of rhetoric by adducing the example of
+000392: Themistocles, who persuaded the Athenians to build their docks and
+000393: walls, and of Pericles, whom Socrates himself has heard speaking about
+000394: the middle wall of the Piraeus. He adds that he has exercised a similar
+000395: power over the patients of his brother Herodicus. He could be chosen a
+000396: physician by the assembly if he pleased, for no physician could compete
+000397: with a rhetorician in popularity and influence. He could persuade the
+000398: multitude of anything by the power of his rhetoric; not that the
+000399: rhetorician ought to abuse this power any more than a boxer should
+000400: abuse the art of self-defence. Rhetoric is a good thing, but, like all
+000401: good things, may be unlawfully used. Neither is the teacher of the art
+000402: to be deemed unjust because his pupils are unjust and make a bad use of
+000403: the lessons which they have learned from him.
+000404: 
+000405: Socrates would like to know before he replies, whether Gorgias will
+000406: quarrel with him if he points out a slight inconsistency into which he
+000407: has fallen, or whether he, like himself, is one who loves to be
+000408: refuted. Gorgias declares that he is quite one of his sort, but fears
+000409: that the argument may be tedious to the company. The company cheer, and
+000410: Chaerephon and Callicles exhort them to proceed. Socrates gently points
+000411: out the supposed inconsistency into which Gorgias appears to have
+000412: fallen, and which he is inclined to think may arise out of a
+000413: misapprehension of his own. The rhetorician has been declared by
+000414: Gorgias to be more persuasive to the ignorant than the physician, or
+000415: any other expert. And he is said to be ignorant, and this ignorance of
+000416: his is regarded by Gorgias as a happy condition, for he has escaped the
+000417: trouble of learning. But is he as ignorant of just and unjust as he is
+000418: of medicine or building? Gorgias is compelled to admit that if he did
+000419: not know them previously he must learn them from his teacher as a part
+000420: of the art of rhetoric. But he who has learned carpentry is a
+000421: carpenter, and he who has learned music is a musician, and he who has
+000422: learned justice is just. The rhetorician then must be a just man, and
+000423: rhetoric is a just thing. But Gorgias has already admitted the opposite
+000424: of this, viz. that rhetoric may be abused, and that the rhetorician may
+000425: act unjustly. How is the inconsistency to be explained?
+000426: 
+000427: The fallacy of this argument is twofold; for in the first place, a man
+000428: may know justice and not be just—here is the old confusion of the arts
+000429: and the virtues;—nor can any teacher be expected to counteract wholly
+000430: the bent of natural character; and secondly, a man may have a degree of
+000431: justice, but not sufficient to prevent him from ever doing wrong. Polus
+000432: is naturally exasperated at the sophism, which he is unable to detect;
+000433: of course, he says, the rhetorician, like every one else, will admit
+000434: that he knows justice (how can he do otherwise when pressed by the
+000435: interrogations of Socrates?), but he thinks that great want of manners
+000436: is shown in bringing the argument to such a pass. Socrates ironically
+000437: replies, that when old men trip, the young set them on their legs
+000438: again; and he is quite willing to retract, if he can be shown to be in
+000439: error, but upon one condition, which is that Polus studies brevity.
+000440: Polus is in great indignation at not being allowed to use as many words
+000441: as he pleases in the free state of Athens. Socrates retorts, that yet
+000442: harder will be his own case, if he is compelled to stay and listen to
+000443: them. After some altercation they agree (compare Protag.), that Polus
+000444: shall ask and Socrates answer.
+000445: 
+000446: “What is the art of Rhetoric?” says Polus. Not an art at all, replies
+000447: Socrates, but a thing which in your book you affirm to have created
+000448: art. Polus asks, “What thing?” and Socrates answers, An experience or
+000449: routine of making a sort of delight or gratification. “But is not
+000450: rhetoric a fine thing?” I have not yet told you what rhetoric is. Will
+000451: you ask me another question—What is cookery? “What is cookery?” An
+000452: experience or routine of making a sort of delight or gratification.
+000453: Then they are the same, or rather fall under the same class, and
+000454: rhetoric has still to be distinguished from cookery. “What is
+000455: rhetoric?” asks Polus once more. A part of a not very creditable whole,
+000456: which may be termed flattery, is the reply. “But what part?” A shadow
+000457: of a part of politics. This, as might be expected, is wholly
+000458: unintelligible, both to Gorgias and Polus; and, in order to explain his
+000459: meaning to them, Socrates draws a distinction between shadows or
+000460: appearances and realities; e.g. there is real health of body or soul,
+000461: and the appearance of them; real arts and sciences, and the simulations
+000462: of them. Now the soul and body have two arts waiting upon them, first
+000463: the art of politics, which attends on the soul, having a legislative
+000464: part and a judicial part; and another art attending on the body, which
+000465: has no generic name, but may also be described as having two divisions,
+000466: one of which is medicine and the other gymnastic. Corresponding with
+000467: these four arts or sciences there are four shams or simulations of
+000468: them, mere experiences, as they may be termed, because they give no
+000469: reason of their own existence. The art of dressing up is the sham or
+000470: simulation of gymnastic, the art of cookery, of medicine; rhetoric is
+000471: the simulation of justice, and sophistic of legislation. They may be
+000472: summed up in an arithmetical formula:—
+000473: 
+000474: Tiring: gymnastic:: cookery: medicine:: sophistic: legislation.
+000475: 
+000476: And,
+000477: 
+000478: Cookery: medicine:: rhetoric: the art of justice.
+000479: 
+000480: And this is the true scheme of them, but when measured only by the
+000481: gratification which they procure, they become jumbled together and
+000482: return to their aboriginal chaos. Socrates apologizes for the length of
+000483: his speech, which was necessary to the explanation of the subject, and
+000484: begs Polus not unnecessarily to retaliate on him.
+000485: 
+000486: “Do you mean to say that the rhetoricians are esteemed flatterers?”
+000487: They are not esteemed at all. “Why, have they not great power, and can
+000488: they not do whatever they desire?” They have no power, and they only do
+000489: what they think best, and never what they desire; for they never attain
+000490: the true object of desire, which is the good. “As if you, Socrates,
+000491: would not envy the possessor of despotic power, who can imprison,
+000492: exile, kill any one whom he pleases.” But Socrates replies that he has
+000493: no wish to put any one to death; he who kills another, even justly, is
+000494: not to be envied, and he who kills him unjustly is to be pitied; it is
+000495: better to suffer than to do injustice. He does not consider that going
+000496: about with a dagger and putting men out of the way, or setting a house
+000497: on fire, is real power. To this Polus assents, on the ground that such
+000498: acts would be punished, but he is still of opinion that evil-doers, if
+000499: they are unpunished, may be happy enough. He instances Archelaus, son
+000500: of Perdiccas, the usurper of Macedonia. Does not Socrates think him

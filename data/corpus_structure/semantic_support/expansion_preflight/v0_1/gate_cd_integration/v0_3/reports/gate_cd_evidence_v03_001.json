@@ -1,0 +1,101 @@
+{
+  "audit_version": "v0.3",
+  "baseline_real_inference": [
+    {
+      "artifact": "data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2/development_runs/courage_dev_qwen_run_001.json",
+      "evidence_count": 0,
+      "final": {
+        "label": "CONTEXT_REQUIRED",
+        "workflow_status": "HUMAN_CONTEXT_REVIEW"
+      },
+      "model_output_status": "PASS_MODEL_OUTPUT_VALIDATED",
+      "sha256": "a9f76cde2fc449fa4f601c633ec72268797e45bab5f400c3fa729b559b4d2c53"
+    },
+    {
+      "artifact": "data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2/development_runs/virtue_dev_qwen_run_001.json",
+      "evidence_count": 0,
+      "final": {
+        "label": "NO_SUPPORT",
+        "workflow_status": "RESOLVED"
+      },
+      "model_output_status": "PASS_MODEL_OUTPUT_VALIDATED",
+      "sha256": "345f0690f67f0869d73fecca1358a1f29929fb4f35f27a5d2961396f998f72d2"
+    }
+  ],
+  "candidate_count": 8,
+  "freeze_readiness": "NOT_AUTHORIZED_OR_CERTIFIED",
+  "fresh_v03_real_model_inference": {
+    "artifact": "data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_3/development_runs/courage_p00082_qwen_v03_001.json",
+    "event_replay": [
+      {
+        "generated_tokens": 242,
+        "label": "DIRECT_SUPPORT",
+        "level": "C0",
+        "prompt_sha256": "4e2cae35e3d048ed0977cecc334fc912b7164b682d502fa801d663b1d09f979b",
+        "verified_spans": [
+          {
+            "character_offsets": "PYTHON_UNICODE_CODEPOINTS_END_EXCLUSIVE",
+            "end_char": 660,
+            "passage_id": "plato_laches_jowett_gutenberg_1584__p00082",
+            "quote": "SOCRATES: That was my meaning when I said that I was to blame in having\nput my question badly, and that this was the reason of your answering\nbadly. For I meant to ask you not only about the courage of heavy-armed\nsoldiers, but about the courage of cavalry and every other style of\nsoldier; and not only who are courageous in war, but who are courageous\nin perils by sea, and who in disease, or in poverty, or again in\npolitics, are courageous; and not only who are courageous against pain\nor fear, but mighty to contend against desires and pleasures, either\nfixed in their rank or turning upon their enemy. There is this sort of\ncourage--is there not, Laches?",
+            "source_id": "plato_laches_jowett_gutenberg_1584",
+            "span_id": "plato_laches_jowett_gutenberg_1584__p00082::chars:0-660",
+            "span_id_scheme": "DERIVED_PASSAGE_CHARACTER_OFFSETS_V0_2",
+            "start_char": 0,
+            "text_sha256": "8000436366d687569fb8c65454b96e0b89f97860f306d4f7e4e297afe247a33b"
+          }
+        ]
+      }
+    ],
+    "live_positive_supported": true,
+    "recorded_final": {
+      "label": "DIRECT_SUPPORT",
+      "workflow_status": "RESOLVED"
+    },
+    "sha256": "de116d13fa9cba201ba81e81a073fe11f7ba005baaab90fddc8edd6c5b42f974",
+    "status": "PASS_MODEL_OUTPUT_VALIDATED"
+  },
+  "frozen_policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "limitations": [
+    "These examples use development passages and do not measure semantic accuracy.",
+    "Derived character spans are not pre-existing canonical sentence/span IDs.",
+    "A single real positive outcome does not establish model reliability across all themes.",
+    "No immutable contract or global-policy files are modified by this audit."
+  ],
+  "manual_replay_separate_provenance": {
+    "artifact": "data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2/development_runs/courage_p00082_exact_quote_manual_replay_v0_1.json",
+    "provenance": "MANUAL_REPAIR_FIXTURE_NOT_LIVE_MODEL_OUTPUT",
+    "result": "DIRECT_SUPPORT",
+    "sha256": "fd8c63c903dce22e4d413f21d01d1dea5ca5c32334393d8a8a6369a41b1055aa",
+    "verified_spans": [
+      {
+        "character_offsets": "PYTHON_UNICODE_CODEPOINTS_END_EXCLUSIVE",
+        "end_char": 607,
+        "passage_id": "plato_laches_jowett_gutenberg_1584__p00082",
+        "quote": "For I meant to ask you not only about the courage of heavy-armed\nsoldiers, but about the courage of cavalry and every other style of\nsoldier; and not only who are courageous in war, but who are courageous\nin perils by sea, and who in disease, or in poverty, or again in\npolitics, are courageous; and not only who are courageous against pain\nor fear, but mighty to contend against desires and pleasures, either\nfixed in their rank or turning upon their enemy.",
+        "source_id": "plato_laches_jowett_gutenberg_1584",
+        "span_id": "plato_laches_jowett_gutenberg_1584__p00082::chars:149-607",
+        "span_id_scheme": "DERIVED_PASSAGE_CHARACTER_OFFSETS_V0_2",
+        "start_char": 149,
+        "text_sha256": "8000436366d687569fb8c65454b96e0b89f97860f306d4f7e4e297afe247a33b"
+      }
+    ]
+  },
+  "original_strict_rejection": {
+    "artifact": "data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2/development_runs/courage_p00082_positive_dev_001.json",
+    "flattened_quote_rejected": true,
+    "provenance": "UNMODIFIED_QWEN_OUTPUT_REJECTED",
+    "reason": "Quoted evidence is not in canonical TARGET: 'I meant to ask you not only about the courage of heavy-armed soldiers, but about'",
+    "sha256": "ad17ee95165cee4300f4ceb27588851b25e2683b850d3febcabb8257bdd73dac",
+    "source_text_sha256_matches": true,
+    "status": "REJECTED_MODEL_OUTPUT"
+  },
+  "remaining_freeze_gates": [
+    "Independent Mac/SOL verification of updated v0.3 technical evidence",
+    "Final consumer/integration signoff and known limitations review",
+    "One exact-hash owner authorization covering all eight candidate contracts",
+    "Eight traceable freeze attestations and rechecking four original frozen contracts"
+  ],
+  "scope": "DEVELOPMENT_TECHNICAL_INTEGRATION_NOT_SEMANTIC_ACCURACY",
+  "status": "PASS_LIVE_POSITIVE_EVIDENCE_INTEGRATION"
+}

@@ -1,0 +1,42 @@
+{
+  "artifact": "P1A v0.5.3 Epistemic Basis of Advice theme-facet contract",
+  "schema_version": "v0.3",
+  "freeze_status": "HUMAN_APPROVED_FROZEN",
+  "freeze_signoff_date": "2026-11-21",
+  "contract_owner": "Sarthak Pandey",
+  "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02",
+  "definition": "The requirement that sound judgment in matters of education and character must be grounded in personal knowledge, not mere opinion or majority consensus.",
+  "frozen_contract_sha256": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+  "global_policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "prior_rhetoric_sha256": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+  "prior_wisdom_sha256": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+  "source_candidate_sha256": {
+    "v0.4": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v0.5": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+  },
+  "reviewed_worksheet_sha256": "9fcb44f09cfb3b1e9ab27704a621ea5ef012b50b819612457b0392adc7cd17f0",
+  "step3_validator_sha256": "9d559c2a1cd672a1368cd22f438bde418f469186eea35da450fcad66b29fef0c",
+  "step4_finalizer_sha256": "f1343d8767c12629fb18b0690ba384135470546e360d28fa3bd8445f95c517d2",
+  "signoff_sha256": "a660989ea2dbfe6043a5a859a07914ece761824e9c6acdf5485011f7b0256693",
+  "step3_report_sha256": {
+    "results_local.json": "8047389507850041f7073fd3cf5b71d52ca4a167978d75fda856cb9e32f8da77",
+    "results_sol.json": "8047389507850041f7073fd3cf5b71d52ca4a167978d75fda856cb9e32f8da77"
+  },
+  "step3_check_counts_per_environment": {
+    "passed": 71,
+    "total": 71,
+    "failed": 0
+  },
+  "step3_test_counts": {
+    "global_aggregation": 198,
+    "global_one_of": 6,
+    "workflow": 7,
+    "epistemic_aggregation": 55,
+    "epistemic_context": 18,
+    "record_positive": 73,
+    "record_rejections": 43
+  },
+  "cross_machine_report_comparison": "PASS",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "limitations": "Deterministic, synthetic, structural, literal evidence-integrity checks; no held-out evaluation or proof of LLM semantic judgment accuracy"
+}

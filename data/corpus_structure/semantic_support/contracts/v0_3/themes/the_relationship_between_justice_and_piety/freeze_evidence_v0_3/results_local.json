@@ -1,0 +1,535 @@
+{
+  "validation_status": "PASS",
+  "contract_definition": "The question of whether piety is a subset of justice or a distinct moral domain, and whether actions that are just may or may not be pious.",
+  "sha256": {
+    "policy": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+    "rhetoric": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "justice_piety": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473",
+    "v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "canonical_v04": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "canonical_v05": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+    "worksheet": "22dfedddffb7470f6da357298114b8f4743446afa8da0b6ddda5a7b2edec1ba4"
+  },
+  "validator_sha256": "c673fb9732ff4ded51bbf31ef6534c1b32e71b52c1b650d30d46d87df4b72bff",
+  "check_counts": {
+    "passed": 83,
+    "failed": 0,
+    "total": 83
+  },
+  "test_counts": {
+    "global_aggregation": 198,
+    "global_one_of": 6,
+    "workflow": 7,
+    "inquiry_aggregation": 9,
+    "inquiry_context": 18,
+    "record_positive": 27,
+    "record_rejections": 41
+  },
+  "check_names": [
+    "required file policy",
+    "exact pinned SHA policy",
+    "required file rhetoric",
+    "exact pinned SHA rhetoric",
+    "required file wisdom",
+    "exact pinned SHA wisdom",
+    "required file epistemic",
+    "exact pinned SHA epistemic",
+    "required file justice_piety",
+    "exact pinned SHA justice_piety",
+    "required file v04",
+    "exact pinned SHA v04",
+    "required file v05",
+    "exact pinned SHA v05",
+    "required file canonical_v04",
+    "canonical source SHA canonical_v04",
+    "required file canonical_v05",
+    "canonical source SHA canonical_v05",
+    "required file worksheet",
+    "exact pinned SHA worksheet",
+    "SHA-256 manifest policy",
+    "SHA-256 manifest rhetoric",
+    "SHA-256 manifest wisdom",
+    "SHA-256 manifest epistemic",
+    "SHA-256 manifest justice_piety",
+    "canonical candidate matches source_basis v04",
+    "canonical candidate matches source_basis v05",
+    "frozen policy schema/id/version",
+    "six-label vocabulary unchanged",
+    "frozen INQUIRY facet status choices",
+    "frozen PROPOSITION facet status choices",
+    "INQUIRY facet-level CHALLENGED forbidden",
+    "INQUIRY theme-level guardrails",
+    "context levels and six reason codes",
+    "frozen context gate invariants",
+    "authorized exact textual evidence required",
+    "frozen INQUIRY theme-level evidence requirements",
+    "frozen relevance evaluation rules",
+    "six-label deterministic precedence",
+    "label computed only by deterministic code",
+    "fixed workflow states",
+    "one_of group semantics unchanged",
+    "schema output record always-present fields",
+    "approval outside immutable JSON",
+    "prior frozen contracts remain pinned to policy",
+    "new contract schema/theme/version/type",
+    "new contract exact frozen policy reference",
+    "original definition byte-for-byte",
+    "source ID/work and historical provenance",
+    "candidate source filenames and SHAs",
+    "exactly one theme candidate v04",
+    "exact candidate identity and definition v04",
+    "source historical review status v04",
+    "exactly one theme candidate v05",
+    "exact candidate identity and definition v05",
+    "source historical review status v05",
+    "exactly two REQUIRED facets in order",
+    "approved facet wording/scope F1",
+    "approved facet wording/scope F2",
+    "no ONE_OF or nondecisive facets",
+    "exact F1 F2 decisive obligation order",
+    "strict F1 AND F2 formula",
+    "eight exclusion notes preserved",
+    "direction F2 just-action to piety",
+    "INQUIRY answers not misread as ONE_OF",
+    "development-set informed provenance",
+    "source of human approval and no revisions",
+    "worksheet exact theme definition and candidate ID",
+    "worksheet explicit owner acceptance record",
+    "worksheet original definition verified",
+    "worksheet both facets accepted",
+    "worksheet formula, alternatives and INQUIRY challenge accepted",
+    "worksheet eight exclusions reviewed",
+    "worksheet eleven policy checks reviewed",
+    "worksheet hypothetical rows accepted",
+    "worksheet does not authorize freeze",
+    "global aggregation regression",
+    "frozen ONE_OF regression (candidate does not use ONE_OF)",
+    "frozen context/workflow transitions regression",
+    "exhaustive two-facet INQUIRY aggregation with challenge precedence",
+    "all six context reasons at C0 C1 C2",
+    "all valid synthetic output records admitted",
+    "reject malformed/fabricated/incorrect output records"
+  ],
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "required file policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA policy",
+      "status": "PASS",
+      "detail": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+    },
+    {
+      "name": "required file rhetoric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA rhetoric",
+      "status": "PASS",
+      "detail": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674"
+    },
+    {
+      "name": "required file wisdom",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA wisdom",
+      "status": "PASS",
+      "detail": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8"
+    },
+    {
+      "name": "required file epistemic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA epistemic",
+      "status": "PASS",
+      "detail": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286"
+    },
+    {
+      "name": "required file justice_piety",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA justice_piety",
+      "status": "PASS",
+      "detail": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473"
+    },
+    {
+      "name": "required file v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA v04",
+      "status": "PASS",
+      "detail": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    {
+      "name": "required file v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA v05",
+      "status": "PASS",
+      "detail": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    },
+    {
+      "name": "required file canonical_v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical source SHA canonical_v04",
+      "status": "PASS",
+      "detail": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1"
+    },
+    {
+      "name": "required file canonical_v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical source SHA canonical_v05",
+      "status": "PASS",
+      "detail": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+    },
+    {
+      "name": "required file worksheet",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact pinned SHA worksheet",
+      "status": "PASS",
+      "detail": "22dfedddffb7470f6da357298114b8f4743446afa8da0b6ddda5a7b2edec1ba4"
+    },
+    {
+      "name": "SHA-256 manifest policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "SHA-256 manifest rhetoric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "SHA-256 manifest wisdom",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "SHA-256 manifest epistemic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "SHA-256 manifest justice_piety",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical candidate matches source_basis v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical candidate matches source_basis v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen policy schema/id/version",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "six-label vocabulary unchanged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen INQUIRY facet status choices",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen PROPOSITION facet status choices",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "INQUIRY facet-level CHALLENGED forbidden",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "INQUIRY theme-level guardrails",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "context levels and six reason codes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen context gate invariants",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "authorized exact textual evidence required",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen INQUIRY theme-level evidence requirements",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "frozen relevance evaluation rules",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "six-label deterministic precedence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "label computed only by deterministic code",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "fixed workflow states",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "one_of group semantics unchanged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "schema output record always-present fields",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "approval outside immutable JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "prior frozen contracts remain pinned to policy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "new contract schema/theme/version/type",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "new contract exact frozen policy reference",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "original definition byte-for-byte",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "source ID/work and historical provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "candidate source filenames and SHAs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exactly one theme candidate v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact candidate identity and definition v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "source historical review status v04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exactly one theme candidate v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact candidate identity and definition v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "source historical review status v05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exactly two REQUIRED facets in order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "approved facet wording/scope F1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "approved facet wording/scope F2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no ONE_OF or nondecisive facets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "exact F1 F2 decisive obligation order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "strict F1 AND F2 formula",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "eight exclusion notes preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "direction F2 just-action to piety",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "INQUIRY answers not misread as ONE_OF",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "development-set informed provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "source of human approval and no revisions",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet exact theme definition and candidate ID",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet explicit owner acceptance record",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet original definition verified",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet both facets accepted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet formula, alternatives and INQUIRY challenge accepted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet eight exclusions reviewed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet eleven policy checks reviewed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet hypothetical rows accepted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "worksheet does not authorize freeze",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "global aggregation regression",
+      "status": "PASS",
+      "detail": "198 cases, 0 failures"
+    },
+    {
+      "name": "frozen ONE_OF regression (candidate does not use ONE_OF)",
+      "status": "PASS",
+      "detail": "6 cases"
+    },
+    {
+      "name": "frozen context/workflow transitions regression",
+      "status": "PASS",
+      "detail": "7 cases"
+    },
+    {
+      "name": "exhaustive two-facet INQUIRY aggregation with challenge precedence",
+      "status": "PASS",
+      "detail": "9 cases, 0 failures"
+    },
+    {
+      "name": "all six context reasons at C0 C1 C2",
+      "status": "PASS",
+      "detail": "18 cases"
+    },
+    {
+      "name": "all valid synthetic output records admitted",
+      "status": "PASS",
+      "detail": "27 cases, 0 failures"
+    },
+    {
+      "name": "reject malformed/fabricated/incorrect output records",
+      "status": "PASS",
+      "detail": "41 negative cases, missed=[]"
+    }
+  ],
+  "scope": "Structural integrity + synthetic deterministic INQUIRY, context, evidence and workflow tests only; no passage-level semantic accuracy, held-out experiment, or freeze authorization."
+}

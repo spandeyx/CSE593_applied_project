@@ -1,0 +1,347 @@
+SOURCE: xenophon_symposium_dakyns_gutenberg_1181
+TOTAL EXTRACTED NOTE BLOCKS: 364
+SUSPICIOUS BLOCKS FLAGGED: 21
+
+The sample is deterministic: beginning, middle, end, plus flagged blocks.
+Human review should judge whether each sampled block is genuinely
+translator/editorial apparatus rather than primary philosophical text.
+
+==============================================================================
+NOTE INDEX: 1 / 364
+WORDS: 5
+FLAGS: none
+------------------------------------------------------------------------------
+(1) See Aristid. ii. foll.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 2 / 364
+WORDS: 4
+FLAGS: none
+------------------------------------------------------------------------------
+(2) Or, "nature's noblemen."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 3 / 364
+WORDS: 48
+FLAGS: none
+------------------------------------------------------------------------------
+(3) Cf. Plut. "Ages." 29 (Clough, iv. 35): "And indeed if, as Xenophon
+    says, in conversation good men, even in their sports and at their
+    wine, let fall many sayings that are worth preserving." See Grote,
+    "Plato," ii. 228 foll. as to the sportive character of the work.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 9 / 364
+WORDS: 33
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(9) 420 B.C., al. 421. The date is fixed by the "Autolycus" of
+    Eupolis. See Athen. v. 216. For the pankration, which comprised
+    wrestling and boxing, see Aristot. "Rhet." i. S. 14.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 18 / 364
+WORDS: 41
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(18) Or, "hand-to-mouth cultivators of philosophy," "roturiers." Cf.
+    Plat. "Rep." 565 A: "A third class who work for themselves"; Thuc.
+    i. 141: "The Peloponnesians cultivate their own soil, and they
+    have no wealth either public or private." Cf. "Econ." v. 4.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 25 / 364
+WORDS: 20
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(25) Lit. "him who answers the knock," "the concierge" or hall-porter.
+    Cf. Theophr. "Char." xiv. 7; Aristot. "Oec." i. 6.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 64 / 364
+WORDS: 14
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(30) "Gestures," "postures," "figures." See Eur. "Cycl." 221;
+    Aristoph. "Peace," 323; Isocr. "Antid." 183.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 127 / 364
+WORDS: 17
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(12) "Il." xi.630: "And set out a leek savourer of drink" (Purves).
+    Plat. "Ion," 538 C.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 137 / 364
+WORDS: 33
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(22) Lit. "being beautiful"; but there is a touch of bombast infused
+    into the speech by the artist. Cf. the speech of Callias ("Hell."
+    VI. iii. 3) and, for the humour, "Cyrop." passim.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 141 / 364
+WORDS: 28
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(26) The {eispnelas} in relation to the {aitas}, the Inspirer to the
+    Hearer. Cf. Theocr. xii. 13; Ael. "V. H." iii. 12. See Muller,
+    "Dorians," ii. 300 foll.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 142 / 364
+WORDS: 19
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(27) {philokaloterous}. Cf. Plat. "Phaedr." 248 D; "Criti." 111 E;
+    Aristot. "Eth. N." iv. 4. 4; x. 9. 3.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 152 / 364
+WORDS: 52
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(37) {pros to opisthen}, perhaps = "ad posteriorem capitis partem,"
+    which would be more applicable to Critobulus, whose whiskers were
+    just beginning to grow, than to Callias. Possibly we should read
+    (after Pollux, ii. 10) {peri ten upenen}, "on the upper lip." See
+    Plat. "Protag." 309 B; "Il." xxiv. 348; "Od." x. 279.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 169 / 364
+WORDS: 29
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(54) Or, "you wake up in a fright, and offer sacrifice to the
+    'Averters.'" For {tois apotropaiois} see Aristoph. "Plutus," 359;
+    Plat. "Laws," 854 B; "Hell." III. iii. 4.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 182 / 364
+WORDS: 11
+FLAGS: none
+------------------------------------------------------------------------------
+(67) Aristot. "Rhet." ii. 4. 12; "Eth. N." ix. 4. 9.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 183 / 364
+WORDS: 6
+FLAGS: none
+------------------------------------------------------------------------------
+(68) See "Mem." III. xi. 17.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 184 / 364
+WORDS: 6
+FLAGS: none
+------------------------------------------------------------------------------
+(69) Or, "his want-for-nothing," or, "supply-all."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 229 / 364
+WORDS: 33
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(3) The {anakrisis}, or "previous inquiry" (before one of the archons)
+    of parties concerned in a suit, to see whether the action lay. Cf.
+    Plat. "Charm." 176 C. See Gow, "Companion," xiv. 74.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 233 / 364
+WORDS: 138
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(7) Or, "your straight nose." Cf. Plat. "Theaet." 209 C: Soc. "Or, if
+    I had further known you not only as having nose and eyes, but as
+    having a snub nose and prominent eyes, should I have any more
+    notion of you than myself and others who resemble me?" Cf. also
+    Aristot. "Pol." v. 9, 7: "A nose which varies from the ideal of
+    straightness to a hook or snub may still be a good shape and
+    agreeable to the eye; but if the excess be very great, all
+    symmetry is lost, and the nose at last ceases to be a nose at all
+    on account of some excess in one direction or defect in the other;
+    and this is true of every other part of the human body. The same
+    law of proportion holds in states."--Jowett.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 236 / 364
+WORDS: 26
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(10) For this formula see "Dict. Ant." {timema}. Cf. "Econ." xi. 25;
+    Plat. "Apol." 36 B; "Statesm." 299 A; "Laws," freq.; Dem. 529. 23;
+    533. 2.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 242 / 364
+WORDS: 21
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(1) See Cobet, "Pros. Xen." p. 53; and cf. Diog. Laert. iv. 3, 4;
+    Polyaen. vi. 10; "Hell." IV. viii. 18.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 246 / 364
+WORDS: 41
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(5) Or, "motif on a scrannel pipe." See L. & S. s.v. {puthaules}. Cf.
+    Poll. iv. 81, {puthikon aulema}, an air ({nomos}) played on the
+    {puthois aulos}, expressing the battle between Apollo and the
+    Python, the hiss of which was imitated.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 248 / 364
+WORDS: 64
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(7) Apparently he has been to see the "Clouds" (exhibited first in 423
+    B.C.), and has conceived certain ideas concerning Socrates, "a
+    wise man, who speculated about the heaven above, and searched into
+    the earth beneath, and made the worse appear the better cause."
+    Plat. "Apol." 18 B, 19 C. "Clouds," 101, 360, {khair o presbuta
+   ... ton nun meteorosophiston... ta te meteora phrontistes}.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 254 / 364
+WORDS: 31
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(13) Like Biron, "L. L. L." v. 2. 854. Or, "you are a clever
+    caricaturist." See Plat. "Symp." 215 A; Hug, "Enleitung," xiv.;
+    Aristoph. "Birds," 804 (Frere, p. 173); "Wasps," 1309.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 329 / 364
+WORDS: 184
+FLAGS: long_note_150plus_words, contains_speaker_label
+------------------------------------------------------------------------------
+(67) Plat. "Symp." 179 E, puts the sentiment into the mouth of
+    Phaedrus: "And if there were only some way of contriving that a
+    state or an army should be made up of lovers and their loves, they
+    would be the very best governors of their own city, abstaining
+    from all dishonour, and emulating one another in honour; and when
+    fighting at one another's side, although not a mere handful, they
+    would overcome the world. For what lover would not choose rather
+    to be seen by all mankind than by his beloved, either when
+    abandoning his post or throwing away his arms? He would be ready
+    to die a thousand deaths rather than endure this. Or would desert
+    his beloved or fail him in the hour of danger? The veriest coward
+    would become an inspired hero, equal to the bravest, at such a
+    time; Love would inspire him. That courage which, as Homer says,
+    the god breathes into the soul of heroes, Love of his own nature
+    infuses into the lover" (Jowett). Cf. "Hunting," xii. 20; "Anab."
+    VII. iv. 7; "Cyrop." VII. i. 30.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 330 / 364
+WORDS: 40
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(68) Sc. in their institutions. Cf. Plat. "Symp." 182, "in Elis and
+    Boeotia"; "Pol. Lac." ii. 13; Ael. "V. H." iii. 12, xiii. 5;
+    Athen. xiii. 2. For the Theban Sacred Band see Plut. "Pelop." 18,
+    19 (Clough, ii. 218).
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 342 / 364
+WORDS: 45
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(80) Who in 421 B.C. were of course the Lacedaemonians and the allies.
+    Autolycus was killed eventually by the Thirty to please the
+    Lacedaemonian harmost. See Plut. "Lysand." 15 (Clough, iii. 120);
+    Paus. i. 18. 3; ix. 32. 8. Cf. "Hell." II. iii. 14.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 355 / 364
+WORDS: 13
+FLAGS: contains_speaker_label
+------------------------------------------------------------------------------
+(93) So Critobulus in the conversation so often referred to. "Mem."
+    II. vi.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 362 / 364
+WORDS: 14
+FLAGS: none
+------------------------------------------------------------------------------
+(4) Or, "and encircling his arms about her impressed upon her lips a
+    kiss."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 363 / 364
+WORDS: 13
+FLAGS: none
+------------------------------------------------------------------------------
+(5) Or, "then was it possible to see the more than mimic gestures."
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain
+
+==============================================================================
+NOTE INDEX: 364 / 364
+WORDS: 14
+FLAGS: none
+------------------------------------------------------------------------------
+(6) Or, "on the tiptoe of excitement." Cf. "Hell." III. i. 14, iv. 2.
+
+MANUAL DECISION: [ ] editorial  [ ] primary text  [ ] uncertain

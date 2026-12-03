@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: LACHES
+000009: 
+000010: OR COURAGE
+000011: 
+000012: By Plato
+000013: 
+000014: Translated by Benjamin Jowett
+000015: 
+000016: 
+000017: 
+000018: 
+000019: INTRODUCTION.
+000020: 
+000021: Lysimachus, the son of Aristides the Just, and Melesias, the son of
+000022: the elder Thucydides, two aged men who live together, are desirous of
+000023: educating their sons in the best manner. Their own education, as often
+000024: happens with the sons of great men, has been neglected; and they are
+000025: resolved that their children shall have more care taken of them, than
+000026: they received themselves at the hands of their fathers.
+000027: 
+000028: At their request, Nicias and Laches have accompanied them to see a man
+000029: named Stesilaus fighting in heavy armour. The two fathers ask the two
+000030: generals what they think of this exhibition, and whether they would
+000031: advise that their sons should acquire the accomplishment. Nicias and
+000032: Laches are quite willing to give their opinion; but they suggest that
+000033: Socrates should be invited to take part in the consultation. He is a
+000034: stranger to Lysimachus, but is afterwards recognised as the son of his
+000035: old friend Sophroniscus, with whom he never had a difference to the
+000036: hour of his death. Socrates is also known to Nicias, to whom he had
+000037: introduced the excellent Damon, musician and sophist, as a tutor for his
+000038: son, and to Laches, who had witnessed his heroic behaviour at the battle
+000039: of Delium (compare Symp.).
+000040: 
+000041: Socrates, as he is younger than either Nicias or Laches, prefers to
+000042: wait until they have delivered their opinions, which they give in a
+000043: characteristic manner. Nicias, the tactician, is very much in favour of
+000044: the new art, which he describes as the gymnastics of war--useful when
+000045: the ranks are formed, and still more useful when they are broken;
+000046: creating a general interest in military studies, and greatly adding to
+000047: the appearance of the soldier in the field. Laches, the blunt warrior,
+000048: is of opinion that such an art is not knowledge, and cannot be of any
+000049: value, because the Lacedaemonians, those great masters of arms, neglect
+000050: it. His own experience in actual service has taught him that these
+000051: pretenders are useless and ridiculous. This man Stesilaus has been seen
+000052: by him on board ship making a very sorry exhibition of himself. The
+000053: possession of the art will make the coward rash, and subject the
+000054: courageous, if he chance to make a slip, to invidious remarks. And now
+000055: let Socrates be taken into counsel. As they differ he must decide.
+000056: 
+000057: Socrates would rather not decide the question by a plurality of votes:
+000058: in such a serious matter as the education of a friend's children, he
+000059: would consult the one skilled person who has had masters, and has works
+000060: to show as evidences of his skill. This is not himself; for he has never
+000061: been able to pay the sophists for instructing him, and has never had
+000062: the wit to do or discover anything. But Nicias and Laches are older
+000063: and richer than he is: they have had teachers, and perhaps have made
+000064: discoveries; and he would have trusted them entirely, if they had not
+000065: been diametrically opposed.
+000066: 
+000067: Lysimachus here proposes to resign the argument into the hands of the
+000068: younger part of the company, as he is old, and has a bad memory. He
+000069: earnestly requests Socrates to remain;--in this showing, as Nicias says,
+000070: how little he knows the man, who will certainly not go away until he
+000071: has cross-examined the company about their past lives. Nicias has often
+000072: submitted to this process; and Laches is quite willing to learn from
+000073: Socrates, because his actions, in the true Dorian mode, correspond to
+000074: his words.
+000075: 
+000076: Socrates proceeds: We might ask who are our teachers? But a better and
+000077: more thorough way of examining the question will be to ask, 'What is
+000078: Virtue?'--or rather, to restrict the enquiry to that part of virtue
+000079: which is concerned with the use of weapons--'What is Courage?' Laches
+000080: thinks that he knows this: (1) 'He is courageous who remains at his
+000081: post.' But some nations fight flying, after the manner of Aeneas in
+000082: Homer; or as the heavy-armed Spartans also did at the battle of Plataea.
+000083: (2) Socrates wants a more general definition, not only of military
+000084: courage, but of courage of all sorts, tried both amid pleasures and
+000085: pains. Laches replies that this universal courage is endurance.
+000086: But courage is a good thing, and mere endurance may be hurtful and
+000087: injurious. Therefore (3) the element of intelligence must be added. But
+000088: then again unintelligent endurance may often be more courageous than
+000089: the intelligent, the bad than the good. How is this contradiction to be
+000090: solved? Socrates and Laches are not set 'to the Dorian mode' of words
+000091: and actions; for their words are all confusion, although their actions
+000092: are courageous. Still they must 'endure' in an argument about endurance.
+000093: Laches is very willing, and is quite sure that he knows what courage is,
+000094: if he could only tell.
+000095: 
+000096: Nicias is now appealed to; and in reply he offers a definition which
+000097: he has heard from Socrates himself, to the effect that (1) 'Courage is
+000098: intelligence.' Laches derides this; and Socrates enquires, 'What sort
+000099: of intelligence?' to which Nicias replies, 'Intelligence of things
+000100: terrible.' 'But every man knows the things to be dreaded in his own
+000101: art.' 'No they do not. They may predict results, but cannot tell whether
+000102: they are really terrible; only the courageous man can tell that.' Laches
+000103: draws the inference that the courageous man is either a soothsayer or a
+000104: god.
+000105: 
+000106: Again, (2) in Nicias' way of speaking, the term 'courageous' must be
+000107: denied to animals or children, because they do not know the danger.
+000108: Against this inversion of the ordinary use of language Laches reclaims,
+000109: but is in some degree mollified by a compliment to his own courage.
+000110: Still, he does not like to see an Athenian statesman and general
+000111: descending to sophistries of this sort. Socrates resumes the argument.
+000112: Courage has been defined to be intelligence or knowledge of the
+000113: terrible; and courage is not all virtue, but only one of the virtues.
+000114: The terrible is in the future, and therefore the knowledge of the
+000115: terrible is a knowledge of the future. But there can be no knowledge of
+000116: future good or evil separated from a knowledge of the good and evil
+000117: of the past or present; that is to say, of all good and evil. Courage,
+000118: therefore, is the knowledge of good and evil generally. But he who has
+000119: the knowledge of good and evil generally, must not only have courage,
+000120: but also temperance, justice, and every other virtue. Thus, a single
+000121: virtue would be the same as all virtues (compare Protagoras). And after
+000122: all the two generals, and Socrates, the hero of Delium, are still in
+000123: ignorance of the nature of courage. They must go to school again, boys,
+000124: old men and all.
+000125: 
+000126: Some points of resemblance, and some points of difference, appear in
+000127: the Laches when compared with the Charmides and Lysis. There is less
+000128: of poetical and simple beauty, and more of dramatic interest and power.
+000129: They are richer in the externals of the scene; the Laches has more play
+000130: and development of character. In the Lysis and Charmides the youths are
+000131: the central figures, and frequent allusions are made to the place of
+000132: meeting, which is a palaestra. Here the place of meeting, which is also
+000133: a palaestra, is quite forgotten, and the boys play a subordinate part.
+000134: The seance is of old and elder men, of whom Socrates is the youngest.
+000135: 
+000136: First is the aged Lysimachus, who may be compared with Cephalus in the
+000137: Republic, and, like him, withdraws from the argument. Melesias, who is
+000138: only his shadow, also subsides into silence. Both of them, by their
+000139: own confession, have been ill-educated, as is further shown by the
+000140: circumstance that Lysimachus, the friend of Sophroniscus, has never
+000141: heard of the fame of Socrates, his son; they belong to different
+000142: circles. In the Meno their want of education in all but the arts of
+000143: riding and wrestling is adduced as a proof that virtue cannot be taught.
+000144: The recognition of Socrates by Lysimachus is extremely graceful; and his
+000145: military exploits naturally connect him with the two generals, of
+000146: whom one has witnessed them. The characters of Nicias and Laches are
+000147: indicated by their opinions on the exhibition of the man fighting in
+000148: heavy armour. The more enlightened Nicias is quite ready to accept the
+000149: new art, which Laches treats with ridicule, seeming to think that this,
+000150: or any other military question, may be settled by asking, 'What do the
+000151: Lacedaemonians say?' The one is the thoughtful general, willing to avail
+000152: himself of any discovery in the art of war (Aristoph. Aves); the other
+000153: is the practical man, who relies on his own experience, and is the
+000154: enemy of innovation; he can act but cannot speak, and is apt to lose his
+000155: temper. It is to be noted that one of them is supposed to be a hearer of
+000156: Socrates; the other is only acquainted with his actions. Laches is the
+000157: admirer of the Dorian mode; and into his mouth the remark is put that
+000158: there are some persons who, having never been taught, are better than
+000159: those who have. Like a novice in the art of disputation, he is delighted
+000160: with the hits of Socrates; and is disposed to be angry with the
+000161: refinements of Nicias.
+000162: 
+000163: In the discussion of the main thesis of the Dialogue--'What is Courage?'
+000164: the antagonism of the two characters is still more clearly brought out;
+000165: and in this, as in the preliminary question, the truth is parted between
+000166: them. Gradually, and not without difficulty, Laches is made to pass on
+000167: from the more popular to the more philosophical; it has never occurred
+000168: to him that there was any other courage than that of the soldier; and
+000169: only by an effort of the mind can he frame a general notion at all. No
+000170: sooner has this general notion been formed than it evanesces before the
+000171: dialectic of Socrates; and Nicias appears from the other side with the
+000172: Socratic doctrine, that courage is knowledge. This is explained to mean
+000173: knowledge of things terrible in the future. But Socrates denies that the
+000174: knowledge of the future is separable from that of the past and present;
+000175: in other words, true knowledge is not that of the soothsayer but of the
+000176: philosopher. And all knowledge will thus be equivalent to all virtue--a
+000177: position which elsewhere Socrates is not unwilling to admit, but which
+000178: will not assist us in distinguishing the nature of courage. In this part
+000179: of the Dialogue the contrast between the mode of cross-examination which
+000180: is practised by Laches and by Socrates, and also the manner in which
+000181: the definition of Laches is made to approximate to that of Nicias, are
+000182: worthy of attention.
+000183: 
+000184: Thus, with some intimation of the connexion and unity of virtue and
+000185: knowledge, we arrive at no distinct result. The two aspects of courage
+000186: are never harmonized. The knowledge which in the Protagoras is explained
+000187: as the faculty of estimating pleasures and pains is here lost in an
+000188: unmeaning and transcendental conception. Yet several true intimations of
+000189: the nature of courage are allowed to appear: (1) That courage is
+000190: moral as well as physical: (2) That true courage is inseparable from
+000191: knowledge, and yet (3) is based on a natural instinct. Laches exhibits
+000192: one aspect of courage; Nicias the other. The perfect image and harmony
+000193: of both is only realized in Socrates himself.
+000194: 
+000195: The Dialogue offers one among many examples of the freedom with which
+000196: Plato treats facts. For the scene must be supposed to have occurred
+000197: between B.C. 424, the year of the battle of Delium, and B.C. 418, the
+000198: year of the battle of Mantinea, at which Laches fell. But if Socrates
+000199: was more than seventy years of age at his trial in 399 (see Apology), he
+000200: could not have been a young man at any time after the battle of Delium.
+000201: 
+000202: 
+000203: 
+000204: 
+000205: LACHES, OR COURAGE.
+000206: 
+000207: 
+000208: 
+000209: 
+000210: PERSONS OF THE DIALOGUE:
+000211: 
+000212:      Lysimachus, son of Aristides.
+000213:      Melesias, son of Thucydides.
+000214:      Their sons.
+000215:      Nicias, Laches, Socrates.
+000216: 
+000217: 
+000218: LYSIMACHUS: You have seen the exhibition of the man fighting in armour,
+000219: Nicias and Laches, but we did not tell you at the time the reason why my
+000220: friend Melesias and I asked you to go with us and see him. I think that
+000221: we may as well confess what this was, for we certainly ought not to have
+000222: any reserve with you. The reason was, that we were intending to ask your
+000223: advice. Some laugh at the very notion of advising others, and when they
+000224: are asked will not say what they think. They guess at the wishes of the
+000225: person who asks them, and answer according to his, and not according to
+000226: their own, opinion. But as we know that you are good judges, and will
+000227: say exactly what you think, we have taken you into our counsels. The
+000228: matter about which I am making all this preface is as follows: Melesias
+000229: and I have two sons; that is his son, and he is named Thucydides,
+000230: after his grandfather; and this is mine, who is also called after his
+000231: grandfather, Aristides. Now, we are resolved to take the greatest care
+000232: of the youths, and not to let them run about as they like, which is too
+000233: often the way with the young, when they are no longer children, but to
+000234: begin at once and do the utmost that we can for them. And knowing you
+000235: to have sons of your own, we thought that you were most likely to have
+000236: attended to their training and improvement, and, if perchance you have
+000237: not attended to them, we may remind you that you ought to have done so,
+000238: and would invite you to assist us in the fulfilment of a common duty. I
+000239: will tell you, Nicias and Laches, even at the risk of being tedious,
+000240: how we came to think of this. Melesias and I live together, and our sons
+000241: live with us; and now, as I was saying at first, we are going to confess
+000242: to you. Both of us often talk to the lads about the many noble deeds
+000243: which our own fathers did in war and peace--in the management of the
+000244: allies, and in the administration of the city; but neither of us has any
+000245: deeds of his own which he can show. The truth is that we are ashamed of
+000246: this contrast being seen by them, and we blame our fathers for letting
+000247: us be spoiled in the days of our youth, while they were occupied with
+000248: the concerns of others; and we urge all this upon the lads, pointing out
+000249: to them that they will not grow up to honour if they are rebellious and
+000250: take no pains about themselves; but that if they take pains they may,
+000251: perhaps, become worthy of the names which they bear. They, on their
+000252: part, promise to comply with our wishes; and our care is to discover
+000253: what studies or pursuits are likely to be most improving to them. Some
+000254: one commended to us the art of fighting in armour, which he thought an
+000255: excellent accomplishment for a young man to learn; and he praised the
+000256: man whose exhibition you have seen, and told us to go and see him. And
+000257: we determined that we would go, and get you to accompany us; and we were
+000258: intending at the same time, if you did not object, to take counsel with
+000259: you about the education of our sons. That is the matter which we wanted
+000260: to talk over with you; and we hope that you will give us your opinion
+000261: about this art of fighting in armour, and about any other studies or
+000262: pursuits which may or may not be desirable for a young man to learn.
+000263: Please to say whether you agree to our proposal.
+000264: 
+000265: NICIAS: As far as I am concerned, Lysimachus and Melesias, I applaud
+000266: your purpose, and will gladly assist you; and I believe that you,
+000267: Laches, will be equally glad.
+000268: 
+000269: LACHES: Certainly, Nicias; and I quite approve of the remark which
+000270: Lysimachus made about his own father and the father of Melesias, and
+000271: which is applicable, not only to them, but to us, and to every one who
+000272: is occupied with public affairs. As he says, such persons are too apt
+000273: to be negligent and careless of their own children and their private
+000274: concerns. There is much truth in that remark of yours, Lysimachus. But
+000275: why, instead of consulting us, do you not consult our friend Socrates
+000276: about the education of the youths? He is of the same deme with you,
+000277: and is always passing his time in places where the youth have any noble
+000278: study or pursuit, such as you are enquiring after.
+000279: 
+000280: LYSIMACHUS: Why, Laches, has Socrates ever attended to matters of this
+000281: sort?
+000282: 
+000283: LACHES: Certainly, Lysimachus.
+000284: 
+000285: NICIAS: That I have the means of knowing as well as Laches; for quite
+000286: lately he supplied me with a teacher of music for my sons,--Damon, the
+000287: disciple of Agathocles, who is a most accomplished man in every way, as
+000288: well as a musician, and a companion of inestimable value for young men
+000289: at their age.
+000290: 
+000291: LYSIMACHUS: Those who have reached my time of life, Socrates and Nicias
+000292: and Laches, fall out of acquaintance with the young, because they are
+000293: generally detained at home by old age; but you, O son of Sophroniscus,
+000294: should let your fellow demesman have the benefit of any advice which you
+000295: are able to give. Moreover I have a claim upon you as an old friend of
+000296: your father; for I and he were always companions and friends, and to the
+000297: hour of his death there never was a difference between us; and now it
+000298: comes back to me, at the mention of your name, that I have heard these
+000299: lads talking to one another at home, and often speaking of Socrates
+000300: in terms of the highest praise; but I have never thought to ask them
+000301: whether the son of Sophroniscus was the person whom they meant. Tell me,
+000302: my boys, whether this is the Socrates of whom you have often spoken?
+000303: 
+000304: SON: Certainly, father, this is he.
+000305: 
+000306: LYSIMACHUS: I am delighted to hear, Socrates, that you maintain the name
+000307: of your father, who was a most excellent man; and I further rejoice at
+000308: the prospect of our family ties being renewed.
+000309: 
+000310: LACHES: Indeed, Lysimachus, you ought not to give him up; for I can
+000311: assure you that I have seen him maintaining, not only his father's, but
+000312: also his country's name. He was my companion in the retreat from Delium,
+000313: and I can tell you that if others had only been like him, the honour
+000314: of our country would have been upheld, and the great defeat would never
+000315: have occurred.
+000316: 
+000317: LYSIMACHUS: That is very high praise which is accorded to you, Socrates,
+000318: by faithful witnesses and for actions like those which they praise. Let
+000319: me tell you the pleasure which I feel in hearing of your fame; and I
+000320: hope that you will regard me as one of your warmest friends. You ought
+000321: to have visited us long ago, and made yourself at home with us; but now,
+000322: from this day forward, as we have at last found one another out, do as I
+000323: say--come and make acquaintance with me, and with these young men, that
+000324: I may continue your friend, as I was your father's. I shall expect you
+000325: to do so, and shall venture at some future time to remind you of your
+000326: duty. But what say you of the matter of which we were beginning to
+000327: speak--the art of fighting in armour? Is that a practice in which the
+000328: lads may be advantageously instructed?
+000329: 
+000330: SOCRATES: I will endeavour to advise you, Lysimachus, as far as I can in
+000331: this matter, and also in every way will comply with your wishes; but as
+000332: I am younger and not so experienced, I think that I ought certainly to
+000333: hear first what my elders have to say, and to learn of them, and if I
+000334: have anything to add, then I may venture to give my opinion to them as
+000335: well as to you. Suppose, Nicias, that one or other of you begin.
+000336: 
+000337: NICIAS: I have no objection, Socrates; and my opinion is that the
+000338: acquirement of this art is in many ways useful to young men. It is an
+000339: advantage to them that among the favourite amusements of their leisure
+000340: hours they should have one which tends to improve and not to injure
+000341: their bodily health. No gymnastics could be better or harder exercise;
+000342: and this, and the art of riding, are of all arts most befitting to a
+000343: freeman; for they only who are thus trained in the use of arms are
+000344: the athletes of our military profession, trained in that on which the
+000345: conflict turns. Moreover in actual battle, when you have to fight in a
+000346: line with a number of others, such an acquirement will be of some use,
+000347: and will be of the greatest whenever the ranks are broken and you have
+000348: to fight singly, either in pursuit, when you are attacking some one who
+000349: is defending himself, or in flight, when you have to defend yourself
+000350: against an assailant. Certainly he who possessed the art could not meet
+000351: with any harm at the hands of a single person, or perhaps of several;
+000352: and in any case he would have a great advantage. Further, this sort of
+000353: skill inclines a man to the love of other noble lessons; for every man
+000354: who has learned how to fight in armour will desire to learn the proper
+000355: arrangement of an army, which is the sequel of the lesson: and when he
+000356: has learned this, and his ambition is once fired, he will go on to learn
+000357: the complete art of the general. There is no difficulty in seeing that
+000358: the knowledge and practice of other military arts will be honourable and
+000359: valuable to a man; and this lesson may be the beginning of them. Let me
+000360: add a further advantage, which is by no means a slight one,--that this
+000361: science will make any man a great deal more valiant and self-possessed
+000362: in the field. And I will not disdain to mention, what by some may be
+000363: thought to be a small matter;--he will make a better appearance at the
+000364: right time; that is to say, at the time when his appearance will strike
+000365: terror into his enemies. My opinion then, Lysimachus, is, as I say, that
+000366: the youths should be instructed in this art, and for the reasons which
+000367: I have given. But Laches may take a different view; and I shall be very
+000368: glad to hear what he has to say.
+000369: 
+000370: LACHES: I should not like to maintain, Nicias, that any kind of
+000371: knowledge is not to be learned; for all knowledge appears to be a good:
+000372: and if, as Nicias and as the teachers of the art affirm, this use of
+000373: arms is really a species of knowledge, then it ought to be learned; but
+000374: if not, and if those who profess to teach it are deceivers only; or if
+000375: it be knowledge, but not of a valuable sort, then what is the use of
+000376: learning it? I say this, because I think that if it had been really
+000377: valuable, the Lacedaemonians, whose whole life is passed in finding out
+000378: and practising the arts which give them an advantage over other nations
+000379: in war, would have discovered this one. And even if they had not, still
+000380: these professors of the art would certainly not have failed to discover
+000381: that of all the Hellenes the Lacedaemonians have the greatest interest
+000382: in such matters, and that a master of the art who was honoured among
+000383: them would be sure to make his fortune among other nations, just as a
+000384: tragic poet would who is honoured among ourselves; which is the reason
+000385: why he who fancies that he can write a tragedy does not go about
+000386: itinerating in the neighbouring states, but rushes hither straight, and
+000387: exhibits at Athens; and this is natural. Whereas I perceive that these
+000388: fighters in armour regard Lacedaemon as a sacred inviolable territory,
+000389: which they do not touch with the point of their foot; but they make
+000390: a circuit of the neighbouring states, and would rather exhibit to
+000391: any others than to the Spartans; and particularly to those who would
+000392: themselves acknowledge that they are by no means first-rate in the arts
+000393: of war. Further, Lysimachus, I have encountered a good many of these
+000394: gentlemen in actual service, and have taken their measure, which I can
+000395: give you at once; for none of these masters of fence have ever been
+000396: distinguished in war,--there has been a sort of fatality about them;
+000397: while in all other arts the men of note have been always those who have
+000398: practised the art, they appear to be a most unfortunate exception.
+000399: For example, this very Stesilaus, whom you and I have just witnessed
+000400: exhibiting in all that crowd and making such great professions of
+000401: his powers, I have seen at another time making, in sober truth, an
+000402: involuntary exhibition of himself, which was a far better spectacle. He
+000403: was a marine on board a ship which struck a transport vessel, and was
+000404: armed with a weapon, half spear, half scythe; the singularity of this
+000405: weapon was worthy of the singularity of the man. To make a long story
+000406: short, I will only tell you what happened to this notable invention
+000407: of the scythe spear. He was fighting, and the scythe was caught in the
+000408: rigging of the other ship, and stuck fast; and he tugged, but was unable
+000409: to get his weapon free. The two ships were passing one another. He first
+000410: ran along his own ship holding on to the spear; but as the other ship
+000411: passed by and drew him after as he was holding on, he let the spear
+000412: slip through his hand until he retained only the end of the handle.
+000413: The people in the transport clapped their hands, and laughed at his
+000414: ridiculous figure; and when some one threw a stone, which fell on the
+000415: deck at his feet, and he quitted his hold of the scythe-spear, the crew
+000416: of his own trireme also burst out laughing; they could not refrain when
+000417: they beheld the weapon waving in the air, suspended from the transport.
+000418: Now I do not deny that there may be something in such an art, as Nicias
+000419: asserts, but I tell you my experience; and, as I said at first, whether
+000420: this be an art of which the advantage is so slight, or not an art at
+000421: all, but only an imposition, in either case such an acquirement is not
+000422: worth having. For my opinion is, that if the professor of this art be a
+000423: coward, he will be likely to become rash, and his character will be only
+000424: more notorious; or if he be brave, and fail ever so little, other men
+000425: will be on the watch, and he will be greatly traduced; for there is a
+000426: jealousy of such pretenders; and unless a man be pre-eminent in valour,
+000427: he cannot help being ridiculous, if he says that he has this sort of
+000428: skill. Such is my judgment, Lysimachus, of the desirableness of this
+000429: art; but, as I said at first, ask Socrates, and do not let him go until
+000430: he has given you his opinion of the matter.
+000431: 
+000432: LYSIMACHUS: I am going to ask this favour of you, Socrates; as is the
+000433: more necessary because the two councillors disagree, and some one is in
+000434: a manner still needed who will decide between them. Had they agreed, no
+000435: arbiter would have been required. But as Laches has voted one way and
+000436: Nicias another, I should like to hear with which of our two friends you
+000437: agree.
+000438: 
+000439: SOCRATES: What, Lysimachus, are you going to accept the opinion of the
+000440: majority?
+000441: 
+000442: LYSIMACHUS: Why, yes, Socrates; what else am I to do?
+000443: 
+000444: SOCRATES: And would you do so too, Melesias? If you were deliberating
+000445: about the gymnastic training of your son, would you follow the advice of
+000446: the majority of us, or the opinion of the one who had been trained and
+000447: exercised under a skilful master?
+000448: 
+000449: MELESIAS: The latter, Socrates; as would surely be reasonable.
+000450: 
+000451: SOCRATES: His one vote would be worth more than the vote of all us four?
+000452: 
+000453: MELESIAS: Certainly.
+000454: 
+000455: SOCRATES: And for this reason, as I imagine,--because a good decision is
+000456: based on knowledge and not on numbers?
+000457: 
+000458: MELESIAS: To be sure.
+000459: 
+000460: SOCRATES: Must we not then first of all ask, whether there is any one of
+000461: us who has knowledge of that about which we are deliberating? If there
+000462: is, let us take his advice, though he be one only, and not mind the
+000463: rest; if there is not, let us seek further counsel. Is this a slight
+000464: matter about which you and Lysimachus are deliberating? Are you not
+000465: risking the greatest of your possessions? For children are your riches;
+000466: and upon their turning out well or ill depends the whole order of their
+000467: father's house.
+000468: 
+000469: MELESIAS: That is true.
+000470: 
+000471: SOCRATES: Great care, then, is required in this matter?
+000472: 
+000473: MELESIAS: Certainly.
+000474: 
+000475: SOCRATES: Suppose, as I was just now saying, that we were considering,
+000476: or wanting to consider, who was the best trainer. Should we not select
+000477: him who knew and had practised the art, and had the best teachers?
+000478: 
+000479: MELESIAS: I think that we should.
+000480: 
+000481: SOCRATES: But would there not arise a prior question about the nature of
+000482: the art of which we want to find the masters?
+000483: 
+000484: MELESIAS: I do not understand.
+000485: 
+000486: SOCRATES: Let me try to make my meaning plainer then. I do not think
+000487: that we have as yet decided what that is about which we are consulting,
+000488: when we ask which of us is or is not skilled in the art, and has or has
+000489: not had a teacher of the art.
+000490: 
+000491: NICIAS: Why, Socrates, is not the question whether young men ought or
+000492: ought not to learn the art of fighting in armour?
+000493: 
+000494: SOCRATES: Yes, Nicias; but there is also a prior question, which I
+000495: may illustrate in this way: When a person considers about applying a
+000496: medicine to the eyes, would you say that he is consulting about the
+000497: medicine or about the eyes?
+000498: 
+000499: NICIAS: About the eyes.
+000500: 

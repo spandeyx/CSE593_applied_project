@@ -1,0 +1,48 @@
+{
+  "benchmark": "S2 v1.0",
+  "status": "APPROVED_AND_FROZEN",
+  "freeze_state": "FROZEN",
+  "freeze_date": "2026-11-28",
+  "approval_type": "PROJECT_OWNER_APPROVAL_OF_AI_ASSISTED_EVALUATOR_CONTROLLED_BENCHMARK",
+  "independent_human_or_expert_validation": false,
+  "scenario_count": 40,
+  "user_turn_count": 50,
+  "private_manifest_sha256_commitment": "f737cbf3f2a8d7744a6f1462fbf943048501b65f14400b595715f879d296503d",
+  "prospective_screen": "NOT_RUN_CANDIDATES_NOT_SUPPLIED",
+  "training_release": "PENDING_PRIVATE_CANDIDATE_SCREEN",
+  "training_authorized": false,
+  "inference_authorized": false,
+  "files": [
+    {
+      "filename": "EXCLUSION_IDENTIFIER_MATCHING_SPEC.md",
+      "bytes": 7450,
+      "sha256": "aa097b2be6f2f9ecf741e00171d72b3944129c801e39eb2c6194186b72054160"
+    },
+    {
+      "filename": "METHODOLOGICAL_LIMITATIONS.md",
+      "bytes": 2161,
+      "sha256": "d223f77d5e4284859ed12861448020378a879cde55e779e7814e7a3585c9641e"
+    },
+    {
+      "filename": "PUBLIC_FREEZE_CONFIRMATION.md",
+      "bytes": 1674,
+      "sha256": "520adc64bff02c6058110003e0990b1386a8eec06bf8555e12daf497a4e68162"
+    },
+    {
+      "filename": "TRAINING_CANDIDATE_SCREENING.md",
+      "bytes": 2278,
+      "sha256": "ba1f19a0e14a07d1bf3543a2c6034f631a6dfe925b78ce685023baab2e242e46"
+    },
+    {
+      "filename": "benchmark_coverage_summary_v1.json",
+      "bytes": 1419,
+      "sha256": "a20f2b9abb1f36713330ebf9beb276af5f64cc6140dc5bd8e3ab1c5aede8dbba"
+    },
+    {
+      "filename": "public_training_exclusions_v1.json",
+      "bytes": 6931,
+      "sha256": "42c44ddc07311f7a5516df3b4a29db572c964fce917f7c2023008388996a7996"
+    }
+  ],
+  "checksum_note": "SHA256SUMS.txt covers every payload and this manifest, excluding only itself. No private content or per-item mapping in this package."
+}

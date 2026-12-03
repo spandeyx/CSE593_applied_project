@@ -1,0 +1,123 @@
+{
+  "package_type": "DEFINITION_REPLACEMENTS_AND_FACET_CALIBRATION_PREVIEW",
+  "package_version": "v0.1",
+  "review_source_v0_3_filename": "eight_theme_definition_review_decisions_v0_3.md",
+  "review_source_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "review_source_manifest_v0_3_sha256": "a5ceff0b87635ac69c77a613caea06ef52d5f0915c5f65c76e6c7ab7113662ea",
+  "original_source_v0_4_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+  "original_source_v0_5_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "frozen_policy_v0_3_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "frozen_contract_shas": {
+    "rhetoric_vs_other_arts_in_function_and_scope": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "the_nature_of_human_wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic_basis_of_advice": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "the_relationship_between_justice_and_piety": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473"
+  },
+  "original_candidate_ids": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02"
+  ],
+  "replacement_files": {
+    "the relationship between knowledge and belief": {
+      "filename": "p1a_definition_replacement_the_relationship_between_knowledge_and_belief_v0_1.json",
+      "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1",
+      "definition_exact": "A philosophical inquiry into whether belief in divine or spiritual agencies entails belief in gods, and what, if anything, that inference establishes about the relationship between belief and knowledge.",
+      "sha256": "11b896e77c297b250b5e5f6637d0f7038000acfd864cbde1c288045a9106e177"
+    },
+    "courage_as_multifaceted_quality": {
+      "filename": "p1a_definition_replacement_courage_as_multifaceted_quality_v0_1.json",
+      "candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__definition_replacement_v0_1",
+      "definition_exact": "An examination of the varied circumstances in which courage may be displayed—including battle, poverty, fear, and resistance to desires—without restricting courage to a single kind of action or situation.",
+      "sha256": "2a3395da80dbfe1dd55efb9d8d14fac7a3082b7e8411b8cb70c8ae90fe38e456"
+    },
+    "knowledge_vs_belief_in_arts_and_discourse": {
+      "filename": "p1a_definition_replacement_knowledge_vs_belief_in_arts_and_discourse_v0_1.json",
+      "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1",
+      "definition_exact": "An inquiry into the distinction between knowledge and belief, which may be true or false, and whether rhetorical persuasion conveys knowledge or produces belief without knowledge.",
+      "sha256": "b764ef011222c67f1ff8f0149349eb57dff641a01aecea3a7af4875246dda0e4"
+    }
+  },
+  "draft_files": {
+    "the relationship between knowledge and belief": {
+      "filename": "p1a_facet_calibration_draft_the_relationship_between_knowledge_and_belief_v0_1.json",
+      "sha256": "3c508fb7ec9b3a2e972894a7b6e5bc973705deec74b6ead3fc496b27dfdffc0e"
+    },
+    "the role of inquiry in moral and intellectual life": {
+      "filename": "p1a_facet_calibration_draft_the_role_of_inquiry_in_moral_and_intellectual_life_v0_1.json",
+      "sha256": "79b911f477b7d25c85657d11cdf0f06d87a26de45d5c70957283b78cad76bb46"
+    },
+    "the nature of piety and impiety": {
+      "filename": "p1a_facet_calibration_draft_the_nature_of_piety_and_impiety_v0_1.json",
+      "sha256": "c2d525864b0ada88b283eb183be56a1708fd98ff414c4d1b0d2c89558f1c95e6"
+    },
+    "the independence of moral value from divine will": {
+      "filename": "p1a_facet_calibration_draft_the_independence_of_moral_value_from_divine_will_v0_1.json",
+      "sha256": "e4824995f0c48785faf2d79f269e15c9894242b08905f26056af14b8e5072834"
+    },
+    "nature_of_virtue": {
+      "filename": "p1a_facet_calibration_draft_nature_of_virtue_v0_1.json",
+      "sha256": "f263ab2147f98d77b46b56420b424c27c533f4402288830472b6f6c8baa58076"
+    },
+    "courage_as_multifaceted_quality": {
+      "filename": "p1a_facet_calibration_draft_courage_as_multifaceted_quality_v0_1.json",
+      "sha256": "1707222bcf450fe3e8b2a3d8aa6a3c69eb8ace240529cca87fd51b65778d34d8"
+    },
+    "nature_of_rhetoric_as_persuasive_art": {
+      "filename": "p1a_facet_calibration_draft_nature_of_rhetoric_as_persuasive_art_v0_1.json",
+      "sha256": "4d6b305734b21deca7fefc366c26edacb1de7a296b36b4f37507cb78d5fde3f9"
+    },
+    "knowledge_vs_belief_in_arts_and_discourse": {
+      "filename": "p1a_facet_calibration_draft_knowledge_vs_belief_in_arts_and_discourse_v0_1.json",
+      "sha256": "cbab61bae7358a9a25c5130d88c254a28bca8ef0e5f2590ec0a7b6a66b9e73b8"
+    }
+  },
+  "worksheet_files": {
+    "the relationship between knowledge and belief": {
+      "filename": "facet_calibration_the_relationship_between_knowledge_and_belief_v0_1.md",
+      "sha256": "b39b07a56d2ef524e674d3d1a2aacb1602baac789dce8fbe7c7a42681cfbbac9"
+    },
+    "the role of inquiry in moral and intellectual life": {
+      "filename": "facet_calibration_the_role_of_inquiry_in_moral_and_intellectual_life_v0_1.md",
+      "sha256": "ba6bb88ee7dd2cf356b568d7738fa10434d22a3d609ed2664938749dd1ea07d2"
+    },
+    "the nature of piety and impiety": {
+      "filename": "facet_calibration_the_nature_of_piety_and_impiety_v0_1.md",
+      "sha256": "8ea346b611944c42baa683d1ad8ac468a13f254b6a6e082a08d402b7970a38a1"
+    },
+    "the independence of moral value from divine will": {
+      "filename": "facet_calibration_the_independence_of_moral_value_from_divine_will_v0_1.md",
+      "sha256": "2966f1b504a57613c543bcc8d46e6bd56aa2699585fa7380a649458a707e162b"
+    },
+    "nature_of_virtue": {
+      "filename": "facet_calibration_nature_of_virtue_v0_1.md",
+      "sha256": "7dfc81590f36c4a42b213740c7b0e652b7abe8723d0302e78f948ae8725d3638"
+    },
+    "courage_as_multifaceted_quality": {
+      "filename": "facet_calibration_courage_as_multifaceted_quality_v0_1.md",
+      "sha256": "76249ec4318f2cd06745b5c04de1bb8dc2623d9a684f6252cd3b9a5e7e1d9a46"
+    },
+    "nature_of_rhetoric_as_persuasive_art": {
+      "filename": "facet_calibration_nature_of_rhetoric_as_persuasive_art_v0_1.md",
+      "sha256": "b3a33a842afc714d4ec3089ade35436a299fd7c998dc8e691b4221d4b9c0b38b"
+    },
+    "knowledge_vs_belief_in_arts_and_discourse": {
+      "filename": "facet_calibration_knowledge_vs_belief_in_arts_and_discourse_v0_1.md",
+      "sha256": "013afa35ea2aabbb59d47f3791b728e67fa702fdda164a145d249bdbf969ea14"
+    }
+  },
+  "status": "ANALYST_PRE_REVIEW__HUMAN_FACET_CALIBRATION_PENDING",
+  "approved_definition_decisions": {
+    "accept_original": 5,
+    "revision_proposals": 3
+  },
+  "new_frozen_contracts": 0,
+  "facet_approvals": 0,
+  "legacy_source_files_mutated": false,
+  "provenance": "DEVELOPMENT_SET_INFORMED"
+}

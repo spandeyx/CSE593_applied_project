@@ -1,0 +1,148 @@
+SOURCE: xenophon_memorabilia_dakyns_gutenberg_1177
+
+=== APPROVED START ANCHOR MATCH ===
+I have often wondered by what arguments those who indicted
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+I have often wondered by what arguments those who indicted (1) Socrates
+could have persuaded the Athenians that his life was justly forfeit to
+the state. The indictment was to this effect: "Socrates is guilty of
+crime in refusing to recognise the gods acknowledged by the state,
+and importing strange divinities of his own; he is further guilty of
+corrupting the young."
+
+ (1) {oi grapsamenoi} = Meletus (below, IV. iv. 4, viii. 4; "Apol." 11,
+    19), Anytus ("Apol." 29), and Lycon. See Plat. "Apol." II. v. 18;
+    Diog. Laert. II. v. (Socr.); M. Schanz, "Plat. Apol. mit deutschen
+    Kemmentar, Einleitung," S. 5 foll.
+
+In the first place, what evidence did they produce that Socrates refused
+to recognise the gods acknowledged by the state? Was it that he did not
+sacrifice? or that he dispensed with divination? On the contrary, he was
+often to be seen engaged in sacrifice, at home or at the common altars
+of the state. Nor was his dependence on divination less manifest. Indeed
+that saying of his, "A divinity (2) gives me a sign," was on everybody's
+lips. So much so that, if I am not mistaken, it lay at the root of
+the imputation that he imported novel divinities; though there was no
+greater novelty in his case than in that of other believers in oracular
+help, who commonly rely on omens of all sorts: the flight or cry
+of birds, the utterances of man, chance meetings, (3) or a victim's
+entrails. Even according to the popular conception, it is not the mere
+fowl, it is not the chance individual one meets, who knows what things
+are profitable for a man, but it is the gods who vouchsafe by such
+instruments to signify the same. This was also the tenet of Socrates.
+Only, whereas men ordinarily speak of being turned aside, or urged
+onwards by birds, or other creatures encountered on 
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+I have often wondered by what arguments those who indicted (1) Socrates
+could have persuaded the Athenians that his life was justly forfeit to
+the state. The indictment was to this effect: "Socrates is guilty of
+crime in refusing to recognise the gods acknowledged by the state,
+and importing strange divinities of his own; he is further guilty of
+corrupting the young."
+
+In the first place, what evidence did they produce that Socrates refused
+to recognise the gods acknowledged by the state? Was it that he did not
+sacrifice? or that he dispensed with divination? On the contrary, he was
+often to be seen engaged in sacrifice, at home or at the common altars
+of the state. Nor was his dependence on divination less manifest. Indeed
+that saying of his, "A divinity (2) gives me a sign," was on everybody's
+lips. So much so that, if I am not mistaken, it lay at the root of
+the imputation that he imported novel divinities; though there was no
+greater novelty in his case than in that of other believers in oracular
+help, who commonly rely on omens of all sorts: the flight or cry
+of birds, the utterances of man, chance meetings, (3) or a victim's
+entrails. Even according to the popular conception, it is not the mere
+fowl, it is not the chance individual one meets, who knows what things
+are profitable for a man, but it is the gods who vouchsafe by such
+instruments to signify the same. This was also the tenet of Socrates.
+Only, whereas men ordinarily speak of being turned aside, or urged
+onwards by birds, or other creatures encountered on the path, Socrates
+suited his language to his conviction. "The divinity," said he, "gives
+me a sign." Further, he would constantly advise his associates to do
+this, or beware of doing that, upon the authority of this same divine
+voice; and, as a matter 
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+e among
+    posterity."
+
+Such are the words which he spoke in conversation with Hermogenes and
+the rest. But amongst those who knew Socrates and recognised what manner
+of man he was, all who make virtue and perfection their pursuit still to
+this day cease not to lament his loss with bitterest regret, as for one
+who helped them in the pursuit of virtue as none else could.
+
+To me, personally, he was what I have myself endeavoured to describe: so
+pious and devoutly religious (13) that he would take no step apart
+from the will of heaven; so just and upright that he never did even a
+trifling injury to any living soul; so self-controlled, so temperate,
+that he never at any time chose the sweeter in place of the better; so
+sensible, and wise, and prudent that in distinguishing the better from
+the worse he never erred; nor had he need of any helper, but for the
+knowledge of these matters, his judgment was at once infallible and
+self-sufficing. Capable of reasonably setting forth and defining moral
+questions, (14) he was also able to test others, and where they erred,
+to cross-examine and convict them, and so to impel and guide them in the
+path of virtue and noble manhood. With these characteristics, he seemed
+to be the very impersonation of human perfection and happiness. (15)
+
+ (13) Or, "of such piety and religious devotedness... of such
+    rectitude... of such sobreity and self-control... of such
+    sound sense and wisdom..."
+
+ (14) Or, "gifted with an ability logically to set forth and to define
+    moral subtleties."
+
+ (15) Or, "I look upon him as at once the best and happiest of men."
+
+Such is our estimate. If the verdict fail to satisfy I would ask those
+who disagree with it to place the character of any other side by side
+with this delineation, and then pass sentence.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+ow that I too, although I
+die to-day, shall obtain from mankind a consideration far different from
+that which will be accorded to those who put me to death. I know that
+undying witness will be borne me to this effect, that I never at any
+time did wrong to any man, or made him a worse man, but ever tried to
+make those better who were with me."
+
+Such are the words which he spoke in conversation with Hermogenes and
+the rest. But amongst those who knew Socrates and recognised what manner
+of man he was, all who make virtue and perfection their pursuit still to
+this day cease not to lament his loss with bitterest regret, as for one
+who helped them in the pursuit of virtue as none else could.
+
+To me, personally, he was what I have myself endeavoured to describe: so
+pious and devoutly religious (13) that he would take no step apart
+from the will of heaven; so just and upright that he never did even a
+trifling injury to any living soul; so self-controlled, so temperate,
+that he never at any time chose the sweeter in place of the better; so
+sensible, and wise, and prudent that in distinguishing the better from
+the worse he never erred; nor had he need of any helper, but for the
+knowledge of these matters, his judgment was at once infallible and
+self-sufficing. Capable of reasonably setting forth and defining moral
+questions, (14) he was also able to test others, and where they erred,
+to cross-examine and convict them, and so to impel and guide them in the
+path of virtue and noble manhood. With these characteristics, he seemed
+to be the very impersonation of human perfection and happiness. (15)
+
+Such is our estimate. If the verdict fail to satisfy I would ask those
+who disagree with it to place the character of any other side by side
+with this delineation, and then pass sentence.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

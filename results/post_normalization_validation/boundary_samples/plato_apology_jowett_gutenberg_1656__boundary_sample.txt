@@ -1,0 +1,142 @@
+SOURCE: plato_apology_jowett_gutenberg_1656
+
+=== APPROVED START ANCHOR MATCH ===
+How you, O Athenians, have been affected by my accusers
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+How you, O Athenians, have been affected by my accusers, I cannot tell;
+but I know that they almost made me forget who I was—so persuasively
+did they speak; and yet they have hardly uttered a word of truth. But
+of the many falsehoods told by them, there was one which quite amazed
+me;—I mean when they said that you should be upon your guard and not
+allow yourselves to be deceived by the force of my eloquence. To say
+this, when they were certain to be detected as soon as I opened my lips
+and proved myself to be anything but a great speaker, did indeed appear
+to me most shameless—unless by the force of eloquence they mean the
+force of truth; for if such is their meaning, I admit that I am
+eloquent. But in how different a way from theirs! Well, as I was
+saying, they have scarcely spoken the truth at all; but from me you
+shall hear the whole truth: not, however, delivered after their manner
+in a set oration duly ornamented with words and phrases. No, by heaven!
+but I shall use the words and arguments which occur to me at the
+moment; for I am confident in the justice of my cause (Or, I am certain
+that I am right in taking this course.): at my time of life I ought not
+to be appearing before you, O men of Athens, in the character of a
+juvenile orator—let no one expect it of me. And I must beg of you to
+grant me a favour:—If I defend myself in my accustomed manner, and you
+hear me using the words which I have been in the habit of using in the
+agora, at the tables of the money-changers, or anywhere else, I would
+ask you not to be surprised, and not to interrupt me on this account.
+For I am more than seventy years of age, and appearing now for the
+first time in a court of law, I am quite a stranger to the language of
+the place; and therefore I would have you regard me as if I were
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+How you, O Athenians, have been affected by my accusers, I cannot tell;
+but I know that they almost made me forget who I was—so persuasively
+did they speak; and yet they have hardly uttered a word of truth. But
+of the many falsehoods told by them, there was one which quite amazed
+me;—I mean when they said that you should be upon your guard and not
+allow yourselves to be deceived by the force of my eloquence. To say
+this, when they were certain to be detected as soon as I opened my lips
+and proved myself to be anything but a great speaker, did indeed appear
+to me most shameless—unless by the force of eloquence they mean the
+force of truth; for if such is their meaning, I admit that I am
+eloquent. But in how different a way from theirs! Well, as I was
+saying, they have scarcely spoken the truth at all; but from me you
+shall hear the whole truth: not, however, delivered after their manner
+in a set oration duly ornamented with words and phrases. No, by heaven!
+but I shall use the words and arguments which occur to me at the
+moment; for I am confident in the justice of my cause (Or, I am certain
+that I am right in taking this course.): at my time of life I ought not
+to be appearing before you, O men of Athens, in the character of a
+juvenile orator—let no one expect it of me. And I must beg of you to
+grant me a favour:—If I defend myself in my accustomed manner, and you
+hear me using the words which I have been in the habit of using in the
+agora, at the tables of the money-changers, or anywhere else, I would
+ask you not to be surprised, and not to interrupt me on this account.
+For I am more than seventy years of age, and appearing now for the
+first time in a court of law, I am quite a stranger to the language of
+the place; and therefore I would have you regard me as if I were
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+nowledge; as in this world, so also in the
+next; and I shall find out who is wise, and who pretends to be wise,
+and is not. What would not a man give, O judges, to be able to examine
+the leader of the great Trojan expedition; or Odysseus or Sisyphus, or
+numberless others, men and women too! What infinite delight would there
+be in conversing with them and asking them questions! In another world
+they do not put a man to death for asking questions: assuredly not. For
+besides being happier than we are, they will be immortal, if what is
+said is true.
+
+Wherefore, O judges, be of good cheer about death, and know of a
+certainty, that no evil can happen to a good man, either in life or
+after death. He and his are not neglected by the gods; nor has my own
+approaching end happened by mere chance. But I see clearly that the
+time had arrived when it was better for me to die and be released from
+trouble; wherefore the oracle gave no sign. For which reason, also, I
+am not angry with my condemners, or with my accusers; they have done me
+no harm, although they did not mean to do me any good; and for this I
+may gently blame them.
+
+Still I have a favour to ask of them. When my sons are grown up, I
+would ask you, O my friends, to punish them; and I would have you
+trouble them, as I have troubled you, if they seem to care about
+riches, or anything, more than about virtue; or if they pretend to be
+something when they are really nothing,—then reprove them, as I have
+reproved you, for not caring about that for which they ought to care,
+and thinking that they are something when they are really nothing. And
+if you do this, both I and my sons will have received justice at your
+hands.
+
+The hour of departure has arrived, and we go our ways—I to die, and you
+to live. Which is better God only knows.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+nowledge; as in this world, so also in the
+next; and I shall find out who is wise, and who pretends to be wise,
+and is not. What would not a man give, O judges, to be able to examine
+the leader of the great Trojan expedition; or Odysseus or Sisyphus, or
+numberless others, men and women too! What infinite delight would there
+be in conversing with them and asking them questions! In another world
+they do not put a man to death for asking questions: assuredly not. For
+besides being happier than we are, they will be immortal, if what is
+said is true.
+
+Wherefore, O judges, be of good cheer about death, and know of a
+certainty, that no evil can happen to a good man, either in life or
+after death. He and his are not neglected by the gods; nor has my own
+approaching end happened by mere chance. But I see clearly that the
+time had arrived when it was better for me to die and be released from
+trouble; wherefore the oracle gave no sign. For which reason, also, I
+am not angry with my condemners, or with my accusers; they have done me
+no harm, although they did not mean to do me any good; and for this I
+may gently blame them.
+
+Still I have a favour to ask of them. When my sons are grown up, I
+would ask you, O my friends, to punish them; and I would have you
+trouble them, as I have troubled you, if they seem to care about
+riches, or anything, more than about virtue; or if they pretend to be
+something when they are really nothing,—then reprove them, as I have
+reproved you, for not caring about that for which they ought to care,
+and thinking that they are something when they are really nothing. And
+if you do this, both I and my sons will have received justice at your
+hands.
+
+The hour of departure has arrived, and we go our ways—I to die, and you
+to live. Which is better God only knows.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

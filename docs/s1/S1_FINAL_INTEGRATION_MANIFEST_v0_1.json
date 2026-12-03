@@ -1,0 +1,21 @@
+{
+  "version": "S1_final_integration_v0_1",
+  "status": "PREPARED_NO_REAL_SOL_RUN",
+  "scope": [
+    "read-only Crito and Apology canonical/index coverage audit",
+    "read-only exact-source/citation trace audit and manual speaker review"
+  ],
+  "expected_canonical_sha256": "1b59db1714c050cd121023e80cda6dca2a2d5d83978c84a79484f2dc67430021",
+  "approved_qrels_sha256": "74fece7a625015a6c152bc929391c3fe3c0f3631273626e4e6c6494ff30efdab",
+  "file_sha256": {
+    "src/evaluation/s1_final_integration_audit_v0_1.py": "10d017e0ffebfea8cdf62283b1c2392c8831bfe07d898650276f6566e8f444bd",
+    "tests/test_s1_final_integration_audit_v0_1.py": "1801474d154850e21fc9864be3121065ea31190c14196df7e26b480e104f0313",
+    "docs/s1/S1_FINAL_INTEGRATION_README_v0_1.md": "6736dc106435afdefd87e9929d6cabefd430d1f5e3fb885c192fc3f3854c6bb5",
+    "docs/s1/S1_FINAL_S1_FREEZE_SIGNOFF_TEMPLATE_v0_1.md": "0bdfe73ced94630b019b6f1df58ce72dbe3f06931431cb90a1006ba6b9b16389"
+  },
+  "limitations": [
+    "Real SOL canonical corpus not present locally",
+    "Existing expanded-only S1 chat CLI mode is not independently verified",
+    "Synthetic unit tests do not certify real philosophical accuracy or claim attribution"
+  ]
+}

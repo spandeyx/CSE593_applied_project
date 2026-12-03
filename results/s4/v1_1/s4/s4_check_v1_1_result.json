@@ -1,0 +1,69 @@
+{
+  "adapter": "epoch-02",
+  "adapter_hash_manifest_sha256": "7c809b3fcde4a0c3a50db61deb72d90ae7e49296c5e3af28b55c97c03b7f62b0",
+  "answers_sha256": "67ba0cd16437e62ff94da47ce56ed9cf126ae1bebf8eb619c5afcc511376d6bf",
+  "arm": "s4",
+  "code_hashes": {
+    "s2_chat_template_v1_0.jinja": "9215cee970b5c8d15c7f9c6e257082068c1899a46634824ce3809ffd67f42cab",
+    "s4_config_v1_1.json": "1a9853aca26e2cbbcbaebc9eacb1d0adb2f4d3d654f56406ede72a169caf80da",
+    "s4_train.py": "f105dbd56f2b05d99e8017712d6126881b402e1eefe01fcffefc5cfedde010a6"
+  },
+  "gate": {
+    "max_empty_answers": 0,
+    "max_limit_share": 0.25
+  },
+  "generation": {
+    "answers": 25,
+    "answers_with_junk_characters": 0,
+    "calls_at_limit": 0,
+    "empty_answers": 0,
+    "mean_words": 40.5,
+    "stopped_by": {
+      "151643": 0,
+      "151645": 25,
+      "None": 0
+    }
+  },
+  "model_identity": {
+    "arm": "s4",
+    "model_dir": "/scratch/spande96/VideoAvatar/results/dapt/qwen3_4b_dapt_pilot_v0.1/pilot/best_model",
+    "weights_sha256": "0f65d44a827e78b2afd99e728ecfd4fda8dfd44364b971b5d7b6a24c525c0e09"
+  },
+  "preflight_result_sha256": "5eac7f820299b94ee6789e61b99f4aedb9c993ae0615462b518f2653b4e920af",
+  "probe": {
+    "disabled_max_abs_delta": 0.0,
+    "enabled_max_abs_delta": 11.4375
+  },
+  "status": "END_OF_TURN_PASS",
+  "teacher_forced": {
+    "end_positions": 58,
+    "end_recall": 0.9655,
+    "other_positions": 2509,
+    "premature_end_rate": 0.00558
+  },
+  "token_rows": {
+    "moved_by": [
+      0.1916,
+      0.265
+    ],
+    "original_norms": [
+      0.3566,
+      0.3566
+    ],
+    "token_ids": [
+      151644,
+      151645
+    ],
+    "trained_norms": [
+      0.4053,
+      0.4296
+    ]
+  },
+  "train_result_sha256": "f38bea9d7fc594a4cf41d0cc64fb7e36c35faec1fc7567adfe8f7d53728297ee",
+  "versions": {
+    "device": "NVIDIA A100-SXM4-80GB",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.17.0"
+  }
+}

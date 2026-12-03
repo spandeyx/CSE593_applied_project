@@ -1,0 +1,46 @@
+{
+  "artifact_kind": "P1A_V0_5_3_STRICT_V0_3_CONTRACT_ASSEMBLY_SPEC__NOT_YET_SCHEMA_CERTIFIED",
+  "schema_version_target": "v0.3",
+  "theme_id": "courage_as_multifaceted_quality",
+  "source_theme_label": "courage_as_multifaceted_quality",
+  "source_work": "Laches",
+  "original_candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+  "original_candidate_definition_exact": "The diverse manifestations of courage in different contexts—such as in battle, in poverty, in fear, and in resistance to desires—rather than a single, uniform trait.",
+  "definition_choice": "REPLACEMENT_V0_1",
+  "active_definition_exact": "An examination of the varied circumstances in which courage may be displayed—including battle, poverty, fear, and resistance to desires—without restricting courage to a single kind of action or situation.",
+  "replacement_candidate_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__definition_replacement_v0_1",
+  "definition_review_decision": "REVISE_AS_SEPARATE_VERSION",
+  "theme_type": "INQUIRY",
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Courage across varied situations",
+      "facet_text": "Examination of different situations or forms in which courage may be displayed, without restricting it to one type of action or situation.",
+      "operational_boundary": "At least a genuine cross-context or non-reductive point is needed; a single isolated brave deed is insufficient.",
+      "decision_scope": "COURAGE_AS_MULTIFACETED_QUALITY_F1"
+    }
+  ],
+  "decisive_obligations": [
+    "F1"
+  ],
+  "direct_support_formula": "F1",
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "negative_boundaries": [
+    "Different manifestations prove that courage has no shared essence.",
+    "Every context named in the definition must be cited as a separate decisive obligation.",
+    "Any passing mention of a brave act is sufficient."
+  ],
+  "hypothetical_boundary_test": "A passage saying one soldier remained at his post with no examination of other settings is not full support. A discussion crossing several settings can satisfy the single proposed facet.",
+  "one_facet_architecture_gate": "OPEN__MUST_BE_RESOLVED_AGAINST_FROZEN_STRICT_SCHEMA",
+  "policy_version": "v0.3",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "review_source_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "calibration_draft_sha256": "1707222bcf450fe3e8b2a3d8aa6a3c69eb8ace240529cca87fd51b65778d34d8",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "calibration_owner_signoff_required": true,
+  "strict_schema_certification": "PENDING_LOCAL_MAC_SOL",
+  "passage_level_semantic_evaluation": "NOT_PERFORMED",
+  "freeze_state": "NOT_AUTHORIZED"
+}

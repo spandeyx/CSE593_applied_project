@@ -1,0 +1,12 @@
+# Top-level requirements for the voice demo (Python 3.14).
+# Versions of torch, transformers and peft match the Sol research runs.
+# Exact resolved set: requirements.lock.txt
+torch==2.14.1
+transformers==5.17.0
+peft==0.22.0
+jinja2==3.1.6
+safetensors==0.8.0
+huggingface_hub==1.33.0
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+numpy==2.5.5

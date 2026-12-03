@@ -1,0 +1,21 @@
+{
+  "artifact": "P1A v0.5.3 human wisdom theme-facet contract",
+  "version": "v0.3",
+  "freeze_status": "HUMAN_APPROVED_FROZEN",
+  "freeze_signoff_date": "2026-10-19",
+  "contract_owner": "Sarthak Pandey",
+  "contract_sha256": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "rhetoric_sha256": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+  "reviewed_worksheet_sha256": "75c118274f2a266ab9c892a17efd24b3eec7ad7c526b5f6bb37d59d0e099996e",
+  "validator_sha256": "7706670dd0113e1595bf6997c81ef7bf7cf393057129baed8a3ad7a81a03ee34",
+  "signoff_sha256": "e0545a75bc08bddbf6175c156a11154c96931ed342c0877a8453acc6e6f6abeb",
+  "step3_reports_sha256": {
+    "results_local.json": "88b06df5f986a4ac7f6d1c92cc0df48a128d0d1a9fe7da10dd7e43ffb65b9e66",
+    "results_sol.json": "c6c671919fc1421689f13bf7d163914e9abf4c929173319c3ebbebd54811e32c"
+  },
+  "step3_structural_checks_per_machine": 46,
+  "cross_machine_result": "PASS",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "scope_limit": "Synthetic structural and deterministic policy testing; no passage/LLM correctness or held-out evaluation claim"
+}

@@ -1,0 +1,236 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.2",
+  "contract_state": "FINAL_CANDIDATE_PENDING_HUMAN_SIGNOFF",
+  "theme_id": "rhetoric_vs_other_arts_in_function_and_scope",
+  "theme_label": "Rhetoric vs. other arts in function and scope",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "The philosophical question of how rhetoric differs from other arts in terms of function, method, and the nature of the things it addresses or produces.",
+  "source_review_basis": {
+    "worksheet": "p1a_v0_5_3_manual_facet_calibration_rhetoric_vs_other_arts_in_function_and_scope_v0_1_completed.md",
+    "worksheet_decision": "ACCEPT_WITH_REVISIONS",
+    "target_passages_consulted_during_contract_design": false,
+    "previous_semantic_judgments_consulted": false,
+    "outside_philosophical_sources_consulted": false
+  },
+  "design_constraints": {
+    "reference_side_decomposition": true,
+    "target_passages_must_not_be_used_during_contract_design": true,
+    "final_label_must_be_deterministic": true,
+    "direct_support_requires_all_decisive_obligations": true,
+    "supported_facet_requires_source_span_at_inference_time": true,
+    "theme_level_challenge_requires_source_span_at_inference_time": true,
+    "human_review_is_workflow_status_not_semantic_label": true,
+    "missing_facet_is_not_a_challenge": true,
+    "topic_overlap_alone_cannot_produce_qualified_support": true
+  },
+  "theme_type_challenges_policy": {
+    "policy_version": "P1A_v0.5.3_theme_type_challenges_v0.1",
+    "INQUIRY": {
+      "facet_relation_vocabulary": [
+        "SUPPORTED",
+        "NOT_ESTABLISHED"
+      ],
+      "challenge_scope": "THEME_LEVEL_ONLY",
+      "challenge_field": "theme_level_challenge",
+      "challenge_values": [
+        "PRESENT",
+        "ABSENT"
+      ],
+      "challenge_trigger": "PRESENT only when the passage explicitly undermines, rejects, or denies the legitimacy, meaningfulness, comparative framing, or applicability of the inquiry as written. A negative characterization of the subject, a disagreement with one possible answer, or failure to establish a facet does not constitute a theme-level challenge.",
+      "challenge_evidence_requirement": "PRESENT requires an exact evidence span from the permitted context."
+    },
+    "PROPOSITION": {
+      "facet_relation_vocabulary": [
+        "SUPPORTED",
+        "CHALLENGED",
+        "NOT_ESTABLISHED"
+      ],
+      "challenge_scope": "FACET_OR_THEME_LEVEL",
+      "challenge_trigger": "A proposition may be CHALLENGED when the passage explicitly contradicts, rejects, undermines, or supplies counterevidence against a decisive propositional obligation or the proposition as a whole.",
+      "challenge_evidence_requirement": "Every CHALLENGED decision requires an exact evidence span from the permitted context."
+    }
+  },
+  "context_sufficiency_policy": {
+    "values": [
+      "SUFFICIENT",
+      "CONTEXT_REQUIRED"
+    ],
+    "context_required_definition": "Use CONTEXT_REQUIRED only when indispensable local discourse is missing such that the relation to the frozen theme cannot responsibly be adjudicated at the current context level. Additional context being merely useful, clarifying, or convenient is insufficient.",
+    "reason_codes": [
+      "ANAPHORA_DEIXIS",
+      "ELLIPTICAL_REPLY",
+      "ARGUMENT_DEPENDENCY",
+      "SPEAKER_QUOTATION_AMBIGUITY",
+      "CHUNK_BOUNDARY_TRUNCATION",
+      "LOCAL_DISCOURSE_DEPENDENCY"
+    ]
+  },
+  "theme_relevance_policy": {
+    "values": [
+      "RELATED",
+      "UNRELATED"
+    ],
+    "purpose": "Distinguish RELATED_ONLY from NO_SUPPORT after no decisive obligation is supported."
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_text": "The theme requires a material comparison or contrast between rhetoric and another art or class of arts.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "COMPARATIVE_FRAME",
+      "calibration_decision": "ACCEPT_UNCHANGED",
+      "review_note": "The comparison must be textually established, but literal contrast vocabulary is not required."
+    },
+    {
+      "facet_id": "F2",
+      "facet_text": "The theme requires characterization of rhetoric's function—what rhetoric does or is for.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "FUNCTION",
+      "calibration_decision": "ACCEPT_UNCHANGED",
+      "review_note": "'Is for' is descriptive only and does not introduce an ethical, proper-purpose, or normative requirement."
+    },
+    {
+      "facet_id": "F3",
+      "facet_text": "The theme requires characterization of rhetoric's method—how rhetoric is carried out or operates. Its medium counts as evidence of method only where the text uses that medium to characterize how rhetoric operates.",
+      "facet_role": "REQUIRED",
+      "alternative_group_id": null,
+      "decision_scope": "METHOD",
+      "calibration_decision": "REVISED_AND_ACCEPTED",
+      "review_note": "Removes the prior 'produces its effects' wording and prevents incidental medium references from automatically satisfying the method obligation."
+    },
+    {
+      "facet_id": "F4a",
+      "facet_text": "The theme requires characterization of the kind of thing, subject matter, or object that rhetoric addresses.",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "OBJECT_ADDRESSED",
+      "calibration_decision": "ACCEPT_UNCHANGED",
+      "review_note": "A bare mention of an object is insufficient; the nature or kind of thing addressed must be characterized."
+    },
+    {
+      "facet_id": "F4b",
+      "facet_text": "The theme requires characterization of the kind of thing or product that rhetoric produces.",
+      "facet_role": "ONE_OF",
+      "alternative_group_id": "G1_OBJECT_OR_PRODUCT",
+      "decision_scope": "PRODUCT_PRODUCED",
+      "calibration_decision": "ACCEPT_UNCHANGED",
+      "review_note": "A bare mention of a product is insufficient; the nature or kind of thing produced must be characterized."
+    }
+  ],
+  "alternative_groups": [
+    {
+      "group_id": "G1_OBJECT_OR_PRODUCT",
+      "members": [
+        "F4a",
+        "F4b"
+      ],
+      "group_role": "REQUIRED_ONE_OF",
+      "satisfaction_rule": "AT_LEAST_ONE_MEMBER_SUPPORTED",
+      "logic": "INCLUSIVE_OR",
+      "challenge_rule": "NOT_APPLICABLE_FOR_INQUIRY_FACETS",
+      "calibration_decision": "ACCEPT_UNCHANGED"
+    }
+  ],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    },
+    {
+      "obligation_id": "O3",
+      "type": "FACET",
+      "reference": "F3"
+    },
+    {
+      "obligation_id": "O4",
+      "type": "ALTERNATIVE_GROUP",
+      "reference": "G1_OBJECT_OR_PRODUCT"
+    }
+  ],
+  "direct_support_formula": "F1 AND F2 AND F3 AND (F4a OR F4b)",
+  "scope_notes": [
+    "The contract represents the semantic obligations of the frozen definition, not a complete theory of rhetoric in Gorgias.",
+    "DIRECT_SUPPORT for an INQUIRY means adequate textual coverage of the frozen inquiry; it does not mean that a philosophical proposition has been proved true.",
+    "One evidence span may support more than one distinct facet only when the span independently establishes each facet."
+  ],
+  "exclusion_notes": [
+    "Do not add persuasion as a decisive requirement.",
+    "Do not add justice as a decisive requirement.",
+    "Do not add politics as a decisive requirement.",
+    "Do not add truth as a decisive requirement.",
+    "Do not add knowledge as a decisive requirement.",
+    "Do not add belief as a decisive requirement.",
+    "Do not add Socratic doctrine as a decisive requirement.",
+    "Do not add Gorgias' broader theory of rhetoric as a decisive requirement."
+  ],
+  "deterministic_aggregation": {
+    "precedence": [
+      "CONTEXT_REQUIRED",
+      "CHALLENGES",
+      "DIRECT_SUPPORT",
+      "QUALIFIED_SUPPORT",
+      "RELATED_ONLY",
+      "NO_SUPPORT"
+    ],
+    "rules": {
+      "CONTEXT_REQUIRED": "If context_sufficiency == CONTEXT_REQUIRED, final_label = CONTEXT_REQUIRED and stop.",
+      "CHALLENGES": "For theme_type == INQUIRY, final_label = CHALLENGES only if theme_level_challenge == PRESENT with a valid source span. Facet absence, a negative characterization, or disagreement with one possible answer is insufficient.",
+      "DIRECT_SUPPORT": "If context is sufficient, theme_level_challenge == ABSENT, and all decisive obligations are satisfied, final_label = DIRECT_SUPPORT.",
+      "QUALIFIED_SUPPORT": "If context is sufficient, theme_level_challenge == ABSENT, at least one decisive obligation is satisfied, but not all decisive obligations are satisfied, final_label = QUALIFIED_SUPPORT.",
+      "RELATED_ONLY": "If context is sufficient, theme_level_challenge == ABSENT, zero decisive obligations are satisfied, and theme_relevance == RELATED, final_label = RELATED_ONLY.",
+      "NO_SUPPORT": "If context is sufficient, theme_level_challenge == ABSENT, zero decisive obligations are satisfied, and theme_relevance == UNRELATED, final_label = NO_SUPPORT."
+    }
+  },
+  "inference_contract": {
+    "required_passage_level_fields": [
+      "context_sufficiency",
+      "context_reason_code",
+      "theme_relevance",
+      "theme_level_challenge",
+      "theme_level_challenge_evidence_span",
+      "facet_judgments",
+      "final_label",
+      "workflow_status"
+    ],
+    "facet_judgment_fields": [
+      "facet_id",
+      "relation",
+      "evidence_span"
+    ],
+    "allowed_relations_for_this_theme": [
+      "SUPPORTED",
+      "NOT_ESTABLISHED"
+    ],
+    "evidence_span_rule": "SUPPORTED requires an exact evidence span. NOT_ESTABLISHED must not fabricate a supporting span.",
+    "final_label_source": "DETERMINISTIC_CODE_ONLY"
+  },
+  "workflow_status_policy": {
+    "human_review_is_semantic_label": false,
+    "allowed_workflow_statuses": [
+      "RESOLVED",
+      "HUMAN_REVIEW"
+    ],
+    "human_review_triggers": [
+      "Malformed facet judgment",
+      "Model/verifier disagreement",
+      "Ambiguous contract application",
+      "Context remains insufficient after maximum permitted expansion",
+      "Evidence span cannot be validated",
+      "Theme-level challenge decision cannot be resolved reliably"
+    ]
+  },
+  "approval_and_freeze": {
+    "approval_mechanism": "Human/contract-owner approval is stored in a separate signoff artifact keyed to this contract's SHA-256. The JSON bytes must not be modified after signoff.",
+    "human_signoff_status": "PENDING",
+    "freeze_status": "NOT_FROZEN"
+  }
+}

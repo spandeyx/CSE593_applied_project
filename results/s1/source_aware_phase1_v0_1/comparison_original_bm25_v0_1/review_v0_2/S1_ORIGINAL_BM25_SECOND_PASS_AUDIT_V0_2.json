@@ -1,0 +1,45 @@
+{
+  "original_inputs_sha256": {
+    "original_expanded_bm25_NEW_PAIRS_AI_REVIEWED_v0_1.csv": "7fb422986a894c9143767e084b732c51317ddd27672a970578eef8b44d10ff1d",
+    "original_expanded_bm25_top4_AI_REVIEWED_v0_1.csv": "ef31850db3913796703e8b681e726010d7ad6c6b04b04bfee909c16d2690321c",
+    "original_expanded_bm25_NEW_PAIRS_CANONICAL_TEXT_READY_v0_1.csv": "1d801f4569536a2c008f0d85c1e5febd307b5561da437438a1f83b7440645c8a",
+    "original_expanded_bm25_top4_CANONICAL_TEXT_READY_v0_1(1).csv": "09dd1b9ee70603c674df2d330aa7f9cb2457aee0e8ab4cfdffc49e06b4e917b9"
+  },
+  "output_sha256": {
+    "original_expanded_bm25_NEW_PAIRS_INDEPENDENT_SECOND_PASS_v0_2.csv": "b2bf7f831ca10c158884ea512e535eee734ffdea2ee4d14a74df8747f5ccebc9",
+    "original_expanded_bm25_top4_INDEPENDENT_SECOND_PASS_v0_2.csv": "8a3a883ff5276845ff5ec505ebb6d10f779058850dae12546541c384e1c38a52",
+    "S1_ORIGINAL_BM25_SECOND_PASS_CHANGELOG_V0_2.json": "bd35cebeccaea38e58a653f44aae13b4a95ed3d38eb071d3c604844885d1159a"
+  },
+  "output_counts": {
+    "all_original_results": 156,
+    "original_carried_judgments_unchanged": 81,
+    "new_question_passage_pairs": 75,
+    "new_numerical_graded_reviewed": 60,
+    "new_context_dependent_ungraded": 15,
+    "grade_changes": 3,
+    "notes_rewritten": 12
+  },
+  "new_pair_grade_distribution": {
+    "0": 34,
+    "1": 18,
+    "2": 8,
+    "CONTEXT_REQUIRED": 15
+  },
+  "full_grade_distribution": {
+    "0": 63,
+    "1": 36,
+    "2": 29,
+    "CONTEXT_REQUIRED": 28
+  },
+  "full_review_status_distribution": {
+    "AI_SECOND_PASS_VERIFIED_PENDING_USER_APPROVAL": 60,
+    "CALIBRATED_REVIEW_COMPLETED": 68,
+    "CONTEXT_REQUIRED_NOT_SCORED": 28
+  },
+  "status": "INDEPENDENT_AI_SECOND_PASS_COMPLETE_USER_ACCEPTANCE_PENDING",
+  "no_retrieval_rerun": true,
+  "no_model_inference": true,
+  "no_canonical_text_modified": true,
+  "grading_rubric": "2 directly supports the requested issue within the dialogue; 1 substantively partial; 0 no meaningful evidence; blank missing referent/argument",
+  "note": "AI performed verification; do not represent it as independent human adjudication."
+}

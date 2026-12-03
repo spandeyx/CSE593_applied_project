@@ -1,0 +1,15 @@
+# Voice output: Kokoro text-to-speech on this computer (added 2026-12-01; see README, "Voice output").
+# Install after requirements.txt, in two steps (from the repository root):
+#   1) .venv-demo/bin/python -m pip install -r apps/voice_demo_v1_0/requirements-voice.txt
+#   2) .venv-demo/bin/python -m pip install --no-deps --ignore-requires-python kokoro==0.9.4 misaki==0.9.4
+# Step 2 is separate because kokoro and misaki declare Python < 3.13. Both are pure Python and work on
+# 3.14 (tests_integration/test_real_voice.py). --no-deps leaves out misaki's optional transformer-based
+# pronunciation packages, which this demo does not use; everything else they need is listed here.
+# Exact resolved set: requirements-voice.lock.txt
+spacy==3.8.18
+phonemizer-fork==3.3.2
+espeakng-loader==0.2.4
+num2words==0.5.14
+addict==2.4.0
+loguru==0.8.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85

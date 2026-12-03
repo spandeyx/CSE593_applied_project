@@ -1,0 +1,19 @@
+{
+  "schema_version": "s1_blind_qrels_approval_v0_1",
+  "decision": "APPROVED_FOR_S1_DEVELOPMENT_EVALUATION",
+  "approval_recorded_on": "2026-11-23",
+  "approval_timezone": "America/Phoenix",
+  "approval_source": "Explicit user approval in VideoAvatar project conversation",
+  "source_filename": "blind_qrels_reviewed(2).csv",
+  "approved_file": "data/evaluation/s1/s1_blind_qrels_approved_v0_1.csv",
+  "approved_sha256": "74fece7a625015a6c152bc929391c3fe3c0f3631273626e4e6c6494ff30efdab",
+  "queries": 10,
+  "graded_query_passage_pairs": 181,
+  "relevance_grade_counts": {
+    "0": 105,
+    "1": 54,
+    "2": 22
+  },
+  "scope": "Human-approved development relevance judgments, not a held-out or corpus-exhaustive benchmark",
+  "note": "Approval does not attest measured retrieval metrics; run evaluation against exact canonical corpus and ranked retrievers."
+}

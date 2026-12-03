@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by John Bickers
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: THE SYMPOSIUM
+000009: 
+000010: By Xenophon
+000011: 
+000012: Translation by H. G. Dakyns
+000013: 
+000014: 
+000015: 
+000016: 
+000017:           Xenophon the Athenian was born 431 B.C. He was a
+000018:           pupil of Socrates. He marched with the Spartans,
+000019:           and was exiled from Athens. Sparta gave him land
+000020:           and property in Scillus, where he lived for many
+000021:           years before having to move once more, to settle
+000022:           in Corinth. He died in 354 B.C.
+000023: 
+000024:           The Symposium records the discussion of Socrates
+000025:           and company at a dinner given by Callias for the
+000026:           youth Autolycus. Dakyns believed that Plato knew
+000027:           of this work, and that it influenced him to some
+000028:           degree when he wrote his own "Symposium."
+000029: 
+000030: 
+000031: 
+000032: 
+000033:      PREPARER'S NOTE
+000034: 
+000035:      This was typed from Dakyns' series, "The Works of Xenophon," a
+000036:      four-volume set. The complete list of Xenophon's works (though
+000037:      there is doubt about some of these) is:
+000038: 
+000039:      Work                                   Number of books
+000040: 
+000041:      The Anabasis                                         7
+000042:      The Hellenica                                        7
+000043:      The Cyropaedia                                       8
+000044:      The Memorabilia                                      4
+000045:      The Symposium                                        1
+000046:      The Economist                                        1
+000047:      On Horsemanship                                      1
+000048:      The Sportsman                                        1
+000049:      The Cavalry General                                  1
+000050:      The Apology                                          1
+000051:      On Revenues                                          1
+000052:      The Hiero                                            1
+000053:      The Agesilaus                                        1
+000054:      The Polity of the Athenians and the Lacedaemonians   2
+000055: 
+000056:      Text in brackets "{}" is my transliteration of Greek text into
+000057:      English using an Oxford English Dictionary alphabet table. The
+000058:      diacritical marks have been lost.
+000059: 
+000060: 
+000061: 
+000062: 
+000063: THE SYMPOSIUM
+000064: 
+000065: or
+000066: 
+000067: The Banquet
+000068: 
+000069: 
+000070: 
+000071: I
+000072: 
+000073: For myself, (1) I hold to the opinion that not alone are the serious
+000074: transactions of "good and noble men" (2) most memorable, but that words
+000075: and deeds distinctive of their lighter moods may claim some record. (3)
+000076: In proof of which contention, I will here describe a set of incidents
+000077: within the scope of my experience. (4)
+000078: 
+000079:  (1) See Aristid. ii. foll.
+000080: 
+000081:  (2) Or, "nature's noblemen."
+000082: 
+000083:  (3) Cf. Plut. "Ages." 29 (Clough, iv. 35): "And indeed if, as Xenophon
+000084:     says, in conversation good men, even in their sports and at their
+000085:     wine, let fall many sayings that are worth preserving." See Grote,
+000086:     "Plato," ii. 228 foll. as to the sportive character of the work.
+000087: 
+000088:  (4) Or, "let me describe a scene which I was witness of." See Hug.
+000089:     "Plat. Symp." p. xv. foll.
+000090: 
+000091: The occasion was a horse-race (5) at the great Panathenaic festival. (6)
+000092: Callias, (7) the son of Hipponicus, being a friend and lover of the
+000093: boy Autolycus, (8) had brought the lad, himself the winner of the
+000094: pankration, (9) to see the spectacle.
+000095: 
+000096:  (5) See "Hipparch," ii. 1.
+000097: 
+000098:  (6) "Held towards the end of July (Hecatombaeon) every year, and with
+000099:     greater pomp every four years (the third of each Olympiad)."--Gow,
+000100:     84, 129, n.
+000101: 
+000102:  (7) Callias. Cobet, "Pros. X." p. 67 foll.; Boeckh, "P. E. A." p. 481.
+000103: 
+000104:  (8) See Cobet, op. cit. p. 54; Plut. "Lysand." 15 (Clough, iii. 120);
+000105:     Grote, "H. G." ix. 261.
+000106: 
+000107:  (9) 420 B.C., al. 421. The date is fixed by the "Autolycus" of
+000108:     Eupolis. See Athen. v. 216. For the pankration, which comprised
+000109:     wrestling and boxing, see Aristot. "Rhet." i. S. 14.
+000110: 
+000111: As soon as the horse race was over, (10) Callias proceeded to escort
+000112: Autolycus and his father, Lycon, to his house in the Piraeus, being
+000113: attended also by Niceratus. (11) But catching sight of Socrates along
+000114: with certain others (Critobulus, (12) Hermogenes, Antisthenes, and
+000115: Charmides), he bade an attendant conduct the party with Autolycus,
+000116: whilst he himself approached the group, exclaiming:
+000117: 
+000118:  (10) See A. Martin, op. cit. p. 265.
+000119: 
+000120:  (11) Niceratus. See Cobet, op. cit. 71; Boeckh, "P. E. A." 480; Plat.
+000121:     "Lach." 200 C; "Hell." II. iii. 39; Lys. xviii.; Diod. xiv. 5.
+000122: 
+000123:  (12) Critobulus, Hermogenes, Antisthenes, Charmides. See "Mem."
+000124: 
+000125: A happy chance brings me across your path, just when I am about to
+000126: entertain Autolycus and his father at a feast. The splendour of the
+000127: entertainment shall be much enhanced, I need not tell you, if my hall
+000128: (13) should happily be graced by worthies like yourselves, who have
+000129: attained to purity of soul, (14) rather than by generals and cavalry
+000130: commanders (15) and a crowd of place-hunters. (16)
+000131: 
+000132:  (13) Or, "dining-room." See Becker, "Charicles," 265.
+000133: 
+000134:  (14) See Grote, "H. G." viii. 619 foll. Cf. Plat. "Rep." 527 D;
+000135:     "Soph." 230 E.
+000136: 
+000137:  (15) Lit. Strategoi, Hipparchs.
+000138: 
+000139:  (16) Or, "petitioners for offices of state." Reading {spoudarkhiais}.
+000140: 
+000141: Whereat Socrates: When will you have done with your gibes, Callias? Why,
+000142: because you have yourself spent sums of money on Protagoras, (17) and
+000143: Gorgias, and Prodicus, and a host of others, to learn wisdom, must you
+000144: pour contempt on us poor fellows, who are but self-taught tinkers (18)
+000145: in philosophy compared with you?
+000146: 
+000147:  (17) As to Protagoras of Abdera, Gorgias of Leontini, Prodicus of
+000148:     Ceos, see Plat. "Prot." 314 C, "Rep." x. 600 C, "Apol." 19 E;
+000149:     "Anab." II. vi. 17; "Mem." II. i. 21; "Encyc. Brit." "Sophists,"
+000150:     H. Jackson.
+000151: 
+000152:  (18) Or, "hand-to-mouth cultivators of philosophy," "roturiers." Cf.
+000153:     Plat. "Rep." 565 A: "A third class who work for themselves"; Thuc.
+000154:     i. 141: "The Peloponnesians cultivate their own soil, and they
+000155:     have no wealth either public or private." Cf. "Econ." v. 4.
+000156: 
+000157: Hitherto, no doubt (retorted Callias), although I had plenty of wise
+000158: things to say, I have kept my wisdom to myself; but if only you will
+000159: honour me with your company to-day, I promise to present myself in quite
+000160: another light; you will see I am a person of no mean consideration after
+000161: all. (19)
+000162: 
+000163:  (19) Or, "I will prove to you that I am worthy of infinite respect."
+000164: 
+000165: Socrates and the others, while thanking Callias politely for the
+000166: invitation, were not disposed at first to join the dinner party; but the
+000167: annoyance of the other so to be put off was so obvious that in the end
+000168: the party were persuaded to accompany their host.
+000169: 
+000170: After an interval devoted to gymnastic exercise (and subsequent
+000171: anointing of the limbs) by some, whilst others of them took a bath, the
+000172: guests were severally presented to the master of the house.
+000173: 
+000174: Autolycus was seated next his father, as was natural, (20) while the
+000175: rest reclined on couches. Noting the scene presented, the first idea to
+000176: strike the mind of any one must certainly have been that beauty has
+000177: by nature something regal in it; and the more so, if it chance to
+000178: be combined (as now in the person of Autolycus) with modesty and
+000179: self-respect. Even as when a splendid object blazes forth at night, the
+000180: eyes of men are riveted, (21) so now the beauty of Autolycus drew on him
+000181: the gaze of all; nor was there one of those onlookers but was stirred
+000182: to his soul's depth by him who sat there. (22) Some fell into unwonted
+000183: silence, while the gestures of the rest were equally significant.
+000184: 
+000185:  (20) Al. "Autolycus found a seat beside his father, while the rest
+000186:     reclined on couches in the usual fashion." See Schneider's note.
+000187: 
+000188:  (21) Passage imitated by Max. Tyr. "Or." xxiv. 4.
+000189: 
+000190:  (22) Cf. Plat. "Charm." 154.
+000191: 
+000192: It seems the look betokening divine possession, no matter who the god,
+000193: must ever be remarkable. Only, whilst the subject of each commoner
+000194: emotion passion-whirled may be distinguished by flashings of the eye, by
+000195: terror-striking tones of voice, and by the vehement fervour of the man's
+000196: whole being, so he who is inspired by temperate and harmonious love (23)
+000197: will wear a look of kindlier welcome in his eyes; the words he utters
+000198: fall from his lips with softer intonation; and every gesture of his
+000199: bodily frame conform to what is truly frank and liberal. Such, at any
+000200: rate, the strange effects now wrought on Callias by love. He was like
+000201: one transformed, the cynosure of all initiated in the mysteries of this
+000202: divinity. (24)
+000203: 
+000204:  (23) Cf. Plat. "Rep." iii. 403 A: "Whereas true love is a love of
+000205:     beauty and order, temperate and harmonious."
+000206: 
+000207:  (24) Cf. "Econ." xxi. 12.
+000208: 
+000209: So they supped in silence, the whole company, as if an injunction had
+000210: been laid upon them by some superior power. But presently there came
+000211: a knocking on the door! Philippus the jester bade the doorkeeper (25)
+000212: announce him, with apologies for seeking a night's lodging: (26) he had
+000213: come, he said, provided with all necessaries for dining, at a friend's
+000214: expense: his attendant was much galled with carrying, nothing but an
+000215: empty bread-basket. (27) To this announcement Callias, appealing to his
+000216: guests, replied: "It would never do to begrudge the shelter of one's
+000217: roof: (28) let him come in." And as he spoke, he glanced across to where
+000218: Autolycus was seated, as if to say: "I wonder how you take the jest."
+000219: 
+000220:  (25) Lit. "him who answers the knock," "the concierge" or hall-porter.
+000221:     Cf. Theophr. "Char." xiv. 7; Aristot. "Oec." i. 6.
+000222: 
+000223:  (26) Lit. "and why he wished to put up."
+000224: 
+000225:  (27) Lit. "and being breakfastless"; cf. Theocr. i. 51. The jester's
+000226:     humour resembles Pistol's ("Merry Wives," i. 3. 23) "O base
+000227:     Hungarian wight!"
+000228: 
+000229:  (28) Or, "How say you, my friends, it would hardly do, methinks, to
+000230:     shut the door upon him." See Becker, "Charicles," p. 92.
+000231: 
+000232: Meanwhile the jester, standing at the door of the apartment where the
+000233: feast was spread, addressed the company:
+000234: 
+000235: I believe you know, sirs, that being a jester by profession, it is my
+000236: business to make jokes. I am all the readier, therefore, to present
+000237: myself, feeling convinced it is a better joke to come to dinner thus
+000238: unbidden than by solemn invitation.
+000239: 
+000240: Be seated, (29) then (replied the host). The company are fully fed on
+000241: serious thoughts, you see, if somewhat starved of food for laughter.
+000242: 
+000243:  (29) Lit. "Pray, find a couch then."
+000244: 
+000245: The feast proceeded; and, if only to discharge the duty laid upon him at
+000246: a dinner-party, Philippus must try at once to perpetrate a jest. Failing
+000247: to stir a smile, poor fellow, he made no secret of his perturbation.
+000248: Presently he tried again; and for the second time the joke fell flat.
+000249: Whereat he paused abruptly in the middle of the course, and muffling up
+000250: his face, fell prostrate on the couch.
+000251: 
+000252: Then Callias: What ails you, sirrah? Have you the cramp? the toothache?
+000253: what?
+000254: 
+000255: To which the other heaving a deep groan: Yes, Callias, an atrocious
+000256: ache; since laughter has died out among mankind, my whole estate is
+000257: bankrupt. (30) In old days I would be asked to dinner to amuse the
+000258: company with jests. (31) Now all is changed, and who will be at pains to
+000259: ask me out to dinner any more? I might as well pretend to be immortal
+000260: as to be serious. Nor will any one invite me in hopes of reclining at
+000261: my board in his turn. Everyone knows so serious a thing as dinner in my
+000262: house was never heard of; it's against the rules--the more's the pity.
+000263: 
+000264:  (30) Cf. "Cyrop." VI. i. 3; Plat. "Laws," 677 C.
+000265: 
+000266:  (31) Lit. "by the laughter which I stirred in them."
+000267: 
+000268: And as he spoke he blew his nose and snuffled, uttering the while so
+000269: truly dolorous a moan (32) that everybody fell to soothing him. "They
+000270: would all laugh again another day," they said, and so implored him
+000271: to have done and eat his dinner; till Critobulus could not stand his
+000272: lamentation longer, but broke into a peal of laughter. The welcome sound
+000273: sufficed. The sufferer unveiled his face, and thus addressed his inner
+000274: self: (33) "Be of good cheer, my soul, there are many battles (34) yet
+000275: in store for us," and so he fell to discussing the viands once again.
+000276: 
+000277:  (32) Philippus would seem to have anticipated Mr. Woodward; see
+000278:     Prologue to "She Stoops to Conquer":
+000279: 
+000280: Pray, would you know the reason I'm crying? The Comic Muse long sick is
+000281: now a-dying! And if she goes...
+000282: 
+000283: 
+000284:  (33) Cf. "Cyrop." I. iv. 13; Eur. "Med." 1056, 1242; Aristoph. "Ach."
+000285:     357, 480.
+000286: 
+000287:  (34) Or add, "ere we have expended our last shot." Philippus puns on
+000288:     the double sense of {sumbolai}. Cf. Aristoph. "Ach." 1210, where
+000289:     Lamachus groans {talas ego xumboles bareias}, and Dicaeopolis
+000290:     replies {tois Khousi gar tis xumbolas epratteto}.
+000291: 
+000292: Lam. 'Twas at the final charge; I'd paid before
+000293:    A number of the rogues; at least a score.
+000294: 
+000295: Dic. It was a most expensive charge you bore:
+000296:    Poor Lamachus! he was forced to pay the score.
+000297: 
+000298: H. Frere.
+000299: 
+000300: 
+000301: 
+000302: II
+000303: 
+000304: Now the tables were removed, and in due order they had poured out the
+000305: libation, and had sung the hymn. (1) To promote the revelry, there
+000306: entered now a Syracusan, with a trio of assistants: the first, a
+000307: flute-girl, perfect in her art; and next, a dancing-girl, skilled to
+000308: perform all kinds of wonders; lastly, in the bloom of beauty, a boy,
+000309: who played the harp and danced with infinite grace. This Syracusan went
+000310: about exhibiting his troupe, whose wonderful performance was a source of
+000311: income to him.
+000312: 
+000313:  (1) See Plat. "Symp." 176 A; Athen. ix. 408.
+000314: 
+000315: After the girl had played to them upon the flute, and then the boy in
+000316: turn upon the harp, and both performers, as it would appear, had set the
+000317: hearts of every one rejoicing, Socrates turned to Callias:
+000318: 
+000319: A feast, upon my word, O princeliest entertainer! (2) Was it not enough
+000320: to set before your guests a faultless dinner, but you must feast our
+000321: eyes and ears on sights and sounds the most delicious?
+000322: 
+000323:  (2) Lit. "in consummate style."
+000324: 
+000325: To which the host: And that reminds me, a supply of unguents might not
+000326: be amiss; (3) what say you? Shall we feast on perfumes also? (4)
+000327: 
+000328:  (3) Lit. "suppose I tell the servant to bring in some perfumes, so
+000329:     that we may further feast on fragrance..." Cf. Theophr. "Char."
+000330:     vii. 6 (Jebb ad loc.)
+000331: 
+000332:  (4) See Athen. xv. 686.
+000333: 
+000334: No, I protest (the other answered). Scents resemble clothes. One dress
+000335: is beautiful on man and one on woman; and so with fragrance: what
+000336: becomes the woman, ill becomes the man. Did ever man anoint himself with
+000337: oil of myrrh to please his fellow? Women, and especially young women
+000338: (like our two friends' brides, Niceratus' and Critobulus'), need no
+000339: perfume, being but compounds themselves of fragrance. (5) No, sweeter
+000340: than any perfume else to women is good olive-oil, suggestive of the
+000341: training-school: (6) sweet if present, and when absent longed for. And
+000342: why? Distinctions vanish with the use of perfumes. The freeman and the
+000343: slave have forthwith both alike one odour. But the scents derived from
+000344: toils--those toils which every free man loves (7)--need customary habit
+000345: first, and time's distillery, if they are to be sweet with freedom's
+000346: breath, at last. (8)
+000347: 
+000348:  (5) Cf. Solomon's Song, iv. 10: "How fair is thy love, my sister, my
+000349:     spouse! how much better is thy love than wine! and the smell of
+000350:     thine ointments than all spices!"
+000351: 
+000352:  (6) Lit. "the gymnasium."
+000353: 
+000354:  (7) Cf. Aristoph. "Clouds," 1002 foll. See J. A. Symonds, "The Greek
+000355:     Poets," 1st s., p. 281.
+000356: 
+000357:  (8) See "Mem." III. x. 5; "Cyrop." VIII. i. 43.
+000358: 
+000359: Here Lycon interposed: That may be well enough for youths, but what
+000360: shall we do whose gymnastic days are over? What fragrance is left for
+000361: us?
+000362: 
+000363: Soc. Why, that of true nobility, of course.
+000364: 
+000365: Lyc. And whence shall a man obtain this chrism?
+000366: 
+000367: Soc. Not from those that sell perfumes and unguents, in good sooth.
+000368: 
+000369: Lyc. But whence, then?
+000370: 
+000371: Soc. Theognis has told us:
+000372: 
+000373:     From the good thou shalt learn good things, but if with the evil
+000374:     Thou holdest converse, thou shalt lose the wit that is in thee. (9)
+000375: 
+000376:  (9) Theog. 35 foll. See "Mem." I. ii. 20; Plat. "Men." 95 D.
+000377: 
+000378: Lyc. (turning to his son). Do you hear that, my son?
+000379: 
+000380: That he does (Socrates answered for the boy), and he puts the precept
+000381: into practice also; to judge, at any rate, from his behaviour. When he
+000382: had set his heart on carrying off the palm of victory in the pankration,
+000383: he took you into his counsel; (10) and will again take counsel to
+000384: discover the fittest friend to aid him in his high endeavour, (11) and
+000385: with this friend associate.
+000386: 
+000387:  (10) It looks as if something had been lost intimating that Autolycus
+000388:     would have need of some one to instruct him in spiritual things.
+000389:     For attempts to fill up the lacuna see Schenkl.
+000390: 
+000391:  (11) Or, "these high pursuits."
+000392: 
+000393: Thereupon several of the company exclaimed at once. "Where will he find
+000394: a teacher to instruct him in that wisdom?" one inquired. "Why, it is not
+000395: to be taught!" exclaimed another; to which a third rejoined: "Why should
+000396: it not be learnt as well as other things?" (12)
+000397: 
+000398:  (12) Cf. for the question {ei arete didakton}, "Mem." I. ii. 19; IV.
+000399:     i; "Cyrop." III. i. 17; III. iii. 53.
+000400: 
+000401: Then Socrates: The question would seem at any rate to be debatable.
+000402: Suppose we defer it till another time, and for the present not interrupt
+000403: the programme of proceedings. I see, the dancing-girl is standing ready;
+000404: they are handing her some hoops.
+000405: 
+000406: And at the instant her fellow with the flute commenced a tune to keep
+000407: her company, whilst some one posted at her side kept handing her the
+000408: hoops till she had twelve in all. With these in her hands she fell
+000409: to dancing, and the while she danced she flung the hoops into the
+000410: air--overhead she sent them twirling--judging the height they must be
+000411: thrown to catch them, as they fell, in perfect time. (13)
+000412: 
+000413:  (13) "In time with the music and the measure of the dance."
+000414: 
+000415: Then Socrates: The girl's performance is one proof among a host of
+000416: others, sirs, that woman's nature is nowise inferior to man's. All she
+000417: wants is strength and judgment; (14) and that should be an encouragement
+000418: to those of you who have wives, to teach them whatever you would have
+000419: them know as your associates. (15)
+000420: 
+000421:  (14) Reading, as vulg. {gnomes de kai iskhuos deitai}; al. continuing
+000422:     {ouden} from the first half of the sentence, transl. "she has no
+000423:     lack of either judgment or physical strength." Lange conj. {romes}
+000424:     for {gnomes}, "all she needs is force and strength of body." See
+000425:     Newman, op. cit. i. 419.
+000426: 
+000427:  (15) Lit. "so that, if any of you has a wife, he may well take heart
+000428:     and teach her whatever he would wish her to know in dealing with
+000429:     her." Cf. "N. A." i. 17.
+000430: 
+000431: Antisthenes rejoined: If that is your conclusion, Socrates, why do you
+000432: not tutor your own wife, Xanthippe, (16) instead of letting her (17)
+000433: remain, of all the wives that are, indeed that ever will be, I imagine,
+000434: the most shrewish?
+000435: 
+000436:  (16) See Cobet, "Pros. Xen." p. 56; "Mem." II. ii. 1; Aul. Gell. "N.
+000437:     A." i. 17.
+000438: 
+000439:  (17) Lit. "dealing with her," "finding in her"; {khro} corresponding
+000440:     to {khresthai} in Socrates' remarks.
+000441: 
+000442: Well now, I will tell you (he answered). I follow the example of
+000443: the rider who wishes to become an expert horseman: "None of your
+000444: soft-mouthed, docile animals for me," he says; "the horse for me to own
+000445: must show some spirit": (18) in the belief, no doubt, if he can manage
+000446: such an animal, it will be easy enough to deal with every other horse
+000447: besides. And that is just my case. I wish to deal with human beings, to
+000448: associate with man in general; hence my choice of wife. (19) I know full
+000449: well, if I can tolerate her spirit, I can with ease attach myself to
+000450: every human being else.
+000451: 
+000452:  (18) Lit. "Because I see the man who aims at skill in horsemanship
+000453:     does not care to own a soft-mouthed, docile animal, but some
+000454:     restive, fiery creature."
+000455: 
+000456:  (19) Lit. "being anxious to have intercourse with all mankind, to deal
+000457:     with every sort of human being, I possess my wife."
+000458: 
+000459: A well-aimed argument, not wide of the mark by any means! (20) the
+000460: company were thinking.
+000461: 
+000462:  (20) Cf. Plat. "Theaet." 179 C.
+000463: 
+000464: Hereupon a large hoop studded with a bristling row of upright swords
+000465: (21) was introduced; and into the centre of this ring of knives and
+000466: out of it again the girl threw somersaults backwards, forwards, several
+000467: times, till the spectators were in terror of some accident; but with the
+000468: utmost coolness and without mishap the girl completed her performance.
+000469: 
+000470:  (21) See Becker, "Char." p. 101. Cf. Plat. "Symp." 190; "Euthyd." 294.
+000471: 
+000472: Here Socrates, appealing to Antisthenes: None of the present company,
+000473: I take it, who have watched this spectacle will ever again deny that
+000474: courage can be taught, (22) when the girl there, woman should she be,
+000475: rushes so boldly into the midst of swords.
+000476: 
+000477:  (22) Cf. "Mem." III. ix. 1.
+000478: 
+000479: He, thus challenged, answered: No; and what our friend, the Syracusan
+000480: here, should do is to exhibit his dancing-girl to the state. (23) Let
+000481: him tell the authorities he is prepared, for a consideration, to give
+000482: the whole Athenian people courage to face the hostile lances at close
+000483: quarters.
+000484: 
+000485:  (23) Or, "to the city," i.e. of Athens.
+000486: 
+000487: Whereat the jester: An excellent idea, upon my word; and when it
+000488: happens, may I be there to see that mighty orator (24) Peisander
+000489: learning to throw somersaults (25) into swords; since incapacity to
+000490: look a row of lances in the face at present makes him shy of military
+000491: service. (26)
+000492: 
+000493:  (24) Or, "tribune of the people." Cf. Plat. "Gorg." 520 B; "Laws," 908
+000494:     D.
+000495: 
+000496:  (25) Or, "learning to go head over heels into swords."
+000497: 
+000498:  (26) For Peisander see Cobet, "Pros. Xen." p. 46 foll. A thoroughgoing
+000499:     oligarch (Thuc. viii. 90), he was the occasion of much mirth to
+000500:     the comic writers (so Grote, "H. G." viii. 12). See re his "want

@@ -1,0 +1,15 @@
+{
+  "package_version": "S1_FINAL_LIVE_PHILOSOPHICAL_REVIEW_V0_1",
+  "status": "BLOCKED_SEMANTIC_FIDELITY_AND_INCOMPLETE_GENERATION",
+  "source_files": {
+    "trace_sha256": "8902eb00aceeb63bbb5996fcebe552d9285a7d550f7ef71c1e204951698ba164",
+    "review_csv_sha256": "899d7e9583c273d99aab45192ecdf5a8be6217cbffba3a0e75ff77fda4ff6f41"
+  },
+  "outputs": {
+    "s1_final_gate_live_audit_v0_2_AI_ADJUDICATED_v0_1.csv": "1fbaca2d6a2eb4cabc849da3a458cbd77bc5f25a45bcd343c7d7b34d4340a350",
+    "s1_final_gate_atomic_claim_support_v0_1.csv": "376841318ecf161748ae66ba2602038455b9c14973c2eb93f8a83dc5be69f4c3",
+    "S1_FINAL_LIVE_PHILOSOPHICAL_AUDIT_V0_1.json": "3686638e6f931357e17a119f99d4c7da377f17b0ea4b393430259f499f8e4b7e",
+    "S1_FINAL_S1_FREEZE_READINESS_DECISION_V0_1.md": "d901e4210603465c70b864fab7e2ad995790c85bc6e4dd33448610f582c75edb",
+    "s1_final_gate_uploaded_input_fingerprints_v0_1.json": "d596ed7f0679c8981a13478e58a1f962eaf240f396cbe2262eeaa22d354d13e0"
+  }
+}

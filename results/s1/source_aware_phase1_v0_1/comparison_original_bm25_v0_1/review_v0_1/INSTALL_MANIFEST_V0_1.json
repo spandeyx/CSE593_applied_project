@@ -1,0 +1,33 @@
+{
+  "release": "S1_ORIGINAL_BM25_NEW_PAIR_AI_REVIEW_V0_1",
+  "status": "AI_ASSISTED_PRELIMINARY_NOT_HUMAN_APPROVED",
+  "no_retrieval_rerun": true,
+  "no_original_artifacts_modified": true,
+  "files": [
+    {
+      "path": "results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_1/original_expanded_bm25_NEW_PAIRS_AI_REVIEWED_v0_1.csv",
+      "bytes": 57966,
+      "sha256": "7fb422986a894c9143767e084b732c51317ddd27672a970578eef8b44d10ff1d"
+    },
+    {
+      "path": "results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_1/original_expanded_bm25_top4_AI_REVIEWED_v0_1.csv",
+      "bytes": 114472,
+      "sha256": "ef31850db3913796703e8b681e726010d7ad6c6b04b04bfee909c16d2690321c"
+    },
+    {
+      "path": "results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_1/original_expanded_bm25_NEW_PAIRS_REVIEW_AUDIT_v0_1.json",
+      "bytes": 1589,
+      "sha256": "924970bac89f8c292eb5340e2b8eeffd799d69c83a54b9033a4c99ce7ceff989"
+    },
+    {
+      "path": "results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_1/original_expanded_bm25_REVIEW_PROTOCOL_AND_FINDINGS_v0_1.md",
+      "bytes": 4116,
+      "sha256": "492d639c3bf77534a90c3e7422355ad7a7a4950f7c81817d394186fbf7976213"
+    },
+    {
+      "path": "results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_1/INSTALL_AND_NEXT_STEPS_v0_1.md",
+      "bytes": 1821,
+      "sha256": "fb76def46dcaa0bc9c1cfcc5a2ca586135c7d4df3ca93481079ba0089b4e8b5a"
+    }
+  ]
+}

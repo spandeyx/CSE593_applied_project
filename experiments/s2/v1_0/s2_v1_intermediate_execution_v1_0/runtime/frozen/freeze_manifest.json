@@ -1,0 +1,90 @@
+{
+  "compiler_sha256": "0572c843291cd188b41108a028ec7bb856e4335191f562dfecd5938e24424eaa",
+  "counts": {
+    "development": 25,
+    "train": 153
+  },
+  "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+  "development_protocol_sha256": "d2ac2d9695dba942c24c749ffccf0f128c79dc38ae5d189c677c957fe76867bc",
+  "development_reviewer_instructions_sha256": "ec1a2d0d1da2a7f72222307271624006c17e2b60dba0c16908d5846f9a5c2239",
+  "development_scoring_code_sha256": "68bc230990091cc5da6210ae4aff489167effaf4333b5523716dc50d488ef0b2",
+  "eligible_manifest_sha256": "84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4",
+  "files": {
+    "config.json": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "development.jsonl": "e849d252e397f351f9e52ba3684b6c7e1e1d94e494c9b4fdb2abce7f12469c61",
+    "development_prompts.jsonl": "5bd77c05a10759f8c0dbb9871994e7a45a24ec0dedf5b7edbb5446714234dcf3",
+    "eligible_manifest.jsonl": "84178556580b5abacfaa1d64cc4bc8f79cefe3c435fbd198f536d10c22e2c3f4",
+    "matched_no_rag_prompt.txt": "93109b0ffcf68906adc47acdac824d1ecac6b0f5574967f0022adf0a1beff0b6",
+    "owner_approval.json": "8e6814ca358e1657b5d617f532dd1fb8bc32914735f2176e4d6cc5b5581708df",
+    "public_manifest_v1.json": "51477e76474e26e8e8aed8ab2b367321cc2efd9bf0e6dc6139232e651dd21e28",
+    "public_training_exclusions_v1.json": "42c44ddc07311f7a5516df3b4a29db572c964fce917f7c2023008388996a7996",
+    "train.jsonl": "cefceaf707d18880dd73e6e705b260db52e599e26d04909e95688f2f4979369a"
+  },
+  "implementation_hashes": {
+    "common.py": "77e4e18a36daa7448ae74c1dedc5d82fc6b4a9938dd7dd41253721aa9000b0ad",
+    "development_inference.py": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "local_snapshot_v0_5_1.py": "3e899624e934cc4793f52d572f99e1362748ce0c9abdda1d16ee0cd492a2d552",
+    "train_qlora.py": "5db6e0e05d9a63b8adc6a55e2ad773fa6c38b2566f0b6b7765f67efd42b88332"
+  },
+  "ledger_sha256": "cb963d06cae68c58e783073d46aff357275b1b583c44e0fcdc786fb4e85bc982",
+  "limitations": [
+    "AI-assisted semantic and private screening decisions; no independent human annotation",
+    "No private evaluator material read",
+    "Declared families and known source spans do not prove semantic independence",
+    "All eight error-history examples withheld"
+  ],
+  "screening_counts": {
+    "BLOCK": 116,
+    "HOLD": 49,
+    "PASS": 178
+  },
+  "screening_receipts": [
+    {
+      "count": 91,
+      "package": "s2_v1_pilot_private_screen_91.zip",
+      "payload_sha256": "b65e4be256a552a601f5ba7c9d693d87b69d06b6f1a024e7a3e44479f5b4465d",
+      "result_sha256": "0fa02bb07ceb6202e11c996494d43238f1e74680bdd74dd2226110cff2004b2e"
+    },
+    {
+      "count": 22,
+      "package": "s2_v1_pilot_private_screen_22.zip",
+      "payload_sha256": "6a55a47fcd3beb6d4f6ff1f8250ec183fe4fbcd4a87de1c11460fa6892a6ead2",
+      "result_sha256": "40a21fe322ddee582b5f3684032659f8dbb685848c7b38f64485a94b38a99c0f"
+    },
+    {
+      "count": 74,
+      "package": "s2_v1_expansion01_private_screen_74.zip",
+      "payload_sha256": "90359f127cc659ad6b511383528ddb37553b916d1e29543419563b6a25f8de75",
+      "result_sha256": "819695e0286cb1ebb9e7c2657400119ca1fe47e77ba5f06d4c01dad6293345a9"
+    },
+    {
+      "count": 8,
+      "package": "s2_v1_expansion01_revision_private_screen_8.zip",
+      "payload_sha256": "cf1b0397e26419e662c61621df3a405d7bae1a8e3c333c13f3b8c3e3901f9268",
+      "result_sha256": "fa5a7c5ad72f0ac13064fb2775f1a7c9657f774e3b7442c7fd9baa19e786952a"
+    },
+    {
+      "count": 140,
+      "package": "s2_v1_expansion02_private_screen_140.zip",
+      "payload_sha256": "1f49ed2580a2fc541ec24a6ffc73e5accdb1336946ef9d06241acaf16c375595",
+      "result_sha256": "ed48aca68906be213a1227a837646372c3fe2d0704fa5f7bf98c20c7d9879283"
+    },
+    {
+      "count": 8,
+      "package": "s2_v1_expansion02_revision_private_screen_8.zip",
+      "payload_sha256": "ab272768e5f984f978d1b09a8430a91a2c3a717ecc1f92b6526a6f54649b6cc3",
+      "result_sha256": "53010a028b100119618870fb3fdc64c5b24227e3b0556202996bdf38d23a5a22"
+    }
+  ],
+  "source_hashes": {
+    "plato_charmides_jowett_gutenberg_1580": "da245302e6a22c58fd3a35f3b56d2fec3be5d01895fa01514ae54a291581407c",
+    "plato_euthyphro_jowett_gutenberg_1642": "311dbc441e8f7b61e0c3e23ea33509d990056fc61685e55c111f5c3bee9a422b",
+    "plato_gorgias_jowett_gutenberg_1672": "1420d30fce8ad1cce76495733650663e7190c68083eb7a3f0730f1597525cee1",
+    "plato_laches_jowett_gutenberg_1584": "741a77ec6e9848cfd097d65b2c5fac2c15d16e2005710a33737fcb181b17b683",
+    "plato_lysis_jowett_gutenberg_1579": "492c045c34f16fd11461d354548ba168a053901338a8d75377fb3705499cedc3",
+    "plato_meno_jowett_gutenberg_1643": "145e089ed95bfeb1814c50b2edf14ac202e4c386742e6be2239aac0d55a1cb4e",
+    "plato_protagoras_jowett_gutenberg_1591": "e68cac487c08696b315f175ccac4b2e461d857cd613df357ada3e93ac791d353"
+  },
+  "source_references_verified": 59,
+  "status": "FROZEN_PROJECT_OWNER_APPROVED_INTERMEDIATE_S2_V1"
+}

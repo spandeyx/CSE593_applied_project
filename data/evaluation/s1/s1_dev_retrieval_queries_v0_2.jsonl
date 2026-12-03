@@ -1,0 +1,10 @@
+{"id":"dev_r01","query":"Does Nicias distinguish fearlessness from courage, or does he equate them?","intent":"speaker attribution and contrasting concepts"}
+{"id":"dev_r02","query":"Does Socrates treat courage as a quality common to different kinds of courageous acts?","intent":"definitional inquiry"}
+{"id":"dev_r03","query":"In Euthyphro, how does Socrates test whether piety is loved by the gods because it is pious?","intent":"question versus endorsement"}
+{"id":"dev_r04","query":"How does Socrates distinguish persuasion producing belief from the kind that provides knowledge?","intent":"rhetoric and knowledge distinction"}
+{"id":"dev_r05","query":"Does Meno ask whether virtue can be taught, and does Socrates claim to know the answer?","intent":"uncertainty and attribution"}
+{"id":"dev_r06","query":"In Crito, how does Socrates distinguish public opinion from reasoned advice about doing wrong?","intent":"majority versus expertise"}
+{"id":"dev_r07","query":"What does Socrates say in Apology about the limits of his wisdom and knowledge?","intent":"wisdom and epistemic humility"}
+{"id":"dev_r08","query":"How does a definition of courage as endurance get challenged in Laches?","intent":"competing definitions and objection"}
+{"id":"dev_r09","query":"What does Socrates ask about the relation between injustice and harm in Gorgias?","intent":"question and thesis distinction"}
+{"id":"dev_r10","query":"Is courage presented as wisdom or knowledge in Protagoras, and whose claim is it?","intent":"attribution and knowledge relationship"}

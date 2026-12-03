@@ -1,0 +1,12 @@
+{
+  "expected_source_plan_sha256": "7f1749b2f9385f1a99a76310741d4aef22d536971c22f124da8ca07147f79f07",
+  "files": {
+    "docs/s2/S2_EXACT_SPAN_CANDIDATES_V0_2_RUNBOOK.md": "374cf48c032048520aed124d6e223c63892f51a394553ee3f4abc7879bf5c34b",
+    "src/data/s2_build_evidence_candidates_v0_2.py": "1f8e2840920cecd7958bb0fdcba0e96fca749d772f62bc4a499d097d673d1d46",
+    "tests/test_s2_build_evidence_candidates_v0_2.py": "dabb78ae3401bd403361fd44ce57d72fa557713c0e83795f955fa7d8b47d5768"
+  },
+  "package": "videoavatar_s2_exact_span_candidate_builder_v0_2",
+  "scope": "additive S2 evidence candidates, unreviewed only",
+  "synthetic_tests": "8 PASS",
+  "upstream_preflight_status": "PREFLIGHT_COMPLETE_NOT_TRAINING_APPROVAL"
+}

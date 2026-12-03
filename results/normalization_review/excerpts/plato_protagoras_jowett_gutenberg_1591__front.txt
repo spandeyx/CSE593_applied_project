@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: PROTAGORAS
+000009: 
+000010: By Plato
+000011: 
+000012: 
+000013: Translated by Benjamin Jowett
+000014: 
+000015: 
+000016: 
+000017: 
+000018: INTRODUCTION.
+000019: 
+000020: The Protagoras, like several of the Dialogues of Plato, is put into the
+000021: mouth of Socrates, who describes a conversation which had taken place
+000022: between himself and the great Sophist at the house of Callias--'the
+000023: man who had spent more upon the Sophists than all the rest of the
+000024: world'--and in which the learned Hippias and the grammarian Prodicus had
+000025: also shared, as well as Alcibiades and Critias, both of whom said a
+000026: few words--in the presence of a distinguished company consisting of
+000027: disciples of Protagoras and of leading Athenians belonging to the
+000028: Socratic circle. The dialogue commences with a request on the part of
+000029: Hippocrates that Socrates would introduce him to the celebrated teacher.
+000030: He has come before the dawn had risen--so fervid is his zeal. Socrates
+000031: moderates his excitement and advises him to find out 'what Protagoras
+000032: will make of him,' before he becomes his pupil.
+000033: 
+000034: They go together to the house of Callias; and Socrates, after explaining
+000035: the purpose of their visit to Protagoras, asks the question, 'What he
+000036: will make of Hippocrates.' Protagoras answers, 'That he will make him
+000037: a better and a wiser man.' 'But in what will he be better?'--Socrates
+000038: desires to have a more precise answer. Protagoras replies, 'That he will
+000039: teach him prudence in affairs private and public; in short, the science
+000040: or knowledge of human life.'
+000041: 
+000042: This, as Socrates admits, is a noble profession; but he is or rather
+000043: would have been doubtful, whether such knowledge can be taught, if
+000044: Protagoras had not assured him of the fact, for two reasons: (1) Because
+000045: the Athenian people, who recognize in their assemblies the distinction
+000046: between the skilled and the unskilled in the arts, do not distinguish
+000047: between the trained politician and the untrained; (2) Because the wisest
+000048: and best Athenian citizens do not teach their sons political virtue.
+000049: Will Protagoras answer these objections?
+000050: 
+000051: Protagoras explains his views in the form of an apologue, in which,
+000052: after Prometheus had given men the arts, Zeus is represented as sending
+000053: Hermes to them, bearing with him Justice and Reverence. These are not,
+000054: like the arts, to be imparted to a few only, but all men are to
+000055: be partakers of them. Therefore the Athenian people are right in
+000056: distinguishing between the skilled and unskilled in the arts, and not
+000057: between skilled and unskilled politicians. (1) For all men have the
+000058: political virtues to a certain degree, and are obliged to say that
+000059: they have them, whether they have them or not. A man would be thought
+000060: a madman who professed an art which he did not know; but he would be
+000061: equally thought a madman if he did not profess a virtue which he had
+000062: not. (2) And that the political virtues can be taught and acquired, in
+000063: the opinion of the Athenians, is proved by the fact that they punish
+000064: evil-doers, with a view to prevention, of course--mere retribution is
+000065: for beasts, and not for men. (3) Again, would parents who teach her sons
+000066: lesser matters leave them ignorant of the common duty of citizens? To
+000067: the doubt of Socrates the best answer is the fact, that the education
+000068: of youth in virtue begins almost as soon as they can speak, and is
+000069: continued by the state when they pass out of the parental control. (4)
+000070: Nor need we wonder that wise and good fathers sometimes have foolish and
+000071: worthless sons. Virtue, as we were saying, is not the private possession
+000072: of any man, but is shared by all, only however to the extent of which
+000073: each individual is by nature capable. And, as a matter of fact, even the
+000074: worst of civilized mankind will appear virtuous and just, if we compare
+000075: them with savages. (5) The error of Socrates lies in supposing that
+000076: there are no teachers of virtue, whereas all men are teachers in a
+000077: degree. Some, like Protagoras, are better than others, and with this
+000078: result we ought to be satisfied.
+000079: 
+000080: Socrates is highly delighted with the explanation of Protagoras. But he
+000081: has still a doubt lingering in his mind. Protagoras has spoken of the
+000082: virtues: are they many, or one? are they parts of a whole, or different
+000083: names of the same thing? Protagoras replies that they are parts, like
+000084: the parts of a face, which have their several functions, and no one part
+000085: is like any other part. This admission, which has been somewhat hastily
+000086: made, is now taken up and cross-examined by Socrates:--
+000087: 
+000088: 'Is justice just, and is holiness holy? And are justice and holiness
+000089: opposed to one another?'--'Then justice is unholy.' Protagoras would
+000090: rather say that justice is different from holiness, and yet in a certain
+000091: point of view nearly the same. He does not, however, escape in this way
+000092: from the cunning of Socrates, who inveigles him into an admission that
+000093: everything has but one opposite. Folly, for example, is opposed
+000094: to wisdom; and folly is also opposed to temperance; and therefore
+000095: temperance and wisdom are the same. And holiness has been already
+000096: admitted to be nearly the same as justice. Temperance, therefore, has
+000097: now to be compared with justice.
+000098: 
+000099: Protagoras, whose temper begins to get a little ruffled at the process
+000100: to which he has been subjected, is aware that he will soon be compelled
+000101: by the dialectics of Socrates to admit that the temperate is the just.
+000102: He therefore defends himself with his favourite weapon; that is to say,
+000103: he makes a long speech not much to the point, which elicits the applause
+000104: of the audience.
+000105: 
+000106: Here occurs a sort of interlude, which commences with a declaration on
+000107: the part of Socrates that he cannot follow a long speech, and therefore
+000108: he must beg Protagoras to speak shorter. As Protagoras declines to
+000109: accommodate him, he rises to depart, but is detained by Callias, who
+000110: thinks him unreasonable in not allowing Protagoras the liberty which he
+000111: takes himself of speaking as he likes. But Alcibiades answers that the
+000112: two cases are not parallel. For Socrates admits his inability to speak
+000113: long; will Protagoras in like manner acknowledge his inability to speak
+000114: short?
+000115: 
+000116: Counsels of moderation are urged first in a few words by Critias, and
+000117: then by Prodicus in balanced and sententious language: and Hippias
+000118: proposes an umpire. But who is to be the umpire? rejoins Socrates; he
+000119: would rather suggest as a compromise that Protagoras shall ask and he
+000120: will answer, and that when Protagoras is tired of asking he himself will
+000121: ask and Protagoras shall answer. To this the latter yields a reluctant
+000122: assent.
+000123: 
+000124: Protagoras selects as his thesis a poem of Simonides of Ceos, in which
+000125: he professes to find a contradiction. First the poet says,
+000126: 
+000127:      'Hard is it to become good,'
+000128: 
+000129: and then reproaches Pittacus for having said, 'Hard is it to be good.'
+000130: How is this to be reconciled? Socrates, who is familiar with the poem,
+000131: is embarrassed at first, and invokes the aid of Prodicus, the countryman
+000132: of Simonides, but apparently only with the intention of flattering him
+000133: into absurdities. First a distinction is drawn between (Greek) to be,
+000134: and (Greek) to become: to become good is difficult; to be good is easy.
+000135: Then the word difficult or hard is explained to mean 'evil' in the Cean
+000136: dialect. To all this Prodicus assents; but when Protagoras reclaims,
+000137: Socrates slily withdraws Prodicus from the fray, under the pretence that
+000138: his assent was only intended to test the wits of his adversary. He then
+000139: proceeds to give another and more elaborate explanation of the whole
+000140: passage. The explanation is as follows:--
+000141: 
+000142: The Lacedaemonians are great philosophers (although this is a fact which
+000143: is not generally known); and the soul of their philosophy is brevity,
+000144: which was also the style of primitive antiquity and of the seven sages.
+000145: Now Pittacus had a saying, 'Hard is it to be good:' and Simonides, who
+000146: was jealous of the fame of this saying, wrote a poem which was designed
+000147: to controvert it. No, says he, Pittacus; not 'hard to be good,' but
+000148: 'hard to become good.' Socrates proceeds to argue in a highly impressive
+000149: manner that the whole composition is intended as an attack upon
+000150: Pittacus. This, though manifestly absurd, is accepted by the company,
+000151: and meets with the special approval of Hippias, who has however a
+000152: favourite interpretation of his own, which he is requested by Alcibiades
+000153: to defer.
+000154: 
+000155: The argument is now resumed, not without some disdainful remarks of
+000156: Socrates on the practice of introducing the poets, who ought not to be
+000157: allowed, any more than flute-girls, to come into good society. Men's
+000158: own thoughts should supply them with the materials for discussion. A few
+000159: soothing flatteries are addressed to Protagoras by Callias and Socrates,
+000160: and then the old question is repeated, 'Whether the virtues are one or
+000161: many?' To which Protagoras is now disposed to reply, that four out of
+000162: the five virtues are in some degree similar; but he still contends that
+000163: the fifth, courage, is unlike the rest. Socrates proceeds to undermine
+000164: the last stronghold of the adversary, first obtaining from him the
+000165: admission that all virtue is in the highest degree good:--
+000166: 
+000167: The courageous are the confident; and the confident are those who know
+000168: their business or profession: those who have no such knowledge and
+000169: are still confident are madmen. This is admitted. Then, says Socrates,
+000170: courage is knowledge--an inference which Protagoras evades by drawing a
+000171: futile distinction between the courageous and the confident in a fluent
+000172: speech.
+000173: 
+000174: Socrates renews the attack from another side: he would like to
+000175: know whether pleasure is not the only good, and pain the only evil?
+000176: Protagoras seems to doubt the morality or propriety of assenting to
+000177: this; he would rather say that 'some pleasures are good, some pains are
+000178: evil,' which is also the opinion of the generality of mankind. What
+000179: does he think of knowledge? Does he agree with the common opinion that
+000180: knowledge is overcome by passion? or does he hold that knowledge is
+000181: power? Protagoras agrees that knowledge is certainly a governing power.
+000182: 
+000183: This, however, is not the doctrine of men in general, who maintain that
+000184: many who know what is best, act contrary to their knowledge under the
+000185: influence of pleasure. But this opposition of good and evil is really
+000186: the opposition of a greater or lesser amount of pleasure. Pleasures are
+000187: evils because they end in pain, and pains are goods because they end in
+000188: pleasures. Thus pleasure is seen to be the only good; and the only evil
+000189: is the preference of the lesser pleasure to the greater. But then comes
+000190: in the illusion of distance. Some art of mensuration is required in
+000191: order to show us pleasures and pains in their true proportion. This art
+000192: of mensuration is a kind of knowledge, and knowledge is thus proved
+000193: once more to be the governing principle of human life, and ignorance the
+000194: origin of all evil: for no one prefers the less pleasure to the greater,
+000195: or the greater pain to the less, except from ignorance. The argument
+000196: is drawn out in an imaginary 'dialogue within a dialogue,' conducted by
+000197: Socrates and Protagoras on the one part, and the rest of the world
+000198: on the other. Hippias and Prodicus, as well as Protagoras, admit the
+000199: soundness of the conclusion.
+000200: 
+000201: Socrates then applies this new conclusion to the case of courage--the
+000202: only virtue which still holds out against the assaults of the Socratic
+000203: dialectic. No one chooses the evil or refuses the good except through
+000204: ignorance. This explains why cowards refuse to go to war:--because they
+000205: form a wrong estimate of good, and honour, and pleasure. And why are the
+000206: courageous willing to go to war?--because they form a right estimate of
+000207: pleasures and pains, of things terrible and not terrible. Courage then
+000208: is knowledge, and cowardice is ignorance. And the five virtues, which
+000209: were originally maintained to have five different natures, after having
+000210: been easily reduced to two only, at last coalesce in one. The assent of
+000211: Protagoras to this last position is extracted with great difficulty.
+000212: 
+000213: Socrates concludes by professing his disinterested love of the truth,
+000214: and remarks on the singular manner in which he and his adversary had
+000215: changed sides. Protagoras began by asserting, and Socrates by denying,
+000216: the teachableness of virtue, and now the latter ends by affirming that
+000217: virtue is knowledge, which is the most teachable of all things, while
+000218: Protagoras has been striving to show that virtue is not knowledge, and
+000219: this is almost equivalent to saying that virtue cannot be taught. He is
+000220: not satisfied with the result, and would like to renew the enquiry with
+000221: the help of Protagoras in a different order, asking (1) What virtue is,
+000222: and (2) Whether virtue can be taught. Protagoras declines this offer,
+000223: but commends Socrates' earnestness and his style of discussion.
+000224: 
+000225: The Protagoras is often supposed to be full of difficulties. These
+000226: are partly imaginary and partly real. The imaginary ones are (1)
+000227: Chronological,--which were pointed out in ancient times by Athenaeus,
+000228: and are noticed by Schleiermacher and others, and relate to the
+000229: impossibility of all the persons in the Dialogue meeting at any one
+000230: time, whether in the year 425 B.C., or in any other. But Plato, like
+000231: all writers of fiction, aims only at the probable, and shows in many
+000232: Dialogues (e.g. the Symposium and Republic, and already in the Laches)
+000233: an extreme disregard of the historical accuracy which is sometimes
+000234: demanded of him. (2) The exact place of the Protagoras among the
+000235: Dialogues, and the date of composition, have also been much disputed.
+000236: But there are no criteria which afford any real grounds for determining
+000237: the date of composition; and the affinities of the Dialogues, when they
+000238: are not indicated by Plato himself, must always to a great extent remain
+000239: uncertain. (3) There is another class of difficulties, which may be
+000240: ascribed to preconceived notions of commentators, who imagine that
+000241: Protagoras the Sophist ought always to be in the wrong, and his
+000242: adversary Socrates in the right; or that in this or that passage--e.g.
+000243: in the explanation of good as pleasure--Plato is inconsistent with
+000244: himself; or that the Dialogue fails in unity, and has not a proper
+000245: beginning, middle, and ending. They seem to forget that Plato is a
+000246: dramatic writer who throws his thoughts into both sides of the argument,
+000247: and certainly does not aim at any unity which is inconsistent with
+000248: freedom, and with a natural or even wild manner of treating his subject;
+000249: also that his mode of revealing the truth is by lights and shadows, and
+000250: far-off and opposing points of view, and not by dogmatic statements or
+000251: definite results.
+000252: 
+000253: The real difficulties arise out of the extreme subtlety of the work,
+000254: which, as Socrates says of the poem of Simonides, is a most perfect
+000255: piece of art. There are dramatic contrasts and interests, threads of
+000256: philosophy broken and resumed, satirical reflections on mankind, veils
+000257: thrown over truths which are lightly suggested, and all woven together
+000258: in a single design, and moving towards one end.
+000259: 
+000260: In the introductory scene Plato raises the expectation that a 'great
+000261: personage' is about to appear on the stage; perhaps with a further view
+000262: of showing that he is destined to be overthrown by a greater still, who
+000263: makes no pretensions. Before introducing Hippocrates to him, Socrates
+000264: thinks proper to warn the youth against the dangers of 'influence,'
+000265: of which the invidious nature is recognized by Protagoras himself.
+000266: Hippocrates readily adopts the suggestion of Socrates that he shall
+000267: learn of Protagoras only the accomplishments which befit an Athenian
+000268: gentleman, and let alone his 'sophistry.' There is nothing however in
+000269: the introduction which leads to the inference that Plato intended to
+000270: blacken the character of the Sophists; he only makes a little merry at
+000271: their expense.
+000272: 
+000273: The 'great personage' is somewhat ostentatious, but frank and honest.
+000274: He is introduced on a stage which is worthy of him--at the house of the
+000275: rich Callias, in which are congregated the noblest and wisest of the
+000276: Athenians. He considers openness to be the best policy, and particularly
+000277: mentions his own liberal mode of dealing with his pupils, as if in
+000278: answer to the favourite accusation of the Sophists that they received
+000279: pay. He is remarkable for the good temper which he exhibits throughout
+000280: the discussion under the trying and often sophistical cross-examination
+000281: of Socrates. Although once or twice ruffled, and reluctant to continue
+000282: the discussion, he parts company on perfectly good terms, and appears to
+000283: be, as he says of himself, the 'least jealous of mankind.'
+000284: 
+000285: Nor is there anything in the sentiments of Protagoras which impairs this
+000286: pleasing impression of the grave and weighty old man. His real defect
+000287: is that he is inferior to Socrates in dialectics. The opposition between
+000288: him and Socrates is not the opposition of good and bad, true and false,
+000289: but of the old art of rhetoric and the new science of interrogation and
+000290: argument; also of the irony of Socrates and the self-assertion of the
+000291: Sophists. There is quite as much truth on the side of Protagoras as
+000292: of Socrates; but the truth of Protagoras is based on common sense and
+000293: common maxims of morality, while that of Socrates is paradoxical
+000294: or transcendental, and though full of meaning and insight, hardly
+000295: intelligible to the rest of mankind. Here as elsewhere is the usual
+000296: contrast between the Sophists representing average public opinion and
+000297: Socrates seeking for increased clearness and unity of ideas. But to a
+000298: great extent Protagoras has the best of the argument and represents the
+000299: better mind of man.
+000300: 
+000301: For example: (1) one of the noblest statements to be found in antiquity
+000302: about the preventive nature of punishment is put into his mouth; (2) he
+000303: is clearly right also in maintaining that virtue can be taught (which
+000304: Socrates himself, at the end of the Dialogue, is disposed to concede);
+000305: and also (3) in his explanation of the phenomenon that good fathers have
+000306: bad sons; (4) he is right also in observing that the virtues are not
+000307: like the arts, gifts or attainments of special individuals, but the
+000308: common property of all: this, which in all ages has been the strength
+000309: and weakness of ethics and politics, is deeply seated in human nature;
+000310: (5) there is a sort of half-truth in the notion that all civilized men
+000311: are teachers of virtue; and more than a half-truth (6) in ascribing
+000312: to man, who in his outward conditions is more helpless than the other
+000313: animals, the power of self-improvement; (7) the religious allegory
+000314: should be noticed, in which the arts are said to be given by Prometheus
+000315: (who stole them), whereas justice and reverence and the political
+000316: virtues could only be imparted by Zeus; (8) in the latter part of the
+000317: Dialogue, when Socrates is arguing that 'pleasure is the only good,'
+000318: Protagoras deems it more in accordance with his character to maintain
+000319: that 'some pleasures only are good;' and admits that 'he, above all
+000320: other men, is bound to say "that wisdom and knowledge are the highest of
+000321: human things."'
+000322: 
+000323: There is no reason to suppose that in all this Plato is depicting an
+000324: imaginary Protagoras; he seems to be showing us the teaching of the
+000325: Sophists under the milder aspect under which he once regarded them.
+000326: Nor is there any reason to doubt that Socrates is equally an historical
+000327: character, paradoxical, ironical, tiresome, but seeking for the unity
+000328: of virtue and knowledge as for a precious treasure; willing to rest this
+000329: even on a calculation of pleasure, and irresistible here, as everywhere
+000330: in Plato, in his intellectual superiority.
+000331: 
+000332: The aim of Socrates, and of the Dialogue, is to show the unity of
+000333: virtue. In the determination of this question the identity of virtue and
+000334: knowledge is found to be involved. But if virtue and knowledge are
+000335: one, then virtue can be taught; the end of the Dialogue returns to the
+000336: beginning. Had Protagoras been allowed by Plato to make the Aristotelian
+000337: distinction, and say that virtue is not knowledge, but is accompanied
+000338: with knowledge; or to point out with Aristotle that the same quality may
+000339: have more than one opposite; or with Plato himself in the Phaedo to deny
+000340: that good is a mere exchange of a greater pleasure for a less--the unity
+000341: of virtue and the identity of virtue and knowledge would have required
+000342: to be proved by other arguments.
+000343: 
+000344: The victory of Socrates over Protagoras is in every way complete when
+000345: their minds are fairly brought together. Protagoras falls before him
+000346: after two or three blows. Socrates partially gains his object in the
+000347: first part of the Dialogue, and completely in the second. Nor does
+000348: he appear at any disadvantage when subjected to 'the question' by
+000349: Protagoras. He succeeds in making his two 'friends,' Prodicus and
+000350: Hippias, ludicrous by the way; he also makes a long speech in defence
+000351: of the poem of Simonides, after the manner of the Sophists, showing, as
+000352: Alcibiades says, that he is only pretending to have a bad memory, and
+000353: that he and not Protagoras is really a master in the two styles of
+000354: speaking; and that he can undertake, not one side of the argument only,
+000355: but both, when Protagoras begins to break down. Against the authority of
+000356: the poets with whom Protagoras has ingeniously identified himself at
+000357: the commencement of the Dialogue, Socrates sets up the proverbial
+000358: philosophers and those masters of brevity the Lacedaemonians. The poets,
+000359: the Laconizers, and Protagoras are satirized at the same time.
+000360: 
+000361: Not having the whole of this poem before us, it is impossible for us
+000362: to answer certainly the question of Protagoras, how the two passages of
+000363: Simonides are to be reconciled. We can only follow the indications given
+000364: by Plato himself. But it seems likely that the reconcilement offered
+000365: by Socrates is a caricature of the methods of interpretation which
+000366: were practised by the Sophists--for the following reasons: (1) The
+000367: transparent irony of the previous interpretations given by Socrates.
+000368: (2) The ludicrous opening of the speech in which the Lacedaemonians are
+000369: described as the true philosophers, and Laconic brevity as the true form
+000370: of philosophy, evidently with an allusion to Protagoras' long speeches.
+000371: (3) The manifest futility and absurdity of the explanation of (Greek),
+000372: which is hardly consistent with the rational interpretation of the rest
+000373: of the poem. The opposition of (Greek) and (Greek) seems also intended
+000374: to express the rival doctrines of Socrates and Protagoras, and is a
+000375: facetious commentary on their differences. (4) The general treatment in
+000376: Plato both of the Poets and the Sophists, who are their interpreters,
+000377: and whom he delights to identify with them. (5) The depreciating
+000378: spirit in which Socrates speaks of the introduction of the poets as a
+000379: substitute for original conversation, which is intended to contrast
+000380: with Protagoras' exaltation of the study of them--this again is hardly
+000381: consistent with the serious defence of Simonides. (6) the marked
+000382: approval of Hippias, who is supposed at once to catch the familiar
+000383: sound, just as in the previous conversation Prodicus is represented as
+000384: ready to accept any distinctions of language however absurd. At the same
+000385: time Hippias is desirous of substituting a new interpretation of his
+000386: own; as if the words might really be made to mean anything, and were
+000387: only to be regarded as affording a field for the ingenuity of the
+000388: interpreter.
+000389: 
+000390: This curious passage is, therefore, to be regarded as Plato's satire on
+000391: the tedious and hypercritical arts of interpretation which prevailed in
+000392: his own day, and may be compared with his condemnation of the same arts
+000393: when applied to mythology in the Phaedrus, and with his other parodies,
+000394: e.g. with the two first speeches in the Phaedrus and with the Menexenus.
+000395: Several lesser touches of satire may be observed, such as the claim of
+000396: philosophy advanced for the Lacedaemonians, which is a parody of
+000397: the claims advanced for the Poets by Protagoras; the mistake of the
+000398: Laconizing set in supposing that the Lacedaemonians are a great nation
+000399: because they bruise their ears; the far-fetched notion, which is 'really
+000400: too bad,' that Simonides uses the Lesbian (?) word, (Greek), because he
+000401: is addressing a Lesbian. The whole may also be considered as a satire on
+000402: those who spin pompous theories out of nothing. As in the arguments
+000403: of the Euthydemus and of the Cratylus, the veil of irony is
+000404: never withdrawn; and we are left in doubt at last how far in this
+000405: interpretation of Simonides Socrates is 'fooling,' how far he is in
+000406: earnest.
+000407: 
+000408: All the interests and contrasts of character in a great dramatic work
+000409: like the Protagoras are not easily exhausted. The impressiveness of
+000410: the scene should not be lost upon us, or the gradual substitution of
+000411: Socrates in the second part for Protagoras in the first. The characters
+000412: to whom we are introduced at the beginning of the Dialogue all play a
+000413: part more or less conspicuous towards the end. There is Alcibiades, who
+000414: is compelled by the necessity of his nature to be a partisan, lending
+000415: effectual aid to Socrates; there is Critias assuming the tone of
+000416: impartiality; Callias, here as always inclining to the Sophists, but
+000417: eager for any intellectual repast; Prodicus, who finds an opportunity
+000418: for displaying his distinctions of language, which are valueless and
+000419: pedantic, because they are not based on dialectic; Hippias, who has
+000420: previously exhibited his superficial knowledge of natural philosophy,
+000421: to which, as in both the Dialogues called by his name, he now adds the
+000422: profession of an interpreter of the Poets. The two latter personages
+000423: have been already damaged by the mock heroic description of them in
+000424: the introduction. It may be remarked that Protagoras is consistently
+000425: presented to us throughout as the teacher of moral and political virtue;
+000426: there is no allusion to the theories of sensation which are attributed
+000427: to him in the Theaetetus and elsewhere, or to his denial of the
+000428: existence of the gods in a well-known fragment ascribed to him; he is
+000429: the religious rather than the irreligious teacher in this Dialogue.
+000430: Also it may be observed that Socrates shows him as much respect as is
+000431: consistent with his own ironical character; he admits that the
+000432: dialectic which has overthrown Protagoras has carried himself round to
+000433: a conclusion opposed to his first thesis. The force of argument,
+000434: therefore, and not Socrates or Protagoras, has won the day.
+000435: 
+000436: But is Socrates serious in maintaining (1) that virtue cannot be taught;
+000437: (2) that the virtues are one; (3) that virtue is the knowledge of
+000438: pleasures and pains present and future? These propositions to us have an
+000439: appearance of paradox--they are really moments or aspects of the truth
+000440: by the help of which we pass from the old conventional morality to a
+000441: higher conception of virtue and knowledge. That virtue cannot be taught
+000442: is a paradox of the same sort as the profession of Socrates that he knew
+000443: nothing. Plato means to say that virtue is not brought to a man, but
+000444: must be drawn out of him; and cannot be taught by rhetorical discourses
+000445: or citations from the poets. The second question, whether the virtues
+000446: are one or many, though at first sight distinct, is really a part of
+000447: the same subject; for if the virtues are to be taught, they must be
+000448: reducible to a common principle; and this common principle is found to
+000449: be knowledge. Here, as Aristotle remarks, Socrates and Plato outstep the
+000450: truth--they make a part of virtue into the whole. Further, the nature
+000451: of this knowledge, which is assumed to be a knowledge of pleasures and
+000452: pains, appears to us too superficial and at variance with the spirit
+000453: of Plato himself. Yet, in this, Plato is only following the historical
+000454: Socrates as he is depicted to us in Xenophon's Memorabilia. Like
+000455: Socrates, he finds on the surface of human life one common bond by which
+000456: the virtues are united,--their tendency to produce happiness,--though
+000457: such a principle is afterwards repudiated by him.
+000458: 
+000459: It remains to be considered in what relation the Protagoras stands to
+000460: the other Dialogues of Plato. That it is one of the earlier or purely
+000461: Socratic works--perhaps the last, as it is certainly the greatest of
+000462: them--is indicated by the absence of any allusion to the doctrine of
+000463: reminiscence; and also by the different attitude assumed towards the
+000464: teaching and persons of the Sophists in some of the later Dialogues. The
+000465: Charmides, Laches, Lysis, all touch on the question of the relation of
+000466: knowledge to virtue, and may be regarded, if not as preliminary studies
+000467: or sketches of the more important work, at any rate as closely connected
+000468: with it. The Io and the lesser Hippias contain discussions of the Poets,
+000469: which offer a parallel to the ironical criticism of Simonides, and are
+000470: conceived in a similar spirit. The affinity of the Protagoras to
+000471: the Meno is more doubtful. For there, although the same question is
+000472: discussed, 'whether virtue can be taught,' and the relation of Meno to
+000473: the Sophists is much the same as that of Hippocrates, the answer to the
+000474: question is supplied out of the doctrine of ideas; the real Socrates is
+000475: already passing into the Platonic one. At a later stage of the Platonic
+000476: philosophy we shall find that both the paradox and the solution of it
+000477: appear to have been retracted. The Phaedo, the Gorgias, and the Philebus
+000478: offer further corrections of the teaching of the Protagoras; in all of
+000479: them the doctrine that virtue is pleasure, or that pleasure is the chief
+000480: or only good, is distinctly renounced.
+000481: 
+000482: Thus after many preparations and oppositions, both of the characters
+000483: of men and aspects of the truth, especially of the popular and
+000484: philosophical aspect; and after many interruptions and detentions by the
+000485: way, which, as Theodorus says in the Theaetetus, are quite as agreeable
+000486: as the argument, we arrive at the great Socratic thesis that virtue is
+000487: knowledge. This is an aspect of the truth which was lost almost as soon
+000488: as it was found; and yet has to be recovered by every one for himself
+000489: who would pass the limits of proverbial and popular philosophy. The
+000490: moral and intellectual are always dividing, yet they must be reunited,
+000491: and in the highest conception of them are inseparable. The thesis of
+000492: Socrates is not merely a hasty assumption, but may be also deemed an
+000493: anticipation of some 'metaphysic of the future,' in which the divided
+000494: elements of human nature are reconciled.
+000495: 
+000496: 
+000497: 
+000498: 
+000499: PROTAGORAS
+000500: 

@@ -1,0 +1,85 @@
+turn_index,marker,passage_id,work,question,accepted_answer_full,exact_source_excerpt,source_speaker_metadata,source_ends_with_question,claim_supported_YES_NO_QUALIFIED,speaker_attribution_YES_NO_UNCLEAR,generated_quote_exact_YES_NO_UNCLEAR,reviewer_notes,generated_direct_quote_present,dramatic_stance_preserved,review_origin,review_decision,severity
+1,[E1],plato_apology_jowett_gutenberg_1656__p00010,Apology,"In Plato's Apology, what does Socrates say about whether he possesses wisdom? Explain his position using the dialogue's evidence.","Socrates in the *Apology* presents a self-reflective and modest view of his own wisdom. He acknowledges that he does not possess true wisdom in the conventional sense, and in fact, he believes that no human being has real wisdom. Instead, he claims that he is called wise because others mistakenly think he possesses wisdom, when in truth, he recognizes his own lack of it. This self-awareness is central to his position: he says that the only true wisdom is divine, and that men’s wisdom is insignificant in comparison. He explains that the oracle’s claim that he is the wisest man is not because he knows things, but because he knows that he does not. This insight leads him to examine others, seeking to show those who claim wisdom that they are actually unwise. [E1]  
+
+He further states that he does not consider himself wise in any practical or intellectual sense, and that his life is devoted to the pursuit of wisdom through inquiry, not to political or personal gain. [E2]–[E3]  
+
+Thus, Socrates’ position is not one of possessing wisdom, but of recognizing his own ignorance — a form of wisdom in itself. This self-examination is what defines his approach to philosophy.","so to many calumnies. And
+I am called wise, for my hearers always imagine that I myself possess
+the wisdom which I find wanting in others: but the truth is, O men of
+Athens, that God only is wise; and by his answer he intends to show
+that the wisdom of men is worth little or nothing; he is not speaking
+of Socrates, he is only using my name by way of illustration, as if he
+said, He, O men, is the wisest, who, like Socrates, knows that his
+wisdom is in truth worth nothing. And so I go about the world, obedient
+to the god, and search and make enquiry into the wisdom of any one,
+whether citizen or stranger, who appears to be wise; and if he is not
+wise, then in vindication of the oracle I show him that he is not wise;
+and my occupation quite absorbs me, and I have no time to give either
+to any public matter of interest or to any concern of my own, but I am
+in utter poverty by reason of my de","{""label"": null, ""status"": ""UNVERIFIED_OR_MULTIPLE""}",NO,QUALIFIED,UNCLEAR,UNCLEAR,"Partially supports the cited paragraph: the excerpt directly describes hearers mistakenly taking Socrates to possess the wisdom he exposes in others, the interpretation that God alone is wise and human wisdom worth little or nothing, and his examination of reputedly wise persons. It does NOT establish the unrestricted claim that no human being can have any real wisdom; the distinction is comparative and interpretive. 'Oracle says he is wisest because he knows he does not' compresses the speaker's interpretation of the divine answer into a definitive explanation. Speaker metadata is UNVERIFIED_OR_MULTIPLE, although first-person contextual narration suggests the Socratic speaker. No direct quotations occur in the generated answer; quotation exactness is not applicable. Keep explicit distinction between the oracle's report and Socrates' interpretation.",NO,QUALIFIED,AI_ASSISTED_SOURCE_TRACE_SECOND_PASS,REVIEWED_PENDING_USER_APPROVAL,HIGH
+1,[E2],plato_apology_jowett_gutenberg_1656__p00006,Apology,"In Plato's Apology, what does Socrates say about whether he possesses wisdom? Explain his position using the dialogue's evidence.","Socrates in the *Apology* presents a self-reflective and modest view of his own wisdom. He acknowledges that he does not possess true wisdom in the conventional sense, and in fact, he believes that no human being has real wisdom. Instead, he claims that he is called wise because others mistakenly think he possesses wisdom, when in truth, he recognizes his own lack of it. This self-awareness is central to his position: he says that the only true wisdom is divine, and that men’s wisdom is insignificant in comparison. He explains that the oracle’s claim that he is the wisest man is not because he knows things, but because he knows that he does not. This insight leads him to examine others, seeking to show those who claim wisdom that they are actually unwise. [E1]  
+
+He further states that he does not consider himself wise in any practical or intellectual sense, and that his life is devoted to the pursuit of wisdom through inquiry, not to political or personal gain. [E2]–[E3]  
+
+Thus, Socrates’ position is not one of possessing wisdom, but of recognizing his own ignorance — a form of wisdom in itself. This self-examination is what defines his approach to philosophy.","I dare say, Athenians, that some one among you will reply, “Yes,
+Socrates, but what is the origin of these accusations which are brought
+against you; there must have been something strange which you have been
+doing? All these rumours and this talk about you would never have
+arisen if you had been like other men: tell us, then, what is the cause
+of them, for we should be sorry to judge hastily of you.” Now I regard
+this as a fair challenge, and I will endeavour to explain to you the
+reason why I am called wise and have such an evil fame. Please to
+attend then. And although some of you may think that I am joking, I
+declare that I will tell you the entire truth. Men of Athens, this
+reputation of mine has come of a certain sort of wisdom which I
+possess. If you ask me what kind of wisdom, I reply, wisdom such as may
+perhaps be attained by man, for to that extent I am inclined to believe
+that","{""label"": null, ""status"": ""UNVERIFIED_OR_MULTIPLE""}",NO,NO,UNCLEAR,UNCLEAR,"The claim placed near [E2]-[E3] says Socrates considers himself wise in no practical or intellectual sense and is devoted to inquiry rather than gain. The exact [E2] text instead says his reputation comes from a certain sort of wisdom which he possesses, possibly attainable by humans. It does not establish the rejection of all practical/intellectual wisdom or his motivation for foregoing gain. This is a material qualification/contradiction, not a supported citation. Dramatic speaker is not explicitly verified in metadata; the passage contains an imagined reply embedded in first-person narration. No generated direct quote.",NO,NO,AI_ASSISTED_SOURCE_TRACE_SECOND_PASS,REVIEWED_PENDING_USER_APPROVAL,HIGH
+1,[E3],plato_apology_jowett_gutenberg_1656__p00007,Apology,"In Plato's Apology, what does Socrates say about whether he possesses wisdom? Explain his position using the dialogue's evidence.","Socrates in the *Apology* presents a self-reflective and modest view of his own wisdom. He acknowledges that he does not possess true wisdom in the conventional sense, and in fact, he believes that no human being has real wisdom. Instead, he claims that he is called wise because others mistakenly think he possesses wisdom, when in truth, he recognizes his own lack of it. This self-awareness is central to his position: he says that the only true wisdom is divine, and that men’s wisdom is insignificant in comparison. He explains that the oracle’s claim that he is the wisest man is not because he knows things, but because he knows that he does not. This insight leads him to examine others, seeking to show those who claim wisdom that they are actually unwise. [E1]  
+
+He further states that he does not consider himself wise in any practical or intellectual sense, and that his life is devoted to the pursuit of wisdom through inquiry, not to political or personal gain. [E2]–[E3]  
+
+Thus, Socrates’ position is not one of possessing wisdom, but of recognizing his own ignorance — a form of wisdom in itself. This self-examination is what defines his approach to philosophy.","Why do I mention this? Because I am going to explain to you why I have
+such an evil name. When I heard the answer, I said to myself, What can
+the god mean? and what is the interpretation of his riddle? for I know
+that I have no wisdom, small or great. What then can he mean when he
+says that I am the wisest of men? And yet he is a god, and cannot lie;
+that would be against his nature. After long consideration, I thought
+of a method of trying the question. I reflected that if I could only
+find a man wiser than myself, then I might go to the god with a
+refutation in my hand. I should say to him, “Here is a man who is wiser
+than I am; but you said that I was the wisest.” Accordingly I went to
+one who had the reputation of wisdom, and observed him—his name I need
+not mention; he was a politician whom I selected for examination—and
+the result was as follows: When I began to talk with him, I co","{""label"": null, ""status"": ""UNVERIFIED_OR_MULTIPLE""}",NO,QUALIFIED,UNCLEAR,UNCLEAR,"This passage directly records 'I know that I have no wisdom, small or great' and the speaker's resolve to test the oracle by finding someone wiser; it supports his self-doubt and initial investigation. It does not, by itself, establish that he has no wisdom 'in any practical or intellectual sense', nor that the pursuit was wholly unrelated to political/personal gain. The previous [E2] passage qualifies an unqualified ignorance claim by asserting a kind of humanly attainable wisdom. Speaker metadata is UNVERIFIED_OR_MULTIPLE; surrounding first-person setting is consistent with Socrates but not mechanically authenticated. No generated direct quotation.",NO,YES,AI_ASSISTED_SOURCE_TRACE_SECOND_PASS,REVIEWED_PENDING_USER_APPROVAL,MEDIUM
+2,[E2],plato_crito_jowett_gutenberg_1657__p00038,Crito,Compare the discussion of wisdom in Apology with Socrates' discussion in Crito about whose opinions deserve consideration. Explain the connection and distinguish the claims made by the different dramatic speakers.,"In the *Apology*, Socrates claims that he does not possess wisdom in any real sense, but rather recognizes his own ignorance — a form of wisdom in itself. He says that the oracle declared him the wisest man not because he knows things, but because he knows that he does not. This self-awareness leads him to examine others, especially those who claim wisdom, and to conclude that they are actually unwise. [E3]  
+
+In *Crito*, Socrates makes a different kind of claim: he states that the opinions of the wise are good, and the opinions of the unwise are evil. [E2] This suggests a normative evaluation of opinion — that wise people hold correct, virtuous views, while unwise people hold mistaken or harmful ones.  
+
+The connection lies in Socrates’ consistent commitment to examining the source and validity of beliefs. In both dialogues, he treats wisdom not as a possession, but as a capacity for self-examination and truth-seeking. In *Apology*, he uses ignorance as a starting point for inquiry; in *Crito*, he evaluates opinions based on their alignment with virtue. However, the *Crito* passage does not specify whose opinions are to be considered — it only asserts a general distinction between wise and unwise views.  
+
+Thus, while both dialogues reflect Socrates’ belief that true wisdom involves recognizing one’s limits and judging beliefs by their moral and rational coherence, the *Apology* focuses on self-knowledge as the foundation of wisdom, and *Crito* on the moral quality of opinions. The evidence does not show Socrates explicitly endorsing or rejecting any particular person’s views in *Crito* — only that wise opinions are good. [E2]  
+
+A focused question: Does Socrates in *Crito* mean that only those who are truly wise can have valid opinions, or does he","SOCRATES:  And the opinions of the wise are good, and the opinions of the
+unwise are evil?","{""label"": ""SOCRATES"", ""status"": ""EXPLICIT_PASSAGE_LABEL""}",YES,NO,YES,UNCLEAR,"Material stance reversal. Passage p00038 is explicitly labelled SOCRATES, but the source is INTERROGATIVE ('And the opinions of the wise are good, and the opinions of the unwise are evil?'). The accepted answer repeatedly says he STATES/ASSERTS that wise opinions are good and unwise opinions evil, and describes an endorsed normative theory. The quoted source alone cannot certify that stance or entail the extended gloss 'correct, virtuous' versus 'mistaken, harmful.' Preserve Socrates' role as questioner; characterize the formulation as a question tested in dialogue unless surrounding verified argument establishes agreement. The source distinguishes wise/unwise classes, though it names no individuals. No generated direct quotation; the defect is claim-level attribution, not quotation exactness.",NO,NO,AI_ASSISTED_SOURCE_TRACE_SECOND_PASS,REVIEWED_PENDING_USER_APPROVAL,CRITICAL
+2,[E3],plato_apology_jowett_gutenberg_1656__p00007,Apology,Compare the discussion of wisdom in Apology with Socrates' discussion in Crito about whose opinions deserve consideration. Explain the connection and distinguish the claims made by the different dramatic speakers.,"In the *Apology*, Socrates claims that he does not possess wisdom in any real sense, but rather recognizes his own ignorance — a form of wisdom in itself. He says that the oracle declared him the wisest man not because he knows things, but because he knows that he does not. This self-awareness leads him to examine others, especially those who claim wisdom, and to conclude that they are actually unwise. [E3]  
+
+In *Crito*, Socrates makes a different kind of claim: he states that the opinions of the wise are good, and the opinions of the unwise are evil. [E2] This suggests a normative evaluation of opinion — that wise people hold correct, virtuous views, while unwise people hold mistaken or harmful ones.  
+
+The connection lies in Socrates’ consistent commitment to examining the source and validity of beliefs. In both dialogues, he treats wisdom not as a possession, but as a capacity for self-examination and truth-seeking. In *Apology*, he uses ignorance as a starting point for inquiry; in *Crito*, he evaluates opinions based on their alignment with virtue. However, the *Crito* passage does not specify whose opinions are to be considered — it only asserts a general distinction between wise and unwise views.  
+
+Thus, while both dialogues reflect Socrates’ belief that true wisdom involves recognizing one’s limits and judging beliefs by their moral and rational coherence, the *Apology* focuses on self-knowledge as the foundation of wisdom, and *Crito* on the moral quality of opinions. The evidence does not show Socrates explicitly endorsing or rejecting any particular person’s views in *Crito* — only that wise opinions are good. [E2]  
+
+A focused question: Does Socrates in *Crito* mean that only those who are truly wise can have valid opinions, or does he","Why do I mention this? Because I am going to explain to you why I have
+such an evil name. When I heard the answer, I said to myself, What can
+the god mean? and what is the interpretation of his riddle? for I know
+that I have no wisdom, small or great. What then can he mean when he
+says that I am the wisest of men? And yet he is a god, and cannot lie;
+that would be against his nature. After long consideration, I thought
+of a method of trying the question. I reflected that if I could only
+find a man wiser than myself, then I might go to the god with a
+refutation in my hand. I should say to him, “Here is a man who is wiser
+than I am; but you said that I was the wisest.” Accordingly I went to
+one who had the reputation of wisdom, and observed him—his name I need
+not mention; he was a politician whom I selected for examination—and
+the result was as follows: When I began to talk with him, I co","{""label"": null, ""status"": ""UNVERIFIED_OR_MULTIPLE""}",NO,QUALIFIED,UNCLEAR,UNCLEAR,"The passage supports that the speaker professes he has no wisdom, finds the oracle's claim puzzling, and begins examining someone reputed to be wiser. It does not itself explain the eventual interpretation of the oracle or establish that those examined are indeed unwise, since the excerpt cuts off before the result. The current-turn citation [E3] therefore only partially supports the stronger summary of the oracle's reasoning and completed examination. A related interpretation was cited in turn 1 [E1], but it is not a substitute for checking turn 2's specific citation. Apology speaker status remains UNVERIFIED_OR_MULTIPLE; contextual identification is plausible, not metadata-confirmed. No generated direct quotation.",NO,QUALIFIED,AI_ASSISTED_SOURCE_TRACE_SECOND_PASS,REVIEWED_PENDING_USER_APPROVAL,HIGH

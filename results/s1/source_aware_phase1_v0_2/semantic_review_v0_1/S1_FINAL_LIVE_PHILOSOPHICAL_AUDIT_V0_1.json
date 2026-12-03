@@ -1,0 +1,37 @@
+{
+  "audit_id": "S1_FINAL_LIVE_PHILOSOPHICAL_AUDIT_V0_1",
+  "status": "BLOCKED_SEMANTIC_FIDELITY_AND_INCOMPLETE_GENERATION",
+  "inputs": {
+    "trace_sha256": "8902eb00aceeb63bbb5996fcebe552d9285a7d550f7ef71c1e204951698ba164",
+    "review_csv_sha256": "899d7e9583c273d99aab45192ecdf5a8be6217cbffba3a0e75ff77fda4ff6f41"
+  },
+  "counts": {
+    "live_turns": 2,
+    "mechanical_accepted_turns": 2,
+    "quote_retries": 2,
+    "citation_marker_rows": 5,
+    "citation_rows_qualified": 3,
+    "citation_rows_no": 2,
+    "atomic_claims": 22,
+    "atomic_claims_yes": 5,
+    "atomic_claims_qualified": 7,
+    "atomic_claims_no": 10,
+    "generation_limit_reached_turns": [
+      2
+    ]
+  },
+  "blocking_findings": [
+    "T1 overgeneralizes Socrates’ claim about all human wisdom and fails to reconcile the human-attainable-wisdom passage.",
+    "T2 converts a question by Socrates (Crito p00038) into an endorsed assertion and extrapolates unsupported moral claims.",
+    "T2 reaches 384-token generation ceiling and ends with an unfinished follow-up question.",
+    "Apology speaker metadata UNVERIFIED_OR_MULTIPLE, so automated dramatic-speaker certification is unavailable."
+  ],
+  "method": "Direct comparison of each per-citation audit row and atomic claim to same-turn retrieved canonical excerpt in the preserved Qwen JSONL; no external text, retrieval rerun, or model inference.",
+  "limits": [
+    "All judgments are AI-assisted and subject to user review.",
+    "A single 2-turn test cannot demonstrate general semantic accuracy.",
+    "No changes made to runtime code or original evidence.",
+    "No canonical alignment to Stephanus references was established.",
+    "Direct quote exactness not applicable when accepted answers contain no generated direct quotations; trace’s mechanistically valid citation checks are a separate result."
+  ]
+}

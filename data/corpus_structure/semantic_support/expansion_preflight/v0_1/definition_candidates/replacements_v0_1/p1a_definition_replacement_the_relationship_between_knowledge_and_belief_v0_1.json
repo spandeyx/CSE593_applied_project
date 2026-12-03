@@ -1,0 +1,25 @@
+{
+  "record_type": "P1A_DEFINITION_REPLACEMENT_CANDIDATE",
+  "replacement_candidate_version": "v0.1",
+  "replacement_candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__definition_replacement_v0_1",
+  "original_candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+  "original_candidate_label": "the relationship between knowledge and belief",
+  "source_id": "plato_apology_jowett_gutenberg_1656",
+  "source_work": "Apology",
+  "original_candidate_definition_exact": "A tension over whether belief in divine or abstract entities implies belief in gods, and whether such belief constitutes genuine knowledge or mere superstition",
+  "replacement_definition_exact": "A philosophical inquiry into whether belief in divine or spiritual agencies entails belief in gods, and what, if anything, that inference establishes about the relationship between belief and knowledge.",
+  "original_candidate_source_file": "p1a_theme_candidates_v0.4_smoke.jsonl",
+  "refined_source_file": "p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+  "v0_4_source_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+  "v0_5_source_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "approval_basis": {
+    "decision": "REVISE_AS_SEPARATE_VERSION",
+    "decision_source": "eight_theme_definition_review_decisions_v0_3.md",
+    "decision_source_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+    "approval_scope": "REPLACEMENT_WORDING_APPROVED_FOR_SEPARATE_CANDIDATE_PREPARATION_ONLY"
+  },
+  "development_exposure": "DEVELOPMENT_SET_INFORMED",
+  "status": "VERSIONED_DEFINITION_CANDIDATE__UNFROZEN",
+  "facet_contract_approval": "NOT_REQUESTED",
+  "passage_level_semantic_validation": "NOT_PERFORMED"
+}

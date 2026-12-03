@@ -1,0 +1,163 @@
+SOURCE: xenophon_symposium_dakyns_gutenberg_1181
+
+=== APPROVED START ANCHOR MATCH ===
+For myself, (1) I hold to the opinion that not alone are the serious
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+For myself, (1) I hold to the opinion that not alone are the serious
+transactions of "good and noble men" (2) most memorable, but that words
+and deeds distinctive of their lighter moods may claim some record. (3)
+In proof of which contention, I will here describe a set of incidents
+within the scope of my experience. (4)
+
+ (1) See Aristid. ii. foll.
+
+ (2) Or, "nature's noblemen."
+
+ (3) Cf. Plut. "Ages." 29 (Clough, iv. 35): "And indeed if, as Xenophon
+    says, in conversation good men, even in their sports and at their
+    wine, let fall many sayings that are worth preserving." See Grote,
+    "Plato," ii. 228 foll. as to the sportive character of the work.
+
+ (4) Or, "let me describe a scene which I was witness of." See Hug.
+    "Plat. Symp." p. xv. foll.
+
+The occasion was a horse-race (5) at the great Panathenaic festival. (6)
+Callias, (7) the son of Hipponicus, being a friend and lover of the
+boy Autolycus, (8) had brought the lad, himself the winner of the
+pankration, (9) to see the spectacle.
+
+ (5) See "Hipparch," ii. 1.
+
+ (6) "Held towards the end of July (Hecatombaeon) every year, and with
+    greater pomp every four years (the third of each Olympiad)."--Gow,
+    84, 129, n.
+
+ (7) Callias. Cobet, "Pros. X." p. 67 foll.; Boeckh, "P. E. A." p. 481.
+
+ (8) See Cobet, op. cit. p. 54; Plut. "Lysand." 15 (Clough, iii. 120);
+    Grote, "H. G." ix. 261.
+
+ (9) 420 B.C., al. 421. The date is fixed by the "Autolycus" of
+    Eupolis. See Athen. v. 216. For the pankration, which comprised
+    wrestling and boxing, see Aristot. "Rhet." i. S. 14.
+
+As soon as the horse race was over, (10) Callias proceeded to escort
+Autolycus and his father, Lycon, to his house in the Piraeus, being
+attended also by Niceratus. (11) But catching sight of Socrates along
+with certain others (Critobulu
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+For myself, (1) I hold to the opinion that not alone are the serious
+transactions of "good and noble men" (2) most memorable, but that words
+and deeds distinctive of their lighter moods may claim some record. (3)
+In proof of which contention, I will here describe a set of incidents
+within the scope of my experience. (4)
+
+The occasion was a horse-race (5) at the great Panathenaic festival. (6)
+Callias, (7) the son of Hipponicus, being a friend and lover of the
+boy Autolycus, (8) had brought the lad, himself the winner of the
+pankration, (9) to see the spectacle.
+
+As soon as the horse race was over, (10) Callias proceeded to escort
+Autolycus and his father, Lycon, to his house in the Piraeus, being
+attended also by Niceratus. (11) But catching sight of Socrates along
+with certain others (Critobulus, (12) Hermogenes, Antisthenes, and
+Charmides), he bade an attendant conduct the party with Autolycus,
+whilst he himself approached the group, exclaiming:
+
+A happy chance brings me across your path, just when I am about to
+entertain Autolycus and his father at a feast. The splendour of the
+entertainment shall be much enhanced, I need not tell you, if my hall
+(13) should happily be graced by worthies like yourselves, who have
+attained to purity of soul, (14) rather than by generals and cavalry
+commanders (15) and a crowd of place-hunters. (16)
+
+Whereat Socrates: When will you have done with your gibes, Callias? Why,
+because you have yourself spent sums of money on Protagoras, (17) and
+Gorgias, and Prodicus, and a host of others, to learn wisdom, must you
+pour contempt on us poor fellows, who are but self-taught tinkers (18)
+in philosophy compared with you?
+
+Hitherto, no doubt (retorted Callias), although I had plenty of wise
+things to say, I have kept my wisdom to myself; but if 
+
+=== END MODE ===
+gutenberg_body_end
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+[Gutenberg body end]
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+e with most sweet bashfulness was fain to wind
+responsive arms about her lover; till the banqueters, the while they
+gazed all eyes, clapped hands and cried "Encore!" But when Dionysus rose
+upon his feet, and rising lifted Ariadne to her full height, the action
+of those lovers as they kissed and fondled one another was a thing to
+contemplate. (5) As to the spectators, they could see that Dionysus was
+indeed most beautiful, and Ariadne like some lovely blossom; nor were
+those mocking gestures, but real kisses sealed on loving lips; and so,
+(6) with hearts aflame, they gazed expectantly. They could hear the
+question asked by Dionysus, did she love him? and her answer, as
+prettily she swore she did. And withal so earnestly, not Dionysus only,
+but all present, had sworn an oath in common: the boy and girl were
+verily and indeed a pair of happy lovers. So much less did they resemble
+actors, trained to certain gestures, than two beings bent on doing what
+for many a long day they had set their hearts on.
+
+ (4) Or, "and encircling his arms about her impressed upon her lips a
+    kiss."
+
+ (5) Or, "then was it possible to see the more than mimic gestures."
+
+ (6) Or, "on the tiptoe of excitement." Cf. "Hell." III. i. 14, iv. 2.
+
+At last when these two lovers, caught in each other's arms, were seen to
+be retiring to the nuptial couch, the members of the supper party turned
+to withdraw themselves; and whilst those of them who were unmarried
+swore that they would wed, those who were wedded mounted their horses
+and galloped off to join their wives, in quest of married joys.
+
+Only Socrates, and of the rest the few who still remained behind, anon
+set off with Callias, to see out Lycon and his son, and share the walk.
+
+And so this supper party, assembled in honour of Autolycus, broke up.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+ntly caught sight of her he loved, lightly he danced
+towards her, and with show of tenderest passion gently reclined upon her
+knees; his arms entwined about her lovingly, and upon her lips he sealed
+a kiss; (4)--she the while with most sweet bashfulness was fain to wind
+responsive arms about her lover; till the banqueters, the while they
+gazed all eyes, clapped hands and cried "Encore!" But when Dionysus rose
+upon his feet, and rising lifted Ariadne to her full height, the action
+of those lovers as they kissed and fondled one another was a thing to
+contemplate. (5) As to the spectators, they could see that Dionysus was
+indeed most beautiful, and Ariadne like some lovely blossom; nor were
+those mocking gestures, but real kisses sealed on loving lips; and so,
+(6) with hearts aflame, they gazed expectantly. They could hear the
+question asked by Dionysus, did she love him? and her answer, as
+prettily she swore she did. And withal so earnestly, not Dionysus only,
+but all present, had sworn an oath in common: the boy and girl were
+verily and indeed a pair of happy lovers. So much less did they resemble
+actors, trained to certain gestures, than two beings bent on doing what
+for many a long day they had set their hearts on.
+
+At last when these two lovers, caught in each other's arms, were seen to
+be retiring to the nuptial couch, the members of the supper party turned
+to withdraw themselves; and whilst those of them who were unmarried
+swore that they would wed, those who were wedded mounted their horses
+and galloped off to join their wives, in quest of married joys.
+
+Only Socrates, and of the rest the few who still remained behind, anon
+set off with Callias, to see out Lycon and his son, and share the walk.
+
+And so this supper party, assembled in honour of Autolycus, broke up.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

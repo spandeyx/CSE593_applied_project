@@ -1,0 +1,26 @@
+test_adjacent_verified (__main__.Tests.test_adjacent_verified) ... ok
+test_archived_retriever_optional (__main__.Tests.test_archived_retriever_optional) ... ok
+test_audit_coverage_replay (__main__.Tests.test_audit_coverage_replay) ... ok
+test_generation_cap_not_length (__main__.Tests.test_generation_cap_not_length) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_input_budget (__main__.Tests.test_input_budget) ... ok
+test_inquiry_no_source (__main__.Tests.test_inquiry_no_source) ... ok
+test_invalid_range_and_brackets (__main__.Tests.test_invalid_range_and_brackets) ... ok
+test_length_diagnostic (__main__.Tests.test_length_diagnostic) ... ok
+test_no_loop (__main__.Tests.test_no_loop) ... ok
+test_no_raw_ids (__main__.Tests.test_no_raw_ids) ... ok
+test_no_source (__main__.Tests.test_no_source) ... ok
+test_original_risk_screen_optional (__main__.Tests.test_original_risk_screen_optional) ... ok
+test_partial (__main__.Tests.test_partial) ... ok
+test_quote_unchanged (__main__.Tests.test_quote_unchanged) ... ok
+test_range (__main__.Tests.test_range) ... ok
+test_retry (__main__.Tests.test_retry) ... ok
+test_stance (__main__.Tests.test_stance) ... ok
+test_tampered_excerpt (__main__.Tests.test_tampered_excerpt) ... ok
+test_tampered_neighbor (__main__.Tests.test_tampered_neighbor) ... ok
+test_valid_single_attempt (__main__.Tests.test_valid_single_attempt) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.038s
+
+OK

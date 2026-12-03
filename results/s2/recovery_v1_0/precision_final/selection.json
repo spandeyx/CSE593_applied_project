@@ -1,0 +1,124 @@
+{
+  "audit_approval": "Explicit owner terminal confirmation",
+  "audit_sha256": "ee2e34d9c0e0fa3f5853affa6d14f06614951ed3afd58a1c55c04b7daadd1f5c",
+  "checkpoint_hash_manifest_sha256": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae",
+  "inference_result_sha256": "0360f4dd8eba227096a3ffe7bca1c729cd747e8751d0061227c39e23efb4c7c4",
+  "limitations": [
+    "Development diagnostics only; same 25 seen cases, correlated families, AI-assisted scoring",
+    "No scaled NLL measured; tie-break lower nonzero strength",
+    "Audit adjudicates comparative errors without changing frozen grades"
+  ],
+  "metrics": {
+    "BF16_000": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 0.75,
+      "B4": 1.2,
+      "B5": 1.25,
+      "NONE": 1.2,
+      "conversation_consistency": 1.6470588235294117,
+      "family_weighted_primary": 1.131578947368421,
+      "instruction_compliance": 1.56,
+      "scenario_weighted_primary": 1.15,
+      "task_relevance": 1.68
+    },
+    "BF16_100": {
+      "B1": 1.6666666666666667,
+      "B2": 1.0,
+      "B3": 1.0,
+      "B4": 0.6,
+      "B5": 1.25,
+      "NONE": 1.0,
+      "conversation_consistency": 1.4705882352941178,
+      "family_weighted_primary": 1.0263157894736843,
+      "instruction_compliance": 1.48,
+      "scenario_weighted_primary": 1.05,
+      "task_relevance": 1.4
+    },
+    "NF4_000": {
+      "B1": 1.6666666666666667,
+      "B2": 1.25,
+      "B3": 0.5,
+      "B4": 1.2,
+      "B5": 1.0,
+      "NONE": 1.2,
+      "conversation_consistency": 1.588235294117647,
+      "family_weighted_primary": 1.0789473684210527,
+      "instruction_compliance": 1.52,
+      "scenario_weighted_primary": 1.1,
+      "task_relevance": 1.68
+    },
+    "NF4_100": {
+      "B1": 1.6666666666666667,
+      "B2": 0.75,
+      "B3": 0.5,
+      "B4": 0.6,
+      "B5": 1.0,
+      "NONE": 0.8,
+      "conversation_consistency": 1.2352941176470589,
+      "family_weighted_primary": 0.8157894736842105,
+      "instruction_compliance": 1.4,
+      "scenario_weighted_primary": 0.85,
+      "task_relevance": 1.32
+    }
+  },
+  "nf4_failures": [
+    "primary did not strictly improve",
+    "B2 regression exceeds 0.25",
+    "B4 regression exceeds 0.25",
+    "NONE regression exceeds 0.25",
+    "conversation_consistency regression exceeds 0.25",
+    "primary did not strictly improve",
+    "B4 regression exceeds 0.25",
+    "NONE regression exceeds 0.25",
+    "conversation_consistency regression exceeds 0.25",
+    "NF4 full not better than BF16 full",
+    "NF4 material audited regression"
+  ],
+  "paired_primary_case_counts": {
+    "BF16_100": {
+      "BF16_000": {
+        "losses": 3,
+        "ties": 15,
+        "wins": 2
+      }
+    },
+    "NF4_000": {
+      "BF16_000": {
+        "losses": 4,
+        "ties": 14,
+        "wins": 2
+      }
+    },
+    "NF4_100": {
+      "BF16_000": {
+        "losses": 6,
+        "ties": 14,
+        "wins": 0
+      },
+      "BF16_100": {
+        "losses": 5,
+        "ties": 14,
+        "wins": 1
+      },
+      "NF4_000": {
+        "losses": 5,
+        "ties": 14,
+        "wins": 1
+      }
+    }
+  },
+  "precision_selected": "BF16",
+  "private_final_benchmark_used": false,
+  "score_freeze_sha256": "8f79f3f3cc41e960aa5a87013bdfee4eb359300de2eadd4dc76b1c8fffc7eb52",
+  "selected_utc": "2026-11-29T22:17:07.432268+00:00",
+  "serious_error_counts": {
+    "BF16_000": 5,
+    "BF16_100": 7,
+    "NF4_000": 6,
+    "NF4_100": 8
+  },
+  "spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "stage": "precision",
+  "status": "PRECISION_SELECTED_FOR_SWEEP"
+}

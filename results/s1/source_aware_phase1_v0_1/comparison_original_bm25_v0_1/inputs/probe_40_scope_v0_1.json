@@ -1,0 +1,1413 @@
+{
+  "status": "PASS_SCOPE_AND_LEGACY_PARITY_PROBES",
+  "benchmark_type": "SMOKE_SCOPE_ONLY_NOT_RELEVANCE_METRICS",
+  "query_count": 40,
+  "scope_expectations_passed": 40,
+  "unscoped_parity_queries": 15,
+  "unscoped_parity_passed": 15,
+  "query_file_sha256": "f4f0378a43d10e82545e17569af01730c433755f0e14a68f9f4d852d5932519a",
+  "registry_sha256": "894457023bb4c31d31e020f1b3a2f1c02bf8ebee433cdeff97574cb858e37a52",
+  "expanded_corpus_sha256": "1954d485366b3015972b202ce9e4e3422727fc5d80e3709cf27e4e10618a3f3a",
+  "important_limitations": [
+    "Queries and source-scope expectations are draft and need human review.",
+    "Source match is not passage relevance, Recall@20 or nDCG.",
+    "Question wording was authored during development; no independent held-out performance claim."
+  ],
+  "per_query": [
+    {
+      "query_id": "phase1_q01",
+      "category": "explicit_single",
+      "question": "In Apology, why does Socrates distinguish genuine wisdom from reputation?",
+      "expected_source_ids": [
+        "plato_apology_jowett_gutenberg_1656"
+      ],
+      "actual_source_ids": [
+        "plato_apology_jowett_gutenberg_1656"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00642",
+        "plato_gorgias_jowett_gutenberg_1672__p00805",
+        "plato_charmides_jowett_gutenberg_1580__p00294",
+        "plato_euthyphro_jowett_gutenberg_1642__p00152"
+      ],
+      "new_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00010",
+        "plato_apology_jowett_gutenberg_1656__p00006",
+        "plato_apology_jowett_gutenberg_1656__p00007",
+        "plato_apology_jowett_gutenberg_1656__p00063"
+      ],
+      "legacy_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 0
+      },
+      "new_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 4
+      },
+      "legacy_bm25_ms": 4.053,
+      "new_bm25_ms": 3.566
+    },
+    {
+      "query_id": "phase1_q02",
+      "category": "explicit_single",
+      "question": "What is Socrates arguing in Crito about whether one should return injustice for injustice?",
+      "expected_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "actual_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00032",
+        "plato_gorgias_jowett_gutenberg_1672__p00991",
+        "plato_lysis_jowett_gutenberg_1579__p00155",
+        "plato_crito_jowett_gutenberg_1657__p00041"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00074",
+        "plato_crito_jowett_gutenberg_1657__p00078",
+        "plato_crito_jowett_gutenberg_1657__p00056",
+        "plato_crito_jowett_gutenberg_1657__p00070"
+      ],
+      "legacy_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 2
+      },
+      "new_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 4
+      },
+      "legacy_bm25_ms": 4.092,
+      "new_bm25_ms": 1.176
+    },
+    {
+      "query_id": "phase1_q03",
+      "category": "explicit_single",
+      "question": "In Laches, how does Nicias define courage?",
+      "expected_source_ids": [
+        "plato_laches_jowett_gutenberg_1584"
+      ],
+      "actual_source_ids": [
+        "plato_laches_jowett_gutenberg_1584"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00162",
+        "plato_laches_jowett_gutenberg_1584__p00201",
+        "plato_laches_jowett_gutenberg_1584__p00170",
+        "plato_laches_jowett_gutenberg_1584__p00182"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00245",
+        "plato_laches_jowett_gutenberg_1584__p00162",
+        "plato_laches_jowett_gutenberg_1584__p00209",
+        "plato_laches_jowett_gutenberg_1584__p00239"
+      ],
+      "legacy_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 4
+      },
+      "new_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 4
+      },
+      "legacy_bm25_ms": 1.696,
+      "new_bm25_ms": 0.347
+    },
+    {
+      "query_id": "phase1_q04",
+      "category": "explicit_single",
+      "question": "In Euthyphro, why does Socrates demand a definition of piety?",
+      "expected_source_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "actual_source_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00124",
+        "plato_euthyphro_jowett_gutenberg_1642__p00172",
+        "plato_euthyphro_jowett_gutenberg_1642__p00055",
+        "plato_euthyphro_jowett_gutenberg_1642__p00216"
+      ],
+      "new_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00124",
+        "plato_euthyphro_jowett_gutenberg_1642__p00040",
+        "plato_euthyphro_jowett_gutenberg_1642__p00102",
+        "plato_euthyphro_jowett_gutenberg_1642__p00208"
+      ],
+      "legacy_source_counts": {
+        "plato_euthyphro_jowett_gutenberg_1642": 4
+      },
+      "new_source_counts": {
+        "plato_euthyphro_jowett_gutenberg_1642": 4
+      },
+      "legacy_bm25_ms": 3.195,
+      "new_bm25_ms": 0.536
+    },
+    {
+      "query_id": "phase1_q05",
+      "category": "explicit_single",
+      "question": "In Gorgias, how does Socrates distinguish rhetoric from genuine knowledge?",
+      "expected_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "actual_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00042",
+        "plato_gorgias_jowett_gutenberg_1672__p00080",
+        "plato_gorgias_jowett_gutenberg_1672__p00102",
+        "plato_gorgias_jowett_gutenberg_1672__p00145"
+      ],
+      "new_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00145",
+        "plato_gorgias_jowett_gutenberg_1672__p00080",
+        "plato_gorgias_jowett_gutenberg_1672__p00059",
+        "plato_gorgias_jowett_gutenberg_1672__p00042"
+      ],
+      "legacy_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 4
+      },
+      "new_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 4
+      },
+      "legacy_bm25_ms": 3.391,
+      "new_bm25_ms": 1.217
+    },
+    {
+      "query_id": "phase1_q06",
+      "category": "explicit_single",
+      "question": "Within Meno, how is the question whether virtue can be taught introduced?",
+      "expected_source_ids": [
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "actual_source_ids": [
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00413",
+        "plato_meno_jowett_gutenberg_1643__p00360",
+        "plato_meno_jowett_gutenberg_1643__p00408",
+        "plato_meno_jowett_gutenberg_1643__p00445"
+      ],
+      "new_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00413",
+        "plato_meno_jowett_gutenberg_1643__p00365",
+        "plato_meno_jowett_gutenberg_1643__p00367",
+        "plato_meno_jowett_gutenberg_1643__p00360"
+      ],
+      "legacy_source_counts": {
+        "plato_meno_jowett_gutenberg_1643": 4
+      },
+      "new_source_counts": {
+        "plato_meno_jowett_gutenberg_1643": 4
+      },
+      "legacy_bm25_ms": 3.24,
+      "new_bm25_ms": 0.833
+    },
+    {
+      "query_id": "phase1_q07",
+      "category": "explicit_single",
+      "question": "In Charmides, what account of temperance is challenged?",
+      "expected_source_ids": [
+        "plato_charmides_jowett_gutenberg_1580"
+      ],
+      "actual_source_ids": [
+        "plato_charmides_jowett_gutenberg_1580"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00140",
+        "plato_charmides_jowett_gutenberg_1580__p00352",
+        "plato_charmides_jowett_gutenberg_1580__p00091",
+        "plato_charmides_jowett_gutenberg_1580__p00133"
+      ],
+      "new_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00069",
+        "plato_charmides_jowett_gutenberg_1580__p00071",
+        "plato_charmides_jowett_gutenberg_1580__p00108",
+        "plato_charmides_jowett_gutenberg_1580__p00053"
+      ],
+      "legacy_source_counts": {
+        "plato_charmides_jowett_gutenberg_1580": 4
+      },
+      "new_source_counts": {
+        "plato_charmides_jowett_gutenberg_1580": 4
+      },
+      "legacy_bm25_ms": 1.458,
+      "new_bm25_ms": 0.342
+    },
+    {
+      "query_id": "phase1_q08",
+      "category": "explicit_single",
+      "question": "In Protagoras, what is argued about the unity of the virtues?",
+      "expected_source_ids": [
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "actual_source_ids": [
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00137",
+        "plato_gorgias_jowett_gutenberg_1672__p00804",
+        "plato_meno_jowett_gutenberg_1643__p00445",
+        "plato_protagoras_jowett_gutenberg_1591__p00456"
+      ],
+      "new_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00117",
+        "plato_protagoras_jowett_gutenberg_1591__p00112",
+        "plato_protagoras_jowett_gutenberg_1591__p00262",
+        "plato_protagoras_jowett_gutenberg_1591__p00310"
+      ],
+      "legacy_source_counts": {
+        "plato_protagoras_jowett_gutenberg_1591": 2
+      },
+      "new_source_counts": {
+        "plato_protagoras_jowett_gutenberg_1591": 4
+      },
+      "legacy_bm25_ms": 1.743,
+      "new_bm25_ms": 1.654
+    },
+    {
+      "query_id": "phase1_q09",
+      "category": "explicit_single",
+      "question": "In Lysis, how does Socrates investigate friendship?",
+      "expected_source_ids": [
+        "plato_lysis_jowett_gutenberg_1579"
+      ],
+      "actual_source_ids": [
+        "plato_lysis_jowett_gutenberg_1579"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_lysis_jowett_gutenberg_1579__p00369",
+        "plato_lysis_jowett_gutenberg_1579__p00286",
+        "plato_lysis_jowett_gutenberg_1579__p00374",
+        "plato_lysis_jowett_gutenberg_1579__p00226"
+      ],
+      "new_top4_ids": [
+        "plato_lysis_jowett_gutenberg_1579__p00226",
+        "plato_lysis_jowett_gutenberg_1579__p00234",
+        "plato_lysis_jowett_gutenberg_1579__p00286",
+        "plato_lysis_jowett_gutenberg_1579__p00359"
+      ],
+      "legacy_source_counts": {
+        "plato_lysis_jowett_gutenberg_1579": 4
+      },
+      "new_source_counts": {
+        "plato_lysis_jowett_gutenberg_1579": 4
+      },
+      "legacy_bm25_ms": 2.739,
+      "new_bm25_ms": 0.326
+    },
+    {
+      "query_id": "phase1_q10",
+      "category": "explicit_single",
+      "question": "According to the dialogue Crito, what grounds Socrates' refusal to escape?",
+      "expected_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "actual_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "expected_decision": "EXPLICIT_SINGLE",
+      "actual_decision": "EXPLICIT_SINGLE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00183",
+        "plato_crito_jowett_gutenberg_1657__p00051",
+        "plato_crito_jowett_gutenberg_1657__p00077",
+        "plato_gorgias_jowett_gutenberg_1672__p00714"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00027",
+        "plato_crito_jowett_gutenberg_1657__p00044",
+        "plato_crito_jowett_gutenberg_1657__p00068",
+        "plato_crito_jowett_gutenberg_1657__p00066"
+      ],
+      "legacy_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 2
+      },
+      "new_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 4
+      },
+      "legacy_bm25_ms": 3.474,
+      "new_bm25_ms": 0.677
+    },
+    {
+      "query_id": "phase1_q11",
+      "category": "comparison",
+      "question": "Compare Apology and Crito on the authority of public opinion.",
+      "expected_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "actual_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00020",
+        "plato_crito_jowett_gutenberg_1657__p00029",
+        "plato_crito_jowett_gutenberg_1657__p00028",
+        "plato_crito_jowett_gutenberg_1657__p00034"
+      ],
+      "new_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00064",
+        "plato_crito_jowett_gutenberg_1657__p00020",
+        "plato_apology_jowett_gutenberg_1656__p00059",
+        "plato_crito_jowett_gutenberg_1657__p00038"
+      ],
+      "legacy_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 0,
+        "plato_crito_jowett_gutenberg_1657": 4
+      },
+      "new_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 2,
+        "plato_crito_jowett_gutenberg_1657": 2
+      },
+      "legacy_bm25_ms": 2.197,
+      "new_bm25_ms": 2.405
+    },
+    {
+      "query_id": "phase1_q12",
+      "category": "comparison",
+      "question": "How does Laches differ from Protagoras in their discussion of courage?",
+      "expected_source_ids": [
+        "plato_laches_jowett_gutenberg_1584",
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "actual_source_ids": [
+        "plato_laches_jowett_gutenberg_1584",
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00746",
+        "plato_laches_jowett_gutenberg_1584__p00109",
+        "plato_laches_jowett_gutenberg_1584__p00165",
+        "plato_protagoras_jowett_gutenberg_1591__p00033"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00102",
+        "plato_protagoras_jowett_gutenberg_1591__p00122",
+        "plato_laches_jowett_gutenberg_1584__p00082",
+        "plato_protagoras_jowett_gutenberg_1591__p00345"
+      ],
+      "legacy_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 2,
+        "plato_protagoras_jowett_gutenberg_1591": 1
+      },
+      "new_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 2,
+        "plato_protagoras_jowett_gutenberg_1591": 2
+      },
+      "legacy_bm25_ms": 1.823,
+      "new_bm25_ms": 0.616
+    },
+    {
+      "query_id": "phase1_q13",
+      "category": "comparison",
+      "question": "Contrast Meno and Gorgias on the relationship between knowledge and persuasion.",
+      "expected_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "actual_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00145",
+        "plato_gorgias_jowett_gutenberg_1672__p00143",
+        "plato_gorgias_jowett_gutenberg_1672__p00102",
+        "plato_gorgias_jowett_gutenberg_1672__p00126"
+      ],
+      "new_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00145",
+        "plato_meno_jowett_gutenberg_1643__p00371",
+        "plato_gorgias_jowett_gutenberg_1672__p00143",
+        "plato_meno_jowett_gutenberg_1643__p00347"
+      ],
+      "legacy_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 4,
+        "plato_meno_jowett_gutenberg_1643": 0
+      },
+      "new_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 2,
+        "plato_meno_jowett_gutenberg_1643": 2
+      },
+      "legacy_bm25_ms": 2.495,
+      "new_bm25_ms": 1.144
+    },
+    {
+      "query_id": "phase1_q14",
+      "category": "comparison",
+      "question": "Compare Euthyphro with Apology on claims about religious knowledge.",
+      "expected_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "actual_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00523",
+        "plato_protagoras_jowett_gutenberg_1591__p00233",
+        "plato_euthyphro_jowett_gutenberg_1642__p00035",
+        "plato_charmides_jowett_gutenberg_1580__p00258"
+      ],
+      "new_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00009",
+        "plato_euthyphro_jowett_gutenberg_1642__p00035",
+        "plato_apology_jowett_gutenberg_1656__p00072",
+        "plato_euthyphro_jowett_gutenberg_1642__p00070"
+      ],
+      "legacy_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 0,
+        "plato_euthyphro_jowett_gutenberg_1642": 1
+      },
+      "new_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 2,
+        "plato_euthyphro_jowett_gutenberg_1642": 2
+      },
+      "legacy_bm25_ms": 2.061,
+      "new_bm25_ms": 1.781
+    },
+    {
+      "query_id": "phase1_q15",
+      "category": "comparison",
+      "question": "In Apology and Meno, what limits on Socratic knowledge are stated?",
+      "expected_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "actual_source_ids": [
+        "plato_apology_jowett_gutenberg_1656",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00090",
+        "plato_meno_jowett_gutenberg_1643__p00412",
+        "plato_meno_jowett_gutenberg_1643__p00408",
+        "plato_meno_jowett_gutenberg_1643__p00520"
+      ],
+      "new_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00009",
+        "plato_meno_jowett_gutenberg_1643__p00090",
+        "plato_apology_jowett_gutenberg_1656__p00005",
+        "plato_meno_jowett_gutenberg_1643__p00371"
+      ],
+      "legacy_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 0,
+        "plato_meno_jowett_gutenberg_1643": 4
+      },
+      "new_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 2,
+        "plato_meno_jowett_gutenberg_1643": 2
+      },
+      "legacy_bm25_ms": 2.097,
+      "new_bm25_ms": 1.325
+    },
+    {
+      "query_id": "phase1_q16",
+      "category": "comparison",
+      "question": "Compare Crito and Gorgias on whether it is right to do wrong in return.",
+      "expected_source_ids": [
+        "plato_crito_jowett_gutenberg_1657",
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "actual_source_ids": [
+        "plato_crito_jowett_gutenberg_1657",
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00074",
+        "plato_euthyphro_jowett_gutenberg_1642__p00230",
+        "plato_crito_jowett_gutenberg_1657__p00085",
+        "plato_meno_jowett_gutenberg_1643__p00519"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00074",
+        "plato_gorgias_jowett_gutenberg_1672__p00993",
+        "plato_crito_jowett_gutenberg_1657__p00034",
+        "plato_gorgias_jowett_gutenberg_1672__p01084"
+      ],
+      "legacy_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 2,
+        "plato_gorgias_jowett_gutenberg_1672": 0
+      },
+      "new_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 2,
+        "plato_gorgias_jowett_gutenberg_1672": 2
+      },
+      "legacy_bm25_ms": 2.907,
+      "new_bm25_ms": 1.636
+    },
+    {
+      "query_id": "phase1_q17",
+      "category": "comparison",
+      "question": "What differences appear between Lysis and Charmides in Socratic inquiry?",
+      "expected_source_ids": [
+        "plato_charmides_jowett_gutenberg_1580",
+        "plato_lysis_jowett_gutenberg_1579"
+      ],
+      "actual_source_ids": [
+        "plato_charmides_jowett_gutenberg_1580",
+        "plato_lysis_jowett_gutenberg_1579"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00140",
+        "plato_lysis_jowett_gutenberg_1579__p00369",
+        "plato_lysis_jowett_gutenberg_1579__p00379",
+        "plato_gorgias_jowett_gutenberg_1672__p01047"
+      ],
+      "new_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00107",
+        "plato_lysis_jowett_gutenberg_1579__p00379",
+        "plato_charmides_jowett_gutenberg_1580__p00270",
+        "plato_lysis_jowett_gutenberg_1579__p00049"
+      ],
+      "legacy_source_counts": {
+        "plato_charmides_jowett_gutenberg_1580": 0,
+        "plato_lysis_jowett_gutenberg_1579": 2
+      },
+      "new_source_counts": {
+        "plato_charmides_jowett_gutenberg_1580": 2,
+        "plato_lysis_jowett_gutenberg_1579": 2
+      },
+      "legacy_bm25_ms": 2.141,
+      "new_bm25_ms": 1.037
+    },
+    {
+      "query_id": "phase1_q18",
+      "category": "comparison",
+      "question": "Compare Protagoras with Laches on the relationship of courage and wisdom.",
+      "expected_source_ids": [
+        "plato_laches_jowett_gutenberg_1584",
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "actual_source_ids": [
+        "plato_laches_jowett_gutenberg_1584",
+        "plato_protagoras_jowett_gutenberg_1591"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00165",
+        "plato_protagoras_jowett_gutenberg_1591__p00117",
+        "plato_laches_jowett_gutenberg_1584__p00109",
+        "plato_meno_jowett_gutenberg_1643__p00053"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00165",
+        "plato_protagoras_jowett_gutenberg_1591__p00117",
+        "plato_laches_jowett_gutenberg_1584__p00152",
+        "plato_protagoras_jowett_gutenberg_1591__p00328"
+      ],
+      "legacy_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 2,
+        "plato_protagoras_jowett_gutenberg_1591": 1
+      },
+      "new_source_counts": {
+        "plato_laches_jowett_gutenberg_1584": 2,
+        "plato_protagoras_jowett_gutenberg_1591": 2
+      },
+      "legacy_bm25_ms": 2.067,
+      "new_bm25_ms": 0.896
+    },
+    {
+      "query_id": "phase1_q19",
+      "category": "comparison",
+      "question": "In Euthyphro and Crito, how does Socrates use an argument by analogy?",
+      "expected_source_ids": [
+        "plato_crito_jowett_gutenberg_1657",
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "actual_source_ids": [
+        "plato_crito_jowett_gutenberg_1657",
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00002",
+        "plato_euthyphro_jowett_gutenberg_1642__p00217",
+        "plato_euthyphro_jowett_gutenberg_1642__p00139",
+        "plato_crito_jowett_gutenberg_1657__p00051"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00062",
+        "plato_euthyphro_jowett_gutenberg_1642__p00002",
+        "plato_crito_jowett_gutenberg_1657__p00034",
+        "plato_euthyphro_jowett_gutenberg_1642__p00217"
+      ],
+      "legacy_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 1,
+        "plato_euthyphro_jowett_gutenberg_1642": 3
+      },
+      "new_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 2,
+        "plato_euthyphro_jowett_gutenberg_1642": 2
+      },
+      "legacy_bm25_ms": 3.341,
+      "new_bm25_ms": 1.106
+    },
+    {
+      "query_id": "phase1_q20",
+      "category": "comparison",
+      "question": "What similarities and differences exist between Gorgias and Meno on rhetoric?",
+      "expected_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "actual_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672",
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "expected_decision": "EXPLICIT_COMPARISON",
+      "actual_decision": "EXPLICIT_COMPARISON",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00042",
+        "plato_protagoras_jowett_gutenberg_1591__p00140",
+        "plato_gorgias_jowett_gutenberg_1672__p00102",
+        "plato_gorgias_jowett_gutenberg_1672__p00256"
+      ],
+      "new_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p01047",
+        "plato_meno_jowett_gutenberg_1643__p00415",
+        "plato_gorgias_jowett_gutenberg_1672__p01080",
+        "plato_meno_jowett_gutenberg_1643__p00355"
+      ],
+      "legacy_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 3,
+        "plato_meno_jowett_gutenberg_1643": 0
+      },
+      "new_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 2,
+        "plato_meno_jowett_gutenberg_1643": 2
+      },
+      "legacy_bm25_ms": 2.401,
+      "new_bm25_ms": 1.466
+    },
+    {
+      "query_id": "phase1_q21",
+      "category": "unscoped",
+      "question": "What makes someone genuinely wise?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00116",
+        "plato_gorgias_jowett_gutenberg_1672__p00038",
+        "plato_protagoras_jowett_gutenberg_1591__p00151",
+        "plato_meno_jowett_gutenberg_1643__p00373"
+      ],
+      "new_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00116",
+        "plato_gorgias_jowett_gutenberg_1672__p00038",
+        "plato_protagoras_jowett_gutenberg_1591__p00151",
+        "plato_meno_jowett_gutenberg_1643__p00373"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.445,
+      "new_bm25_ms": 1.479
+    },
+    {
+      "query_id": "phase1_q22",
+      "category": "unscoped",
+      "question": "Is courage merely fearlessness?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00199",
+        "plato_laches_jowett_gutenberg_1584__p00102",
+        "plato_protagoras_jowett_gutenberg_1591__p00326",
+        "plato_protagoras_jowett_gutenberg_1591__p00388"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00199",
+        "plato_laches_jowett_gutenberg_1584__p00102",
+        "plato_protagoras_jowett_gutenberg_1591__p00326",
+        "plato_protagoras_jowett_gutenberg_1591__p00388"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.205,
+      "new_bm25_ms": 1.176
+    },
+    {
+      "query_id": "phase1_q23",
+      "category": "unscoped",
+      "question": "Can virtue be taught?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00363",
+        "plato_meno_jowett_gutenberg_1643__p00559",
+        "plato_meno_jowett_gutenberg_1643__p00499",
+        "plato_meno_jowett_gutenberg_1643__p00479"
+      ],
+      "new_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00363",
+        "plato_meno_jowett_gutenberg_1643__p00559",
+        "plato_meno_jowett_gutenberg_1643__p00499",
+        "plato_meno_jowett_gutenberg_1643__p00479"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.437,
+      "new_bm25_ms": 1.455
+    },
+    {
+      "query_id": "phase1_q24",
+      "category": "unscoped",
+      "question": "Does popular approval determine justice?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00046",
+        "plato_protagoras_jowett_gutenberg_1591__p00082",
+        "plato_gorgias_jowett_gutenberg_1672__p00738",
+        "plato_charmides_jowett_gutenberg_1580__p00256"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00046",
+        "plato_protagoras_jowett_gutenberg_1591__p00082",
+        "plato_gorgias_jowett_gutenberg_1672__p00738",
+        "plato_charmides_jowett_gutenberg_1580__p00256"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.392,
+      "new_bm25_ms": 1.385
+    },
+    {
+      "query_id": "phase1_q25",
+      "category": "unscoped",
+      "question": "What distinguishes belief from knowledge?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00139",
+        "plato_euthyphro_jowett_gutenberg_1642__p00035",
+        "plato_gorgias_jowett_gutenberg_1672__p00143",
+        "plato_gorgias_jowett_gutenberg_1672__p00145"
+      ],
+      "new_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00139",
+        "plato_euthyphro_jowett_gutenberg_1642__p00035",
+        "plato_gorgias_jowett_gutenberg_1672__p00143",
+        "plato_gorgias_jowett_gutenberg_1672__p00145"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.229,
+      "new_bm25_ms": 1.251
+    },
+    {
+      "query_id": "phase1_q26",
+      "category": "unscoped",
+      "question": "Is retaliating against injustice ever justified?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00094",
+        "plato_gorgias_jowett_gutenberg_1672__p00607",
+        "plato_gorgias_jowett_gutenberg_1672__p00993",
+        "plato_protagoras_jowett_gutenberg_1591__p00406"
+      ],
+      "new_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00094",
+        "plato_gorgias_jowett_gutenberg_1672__p00607",
+        "plato_gorgias_jowett_gutenberg_1672__p00993",
+        "plato_protagoras_jowett_gutenberg_1591__p00406"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.723,
+      "new_bm25_ms": 1.689
+    },
+    {
+      "query_id": "phase1_q27",
+      "category": "unscoped",
+      "question": "Why might a definition need to identify something common to examples?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00253",
+        "plato_gorgias_jowett_gutenberg_1672__p00489",
+        "plato_meno_jowett_gutenberg_1643__p00050",
+        "plato_laches_jowett_gutenberg_1584__p00108"
+      ],
+      "new_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00253",
+        "plato_gorgias_jowett_gutenberg_1672__p00489",
+        "plato_meno_jowett_gutenberg_1643__p00050",
+        "plato_laches_jowett_gutenberg_1584__p00108"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 2.208,
+      "new_bm25_ms": 2.158
+    },
+    {
+      "query_id": "phase1_q28",
+      "category": "unscoped",
+      "question": "How should a philosopher examine claims of expertise?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00233",
+        "plato_laches_jowett_gutenberg_1584__p00206",
+        "plato_gorgias_jowett_gutenberg_1672__p00666",
+        "plato_charmides_jowett_gutenberg_1580__p00110"
+      ],
+      "new_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00233",
+        "plato_laches_jowett_gutenberg_1584__p00206",
+        "plato_gorgias_jowett_gutenberg_1672__p00666",
+        "plato_charmides_jowett_gutenberg_1580__p00110"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 2.518,
+      "new_bm25_ms": 2.521
+    },
+    {
+      "query_id": "phase1_q29",
+      "category": "unscoped",
+      "question": "Is temperance best understood as self-knowledge?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00252",
+        "plato_charmides_jowett_gutenberg_1580__p00254",
+        "plato_charmides_jowett_gutenberg_1580__p00201",
+        "plato_charmides_jowett_gutenberg_1580__p00249"
+      ],
+      "new_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00252",
+        "plato_charmides_jowett_gutenberg_1580__p00254",
+        "plato_charmides_jowett_gutenberg_1580__p00201",
+        "plato_charmides_jowett_gutenberg_1580__p00249"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.926,
+      "new_bm25_ms": 1.942
+    },
+    {
+      "query_id": "phase1_q30",
+      "category": "unscoped",
+      "question": "What is the difference between persuasion and proof?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00140",
+        "plato_gorgias_jowett_gutenberg_1672__p00119",
+        "plato_gorgias_jowett_gutenberg_1672__p01047",
+        "plato_gorgias_jowett_gutenberg_1672__p00121"
+      ],
+      "new_top4_ids": [
+        "plato_protagoras_jowett_gutenberg_1591__p00140",
+        "plato_gorgias_jowett_gutenberg_1672__p00119",
+        "plato_gorgias_jowett_gutenberg_1672__p01047",
+        "plato_gorgias_jowett_gutenberg_1672__p00121"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.4,
+      "new_bm25_ms": 1.387
+    },
+    {
+      "query_id": "phase1_q31",
+      "category": "ambiguous_followup",
+      "question": "Does Socrates agree with Crito?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED_AMBIGUOUS_REFERENCE",
+      "actual_decision": "UNSCOPED_AMBIGUOUS_REFERENCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00051",
+        "plato_crito_jowett_gutenberg_1657__p00077",
+        "plato_crito_jowett_gutenberg_1657__p00025",
+        "plato_crito_jowett_gutenberg_1657__p00089"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00051",
+        "plato_crito_jowett_gutenberg_1657__p00077",
+        "plato_crito_jowett_gutenberg_1657__p00025",
+        "plato_crito_jowett_gutenberg_1657__p00089"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 2.562,
+      "new_bm25_ms": 2.527
+    },
+    {
+      "query_id": "phase1_q32",
+      "category": "ambiguous_followup",
+      "question": "Why does he say that?",
+      "expected_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "actual_source_ids": [
+        "plato_crito_jowett_gutenberg_1657"
+      ],
+      "expected_decision": "CONTEXT_INHERITED_SOURCE",
+      "actual_decision": "CONTEXT_INHERITED_SOURCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00037",
+        "plato_apology_jowett_gutenberg_1656__p00040",
+        "plato_gorgias_jowett_gutenberg_1672__p00478",
+        "plato_gorgias_jowett_gutenberg_1672__p00488"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00099",
+        "plato_crito_jowett_gutenberg_1657__p00009",
+        "plato_crito_jowett_gutenberg_1657__p00060",
+        "plato_crito_jowett_gutenberg_1657__p00020"
+      ],
+      "legacy_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 0
+      },
+      "new_source_counts": {
+        "plato_crito_jowett_gutenberg_1657": 4
+      },
+      "legacy_bm25_ms": 1.065,
+      "new_bm25_ms": 0.71
+    },
+    {
+      "query_id": "phase1_q33",
+      "category": "ambiguous_followup",
+      "question": "What does this imply?",
+      "expected_source_ids": [
+        "plato_apology_jowett_gutenberg_1656"
+      ],
+      "actual_source_ids": [
+        "plato_apology_jowett_gutenberg_1656"
+      ],
+      "expected_decision": "CONTEXT_INHERITED_SOURCE",
+      "actual_decision": "CONTEXT_INHERITED_SOURCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00507",
+        "plato_meno_jowett_gutenberg_1643__p00479",
+        "plato_gorgias_jowett_gutenberg_1672__p00782",
+        "plato_protagoras_jowett_gutenberg_1591__p00290"
+      ],
+      "new_top4_ids": [
+        "plato_apology_jowett_gutenberg_1656__p00010",
+        "plato_apology_jowett_gutenberg_1656__p00006",
+        "plato_apology_jowett_gutenberg_1656__p00007",
+        "plato_apology_jowett_gutenberg_1656__p00009"
+      ],
+      "legacy_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 0
+      },
+      "new_source_counts": {
+        "plato_apology_jowett_gutenberg_1656": 4
+      },
+      "legacy_bm25_ms": 1.741,
+      "new_bm25_ms": 3.575
+    },
+    {
+      "query_id": "phase1_q34",
+      "category": "ambiguous_followup",
+      "question": "Does the name Crito refer to a dialogue or a person here?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED_AMBIGUOUS_REFERENCE",
+      "actual_decision": "UNSCOPED_AMBIGUOUS_REFERENCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00016",
+        "plato_crito_jowett_gutenberg_1657__p00028",
+        "plato_gorgias_jowett_gutenberg_1672__p00951",
+        "plato_crito_jowett_gutenberg_1657__p00037"
+      ],
+      "new_top4_ids": [
+        "plato_crito_jowett_gutenberg_1657__p00016",
+        "plato_crito_jowett_gutenberg_1657__p00028",
+        "plato_gorgias_jowett_gutenberg_1672__p00951",
+        "plato_crito_jowett_gutenberg_1657__p00037"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.952,
+      "new_bm25_ms": 1.971
+    },
+    {
+      "query_id": "phase1_q35",
+      "category": "ambiguous_followup",
+      "question": "What does Nicias think of courage?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00245",
+        "plato_laches_jowett_gutenberg_1584__p00145",
+        "plato_laches_jowett_gutenberg_1584__p00205",
+        "plato_laches_jowett_gutenberg_1584__p00196"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00245",
+        "plato_laches_jowett_gutenberg_1584__p00145",
+        "plato_laches_jowett_gutenberg_1584__p00205",
+        "plato_laches_jowett_gutenberg_1584__p00196"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.475,
+      "new_bm25_ms": 1.475
+    },
+    {
+      "query_id": "phase1_q36",
+      "category": "ambiguous_followup",
+      "question": "Is that inference justified?",
+      "expected_source_ids": [
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "actual_source_ids": [
+        "plato_meno_jowett_gutenberg_1643"
+      ],
+      "expected_decision": "CONTEXT_INHERITED_SOURCE",
+      "actual_decision": "CONTEXT_INHERITED_SOURCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00271",
+        "plato_gorgias_jowett_gutenberg_1672__p00814",
+        "plato_gorgias_jowett_gutenberg_1672__p00196",
+        "plato_meno_jowett_gutenberg_1643__p00037"
+      ],
+      "new_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00037",
+        "plato_meno_jowett_gutenberg_1643__p00378",
+        "plato_meno_jowett_gutenberg_1643__p00048",
+        "plato_meno_jowett_gutenberg_1643__p00363"
+      ],
+      "legacy_source_counts": {
+        "plato_meno_jowett_gutenberg_1643": 1
+      },
+      "new_source_counts": {
+        "plato_meno_jowett_gutenberg_1643": 4
+      },
+      "legacy_bm25_ms": 1.847,
+      "new_bm25_ms": 0.745
+    },
+    {
+      "query_id": "phase1_q37",
+      "category": "ambiguous_followup",
+      "question": "Does Plato always criticize the majority?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00016",
+        "plato_laches_jowett_gutenberg_1584__p00018",
+        "plato_gorgias_jowett_gutenberg_1672__p00195",
+        "plato_protagoras_jowett_gutenberg_1591__p00415"
+      ],
+      "new_top4_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00016",
+        "plato_laches_jowett_gutenberg_1584__p00018",
+        "plato_gorgias_jowett_gutenberg_1672__p00195",
+        "plato_protagoras_jowett_gutenberg_1591__p00415"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 1.403,
+      "new_bm25_ms": 1.382
+    },
+    {
+      "query_id": "phase1_q38",
+      "category": "ambiguous_followup",
+      "question": "What about his next objection?",
+      "expected_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "actual_source_ids": [
+        "plato_gorgias_jowett_gutenberg_1672"
+      ],
+      "expected_decision": "CONTEXT_INHERITED_SOURCE",
+      "actual_decision": "CONTEXT_INHERITED_SOURCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_charmides_jowett_gutenberg_1580__p00149",
+        "plato_meno_jowett_gutenberg_1643__p00368",
+        "plato_meno_jowett_gutenberg_1643__p00367",
+        "plato_protagoras_jowett_gutenberg_1591__p00310"
+      ],
+      "new_top4_ids": [
+        "plato_gorgias_jowett_gutenberg_1672__p00801",
+        "plato_gorgias_jowett_gutenberg_1672__p00527",
+        "plato_gorgias_jowett_gutenberg_1672__p00623",
+        "plato_gorgias_jowett_gutenberg_1672__p00961"
+      ],
+      "legacy_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 0
+      },
+      "new_source_counts": {
+        "plato_gorgias_jowett_gutenberg_1672": 4
+      },
+      "legacy_bm25_ms": 1.676,
+      "new_bm25_ms": 1.344
+    },
+    {
+      "query_id": "phase1_q39",
+      "category": "ambiguous_followup",
+      "question": "How does he respond elsewhere?",
+      "expected_source_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "actual_source_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642"
+      ],
+      "expected_decision": "CONTEXT_INHERITED_SOURCE",
+      "actual_decision": "CONTEXT_INHERITED_SOURCE",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": null,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [],
+      "new_top4_ids": [
+        "plato_euthyphro_jowett_gutenberg_1642__p00212",
+        "plato_euthyphro_jowett_gutenberg_1642__p00184",
+        "plato_euthyphro_jowett_gutenberg_1642__p00050",
+        "plato_euthyphro_jowett_gutenberg_1642__p00084"
+      ],
+      "legacy_source_counts": {
+        "plato_euthyphro_jowett_gutenberg_1642": 0
+      },
+      "new_source_counts": {
+        "plato_euthyphro_jowett_gutenberg_1642": 4
+      },
+      "legacy_bm25_ms": 0.862,
+      "new_bm25_ms": 0.617
+    },
+    {
+      "query_id": "phase1_q40",
+      "category": "ambiguous_followup",
+      "question": "Does the argument become stronger with another example?",
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "expected_decision": "UNSCOPED",
+      "actual_decision": "UNSCOPED",
+      "scope_expectation_met": true,
+      "unscoped_baseline_equal": true,
+      "evidence_complete": true,
+      "missing_sources": [],
+      "legacy_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00237",
+        "plato_gorgias_jowett_gutenberg_1672__p00652",
+        "plato_protagoras_jowett_gutenberg_1591__p00145",
+        "plato_charmides_jowett_gutenberg_1580__p00117"
+      ],
+      "new_top4_ids": [
+        "plato_meno_jowett_gutenberg_1643__p00237",
+        "plato_gorgias_jowett_gutenberg_1672__p00652",
+        "plato_protagoras_jowett_gutenberg_1591__p00145",
+        "plato_charmides_jowett_gutenberg_1580__p00117"
+      ],
+      "legacy_source_counts": {},
+      "new_source_counts": {},
+      "legacy_bm25_ms": 2.14,
+      "new_bm25_ms": 2.142
+    }
+  ]
+}

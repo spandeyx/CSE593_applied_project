@@ -1,0 +1,76 @@
+{
+  "package": "VideoAvatar_S1_Source_Aware_Phase1_v0_1",
+  "release_status": "IMPLEMENTATION_CANDIDATE_LOCAL_TESTED_NOT_SOL_VALIDATED",
+  "source_aware_retrieval_mode": "BM25_POOL20_SOURCE_AWARE_V0_1",
+  "unscoped_legacy_mode": "BM25_POOL20_EXPANDED_ONLY_V0_1",
+  "index": "results/s1/crito_expansion_v0_1/index/canonical_bm25_plus_crito_v0_1.json",
+  "original_frozen_corpus_sha256": "1b59db1714c050cd121023e80cda6dca2a2d5d83978c84a79484f2dc67430021",
+  "original_approved_qrels_sha256": "74fece7a625015a6c152bc929391c3fe3c0f3631273626e4e6c6494ff30efdab",
+  "approved_test_experiments_changed": false,
+  "frozen_data_or_original_scripts_overwritten": false,
+  "local_offline_regression_tests_passed": 20,
+  "synthetic_probe_scope_expectations_passed": 40,
+  "synthetic_probe_unscoped_parity_passed": 15,
+  "sol_full_index_run": "PENDING",
+  "real_qwen_generation_run": "PENDING",
+  "human_relevance_review": "PENDING",
+  "human_claim_and_speaker_review": "PENDING",
+  "files": [
+    {
+      "path": "src/retrieval/s1_source_aware_bm25_v0_1.py",
+      "bytes": 14526,
+      "sha256": "15b6f9e73df1406d050c854d25a0f6d11fc58052d47c7ad9dd83c1e6b7f14717"
+    },
+    {
+      "path": "src/inference/s1_source_aware_chat_v0_1.py",
+      "bytes": 18847,
+      "sha256": "c939eb6e3aca53dc4fd747c53cbccd1e2b838ab93f25fc949e1aff384ef5b6e2"
+    },
+    {
+      "path": "src/evaluation/s1_source_aware_phase1_probe_v0_1.py",
+      "bytes": 6962,
+      "sha256": "25429905652aa10af8b881421982c876ec7b2bdca856c1995fda1b5f184701b8"
+    },
+    {
+      "path": "src/evaluation/s1_source_aware_phase1_audit_v0_1.py",
+      "bytes": 11721,
+      "sha256": "6cd78b9af22bfd08fd06fcd284ab978c6e25f3bef6f5e60f6808d730661c1ccd"
+    },
+    {
+      "path": "configs/s1/s1_source_aware_aliases_v0_1.json",
+      "bytes": 237,
+      "sha256": "3578df6bd32c80908731af3143b85404090eece17bc1937ad97bfa228d84dbb4"
+    },
+    {
+      "path": "data/evaluation/s1/s1_source_aware_phase1_probe_queries_v0_1.jsonl",
+      "bytes": 10807,
+      "sha256": "f4f0378a43d10e82545e17569af01730c433755f0e14a68f9f4d852d5932519a"
+    },
+    {
+      "path": "tests/test_s1_source_aware_phase1_v0_1.py",
+      "bytes": 9770,
+      "sha256": "b1da8f2fa95adc47ecbf566f1b29b0d180955251293a6378333386834b4295cd"
+    },
+    {
+      "path": "tests/test_s1_source_aware_integration_v0_1.py",
+      "bytes": 5574,
+      "sha256": "ade1507f23d3534771eb1aaff8197dbe324ef0a40a61fc337d21d36125f87b00"
+    },
+    {
+      "path": "docs/s1/S1_SOURCE_AWARE_PHASE1_RUNBOOK_V0_1.md",
+      "bytes": 12027,
+      "sha256": "af9337f4348616023a18e1bec569740ac414a18ed32068bf381d6fb2fa91f702"
+    },
+    {
+      "path": "docs/s1/S1_SOURCE_AWARE_PHASE1_SIGNOFF_TEMPLATE_V0_1.md",
+      "bytes": 1268,
+      "sha256": "7625a4052cfab8b457922fdeb950c8da06b39deef2cb2ff272708f96c5848ade"
+    }
+  ],
+  "notes": [
+    "No named work has a custom hardcoded branch.",
+    "Approved BM25 tokenizer/stopwords/DF/scorer unchanged.",
+    "Non-citable context is sidecar only unless explicitly opted into separate experimental prompt context.",
+    "Scope compliance is not graded philosophical relevance or recall."
+  ]
+}

@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by Sue Asscher
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: LYSIS
+000009: 
+000010: By Plato
+000011: 
+000012: 
+000013: Translated by Benjamin Jowett
+000014: 
+000015: 
+000016: 
+000017: 
+000018: INTRODUCTION.
+000019: 
+000020: No answer is given in the Lysis to the question, 'What is Friendship?'
+000021: any more than in the Charmides to the question, 'What is Temperance?'
+000022: There are several resemblances in the two Dialogues: the same
+000023: youthfulness and sense of beauty pervades both of them; they are alike
+000024: rich in the description of Greek life. The question is again raised of
+000025: the relation of knowledge to virtue and good, which also recurs in the
+000026: Laches; and Socrates appears again as the elder friend of the two boys,
+000027: Lysis and Menexenus. In the Charmides, as also in the Laches, he is
+000028: described as middle-aged; in the Lysis he is advanced in years.
+000029: 
+000030: The Dialogue consists of two scenes or conversations which seem to have
+000031: no relation to each other. The first is a conversation between Socrates
+000032: and Lysis, who, like Charmides, is an Athenian youth of noble descent
+000033: and of great beauty, goodness, and intelligence: this is carried on
+000034: in the absence of Menexenus, who is called away to take part in a
+000035: sacrifice. Socrates asks Lysis whether his father and mother do not love
+000036: him very much? 'To be sure they do.' 'Then of course they allow him
+000037: to do exactly as he likes.' 'Of course not: the very slaves have more
+000038: liberty than he has.' 'But how is this?' 'The reason is that he is not
+000039: old enough.' 'No; the real reason is that he is not wise enough: for
+000040: are there not some things which he is allowed to do, although he is not
+000041: allowed to do others?' 'Yes, because he knows them, and does not know
+000042: the others.' This leads to the conclusion that all men everywhere will
+000043: trust him in what he knows, but not in what he does not know; for in
+000044: such matters he will be unprofitable to them, and do them no good. And
+000045: no one will love him, if he does them no good; and he can only do them
+000046: good by knowledge; and as he is still without knowledge, he can have as
+000047: yet no conceit of knowledge. In this manner Socrates reads a lesson
+000048: to Hippothales, the foolish lover of Lysis, respecting the style of
+000049: conversation which he should address to his beloved.
+000050: 
+000051: After the return of Menexenus, Socrates, at the request of Lysis, asks
+000052: him a new question: 'What is friendship? You, Menexenus, who have a
+000053: friend already, can tell me, who am always longing to find one, what is
+000054: the secret of this great blessing.'
+000055: 
+000056: When one man loves another, which is the friend--he who loves, or he who
+000057: is loved? Or are both friends? From the first of these suppositions they
+000058: are driven to the second; and from the second to the third; and neither
+000059: the two boys nor Socrates are satisfied with any of the three or with
+000060: all of them. Socrates turns to the poets, who affirm that God brings
+000061: like to like (Homer), and to philosophers (Empedocles), who also assert
+000062: that like is the friend of like. But the bad are not friends, for they
+000063: are not even like themselves, and still less are they like one another.
+000064: And the good have no need of one another, and therefore do not care
+000065: about one another. Moreover there are others who say that likeness is a
+000066: cause of aversion, and unlikeness of love and friendship; and they
+000067: too adduce the authority of poets and philosophers in support of their
+000068: doctrines; for Hesiod says that 'potter is jealous of potter, bard of
+000069: bard;' and subtle doctors tell us that 'moist is the friend of dry, hot
+000070: of cold,' and the like. But neither can their doctrine be maintained;
+000071: for then the just would be the friend of the unjust, good of evil.
+000072: 
+000073: Thus we arrive at the conclusion that like is not the friend of like,
+000074: nor unlike of unlike; and therefore good is not the friend of good, nor
+000075: evil of evil, nor good of evil, nor evil of good. What remains but that
+000076: the indifferent, which is neither good nor evil, should be the friend
+000077: (not of the indifferent, for that would be 'like the friend of like,'
+000078: but) of the good, or rather of the beautiful?
+000079: 
+000080: But why should the indifferent have this attachment to the beautiful or
+000081: good? There are circumstances under which such an attachment would be
+000082: natural. Suppose the indifferent, say the human body, to be desirous of
+000083: getting rid of some evil, such as disease, which is not essential but
+000084: only accidental to it (for if the evil were essential the body would
+000085: cease to be indifferent, and would become evil)--in such a case the
+000086: indifferent becomes a friend of the good for the sake of getting rid of
+000087: the evil. In this intermediate 'indifferent' position the philosopher or
+000088: lover of wisdom stands: he is not wise, and yet not unwise, but he has
+000089: ignorance accidentally clinging to him, and he yearns for wisdom as the
+000090: cure of the evil. (Symp.)
+000091: 
+000092: After this explanation has been received with triumphant accord, a fresh
+000093: dissatisfaction begins to steal over the mind of Socrates: Must not
+000094: friendship be for the sake of some ulterior end? and what can that final
+000095: cause or end of friendship be, other than the good? But the good is
+000096: desired by us only as the cure of evil; and therefore if there were no
+000097: evil there would be no friendship. Some other explanation then has to
+000098: be devised. May not desire be the source of friendship? And desire is of
+000099: what a man wants and of what is congenial to him. But then the congenial
+000100: cannot be the same as the like; for like, as has been already shown,
+000101: cannot be the friend of like. Nor can the congenial be the good; for
+000102: good is not the friend of good, as has been also shown. The problem is
+000103: unsolved, and the three friends, Socrates, Lysis, and Menexenus, are
+000104: still unable to find out what a friend is.
+000105: 
+000106: Thus, as in the Charmides and Laches, and several of the other Dialogues
+000107: of Plato (compare especially the Protagoras and Theaetetus), no
+000108: conclusion is arrived at. Socrates maintains his character of a 'know
+000109: nothing;' but the boys have already learned the lesson which he is
+000110: unable to teach them, and they are free from the conceit of knowledge.
+000111: (Compare Chrm.) The dialogue is what would be called in the language
+000112: of Thrasyllus tentative or inquisitive. The subject is continued in the
+000113: Phaedrus and Symposium, and treated, with a manifest reference to
+000114: the Lysis, in the eighth and ninth books of the Nicomachean Ethics of
+000115: Aristotle. As in other writings of Plato (for example, the Republic),
+000116: there is a progress from unconscious morality, illustrated by the
+000117: friendship of the two youths, and also by the sayings of the poets ('who
+000118: are our fathers in wisdom,' and yet only tell us half the truth, and
+000119: in this particular instance are not much improved upon by the
+000120: philosophers), to a more comprehensive notion of friendship. This,
+000121: however, is far from being cleared of its perplexity. Two notions appear
+000122: to be struggling or balancing in the mind of Socrates:--First, the sense
+000123: that friendship arises out of human needs and wants; Secondly, that the
+000124: higher form or ideal of friendship exists only for the sake of the good.
+000125: That friends are not necessarily either like or unlike, is also a truth
+000126: confirmed by experience. But the use of the terms 'like' or 'good' is
+000127: too strictly limited; Socrates has allowed himself to be carried away
+000128: by a sort of eristic or illogical logic against which no definition
+000129: of friendship would be able to stand. In the course of the argument
+000130: he makes a distinction between property and accident which is a real
+000131: contribution to the science of logic. Some higher truths appear through
+000132: the mist. The manner in which the field of argument is widened, as in
+000133: the Charmides and Laches by the introduction of the idea of knowledge,
+000134: so here by the introduction of the good, is deserving of attention. The
+000135: sense of the inter-dependence of good and evil, and the allusion to the
+000136: possibility of the non-existence of evil, are also very remarkable.
+000137: 
+000138: The dialectical interest is fully sustained by the dramatic
+000139: accompaniments. Observe, first, the scene, which is a Greek Palaestra,
+000140: at a time when a sacrifice is going on, and the Hermaea are in course of
+000141: celebration; secondly, the 'accustomed irony' of Socrates, who declares,
+000142: as in the Symposium, that he is ignorant of all other things, but claims
+000143: to have a knowledge of the mysteries of love. There are likewise several
+000144: contrasts of character; first of the dry, caustic Ctesippus, of whom
+000145: Socrates professes a humorous sort of fear, and Hippothales the flighty
+000146: lover, who murders sleep by bawling out the name of his beloved; there
+000147: is also a contrast between the false, exaggerated, sentimental love of
+000148: Hippothales towards Lysis, and the childlike and innocent friendship
+000149: of the boys with one another. Some difference appears to be intended
+000150: between the characters of the more talkative Menexenus and the reserved
+000151: and simple Lysis. Socrates draws out the latter by a new sort of irony,
+000152: which is sometimes adopted in talking to children, and consists in
+000153: asking a leading question which can only be answered in a sense contrary
+000154: to the intention of the question: 'Your father and mother of course
+000155: allow you to drive the chariot?' 'No they do not.' When Menexenus
+000156: returns, the serious dialectic begins. He is described as 'very
+000157: pugnacious,' and we are thus prepared for the part which a mere youth
+000158: takes in a difficult argument. But Plato has not forgotten dramatic
+000159: propriety, and Socrates proposes at last to refer the question to some
+000160: older person.
+000161: 
+000162: 
+000163: SOME QUESTIONS RELATING TO FRIENDSHIP.
+000164: 
+000165: The subject of friendship has a lower place in the modern than in the
+000166: ancient world, partly because a higher place is assigned by us to love
+000167: and marriage. The very meaning of the word has become slighter and more
+000168: superficial; it seems almost to be borrowed from the ancients, and has
+000169: nearly disappeared in modern treatises on Moral Philosophy. The received
+000170: examples of friendship are to be found chiefly among the Greeks and
+000171: Romans. Hence the casuistical or other questions which arise out of the
+000172: relations of friends have not often been considered seriously in modern
+000173: times. Many of them will be found to be the same which are discussed
+000174: in the Lysis. We may ask with Socrates, 1) whether friendship is 'of
+000175: similars or dissimilars,' or of both; 2) whether such a tie exists
+000176: between the good only and for the sake of the good; or 3) whether there
+000177: may not be some peculiar attraction, which draws together 'the neither
+000178: good nor evil' for the sake of the good and because of the evil; 4)
+000179: whether friendship is always mutual,--may there not be a one-sided and
+000180: unrequited friendship? This question, which, like many others, is only
+000181: one of a laxer or stricter use of words, seems to have greatly exercised
+000182: the minds both of Aristotle and Plato.
+000183: 
+000184: 5) Can we expect friendship to be permanent, or must we acknowledge
+000185: with Cicero, 'Nihil difficilius quam amicitiam usque ad extremum vitae
+000186: permanere'? Is not friendship, even more than love, liable to be swayed
+000187: by the caprices of fancy? The person who pleased us most at first sight
+000188: or upon a slight acquaintance, when we have seen him again, and under
+000189: different circumstances, may make a much less favourable impression
+000190: on our minds. Young people swear 'eternal friendships,' but at these
+000191: innocent perjuries their elders laugh. No one forms a friendship with
+000192: the intention of renouncing it; yet in the course of a varied life it
+000193: is practically certain that many changes will occur of feeling, opinion,
+000194: locality, occupation, fortune, which will divide us from some persons
+000195: and unite us to others. 6) There is an ancient saying, Qui amicos amicum
+000196: non habet. But is not some less exclusive form of friendship better
+000197: suited to the condition and nature of man? And in those especially who
+000198: have no family ties, may not the feeling pass beyond one or a few,
+000199: and embrace all with whom we come into contact, and, perhaps in a few
+000200: passionate and exalted natures, all men everywhere? 7) The ancients
+000201: had their three kinds of friendship, 'for the sake of the pleasant, the
+000202: useful, and the good:' is the last to be resolved into the two first; or
+000203: are the two first to be included in the last? The subject was puzzling
+000204: to them: they could not say that friendship was only a quality, or a
+000205: relation, or a virtue, or a kind of virtue; and they had not in the age
+000206: of Plato reached the point of regarding it, like justice, as a form or
+000207: attribute of virtue. They had another perplexity: 8) How could one
+000208: of the noblest feelings of human nature be so near to one of the most
+000209: detestable corruptions of it? (Compare Symposium; Laws).
+000210: 
+000211: Leaving the Greek or ancient point of view, we may regard the question
+000212: in a more general way. Friendship is the union of two persons in mutual
+000213: affection and remembrance of one another. The friend can do for his
+000214: friend what he cannot do for himself. He can give him counsel in time of
+000215: difficulty; he can teach him 'to see himself as others see him'; he can
+000216: stand by him, when all the world are against him; he can gladden and
+000217: enlighten him by his presence; he 'can divide his sorrows,' he can
+000218: 'double his joys;' he can anticipate his wants. He will discover ways
+000219: of helping him without creating a sense of his own superiority; he will
+000220: find out his mental trials, but only that he may minister to them. Among
+000221: true friends jealousy has no place: they do not complain of one another
+000222: for making new friends, or for not revealing some secret of their lives;
+000223: (in friendship too there must be reserves;) they do not intrude upon one
+000224: another, and they mutually rejoice in any good which happens to either
+000225: of them, though it may be to the loss of the other. They may live apart
+000226: and have little intercourse, but when they meet, the old tie is as
+000227: strong as ever--according to the common saying, they find one
+000228: another always the same. The greatest good of friendship is not daily
+000229: intercourse, for circumstances rarely admit of this; but on the great
+000230: occasions of life, when the advice of a friend is needed, then the word
+000231: spoken in season about conduct, about health, about marriage, about
+000232: business,--the letter written from a distance by a disinterested person
+000233: who sees with clearer eyes may be of inestimable value. When the heart
+000234: is failing and despair is setting in, then to hear the voice or grasp
+000235: the hand of a friend, in a shipwreck, in a defeat, in some other failure
+000236: or misfortune, may restore the necessary courage and composure to the
+000237: paralysed and disordered mind, and convert the feeble person into a
+000238: hero; (compare Symposium).
+000239: 
+000240: It is true that friendships are apt to be disappointing: either we
+000241: expect too much from them; or we are indolent and do not 'keep them in
+000242: repair;' or being admitted to intimacy with another, we see his faults
+000243: too clearly and lose our respect for him; and he loses his affection for
+000244: us. Friendships may be too violent; and they may be too sensitive. The
+000245: egotism of one of the parties may be too much for the other. The word of
+000246: counsel or sympathy has been uttered too obtrusively, at the wrong time,
+000247: or in the wrong manner; or the need of it has not been perceived until
+000248: too late. 'Oh if he had only told me' has been the silent thought of
+000249: many a troubled soul. And some things have to be indicated rather than
+000250: spoken, because the very mention of them tends to disturb the equability
+000251: of friendship. The alienation of friends, like many other human evils,
+000252: is commonly due to a want of tact and insight. There is not enough
+000253: of the Scimus et hanc veniam petimusque damusque vicissim. The sweet
+000254: draught of sympathy is not inexhaustible; and it tends to weaken the
+000255: person who too freely partakes of it. Thus we see that there are many
+000256: causes which impair the happiness of friends.
+000257: 
+000258: We may expect a friendship almost divine, such as philosophers
+000259: have sometimes dreamed of: we find what is human. The good of it is
+000260: necessarily limited; it does not take the place of marriage; it affords
+000261: rather a solace than an arm of support. It had better not be based on
+000262: pecuniary obligations; these more often mar than make a friendship.
+000263: It is most likely to be permanent when the two friends are equal and
+000264: independent, or when they are engaged together in some common work or
+000265: have some public interest in common. It exists among the bad or inferior
+000266: sort of men almost as much as among the good; the bad and good, and
+000267: 'the neither bad nor good,' are drawn together in a strange manner by
+000268: personal attachment. The essence of it is loyalty, without which it
+000269: would cease to be friendship.
+000270: 
+000271: Another question 9) may be raised, whether friendship can safely exist
+000272: between young persons of different sexes, not connected by ties of
+000273: relationship, and without the thought of love or marriage; whether,
+000274: again, a wife or a husband should have any intimate friend, besides his
+000275: or her partner in marriage. The answer to this latter question is rather
+000276: perplexing, and would probably be different in different countries
+000277: (compare Sympos.). While we do not deny that great good may result
+000278: from such attachments, for the mind may be drawn out and the character
+000279: enlarged by them; yet we feel also that they are attended with many
+000280: dangers, and that this Romance of Heavenly Love requires a strength, a
+000281: freedom from passion, a self-control, which, in youth especially, are
+000282: rarely to be found. The propriety of such friendships must be estimated
+000283: a good deal by the manner in which public opinion regards them; they
+000284: must be reconciled with the ordinary duties of life; and they must be
+000285: justified by the result.
+000286: 
+000287: Yet another question, 10). Admitting that friendships cannot be always
+000288: permanent, we may ask when and upon what conditions should they be
+000289: dissolved. It would be futile to retain the name when the reality has
+000290: ceased to be. That two friends should part company whenever the relation
+000291: between them begins to drag may be better for both of them. But then
+000292: arises the consideration, how should these friends in youth or friends
+000293: of the past regard or be regarded by one another? They are parted, but
+000294: there still remain duties mutually owing by them. They will not
+000295: admit the world to share in their difference any more than in their
+000296: friendship; the memory of an old attachment, like the memory of the
+000297: dead, has a kind of sacredness for them on which they will not allow
+000298: others to intrude. Neither, if they were ever worthy to bear the name
+000299: of friends, will either of them entertain any enmity or dislike of the
+000300: other who was once so much to him. Neither will he by 'shadowed hint
+000301: reveal' the secrets great or small which an unfortunate mistake has
+000302: placed within his reach. He who is of a noble mind will dwell upon his
+000303: own faults rather than those of another, and will be ready to take upon
+000304: himself the blame of their separation. He will feel pain at the loss of
+000305: a friend; and he will remember with gratitude his ancient kindness.
+000306: But he will not lightly renew a tie which has not been lightly
+000307: broken...These are a few of the Problems of Friendship, some of them
+000308: suggested by the Lysis, others by modern life, which he who wishes to
+000309: make or keep a friend may profitably study. (Compare Bacon, Essay on
+000310: Friendship; Cic. de Amicitia.)
+000311: 
+000312: 
+000313: 
+000314: 
+000315: LYSIS, OR FRIENDSHIP
+000316: 
+000317: 
+000318: 
+000319: 
+000320: PERSONS OF THE DIALOGUE:
+000321: 
+000322: Socrates, who is the narrator, Menexenus, Hippothales, Lysis, Ctesippus.
+000323: 
+000324: SCENE: A newly-erected Palaestra outside the walls of Athens.
+000325: 
+000326: 
+000327: I was going from the Academy straight to the Lyceum, intending to
+000328: take the outer road, which is close under the wall. When I came to the
+000329: postern gate of the city, which is by the fountain of Panops, I fell in
+000330: with Hippothales, the son of Hieronymus, and Ctesippus the Paeanian, and
+000331: a company of young men who were standing with them. Hippothales, seeing
+000332: me approach, asked whence I came and whither I was going.
+000333: 
+000334: I am going, I replied, from the Academy straight to the Lyceum.
+000335: 
+000336: Then come straight to us, he said, and put in here; you may as well.
+000337: 
+000338: Who are you, I said; and where am I to come?
+000339: 
+000340: He showed me an enclosed space and an open door over against the wall.
+000341: And there, he said, is the building at which we all meet: and a goodly
+000342: company we are.
+000343: 
+000344: And what is this building, I asked; and what sort of entertainment have
+000345: you?
+000346: 
+000347: The building, he replied, is a newly erected Palaestra; and the
+000348: entertainment is generally conversation, to which you are welcome.
+000349: 
+000350: Thank you, I said; and is there any teacher there?
+000351: 
+000352: Yes, he said, your old friend and admirer, Miccus.
+000353: 
+000354: Indeed, I replied; he is a very eminent professor.
+000355: 
+000356: Are you disposed, he said, to go with me and see them?
+000357: 
+000358: Yes, I said; but I should like to know first, what is expected of me,
+000359: and who is the favourite among you?
+000360: 
+000361: Some persons have one favourite, Socrates, and some another, he said.
+000362: 
+000363: And who is yours? I asked: tell me that, Hippothales.
+000364: 
+000365: At this he blushed; and I said to him, O Hippothales, thou son of
+000366: Hieronymus! do not say that you are, or that you are not, in love; the
+000367: confession is too late; for I see that you are not only in love, but are
+000368: already far gone in your love. Simple and foolish as I am, the Gods have
+000369: given me the power of understanding affections of this kind.
+000370: 
+000371: Whereupon he blushed more and more.
+000372: 
+000373: Ctesippus said: I like to see you blushing, Hippothales, and hesitating
+000374: to tell Socrates the name; when, if he were with you but for a very
+000375: short time, you would have plagued him to death by talking about nothing
+000376: else. Indeed, Socrates, he has literally deafened us, and stopped our
+000377: ears with the praises of Lysis; and if he is a little intoxicated, there
+000378: is every likelihood that we may have our sleep murdered with a cry of
+000379: Lysis. His performances in prose are bad enough, but nothing at all in
+000380: comparison with his verse; and when he drenches us with his poems and
+000381: other compositions, it is really too bad; and worse still is his manner
+000382: of singing them to his love; he has a voice which is truly appalling,
+000383: and we cannot help hearing him: and now having a question put to him by
+000384: you, behold he is blushing.
+000385: 
+000386: Who is Lysis? I said: I suppose that he must be young; for the name does
+000387: not recall any one to me.
+000388: 
+000389: Why, he said, his father being a very well-known man, he retains his
+000390: patronymic, and is not as yet commonly called by his own name; but,
+000391: although you do not know his name, I am sure that you must know his
+000392: face, for that is quite enough to distinguish him.
+000393: 
+000394: But tell me whose son he is, I said.
+000395: 
+000396: He is the eldest son of Democrates, of the deme of Aexone.
+000397: 
+000398: Ah, Hippothales, I said; what a noble and really perfect love you have
+000399: found! I wish that you would favour me with the exhibition which you
+000400: have been making to the rest of the company, and then I shall be able to
+000401: judge whether you know what a lover ought to say about his love, either
+000402: to the youth himself, or to others.
+000403: 
+000404: Nay, Socrates, he said; you surely do not attach any importance to what
+000405: he is saying.
+000406: 
+000407: Do you mean, I said, that you disown the love of the person whom he says
+000408: that you love?
+000409: 
+000410: No; but I deny that I make verses or address compositions to him.
+000411: 
+000412: He is not in his right mind, said Ctesippus; he is talking nonsense, and
+000413: is stark mad.
+000414: 
+000415: O Hippothales, I said, if you have ever made any verses or songs in
+000416: honour of your favourite, I do not want to hear them; but I want to
+000417: know the purport of them, that I may be able to judge of your mode of
+000418: approaching your fair one.
+000419: 
+000420: Ctesippus will be able to tell you, he said; for if, as he avers, the
+000421: sound of my words is always dinning in his ears, he must have a very
+000422: accurate knowledge and recollection of them.
+000423: 
+000424: Yes, indeed, said Ctesippus; I know only too well; and very ridiculous
+000425: the tale is: for although he is a lover, and very devotedly in love, he
+000426: has nothing particular to talk about to his beloved which a child might
+000427: not say. Now is not that ridiculous? He can only speak of the wealth of
+000428: Democrates, which the whole city celebrates, and grandfather Lysis, and
+000429: the other ancestors of the youth, and their stud of horses, and their
+000430: victory at the Pythian games, and at the Isthmus, and at Nemea with
+000431: four horses and single horses--these are the tales which he composes
+000432: and repeats. And there is greater twaddle still. Only the day before
+000433: yesterday he made a poem in which he described the entertainment of
+000434: Heracles, who was a connexion of the family, setting forth how in virtue
+000435: of this relationship he was hospitably received by an ancestor of
+000436: Lysis; this ancestor was himself begotten of Zeus by the daughter of the
+000437: founder of the deme. And these are the sort of old wives' tales which he
+000438: sings and recites to us, and we are obliged to listen to him.
+000439: 
+000440: When I heard this, I said: O ridiculous Hippothales! how can you be
+000441: making and singing hymns in honour of yourself before you have won?
+000442: 
+000443: But my songs and verses, he said, are not in honour of myself, Socrates.
+000444: 
+000445: You think not? I said.
+000446: 
+000447: Nay, but what do you think? he replied.
+000448: 
+000449: Most assuredly, I said, those songs are all in your own honour; for if
+000450: you win your beautiful love, your discourses and songs will be a glory
+000451: to you, and may be truly regarded as hymns of praise composed in honour
+000452: of you who have conquered and won such a love; but if he slips away from
+000453: you, the more you have praised him, the more ridiculous you will look at
+000454: having lost this fairest and best of blessings; and therefore the wise
+000455: lover does not praise his beloved until he has won him, because he is
+000456: afraid of accidents. There is also another danger; the fair, when any
+000457: one praises or magnifies them, are filled with the spirit of pride and
+000458: vain-glory. Do you not agree with me?
+000459: 
+000460: Yes, he said.
+000461: 
+000462: And the more vain-glorious they are, the more difficult is the capture
+000463: of them?
+000464: 
+000465: I believe you.
+000466: 
+000467: What should you say of a hunter who frightened away his prey, and made
+000468: the capture of the animals which he is hunting more difficult?
+000469: 
+000470: He would be a bad hunter, undoubtedly.
+000471: 
+000472: Yes; and if, instead of soothing them, he were to infuriate them with
+000473: words and songs, that would show a great want of wit: do you not agree.
+000474: 
+000475: Yes.
+000476: 
+000477: And now reflect, Hippothales, and see whether you are not guilty of all
+000478: these errors in writing poetry. For I can hardly suppose that you will
+000479: affirm a man to be a good poet who injures himself by his poetry.
+000480: 
+000481: Assuredly not, he said; such a poet would be a fool. And this is the
+000482: reason why I take you into my counsels, Socrates, and I shall be glad of
+000483: any further advice which you may have to offer. Will you tell me by what
+000484: words or actions I may become endeared to my love?
+000485: 
+000486: That is not easy to determine, I said; but if you will bring your love
+000487: to me, and will let me talk with him, I may perhaps be able to show you
+000488: how to converse with him, instead of singing and reciting in the fashion
+000489: of which you are accused.
+000490: 
+000491: There will be no difficulty in bringing him, he replied; if you will
+000492: only go with Ctesippus into the Palaestra, and sit down and talk,
+000493: I believe that he will come of his own accord; for he is fond of
+000494: listening, Socrates. And as this is the festival of the Hermaea, the
+000495: young men and boys are all together, and there is no separation between
+000496: them. He will be sure to come: but if he does not, Ctesippus with whom
+000497: he is familiar, and whose relation Menexenus is his great friend, shall
+000498: call him.
+000499: 
+000500: That will be the way, I said. Thereupon I led Ctesippus into the

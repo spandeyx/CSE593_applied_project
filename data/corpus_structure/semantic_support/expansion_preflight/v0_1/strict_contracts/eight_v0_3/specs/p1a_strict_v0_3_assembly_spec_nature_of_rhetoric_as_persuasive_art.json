@@ -1,0 +1,55 @@
+{
+  "artifact_kind": "P1A_V0_5_3_STRICT_V0_3_CONTRACT_ASSEMBLY_SPEC__NOT_YET_SCHEMA_CERTIFIED",
+  "schema_version_target": "v0.3",
+  "theme_id": "nature_of_rhetoric_as_persuasive_art",
+  "source_theme_label": "nature_of_rhetoric_as_persuasive_art",
+  "source_work": "Gorgias",
+  "original_candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+  "original_candidate_definition_exact": "The philosophical inquiry into whether rhetoric is defined by its power to persuade, and what specific content or subject matter that persuasion targets",
+  "definition_choice": "ORIGINAL_V0_4_EXACT",
+  "active_definition_exact": "The philosophical inquiry into whether rhetoric is defined by its power to persuade, and what specific content or subject matter that persuasion targets",
+  "replacement_candidate_id": null,
+  "definition_review_decision": "ACCEPT_UNCHANGED",
+  "theme_type": "INQUIRY",
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "facet_name": "Persuasion as rhetorical function",
+      "facet_text": "Whether and in what sense rhetoric is characterized by its persuasive power or activity.",
+      "operational_boundary": "Mentioning one successful persuasion event is not a definition of rhetoric.",
+      "decision_scope": "NATURE_OF_RHETORIC_AS_PERSUASIVE_ART_F1"
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "facet_name": "Persuasive subject matter",
+      "facet_text": "The specific content, domain, or subject matter about which rhetoric persuades.",
+      "operational_boundary": "Discussion of knowledge versus belief without treating rhetorical content does not satisfy this independently.",
+      "decision_scope": "NATURE_OF_RHETORIC_AS_PERSUASIVE_ART_F2"
+    }
+  ],
+  "decisive_obligations": [
+    "F1",
+    "F2"
+  ],
+  "direct_support_formula": "F1 AND F2",
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "negative_boundaries": [
+    "All forms of persuasion are identical to rhetoric.",
+    "Comparison with any other art automatically proves both facets.",
+    "Only knowledge/belief outcomes without rhetorical subject matter count as a full definition."
+  ],
+  "hypothetical_boundary_test": "“Rhetoric persuades” without identifying the subject it persuades about is F1-only, not full support.",
+  "one_facet_architecture_gate": "NOT_APPLICABLE",
+  "policy_version": "v0.3",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "review_source_v0_3_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "calibration_draft_sha256": "4d6b305734b21deca7fefc366c26edacb1de7a296b36b4f37507cb78d5fde3f9",
+  "provenance": "DEVELOPMENT_SET_INFORMED",
+  "calibration_owner_signoff_required": true,
+  "strict_schema_certification": "PENDING_LOCAL_MAC_SOL",
+  "passage_level_semantic_evaluation": "NOT_PERFORMED",
+  "freeze_state": "NOT_AUTHORIZED"
+}

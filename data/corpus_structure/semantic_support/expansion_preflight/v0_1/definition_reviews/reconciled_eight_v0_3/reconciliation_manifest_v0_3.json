@@ -1,0 +1,95 @@
+{
+  "artifact": "P1A eight-theme definition review v0.3 consolidation",
+  "version": "v0.3",
+  "state": "EIGHT_APPROVED_FROM_TWO_SIGNED_SOURCE_REVIEWS__HOST_VERIFICATION_REQUIRED",
+  "worksheet": "eight_theme_definition_review_decisions_v0_3.md",
+  "worksheet_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "previous_reconciled_v0_2_filename": "eight_theme_definition_review_decisions_v0_2.md",
+  "previous_reconciled_v0_2_sha256": "85d84004cb04807307effc6103bec0ac751758c5c4235b8a4d6406554f93a0bb",
+  "previous_reconciled_v0_2_validator_sha256": "85e68e7f32f357b1362d635e93a2dcd5b89d5a4e2f95a05a268d13494a8ae3c5",
+  "previous_reconciled_v0_2_manifest_sha256": "d8e6103ada2c8a6bbedcf244fa05064475c72e89b648fc99b39eca688fb255a4",
+  "remaining_four_validator_sha256": "5cd1ad5556a1e47d64b0aafdb6ab8770fb647e64f6e38d67f2d9baf6ad03787f",
+  "remaining_four_manifest_sha256": "84fb870cb5a5afa4f61545747a8927463686b39be861d9ec4cf9cae45dcca982",
+  "remaining_four_worksheet_filename": "remaining_four_theme_definition_review_preverified_v0_1.md",
+  "four_flagged_worksheet_filename": "four_flagged_theme_definition_review_preverified_v0_1.md",
+  "predecessor_v0_2_manifest": "definition_reviews/reconciled_eight_v0_2/reconciliation_manifest_v0_2.json",
+  "predecessor_remaining_four_manifest": "definition_reviews/remaining_four_v0_1/pre_review_manifest_v0_1.json",
+  "original_source_sha256": {
+    "v0_4": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "v0_5": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a"
+  },
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "owner_name_expected": "Sarthak Pandey",
+  "owner_signoff_dates_observed_from_terminal": {
+    "four_flagged": "2026-11-21",
+    "remaining_four": "2026-11-21"
+  },
+  "owner_file_hashes": "NOT_AVAILABLE_FROM_SCREENSHOTS__VERIFY_ACTUAL_SIGNED_SOURCE_FILES_ON_HOST",
+  "preserved_approved_candidate_ids": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02"
+  ],
+  "remaining_approved_entries": [
+    {
+      "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+      "original_definition": "A philosophical concern about the value and purpose of questioning, examining, and exposing ignorance as a form of virtuous and just activity",
+      "decision": "ACCEPT_UNCHANGED",
+      "decision_status": "OWNER_APPROVED_ORIGINAL_WITH_BOUNDARY",
+      "reviewer_assessment": "The definition correctly identifies the value and purpose of examination as a moral/intellectual issue. The phrases “virtuous and just activity” must characterize the contested normative role of Socratic inquiry, not assert that every question, interrogation, or correction is necessarily virtuous or just.",
+      "operational_boundary": "Include inquiry where questioning, testing claimed wisdom, recognizing ignorance, or examining conduct is linked to care for virtue, improvement of the soul, duty, justice, or the value of an examined life. Exclude bare questions, procedural cross-examination, generic ignorance, and isolated knowledge claims with no account of the ethical/intellectual function of inquiry.",
+      "cross_theme_distinction": "The frozen Nature of Human Wisdom contract asks whether true wisdom is possible and what recognizing ignorance means. The approved nature_of_virtue candidate asks after virtue’s general essence. This theme asks why and how examining oneself or others matters in moral and intellectual life. A passage can legitimately cover more than one theme."
+    },
+    {
+      "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+      "original_definition": "The philosophical inquiry into what makes an action pious or impious, particularly whether piety is defined by divine approval, divine disapproval, or a neutral standard of moral value.",
+      "decision": "ACCEPT_UNCHANGED",
+      "decision_status": "OWNER_APPROVED_ORIGINAL_WITH_BOUNDARY",
+      "reviewer_assessment": "The theme asks what makes an action pious or impious and allows evaluation of proposed criteria. Its list must not be read as three mutually exclusive definitions of piety: divine disapproval is especially pertinent to *impiety*, while “neutral standard” can indicate a moral criterion not reducible to divine preference. The dialogue investigates such proposals rather than adopting a definitive answer.",
+      "operational_boundary": "Include definitional efforts to identify a general criterion for pious and impious actions, including divine love/hatred, disagreements among gods, and whether a proposed criterion defines essence rather than merely an attribute. Exclude a single example of an ostensibly pious deed offered without a general criterion; exclude discussions only of how justice relates to piety or the grounding of goodness without defining piety/impiety.",
+      "cross_theme_distinction": "The frozen Relationship Between Justice and Piety asks whether piety belongs within justice and whether just actions must be pious. The pending Independence of Moral Value theme asks whether moral goodness depends on divine approval. This theme asks what property makes an action pious or impious, a related but distinct definitional question."
+    },
+    {
+      "candidate_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+      "original_definition": "The tension between defining moral actions by divine approval and questioning whether such actions are inherently good or bad independent of divine opinion.",
+      "decision": "ACCEPT_UNCHANGED",
+      "decision_status": "OWNER_APPROVED_ORIGINAL_WITH_BOUNDARY",
+      "reviewer_assessment": "The definition appropriately poses the dependence-versus-independence tension rather than requiring either resolution. Its language about “moral actions” or intrinsic goodness is somewhat broader than the immediate piety/holiness dilemma: retain the original as a thematic abstraction, but require an explicit link to the divine-approval/moral-grounding relationship, and never attribute a complete general theory of morality to the text.",
+      "operational_boundary": "Include the distinction between an action or quality being good/holy *because* gods approve it and being approved *because* it is good/holy; also include arguments that test whether divine approval supplies a defining ground or only an accompanying property. Exclude bare statements that gods love or hate something without causal/explanatory comparison. Do not require or assume that independent moral value has been established.",
+      "cross_theme_distinction": "Nature of Piety and Impiety asks for criteria defining pious action generally. This theme specifically addresses the explanatory priority of divine approval and goodness/holiness. Frozen Justice–Piety concerns the relation of two moral categories, not divine causal grounding."
+    },
+    {
+      "candidate_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+      "original_definition": "The philosophical inquiry into whether rhetoric is defined by its power to persuade, and what specific content or subject matter that persuasion targets",
+      "decision": "ACCEPT_UNCHANGED",
+      "decision_status": "OWNER_APPROVED_ORIGINAL_WITH_BOUNDARY",
+      "reviewer_assessment": "The original correctly joins two related questions: whether persuasive power characterizes rhetoric, and what subject or content that persuasion concerns. The relevant dialogue discusses rhetoric’s activity and its relation to justice/injustice; not all persuasion is exclusive to rhetoric, and a mere mention of persuasion cannot by itself settle the theme.",
+      "operational_boundary": "Include discussion of rhetoric as production of persuasion and investigation of what it persuades about (e.g. just/unjust or public deliberation). Exclude material solely comparing rhetoric with all other arts in method, object or product unless persuasive character and subject matter are themselves examined; exclude discussion solely about belief versus knowledge without defining rhetorical persuasion and its subject.",
+      "cross_theme_distinction": "Frozen Rhetoric Versus Other Arts requires comparison of rhetoric with other arts in function/scope/method and object/product. The approved replacement proposal for Knowledge vs. Belief in Arts/Discourse concerns epistemic consequences of persuasion. This theme defines rhetorical persuasion and its object, rather than those other questions."
+    }
+  ],
+  "all_candidate_order": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02"
+  ],
+  "counts": {
+    "accept_unchanged": 5,
+    "revise_as_separate_version": 3,
+    "reject": 0,
+    "pending": 0
+  },
+  "limitations": [
+    "No new independent owner signoff for reconciled v0.3",
+    "No schema/facet JSONs",
+    "No newly versioned replacement candidates",
+    "No frozen policy or contract changes",
+    "No passage-level semantic validation"
+  ]
+}

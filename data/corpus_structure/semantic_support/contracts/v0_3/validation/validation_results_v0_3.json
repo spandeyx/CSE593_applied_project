@@ -1,0 +1,249 @@
+{
+  "validation_status": "PASS",
+  "global_policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "theme_contract_sha256": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+  "checks": [
+    {
+      "name": "Policy .sha256 matches exact bytes",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Contract .sha256 matches exact bytes",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Theme contract references exact policy SHA-256",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Global policy contains no mutable lifecycle fields",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Theme contract contains no mutable lifecycle fields",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Exactly six semantic labels",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Global policy defines INQUIRY and PROPOSITION",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "INQUIRY forbids facet-level CHALLENGED",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "PROPOSITION permits facet-level CHALLENGED",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Final label is deterministic-code only",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "LLM cannot override final label",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Context escalation state exists",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Human review is not a semantic label",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "RELATED operational definition exists",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "UNRELATED operational definition exists",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "DEVELOPMENT_SET_INFORMED provenance value exists",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Approval state is external to hashed JSON",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "CONTEXT_REQUIRED requires exactly one reason code",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "CONTEXT_REQUIRED requires empty facet judgments",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "SUFFICIENT requires null context reason",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "SUFFICIENT requires one judgment per theme facet",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Theme is INQUIRY",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Frozen definition preserved",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Provenance is DEVELOPMENT_SET_INFORMED",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Prior exposure is truthfully recorded",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Held-out eligibility is false",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Manual review exposure recorded separately",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Facet IDs unique",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Expected facet IDs present",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "F1/F2/F3 are REQUIRED",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "F4a/F4b are ONE_OF",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "F3 approved revision present",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Rejected F3 effects wording absent",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "G1 has exactly F4a/F4b",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "G1 is inclusive OR",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "G1 uses at-least-one support rule",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Direct-support formula exact",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: persuasion",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: justice",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: politics",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: truth",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: knowledge",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: belief",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Excluded concept absent from decisive facets: socratic doctrine",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Aggregation state-machine passes for both theme types",
+      "status": "PASS",
+      "detail": "198 states tested; failures=0"
+    },
+    {
+      "name": "ONE_OF aggregation tests pass",
+      "status": "PASS",
+      "detail": "6 cases tested; failures=0"
+    },
+    {
+      "name": "Workflow-transition tests pass",
+      "status": "PASS",
+      "detail": "7 transitions tested; failures=0"
+    }
+  ],
+  "aggregation_state_tests_run": 198,
+  "aggregation_state_failures": 0,
+  "one_of_group_tests_run": 6,
+  "one_of_group_failures": 0,
+  "workflow_transition_tests_run": 7,
+  "workflow_transition_failures": 0,
+  "fatal_issues": []
+}

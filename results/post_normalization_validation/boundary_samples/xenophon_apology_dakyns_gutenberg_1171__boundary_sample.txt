@@ -1,0 +1,146 @@
+SOURCE: xenophon_apology_dakyns_gutenberg_1171
+
+=== APPROVED START ANCHOR MATCH ===
+Among the reminiscences of Socrates, none, as it seems to me, is more
+
+=== SELECTED RAW REGION — FIRST ~1800 CHARACTERS ===
+Among the reminiscences of Socrates, none, as it seems to me, is more
+deserving of record than the counsel he took with himself [2] (after
+being cited to appear before the court), not only with regard to his
+defence, but also as to the ending of his life. Others have written on
+this theme, and all without exception have touched upon [3] the lofty
+style of the philosopher, [4] which may be taken as a proof that the
+language used by Socrates was really of that type. But none of these
+writers has brought out clearly the fact that Socrates had come to
+regard death as for himself preferable to life; and consequently there
+is just a suspicion of foolhardiness in the arrogancy of his
+address. [5] We have, however, from the lips of one of his intimate
+acquaintances, Hermogenes, [6] the son of Hipponicus, an account of him
+which shows the high demeanour in question to have been altogether in
+keeping with the master's rational purpose. [7] Hermogenes says that,
+seeing Socrates discoursing on every topic rather than that of his
+impending trial, he roundly put it to him whether he ought not to be
+debating the line of his defence, to which Socrates in the first
+instance answered: "What! do I not seem to you to have spent my whole
+life in meditating my defence?" And when Hermogenes asked him, "How?"
+he added: "By a lifelong persistence in doing nothing wrong, and that
+I take to be the finest practice for his defence which a man could
+devise." Presently reverting to the topic, Hermogenes demanded: "Do
+you not see, Socrates, how often Athenian juries [8] are constrained by
+arguments to put quite innocent people to death, and not less often to
+acquit the guilty, either through some touch of pity excited by the
+pleadings, or that the defendant had skill to turn some charming
+phrase?" Thu
+
+=== NORMALIZED TEXT — FIRST ~1800 CHARACTERS ===
+Among the reminiscences of Socrates, none, as it seems to me, is more
+deserving of record than the counsel he took with himself [2] (after
+being cited to appear before the court), not only with regard to his
+defence, but also as to the ending of his life. Others have written on
+this theme, and all without exception have touched upon [3] the lofty
+style of the philosopher, [4] which may be taken as a proof that the
+language used by Socrates was really of that type. But none of these
+writers has brought out clearly the fact that Socrates had come to
+regard death as for himself preferable to life; and consequently there
+is just a suspicion of foolhardiness in the arrogancy of his
+address. [5] We have, however, from the lips of one of his intimate
+acquaintances, Hermogenes, [6] the son of Hipponicus, an account of him
+which shows the high demeanour in question to have been altogether in
+keeping with the master's rational purpose. [7] Hermogenes says that,
+seeing Socrates discoursing on every topic rather than that of his
+impending trial, he roundly put it to him whether he ought not to be
+debating the line of his defence, to which Socrates in the first
+instance answered: "What! do I not seem to you to have spent my whole
+life in meditating my defence?" And when Hermogenes asked him, "How?"
+he added: "By a lifelong persistence in doing nothing wrong, and that
+I take to be the finest practice for his defence which a man could
+devise." Presently reverting to the topic, Hermogenes demanded: "Do
+you not see, Socrates, how often Athenian juries [8] are constrained by
+arguments to put quite innocent people to death, and not less often to
+acquit the guilty, either through some touch of pity excited by the
+pleadings, or that the defendant had skill to turn some charming
+phrase?" Thu
+
+=== END MODE ===
+before_anchor
+
+=== APPROVED END ANCHOR MATCH (if applicable) ===
+
+
+
+
+Footnotes:
+
+=== SELECTED RAW REGION — LAST ~1800 CHARACTERS ===
+d with the son of Anytus, and he seemed to me not
+lacking in strength of soul; and what I say is, he will not adhere
+long to the slavish employment which his father has prepared for him,
+but, in the absence of any earnest friend and guardian, he is like to
+be led into some base passion and go to great lengths in depravity."
+
+The prophecy proved true. The young man fell a victim to the pleasures
+of wine; night and day he never ceased drinking, and at last became a
+mere good-for-nothing, worthless alike to his city, his friends, and
+himself. As to Anytus, even though the grave has closed upon him, his
+evil reputation still survives him, due alike to his son's base
+bringing-up and his own want of human feeling.
+
+Socrates did, it is true, by his self-laudation draw down upon him the
+jealousy of the court and caused his judges all the more to record
+their votes against him. Yet even so I look upon the lot of destiny
+which he obtained as providential, [58] chancing as he did upon the
+easiest amidst the many shapes of death, [59] and escaping as he did
+the one grievous portion of existence. And what a glorious chance,
+moreover, he had to display the full strength of his soul, for when
+once he had decided that death was better for him than life, just as
+in the old days he had never harshly opposed himself to the good
+things of life morosely, [60] so even in face of death he showed no
+touch of weakness, but with gaiety welcomed death's embrace, and
+discharged life's debt.
+
+For myself indeed, as I lay to mind the wisdom of the man and his
+nobility, I can neither forget him nor, remembering him, forbear to
+praise him. But if any of those who make virtue their pursuit have
+ever met a more helpful friend than Socrates, I tender such an one my
+congratulations as a most enviable man.
+
+
+=== NORMALIZED TEXT — LAST ~1800 CHARACTERS ===
+d with the son of Anytus, and he seemed to me not
+lacking in strength of soul; and what I say is, he will not adhere
+long to the slavish employment which his father has prepared for him,
+but, in the absence of any earnest friend and guardian, he is like to
+be led into some base passion and go to great lengths in depravity."
+
+The prophecy proved true. The young man fell a victim to the pleasures
+of wine; night and day he never ceased drinking, and at last became a
+mere good-for-nothing, worthless alike to his city, his friends, and
+himself. As to Anytus, even though the grave has closed upon him, his
+evil reputation still survives him, due alike to his son's base
+bringing-up and his own want of human feeling.
+
+Socrates did, it is true, by his self-laudation draw down upon him the
+jealousy of the court and caused his judges all the more to record
+their votes against him. Yet even so I look upon the lot of destiny
+which he obtained as providential, [58] chancing as he did upon the
+easiest amidst the many shapes of death, [59] and escaping as he did
+the one grievous portion of existence. And what a glorious chance,
+moreover, he had to display the full strength of his soul, for when
+once he had decided that death was better for him than life, just as
+in the old days he had never harshly opposed himself to the good
+things of life morosely, [60] so even in face of death he showed no
+touch of weakness, but with gaiety welcomed death's embrace, and
+discharged life's debt.
+
+For myself indeed, as I lay to mind the wisdom of the man and his
+nobility, I can neither forget him nor, remembering him, forbear to
+praise him. But if any of those who make virtue their pursuit have
+ever met a more helpful friend than Socrates, I tender such an one my
+congratulations as a most enviable man.
+
+
+MANUAL REVIEW:
+[ ] Start boundary is semantically correct.
+[ ] End boundary is semantically correct.
+[ ] No translator/editorial introduction remains at the start.
+[ ] No primary-text conclusion was accidentally removed.

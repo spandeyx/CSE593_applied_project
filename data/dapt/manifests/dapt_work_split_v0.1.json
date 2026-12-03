@@ -1,0 +1,36 @@
+{
+  "split_id": "dapt_work_split_v0.1",
+  "status": "FROZEN",
+  "frozen_utc": "2026-09-25T06:41:37.998627+00:00",
+  "basis": "normalized_corpus_v0.1_verified",
+  "tokenizer": {
+    "model": "Qwen/Qwen3-4B-Base",
+    "revision_for_pilot": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "counting_mode": "add_special_tokens=False"
+  },
+  "selection_policy": {
+    "type": "deterministic_work_level",
+    "requirements": [
+      "No work may appear in both train and validation.",
+      "Validation must contain one Platonic work and one Xenophontic work.",
+      "Target validation share = 12.5% of exact corpus tokens.",
+      "Choose the eligible pair with absolute token share closest to 12.5%; tie-break by source_id.",
+      "Selection is performed before chunking."
+    ],
+    "target_validation_share": 0.125,
+    "selected_validation_sources": [
+      "plato_lysis_jowett_gutenberg_1579",
+      "xenophon_symposium_dakyns_gutenberg_1181"
+    ]
+  },
+  "totals": {
+    "all_sources": 13,
+    "all_tokens": 282032,
+    "train_sources": 11,
+    "train_tokens": 247184,
+    "validation_sources": 2,
+    "validation_tokens": 34848,
+    "validation_share": 0.12356044704147047
+  },
+  "change_control": "This split is frozen before DAPT. Any source reassignment requires a new split version and invalidates direct comparability with v0.1 pilot results."
+}

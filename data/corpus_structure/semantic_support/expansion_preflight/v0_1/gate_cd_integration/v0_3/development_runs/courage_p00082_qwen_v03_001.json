@@ -1,0 +1,59 @@
+{
+  "base_v0_2_source_sha256": "3febbe8572ec3c28580a2e29a6f9288d84d8aea2e54a0cc03be13eb5c111a5b1",
+  "bridge_version": "v0.3_exact_source_copy_aids",
+  "candidate_json_sha256": "497288adfed729c90c274c57bb7b7970e0d5fb047fec539e0b40e5435a77d575",
+  "canonical_target_text_sha256": "8000436366d687569fb8c65454b96e0b89f97860f306d4f7e4e297afe247a33b",
+  "events": [
+    {
+      "classification": {
+        "context_reason_code": null,
+        "evidence_spans": [
+          {
+            "end_char": 660,
+            "passage_id": "plato_laches_jowett_gutenberg_1584__p00082",
+            "quote": "SOCRATES: That was my meaning when I said that I was to blame in having\nput my question badly, and that this was the reason of your answering\nbadly. For I meant to ask you not only about the courage of heavy-armed\nsoldiers, but about the courage of cavalry and every other style of\nsoldier; and not only who are courageous in war, but who are courageous\nin perils by sea, and who in disease, or in poverty, or again in\npolitics, are courageous; and not only who are courageous against pain\nor fear, but mighty to contend against desires and pleasures, either\nfixed in their rank or turning upon their enemy. There is this sort of\ncourage--is there not, Laches?",
+            "span_id": "plato_laches_jowett_gutenberg_1584__p00082::chars:0-660",
+            "start_char": 0
+          }
+        ],
+        "label": "DIRECT_SUPPORT"
+      },
+      "generated_tokens": 242,
+      "level": "C0",
+      "passage_ids": [
+        "plato_laches_jowett_gutenberg_1584__p00082"
+      ],
+      "prompt_sha256": "4e2cae35e3d048ed0977cecc334fc912b7164b682d502fa801d663b1d09f979b",
+      "raw_model_text": "{\n  \"context_sufficiency\": \"SUFFICIENT\",\n  \"context_reason_code\": null,\n  \"theme_level_challenge\": null,\n  \"facets\": {\n    \"F1\": {\n      \"relation\": \"SUPPORTED\",\n      \"evidence\": {\n        \"quote\": \"SOCRATES: That was my meaning when I said that I was to blame in having\\nput my question badly, and that this was the reason of your answering\\nbadly. For I meant to ask you not only about the courage of heavy-armed\\nsoldiers, but about the courage of cavalry and every other style of\\nsoldier; and not only who are courageous in war, but who are courageous\\nin perils by sea, and who in disease, or in poverty, or again in\\npolitics, are courageous; and not only who are courageous against pain\\nor fear, but mighty to contend against desires and pleasures, either\\nfixed in their rank or turning upon their enemy. There is this sort of\\ncourage--is there not, Laches?\",\n        \"occurrence\": 0\n      }\n    }\n  },\n  \"related_only\": false\n}",
+      "source_token_count": 159,
+      "truncated_at_limit": false,
+      "verified_evidence": [
+        {
+          "character_offsets": "PYTHON_UNICODE_CODEPOINTS_END_EXCLUSIVE",
+          "end_char": 660,
+          "passage_id": "plato_laches_jowett_gutenberg_1584__p00082",
+          "quote": "SOCRATES: That was my meaning when I said that I was to blame in having\nput my question badly, and that this was the reason of your answering\nbadly. For I meant to ask you not only about the courage of heavy-armed\nsoldiers, but about the courage of cavalry and every other style of\nsoldier; and not only who are courageous in war, but who are courageous\nin perils by sea, and who in disease, or in poverty, or again in\npolitics, are courageous; and not only who are courageous against pain\nor fear, but mighty to contend against desires and pleasures, either\nfixed in their rank or turning upon their enemy. There is this sort of\ncourage--is there not, Laches?",
+          "source_id": "plato_laches_jowett_gutenberg_1584",
+          "span_id": "plato_laches_jowett_gutenberg_1584__p00082::chars:0-660",
+          "span_id_scheme": "DERIVED_PASSAGE_CHARACTER_OFFSETS_V0_2",
+          "start_char": 0,
+          "text_sha256": "8000436366d687569fb8c65454b96e0b89f97860f306d4f7e4e297afe247a33b"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "label": "DIRECT_SUPPORT",
+    "workflow_status": "RESOLVED"
+  },
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "prompt_strategy": "UNRANKED_CANONICAL_TARGET_QUOTE_OPTIONS_AND_JSON_NEWLINE_ESCAPES",
+  "scope": "Development-only raw model output, no passage-level semantic accuracy certification",
+  "status": "PASS_MODEL_OUTPUT_VALIDATED",
+  "target_passage_id": "plato_laches_jowett_gutenberg_1584__p00082",
+  "theme_id": "courage_as_multifaceted_quality",
+  "tokenizer_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "transformers_version": "5.17.0"
+}

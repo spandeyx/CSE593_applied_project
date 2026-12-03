@@ -1,0 +1,12 @@
+{
+  "release": "S1_PHASE1_DEVELOPMENT_REVIEW_V0_1",
+  "kind": "evaluation_artifacts_only",
+  "changes_to_runtime_code": false,
+  "file_sha256": {
+    "probe_40_top4_AI_assisted_preliminary_review_v0_1.csv": "2182152e3db4e3db682f25e31488185a5fe9562b8590aadd200549f23f816cf2",
+    "phase1_preliminary_evaluation_metrics_v0_1.json": "c0e5452c2ddf358e968fc8074b2a8c4e23dc30d36f6e4f21ace78281f2333d10",
+    "VideoAvatar_S1_Phase1_Development_Evaluation_v0_1.md": "f858e93427e4394a1930d67a3ee4bd51e5fd61b8660b939ea65629d92737288b"
+  },
+  "source_query_report_sha256": "8c5327e32a422d9564dfd1f0a692cb397621e2af63e5aa35d1513ba556a342b4",
+  "original_review_csv_sha256": "0133b78344c1e511573bc6f544bfcff9140d79a941ff733d863f163189a2d689"
+}

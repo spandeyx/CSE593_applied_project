@@ -1,0 +1,500 @@
+000001: 
+000002: Produced by John Bickers
+000003: 
+000004: 
+000005: 
+000006: 
+000007: 
+000008: THE MEMORABILIA
+000009: 
+000010: Recollections of Socrates
+000011: 
+000012: By Xenophon
+000013: 
+000014: 
+000015: 
+000016: 
+000017: Translated by H. G. Dakyns
+000018: 
+000019: 
+000020: 
+000021: 
+000022: 
+000023:      Xenophon the Athenian was born 431 B.C. He was a
+000024:      pupil of Socrates. He marched with the Spartans,
+000025:      and was exiled from Athens. Sparta gave him land
+000026:      and property in Scillus, where he lived for many
+000027:      years before having to move once more, to settle
+000028:      in Corinth. He died in 354 B.C.
+000029: 
+000030:      The Memorabilia is a recollection of Socrates in
+000031:      word and deed, to show his character as the best
+000032:      and happiest of men.
+000033: 
+000034: 
+000035: 
+000036: 
+000037: 
+000038:   PREPARER'S NOTE
+000039: 
+000040:   First Published 1897 by Macmillan and Co.
+000041:   This was typed from Dakyns' series, "The Works of Xenophon," a
+000042:   four-volume set. The complete list of Xenophon's works (though
+000043:   there is doubt about some of these) is:
+000044: 
+000045:   Work                                   Number of books
+000046: 
+000047:   The Anabasis                                         7
+000048:   The Hellenica                                        7
+000049:   The Cyropaedia                                       8
+000050:   The Memorabilia                                      4
+000051:   The Symposium                                        1
+000052:   The Economist                                        1
+000053:   On Horsemanship                                      1
+000054:   The Sportsman                                        1
+000055:   The Cavalry General                                  1
+000056:   The Apology                                          1
+000057:   On Revenues                                          1
+000058:   The Hiero                                            1
+000059:   The Agesilaus                                        1
+000060:   The Polity of the Athenians and the Lacedaemonians   2
+000061: 
+000062:   Text in brackets "{}" is my transliteration of Greek text into
+000063:   English using an Oxford English Dictionary alphabet table. The
+000064:   diacritical marks have been lost.
+000065: 
+000066: 
+000067: 
+000068: 
+000069: 
+000070: THE MEMORABILIA
+000071: 
+000072: or
+000073: 
+000074: Recollections of Socrates
+000075: 
+000076: 
+000077: 
+000078: 
+000079: BOOK I
+000080: 
+000081: 
+000082: I
+000083: 
+000084: I have often wondered by what arguments those who indicted (1) Socrates
+000085: could have persuaded the Athenians that his life was justly forfeit to
+000086: the state. The indictment was to this effect: "Socrates is guilty of
+000087: crime in refusing to recognise the gods acknowledged by the state,
+000088: and importing strange divinities of his own; he is further guilty of
+000089: corrupting the young."
+000090: 
+000091:  (1) {oi grapsamenoi} = Meletus (below, IV. iv. 4, viii. 4; "Apol." 11,
+000092:     19), Anytus ("Apol." 29), and Lycon. See Plat. "Apol." II. v. 18;
+000093:     Diog. Laert. II. v. (Socr.); M. Schanz, "Plat. Apol. mit deutschen
+000094:     Kemmentar, Einleitung," S. 5 foll.
+000095: 
+000096: In the first place, what evidence did they produce that Socrates refused
+000097: to recognise the gods acknowledged by the state? Was it that he did not
+000098: sacrifice? or that he dispensed with divination? On the contrary, he was
+000099: often to be seen engaged in sacrifice, at home or at the common altars
+000100: of the state. Nor was his dependence on divination less manifest. Indeed
+000101: that saying of his, "A divinity (2) gives me a sign," was on everybody's
+000102: lips. So much so that, if I am not mistaken, it lay at the root of
+000103: the imputation that he imported novel divinities; though there was no
+000104: greater novelty in his case than in that of other believers in oracular
+000105: help, who commonly rely on omens of all sorts: the flight or cry
+000106: of birds, the utterances of man, chance meetings, (3) or a victim's
+000107: entrails. Even according to the popular conception, it is not the mere
+000108: fowl, it is not the chance individual one meets, who knows what things
+000109: are profitable for a man, but it is the gods who vouchsafe by such
+000110: instruments to signify the same. This was also the tenet of Socrates.
+000111: Only, whereas men ordinarily speak of being turned aside, or urged
+000112: onwards by birds, or other creatures encountered on the path, Socrates
+000113: suited his language to his conviction. "The divinity," said he, "gives
+000114: me a sign." Further, he would constantly advise his associates to do
+000115: this, or beware of doing that, upon the authority of this same divine
+000116: voice; and, as a matter of fact, those who listened to his warnings
+000117: prospered, whilst he who turned a deaf ear to them repented afterwards.
+000118: (4) Yet, it will be readily conceded, he would hardly desire to present
+000119: himself to his everyday companions in the character of either knave
+000120: or fool. Whereas he would have appeared to be both, supposing (5) the
+000121: God-given revelations had but revealed his own proneness to deception.
+000122: It is plain he would not have ventured on forecast at all, but for his
+000123: belief that the words he spoke would in fact be verified. Then on whom,
+000124: or what, was the assurance rooted, if not upon God? And if he had faith
+000125: in the gods, how could he fail to recognise them?
+000126: 
+000127:  (2) Or, "A divine something." See "Encyc. Brit." "Socrates." Dr. H.
+000128:     Jackason; "The Daemon of Socrates," F. W. H. Myers; K. Joel, "Der
+000129:     echte und der Xenophontische Sokrates," i. p. 70 foll.; cf.
+000130:     Aristot. "M. M." 1182 a 10.
+000131: 
+000132:  (3) See Aesch. "P. V." 487, {enodious te sombolous}, "and pathway
+000133:     tokens," L. Campbell; Arist. "Birds," 721, {sombolon ornin}:
+000134:     "Frogs," 196, {to sometukhon exion}; "Eccl." 792; Hor. "Od." iii.
+000135:     27, 1-7.
+000136: 
+000137:  (4) See "Anab." III. i. 4; "Symp." iv. 48.
+000138: 
+000139:  (5) Or, "if his vaunted manifestations from heaven had but manifested
+000140:     the falsity of his judgment."
+000141: 
+000142: But his mode of dealing with his intimates has another aspect. As
+000143: regards the ordinary necessities of life, (6) his advice was, "Act as
+000144: you believe (7) these things may best be done." But in the case of those
+000145: darker problems, the issues of which are incalculable, he directed his
+000146: friends to consult the oracle, whether the business should be undertaken
+000147: or not. "No one," he would say, "who wishes to manage a house or city
+000148: with success: no one aspiring to guide the helm of state aright, can
+000149: afford to dipense with aid from above. Doubtless, skill in carpentering,
+000150: building, smithying, farming, of the art of governing men, together with
+000151: the theory of these processes, and the sciences of arithmetic,
+000152: economy, strategy, are affairs of study, and within the grasp of human
+000153: intelligence. Yet there is a side even of these, and that not the least
+000154: important, which the gods reserve to themselves, the bearing of which is
+000155: hidden from mortal vision. Thus, let a man sow a field or plant a farm
+000156: never so well, yet he cannot foretell who will gather in the fruits:
+000157: another may build him a house of fairest proportion, yet he knows not
+000158: who will inhabit it. Neither can a general foresee whether it will
+000159: profit him to conduct a campaign, nor a politician be certain whether
+000160: his leadership will turn to evil or good. Nor can the man who weds a
+000161: fair wife, looking forward to joy, know whether through her he shall not
+000162: reap sorrow. Neither can he who has built up a powerful connection in
+000163: the state know whether he shall not by means of it be cast out of his
+000164: city. To suppose that all these matters lay within the scope of human
+000165: judgment, to the exclusion of the preternatural, was preternatural
+000166: folly. Nor was it less extravagant to go and consult the will of Heaven
+000167: on any questions which it is given to us to decide by dint of learning.
+000168: As though a man should inquire, "Am I to choose an expert driver as my
+000169: coachman, or one who has never handled the reins?" "Shall I appoint a
+000170: mariner to be skipper of my vessel, or a landsman?" And so with respect
+000171: to all we may know by numbering, weighing, and measuring. To seek advice
+000172: from Heaven on such points was a sort of profanity. "Our duty is plain,"
+000173: he would observe; "where we are permitted to work through our natural
+000174: faculties, there let us by all means apply them. But in things which are
+000175: hidden, let us seek to gain knowledge from above, by divination; for the
+000176: gods," he added, "grant signs to those to whom they will be gracious."
+000177: 
+000178:  (6) Or, "in the sphere of the determined," {ta anagkaia} = certa,
+000179:     quorum eventus est necessarius; "things positive, the law-ordained
+000180:     department of life," as we might say. See Grote, "H. G." i. ch.
+000181:     xvi. 500 and passim.
+000182: 
+000183:  (7) Reading {os nomizoien}, or if {os enomizen}, translate "As to
+000184:     things with certain results, he advised them to do them in the way
+000185:     in which he believed they would be done best"; i.e. he did not
+000186:     say, "follow your conscience," but, "this course seems best to me
+000187:     under the circumstances."
+000188: 
+000189: Again, Socrates ever lived in the public eye; at early morning he was to
+000190: be seen betaking himself to one of the promenades, or wrestling-grounds;
+000191: at noon he would appear with the gathering crowds in the market-place;
+000192: and as day declined, wherever the largest throng might be encountered,
+000193: there was he to be found, talking for the most part, while any one who
+000194: chose might stop and listen. Yet no one ever heard him say, or saw him
+000195: do anything impious or irreverent. Indeed, in contrast to others he set
+000196: his face against all discussion of such high matters as the nature of
+000197: the Universe; how the "kosmos," as the savants (8) phrase it, came into
+000198: being; (9) or by what forces the celestial phenomena arise. To trouble
+000199: one's brain about such matters was, he argued, to play the fool. He
+000200: would ask first: Did these investigators feel their knowledge of
+000201: things human so complete that they betook themselves to these lofty
+000202: speculations? Or did they maintain that they were playing their proper
+000203: parts in thus neglecting the affairs of man to speculate on the concerns
+000204: of God? He was astonished they did not see how far these problems lay
+000205: beyond mortal ken; since even those who pride themselves most on their
+000206: discussion of these points differ from each other, as madmen do. For
+000207: just as some madmen, he said, have no apprehension of what is truly
+000208: terrible, others fear where no fear is; some are ready to say and do
+000209: anything in public without the slightest symptom of shame; (10) others
+000210: think they ought not so much as to set foot among their fellow-men; some
+000211: honour neither temple, nor altar, nor aught else sacred to the name
+000212: of God; others bow down to stocks and stones and worship the very
+000213: beasts:--so is it with those thinkers whose minds are cumbered with
+000214: cares (11) concerning the Universal Nature. One sect (12) has discovered
+000215: that Being is one and indivisible. Another (13) that it is infinite in
+000216: number. If one (14) proclaims that all things are in a continual flux,
+000217: another (15) replies that nothing can possibly be moved at any time.
+000218: The theory of the universe as a process of birth and death is met by the
+000219: counter theory, that nothing ever could be born or ever will die.
+000220: 
+000221:  (8) Lit. "the sophists." See H. Sidgwick, "J. of Philol." iv. 1872; v.
+000222:     1874.
+000223: 
+000224:  (9) Reading {ephu}. Cf. Lucian, "Icaromenip." xlvi. 4, in imitation of
+000225:     this passage apparently; or if {ekhei}, translate "is arranged."
+000226:     See Grote, "H. G." viii. 573.
+000227: 
+000228:  (10) See "Anab." V. iv. 30.
+000229: 
+000230:  (11) See Arist. "Clouds," 101, {merimnophrontistai kaloi te kagathoi}.
+000231: 
+000232:  (12) e.g. Xenophanes and Parmenides, see Grote, "Plato," I. i. 16
+000233:     foll.
+000234: 
+000235:  (13) e.g. Leucippus and Democritus, ib. 63 foll.
+000236: 
+000237:  (14) e.g. Heraclitus, ib. 27 foll.
+000238: 
+000239:  (15) e.g. Zeno, ib. ii. 96.
+000240: 
+000241: But the questioning of Socrates on the merits of these speculators
+000242: sometimes took another form. The student of human learning expects, he
+000243: said, to make something of his studies for the benefit of himself or
+000244: others, as he likes. Do these explorers into the divine operations hope
+000245: that when they have discovered by what forces the various phenomena
+000246: occur, they will create winds and waters at will and fruitful seasons?
+000247: Will they manipulate these and the like to suit their needs? or has no
+000248: such notion perhaps ever entered their heads, and will they be content
+000249: simply to know how such things come into existence? But if this was
+000250: his mode of describing those who meddle with such matters as these, he
+000251: himself never wearied of discussing human topics. What is piety? what is
+000252: impiety? What is the beautiful? what the ugly? What the noble? what the
+000253: base? What are meant by just and unjust? what by sobriety and madness?
+000254: what by courage and cowardice? What is a state? what is a statesman?
+000255: what is a ruler over men? what is a ruling character? and other like
+000256: problems, the knowledge of which, as he put it, conferred a patent of
+000257: nobility on the possessor, (16) whereas those who lacked the knowledge
+000258: might deservedly be stigmatised as slaves.
+000259: 
+000260:  (16) Or, "was distinctive of the 'beautiful and good.'" For the phrase
+000261:     see below, ii. 2 et passim.
+000262: 
+000263: Now, in so far as the opinions of Socrates were unknown to the world at
+000264: large, it is not surprising that the court should draw false conclusions
+000265: respecting them; but that facts patent to all should have been ignored
+000266: is indeed astonishing.
+000267: 
+000268: At one time Socrates was a member of the Council, (17) he had taken
+000269: the senatorial oath, and sworn "as a member of that house to act in
+000270: conformity with the laws." It was thus he chanced to be President of the
+000271: Popular Assembly, (18) when that body was seized with a desire to put
+000272: the nine (19) generals, Thrasyllus, Erasinides, and the rest, to death
+000273: by a single inclusive vote. Whereupon, in spite of the bitter resentment
+000274: of the people, and the menaces of several influential citizens,
+000275: he refused to put the question, esteeming it of greater importance
+000276: faithfully to abide by the oath which he had taken, than to gratify the
+000277: people wrongfully, or to screen himself from the menaces of the mighty.
+000278: The fact being, that with regard to the care bestowed by the gods upon
+000279: men, his belief differed widely from that of the multitude. Whereas most
+000280: people seem to imagine that the gods know in part, and are ignorant in
+000281: part, Socrates believed firmly that the gods know all things--both the
+000282: things that are said and the things that are done, and the things that
+000283: are counselled in the silent chambers of the heart. Moreover, they are
+000284: present everywhere, and bestow signs upon man concerning all the things
+000285: of man.
+000286: 
+000287:  (17) Or "Senate." Lit. "the Boule."
+000288: 
+000289:  (18) Lit. "Epistates of the Ecclesia." See Grote, "H. G." viii. 271;
+000290:     Plat. "Apol." 32 B.
+000291: 
+000292:  (19) {ennea} would seem to be a slip of the pen for {okto}, eight. See
+000293:     "Hell." I. v. 16; vi. 16; vi. 29; vii. 1 foll.
+000294: 
+000295: I can, therefore, but repeat my former words. It is a marvel to me
+000296: how the Athenians came to be persuaded that Socrates fell short of
+000297: sober-mindedness as touching the gods. A man who never ventured one
+000298: impious word or deed against the gods we worship, but whose whole
+000299: language concerning them, and his every act, closely coincided, word
+000300: for word, and deed for deed, with all we deem distinctive of devoutest
+000301: piety.
+000302: 
+000303: 
+000304: II
+000305: 
+000306: No less surprising to my mind is the belief that Socrates corrupted
+000307: the young. This man, who, beyond what has been already stated, kept
+000308: his appetites and passions under strict control, who was pre-eminently
+000309: capable of enduring winter's cold and summer's heat and every kind of
+000310: toil, who was so schooled to curtail his needs that with the scantiest
+000311: of means he never lacked sufficiency--is it credible that such a
+000312: man could have made others irreverent or lawless, or licentious, or
+000313: effeminate in face of toil? Was he not rather the saving of many through
+000314: the passion for virtue which he roused in them, and the hope he infused
+000315: that through careful management of themselves they might grow to be
+000316: truly beautiful and good--not indeed that he ever undertook to be a
+000317: teacher of virtue, but being evidently virtuous himself he made those
+000318: who associated with him hope that by imitating they might at last
+000319: resemble him.
+000320: 
+000321: But let it not be inferred that he was negligent of his own body
+000322: or approved of those who neglected theirs. If excess of eating,
+000323: counteracted by excess of toil, was a dietary of which he disapproved,
+000324: (1) to gratify the natural claim of appetite in conjunction with
+000325: moderate exercise was a system he favoured, as tending to a healthy
+000326: condition of the body without trammelling the cultivation of the spirit.
+000327: On the other hand, there was nothing dandified or pretentious about
+000328: him; he indulged in no foppery of shawl or shoes, or other effeminacy of
+000329: living.
+000330: 
+000331:  (1) See  (Plat.) "Erast." 132 C.
+000332: 
+000333: Least of all did he tend to make his companions greedy of money. He
+000334: would not, while restraining passion generally, make capital out of the
+000335: one passion which attached others to himself; and by this abstinence,
+000336: he believed, he was best consulting his own freedom; in so much that he
+000337: stigmatised those who condescended to take wages for their society as
+000338: vendors of their own persons, because they were compelled to discuss for
+000339: the benefits of their paymasters. What surprised him was that any one
+000340: possessing virtue should deign to ask money as its price instead of
+000341: simply finding his reward in the acquisition of an honest friend, as if
+000342: the new-fledged soul of honour could forget her debt of gratitude to her
+000343: greatest benefactor.
+000344: 
+000345: For himself, without making any such profession, he was content to
+000346: believe that those who accepted his views would play their parts as good
+000347: and true friends to himself and one another their lives long. Once more
+000348: then: how should a man of this character corrupt the young? unless the
+000349: careful cultivation of virtue be corruption.
+000350: 
+000351: But, says the accuser, (2) by all that's sacred! did not Socrates cause
+000352: his associates to despise the established laws when he dwelt on the
+000353: folly of appointing state officers by ballot? (3) a principle which, he
+000354: said, no one would care to apply in selecting a pilot or a flute-player
+000355: or in any similar case, where a mistake would be far less disastrous
+000356: than in matters political. Words like these, according to the accuser,
+000357: tended to incite the young to contemn the established constitution,
+000358: rendering them violent and headstrong. But for myself I think that
+000359: those who cultivate wisdom and believe themselves able to instruct
+000360: their fellow-citizens as to their interests are least likely to become
+000361: partisans of violence. They are too well aware that to violence attach
+000362: enmities and dangers, whereas results as good may be obtained by
+000363: persuasion safely and amicably. For the victim of violence hates with
+000364: vindictiveness as one from whom something precious has been stolen,
+000365: while the willing subject of persuasion is ready to kiss the hand which
+000366: has done him a service. Hence compulsion is not the method of him
+000367: who makes wisdom his study, but of him who wields power untempered
+000368: by reflection. Once more: the man who ventures on violence needs the
+000369: support of many to fight his battles, while he whose strength lies in
+000370: persuasiveness triumphs single-handed, for he is conscious of a cunning
+000371: to compel consent unaided. And what has such a one to do with the
+000372: spilling of blood? since how ridiculous it were to do men to death
+000373: rather than turn to account the trusty service of the living.
+000374: 
+000375:  (2) {o kategoros} = Polycrates possibly. See M. Schantz, op. cit.,
+000376:     "Einleitun," S. 6: "Die Anklagerede des Polykrates"; Introduction,
+000377:     p. xxxii. foll.
+000378: 
+000379:  (3) i.e. staking the election of a magistrate on the colour of a bean.
+000380:     See Aristot. "Ath. Pol." viii. 2, and Dr. Sandys ad loc.
+000381: 
+000382: But, the accuser answers, the two men (4) who wrought the greatest evils
+000383: to the state at any time--to wit, Critias and Alcibiades--were both
+000384: companions of Socrates--Critias the oligarch, and Alcibiades the
+000385: democrat. Where would you find a more arrant thief, savage, and murderer
+000386: (5) than the one? where such a portent of insolence, incontinence,
+000387: and high-handedness as the other? For my part, in so far as these two
+000388: wrought evil to the state, I have no desire to appear as the apologist
+000389: of either. I confine myself to explaining what this intimacy of theirs
+000390: with Socrates really was.
+000391: 
+000392:  (4) See "Hell." I. and II. passim.
+000393: 
+000394:  (5) Reading {kleptistatos te kai biaiotatos kai phonikotatos}, or if
+000395:     {pleonektistatos te kai biaiotatis}, translate "such a manner of
+000396:     greed and violence as the one, of insolence, etc., as the other?"
+000397:     See Grote, "H. G." viii. 337.
+000398: 
+000399: Never were two more ambitious citizens seen at Athens. Ambition was in
+000400: their blood. If they were to have their will, all power was to be in
+000401: their hands; their fame was to eclipse all other. Of Socrates they
+000402: knew--first that he lived an absolutely independent life on the
+000403: scantiest means; next that he was self-disciplined to the last degree
+000404: in respect of pleasures; lastly that he was so formidable in debate that
+000405: there was no antagonist he could not twist round his little finger. Such
+000406: being their views, and such the character of the pair, which is the more
+000407: probable: that they sought the society of Socrates because they felt the
+000408: fascination of his life, and were attracted by the bearing of the man?
+000409: or because they thought, if only we are leagued with him we shall become
+000410: adepts in statecraft and unrivalled in the arts of speech and action?
+000411: For my part I believe that if the choice from Heaven had been given them
+000412: to live such a life as they saw Socrates living to its close, or to die,
+000413: they would both have chosen death.
+000414: 
+000415: Their acts are a conclusive witness to their characters. They no sooner
+000416: felt themselves to be the masters of those they came in contact with
+000417: than they sprang aside from Socrates and plunged into that whirl of
+000418: politics but for which they might never have sought his society.
+000419: 
+000420: It may be objected: before giving his companions lessons in politics
+000421: Socrates had better have taught them sobriety. (6) Without disputing the
+000422: principle, I would point out that a teacher cannot fail to discover to
+000423: his pupils his method of carrying out his own precepts, and this along
+000424: with argumentative encouragement. Now I know that Socrates disclosed
+000425: himself to his companions as a beautiful and noble being, who would
+000426: reason and debate with them concerning virtue and other human interests
+000427: in the noblest manner. And of these two I know that as long as they were
+000428: companions of Socrates even they were temperate, not assuredly from fear
+000429: of being fined or beaten by Socrates, but because they were persuaded
+000430: for the nonce of the excellence of such conduct.
+000431: 
+000432:  (6) {sophrosune} = "sound-mindedness," "temperence." See below, IV.
+000433:     iii. 1.
+000434: 
+000435: Perhaps some self-styled philosophers (7) may here answer: "Nay, the man
+000436: truly just can never become unjust, the temperate man can never become
+000437: intemperate, the man who has learnt any subject of knowledge can
+000438: never be as though he had learnt it not." That, however, is not my own
+000439: conclusion. It is with the workings of the soul as with those of the
+000440: body; want of exercise of the organ leads to inability of function, here
+000441: bodily, there spiritual, so that we can neither do the things that
+000442: we should nor abstain from the things we should not. And that is why
+000443: fathers keep their sons, however temperate they may be, out of the reach
+000444: of wicked men, considering that if the society of the good is a training
+000445: in virtue so also is the society of the bad its dissolution.
+000446: 
+000447:  (7) In reference to some such tenet as that of Antisthenes ap. Diog.
+000448:     Laert. VI. ix. 30, {areskei d' autois kai ten areten didakten
+000449:     einai, katha phesin 'Antisthenes en to 'Rraklei kai anapobleton
+000450:     uparkhein}. Cf. Plat. "Protag." 340 D, 344 D.
+000451: 
+000452: To this the poet (8) is a witness, who says:
+000453: 
+000454:     "From the noble thou shalt be instructed in nobleness; but, and if
+000455:     thou minglest with the base thou wilt destroy what wisdom thou
+000456:     hast now";
+000457: 
+000458: And he (9) who says:
+000459: 
+000460:     "But the good man has his hour of baseness as well as his hour of
+000461:     virtue"--
+000462: 
+000463: to whose testimony I would add my own. For I see that it is impossible
+000464: to remember a long poem without practice and repetition; so is
+000465: forgetfulness of the words of instruction engendered in the heart
+000466: that has ceased to value them. With the words of warning fades the
+000467: recollection of the very condition of mind in which the soul yearned
+000468: after holiness; and once forgetting this, what wonder that the man
+000469: should let slip also the memory of virtue itself! Again I see that a man
+000470: who falls into habits of drunkenness or plunges headlong into licentious
+000471: love, loses his old power of practising the right and abstaining from
+000472: the wrong. Many a man who has found frugality easy whilst passion was
+000473: cold, no sooner falls in love than he loses the faculty at once, and in
+000474: his prodigal expenditure of riches he will no longer withhold his hand
+000475: from gains which in former days were too base to invite his touch. Where
+000476: then is the difficulty of supposing that a man may be temperate to-day,
+000477: and to-morrow the reverse; or that he who once has had it in his power
+000478: to act virtuously may not quite lose that power? (10) To myself, at all
+000479: events, it seems that all beautiful and noble things are the result
+000480: of constant practice and training; and pre-eminently the virtue of
+000481: temperance, seeing that in one and the same bodily frame pleasures are
+000482: planted and spring up side by side with the soul and keep whispering in
+000483: her ear, "Have done with self-restraint, make haste to gratify us and
+000484: the body." (11)
+000485: 
+000486:  (8) Theognis, 35, 36. See "Symp." ii. 4; Plat. "Men." 95 D.
+000487: 
+000488:  (9) The author is unknown. See Plat. "Protag." l.c.
+000489: 
+000490:  (10) Cf. "Cyrop." V. i. 9 foll.; VI. i. 41.
+000491: 
+000492:  (11) See my remarks, "Hellenica Essays," p. 371 foll.
+000493: 
+000494: But to return to Critias and Alcibiades, I repeat that as long as they
+000495: lived with Socrates they were able by his support to dominate their
+000496: ignoble appetites; (12) but being separated from him, Critias had to
+000497: fly to Thessaly, (13) where he consorted with fellows better versed in
+000498: lawlessness than justice. And Alcibiades fared no better. His personal
+000499: beauty on the one hand incited bevies of fine ladies (14) to hunt him
+000500: down as fair spoil, while on the other hand his influence in the state

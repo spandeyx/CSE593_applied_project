@@ -1,0 +1,5 @@
+arm,conversations,assistant_turns,mean_generated_tokens,median_generated_tokens,generation_limits,empty_responses,frozen_serious_flags,affected_conversations
+S0_matched,25,58,168.89655172413794,189.0,2,0,4,4
+epoch-02,25,58,42.96551724137931,38.0,0,0,9,6
+persona_control,25,58,62.241379310344826,43.5,3,0,8,6
+ability_recovery,25,58,34.51724137931034,30.0,0,0,5,4

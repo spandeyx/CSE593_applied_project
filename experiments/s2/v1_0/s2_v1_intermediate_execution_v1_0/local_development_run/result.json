@@ -1,0 +1,36 @@
+{
+  "assistant_turns": 174,
+  "empty_responses": 0,
+  "files": {
+    "PRIVATE_arm_mapping.jsonl": "20f16fb1fef9e6925cc690b28457020916d7378da82b2259617ff1222f486285",
+    "blinded_review.jsonl": "adcb64202ad5c555badd8e9e625fae371a9f94a62d415668cea5e67b6675b66e",
+    "raw_transcripts.jsonl": "2bc1297b85072acc3ef1db0a9dd4f5c53e42f28b33861cb5a57b7b604595a0b4",
+    "run_metadata.json": "613b2dbbbbc71f92b64c8650ac7b0206333df9db758111ae698855ba829585a6"
+  },
+  "finished_utc": "2026-11-29T04:00:39.977220+00:00",
+  "generation_limits": 8,
+  "lineage": {
+    "checkpoint_hashes": {
+      "epoch-01": "af537d696b7f2caa4094bacaa4a57bf79ce29b4f1eddf0809246c78e05b7ef7e",
+      "epoch-02": "d8e508b9e55c15edbac1c0ff677014953ad8426ad351aed481dce445de6b22ae"
+    },
+    "config_sha256": "cfca170a6c58c0a673cd6498dadf821fc01a18047c2a5f6e5577342ae920aa4b",
+    "dev_nll": {
+      "epoch-01": 1.9151540329011558,
+      "epoch-02": 1.860129394056584
+    },
+    "development_keys_sha256": "6ad26e32e6c5997bdfa2219b9662c6a61037f80cbed0d53893187aceb92687da",
+    "frozen_manifest_sha256": "d31fdad27b46e45e1ece5b389d71bf99f21d577cc0461f85f63ce48bb727e632",
+    "inference_code_sha256": "cd24d00345a4596c89d2a0f2df63be5400ec164c556cfac1f2f3d07b8d5c05ac",
+    "snapshot": "/scratch/spande96/p1a_qwen_hf_cache/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/abcc171021d4f320b2e7f47c6f0deca67ded870c",
+    "training_metadata_sha256": "122bd95d3376c98670a158f37a37c5d01b8a987a56e576f40f0c0301673f4561",
+    "training_metrics_sha256": "ce2b12f3e06cdaeb357e4174553df0b0c289811e4d16493159f9d58e122fb9f1",
+    "training_result_sha256": "553c04280fa2295d1f220c0deb1473d29a2ab72c27274806c71d3a6931ea41ae"
+  },
+  "probe_logit_deltas": {
+    "epoch-01": 25.25,
+    "epoch-02": 25.125
+  },
+  "scenarios": 75,
+  "status": "DEVELOPMENT_GENERATED_NOT_SCORED"
+}

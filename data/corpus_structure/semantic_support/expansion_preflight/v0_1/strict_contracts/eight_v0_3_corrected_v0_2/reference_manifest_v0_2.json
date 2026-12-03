@@ -1,0 +1,157 @@
+{
+  "package": "eight_v0_3_corrected_v0_2",
+  "source_assembly_manifest_sha256": "6476e1ecf783e484a31db9749ef19a59bb8e1a44ce04d36c00cb93a031c878df",
+  "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d",
+  "original_source_v04_sha256": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+  "original_source_v05_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "frozen_contract_shas": {
+    "rhetoric_vs_other_arts_in_function_and_scope": "16e4901cf72ccf225f8d5f252c638828af9a69847a7c450e2d1669b888b3c674",
+    "the_nature_of_human_wisdom": "8b1611fe7a567c036de29055959a6d9d4838ec974141b4fd70e6a75d37f248e8",
+    "epistemic_basis_of_advice": "3282202cc4f7dd6761b1cbad43095a95bd06784871acf7bc08d94613497ec286",
+    "the_relationship_between_justice_and_piety": "4bd147fcc69c8046eed6ab6c3e22f7e65bfb0c1c59b6b95b7381879dbc4aa473"
+  },
+  "reconciled_definition_review_sha256": "704506be12a61d5e667dfdda6ac539cbcf30675db9c4d538375913778797e282",
+  "reference_owner_date": "2026-11-22",
+  "reference_date_must_be_verified_from_real_signed_mac_worksheet": true,
+  "reference_exemplar_shape_from_user_inspection": {
+    "root_keys": [
+      "alternative_groups",
+      "decisive_obligations",
+      "direct_support_formula",
+      "exclusion_notes",
+      "facets",
+      "frozen_definition",
+      "global_policy_reference",
+      "nondecisive_facets",
+      "provenance",
+      "review_basis",
+      "schema_name",
+      "schema_version",
+      "scope_notes",
+      "source_candidate_reference",
+      "theme_id",
+      "theme_label",
+      "theme_type"
+    ],
+    "facet_keys": [
+      "decision_scope",
+      "facet_id",
+      "facet_role",
+      "facet_text",
+      "review_note"
+    ],
+    "source_candidate_reference_keys": [
+      "candidate_file",
+      "candidate_file_sha256",
+      "candidate_id",
+      "candidate_record_review_status",
+      "candidate_record_structural_validation",
+      "definition_crosscheck",
+      "source_id",
+      "work"
+    ],
+    "review_basis_keys": [
+      "implemented_revisions",
+      "review_summary",
+      "worksheet",
+      "worksheet_decision",
+      "worksheet_review_date_as_recorded",
+      "worksheet_reviewer"
+    ],
+    "provenance_keys": [
+      "development_exposure",
+      "eligible_as_held_out_validation_evidence",
+      "note",
+      "prior_project_exposure_to_theme_passages_or_judgments"
+    ],
+    "policy_reference_keys": [
+      "policy_file",
+      "policy_id",
+      "policy_sha256",
+      "policy_version"
+    ]
+  },
+  "entries": [
+    {
+      "slug": "courage_as_multifaceted_quality",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_courage_as_multifaceted_quality_v0_3.CANDIDATE.json",
+      "sha256": "dbcd186fa0190dbe8d0aa7c4c0ba790e07efb546aa63843fda65c8342f086d7b",
+      "spec_sha256": "3b0dc91b780020d8e785c2303854d217b4e1e7cf792d7ae6cd188d97111d15e9",
+      "draft_sha256": "1707222bcf450fe3e8b2a3d8aa6a3c69eb8ace240529cca87fd51b65778d34d8",
+      "definition_status": "REPLACEMENT_V0_1",
+      "facets": 1,
+      "formula": "F1"
+    },
+    {
+      "slug": "knowledge_vs_belief_in_arts_and_discourse",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_knowledge_vs_belief_in_arts_and_discourse_v0_3.CANDIDATE.json",
+      "sha256": "7f028eb38e4479bb6b21f918d149a5a227321528a077d5eba6a5785b404cb73a",
+      "spec_sha256": "e6bab9846986da281637b63b9577cff293d80ddcccf500f667c8c1df50bb7be2",
+      "draft_sha256": "cbab61bae7358a9a25c5130d88c254a28bca8ef0e5f2590ec0a7b6a66b9e73b8",
+      "definition_status": "REPLACEMENT_V0_1",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "nature_of_rhetoric_as_persuasive_art",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_nature_of_rhetoric_as_persuasive_art_v0_3.CANDIDATE.json",
+      "sha256": "ed1ead04ac8a8faf35cfc30863427b94cb9e0786c10c77daa6b5e6b7be36aa6b",
+      "spec_sha256": "6567b31a81ab7f82d670171118b03b8ee73160dfe8cf6a63a4dc84a2ee296e24",
+      "draft_sha256": "4d6b305734b21deca7fefc366c26edacb1de7a296b36b4f37507cb78d5fde3f9",
+      "definition_status": "ORIGINAL_V0_4_EXACT",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "nature_of_virtue",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_nature_of_virtue_v0_3.CANDIDATE.json",
+      "sha256": "19d4e11c0eeb29c58907ce2aa67baf9762c4792c0361c1a0251738a08ebc1221",
+      "spec_sha256": "2974ad2015baebb4dd6f2bf4f43c4209164aaf13eaded8af832bee971c2f724c",
+      "draft_sha256": "f263ab2147f98d77b46b56420b424c27c533f4402288830472b6f6c8baa58076",
+      "definition_status": "ORIGINAL_V0_4_EXACT",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "the_independence_of_moral_value_from_divine_will",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_the_independence_of_moral_value_from_divine_will_v0_3.CANDIDATE.json",
+      "sha256": "8f192419d96ad703505d3896acd8887378449f7451f2fd58fabf5e3a6f85e20a",
+      "spec_sha256": "fc166ed611fdeef68dd8901af20206e7e2ae56bb7a7ec614a3a35ef112fdc017",
+      "draft_sha256": "e4824995f0c48785faf2d79f269e15c9894242b08905f26056af14b8e5072834",
+      "definition_status": "ORIGINAL_V0_4_EXACT",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "the_nature_of_piety_and_impiety",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_the_nature_of_piety_and_impiety_v0_3.CANDIDATE.json",
+      "sha256": "301f5dfc899ede4f6c18963c8110818b77b8522dcd639d73b15419ed607363ea",
+      "spec_sha256": "94451bf0d8e234e4ab521e6b22511bf5a478e1eb0b707861eae57edb05baee17",
+      "draft_sha256": "c2d525864b0ada88b283eb183be56a1708fd98ff414c4d1b0d2c89558f1c95e6",
+      "definition_status": "ORIGINAL_V0_4_EXACT",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "the_relationship_between_knowledge_and_belief",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_the_relationship_between_knowledge_and_belief_v0_3.CANDIDATE.json",
+      "sha256": "38da595a0afe6c37cea05d254029c4058e0d28686a44da1ab54ba7d53359f5eb",
+      "spec_sha256": "5d22350162419b7d9ffee67df018cd671660d5cf5864fc3f44118775d24a1d8b",
+      "draft_sha256": "3c508fb7ec9b3a2e972894a7b6e5bc973705deec74b6ead3fc496b27dfdffc0e",
+      "definition_status": "REPLACEMENT_V0_1",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    },
+    {
+      "slug": "the_role_of_inquiry_in_moral_and_intellectual_life",
+      "reference": "schema_aligned_reference/p1a_v0_5_3_theme_facet_contract_the_role_of_inquiry_in_moral_and_intellectual_life_v0_3.CANDIDATE.json",
+      "sha256": "e924fe8ae96be517385e17e3bd2a3a88c5f00bf5106589462a627ac1ffc6f03e",
+      "spec_sha256": "1f8471dba48f6f117699e28c92c4996ec07eb51a68256d514f6dd4a3731eadb1",
+      "draft_sha256": "79b911f477b7d25c85657d11cdf0f06d87a26de45d5c70957283b78cad76bb46",
+      "definition_status": "ORIGINAL_V0_4_EXACT",
+      "facets": 2,
+      "formula": "F1 AND F2"
+    }
+  ],
+  "status": "SCHEMA_ALIGNED_REFERENCE_NOT_FROZEN_NOT_HOST_CERTIFIED"
+}

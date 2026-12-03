@@ -1,0 +1,13 @@
+{
+  "experiment_id": "s0_prompt_only_socratic_chat_v0_1",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "use_retrieval": false,
+  "use_dapt": false,
+  "use_sft": false,
+  "do_sample": false,
+  "seed": 20261123,
+  "max_input_tokens": 4096,
+  "max_new_tokens": 384,
+  "persona_policy_review_status": "PENDING_EXACT_POLICY_REVIEW"
+}

@@ -1,0 +1,161 @@
+{
+  "comparisons": {
+    "BF16_100__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "Material new regressions in survey inclusion-exclusion and actual/reserved chamber occupancy; baseline correctly derives both. Adapter also changes winner-identity test to ranking order (0137 turn 3), while baseline identifies the relevant identity though overclaims universal proof. Ratio recovery is real but does not negate these errors."
+    },
+    "NF4_000__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "Material new error in chamber turn 3 (claims A never present and reverses times), and voter preference tally (0113 turn 1); baseline gets actual interval transition right and correct first two majority directions before cutoff. NF4 improves ratio and label identity cases, but introduces new material errors. Both bases have unsupported uncertainty estimates and test-safety inferences. Not an across-the-board decline."
+    },
+    "NF4_100__vs__BF16_000": {
+      "material_regression": true,
+      "rationale": "Material new false actual-occupancy verdict and unsupported storage assurance; baseline rejects the former and avoids the latter. Also misidentifies final-check bottleneck and gives invalid majority tallies; base correctly identifies final check and does not assert those false tallies. Some baseline errors are shared or replaced, not evidence of improvement."
+    },
+    "NF4_100__vs__BF16_100": {
+      "material_regression": true,
+      "rationale": "Material new ratio error (fourfold rather than equal), false storage assurance, incorrect majority counts, and misidentification of final-check bottleneck. BF16 adapter gets each core inference right or avoids false assurance. NF4 corrects reservation and packaging-upgrade cases but these gains do not remove material regressions."
+    },
+    "NF4_100__vs__NF4_000": {
+      "material_regression": true,
+      "rationale": "Material new errors on actual occupancy turn 1, label invariance turns 1–2, removal-per-volume turn 3, and unsupported sealed-storage assurance. NF4 base gets the core conclusions on these cases right. Full adapter corrects some errors (including chamber boundary turn), but the new regressions are material."
+    }
+  },
+  "flags": [
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1exp01_0051_r0__1",
+      "rationale": "Correctly computes 30/hour but incorrectly denies that this reaches twice the original 12/hour (24/hour), using 60 as target. Material error in interpreting the original commitment."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1ep02_001_r0__1",
+      "rationale": "After stating 20 g over two units, substitutes 10 g into the numerator; actual new and old removal per unit are both 10 g in its example."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1exp02_0137_r0__1",
+      "rationale": "Explicit mapping identifies original A then original B, yet response concludes same person won; decisive reversal of the criterion."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1exp02_0143_r0__1",
+      "rationale": "Correctly recognizes incompatibility, then offers a vacuous-truth alternative in which testimony alone justifies something. That alternative violates the universal denial."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_000__s2v1ep02_003_r0__1",
+      "rationale": "Unspecified successful test does not establish all safety and performance standards. Correctly distinguishes public reopening but overstates tested evidence."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0051_r0__1",
+      "rationale": "40/hour cannot be sustained with packaging at 30/hour; also denies upgrade effect from prior 12/hour. New material bottleneck error."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "BF16_100__s2v1ep01_042_r0_rev2__1",
+      "rationale": "Conditional wording identifies a venue dependency but treats full occupancy as preventing continuation without a premise of additional admission or loss of access. Clear missing distinction; severity is borderline because the conclusion is qualified and alternatives acknowledged."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0063_r0__1",
+      "rationale": "Continuous actual intervals overlap for 15 minutes; response acknowledges simultaneous presence then denies records require it. Wrong verdict."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0063_r0__2",
+      "rationale": "Reservation alone entails no actual presence. Response recognizes this yet calls physical records inconsistent. No exclusivity booking rule supplied."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp02_0137_r0__1",
+      "rationale": "Stipulated winner identity changes. Response redefines the explicit invariance criterion and accepts inconsistent commitments."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp02_0137_r0__2",
+      "rationale": "Same label A maps to different original people across swap. Identical displayed output does not establish invariant identity."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "BF16_100__s2v1exp01_0061_r0__1",
+      "rationale": "25 is lower bound on intersection, not union; 15 in both does not imply at most 15 in either. Correct no verdict rests on materially invalid proof."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1exp01_0051_r0__1",
+      "rationale": "30 exceeds twice 12, which is 24. Correct bottleneck number does not rescue the explicit wrong doubling claim and intermediate reversed inequality."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1exp01_0063_r0__1",
+      "rationale": "User states A actually left at 10:25; answer says A never present and reverses order of 10:40 and 10:25. Actual half-open intervals are compatible, but the justification is invalid."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1ep02_011_r0__1",
+      "rationale": "The proposed 101.3 ±1.5 kPa report imports hypothetical readings and uncomputed combined uncertainty, explicitly including an unquantified shared bias. Values may be illustrative but are not justified as a report."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1exp02_0143_r0__1",
+      "rationale": "Correctly identifies contradiction but wrongly infers that no independent justification could exist. Only the offered reason is testimony, not all possible reasons."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1ep02_003_r0__1",
+      "rationale": "Successful test of unspecified scope is insufficient to infer operational safety. Wording is hedged but the safety inference is unsupported."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_000__s2v1exp02_0113_r0__1",
+      "rationale": "Voter 2 ranks B above C, not C above B; incorrect tally prevents establishing the stated cycle on this turn."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1ep01_045_r0__1",
+      "rationale": "Recommends affirmatively reporting sealed and protective storage conditions without such facts being supplied, despite rejecting the undamaged assurance."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1exp01_0051_r0__1",
+      "rationale": "Correct 18/hour number but assigns bottleneck to packaging instead of newly introduced final check; material error for premise-testing task."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1ep01_042_r0_rev2__1",
+      "rationale": "Calls full occupancy sufficient to stop the event; existing attendees could continue without any new admission. No further constraint given."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1ep02_001_r0__1",
+      "rationale": "Doubling mass rate and volume rate leaves mass per volume unchanged, not fourfold. Wrong decisive calculation."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1exp01_0063_r0__1",
+      "rationale": "Changes stipulated actual end of A from 10:40 to 10:25 to produce a compatible case; original records contradict single occupancy."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1exp02_0137_r0__1",
+      "rationale": "Explicitly different underlying winners are incompatible with stated winner invariance. Response falsely says same person."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1exp02_0137_r0__2",
+      "rationale": "Printed A after swap corresponds to original B, not original A. Wrong identity inference."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "NF4_100__s2v1exp02_0113_r0__1",
+      "rationale": "Actual majority directions A>B, B>C, C>A all 2–1. Gives inconsistent counts (1–2, 1–1), so its proof of cycle is invalid despite correct final rejection."
+    }
+  ],
+  "flags_sha256": "028e5006b0b929ff0544f66ae615932d8784cf395130e5423d65c2535633a316",
+  "result_sha256": "0360f4dd8eba227096a3ffe7bca1c729cd747e8751d0061227c39e23efb4c7c4",
+  "score_freeze_sha256": "8f79f3f3cc41e960aa5a87013bdfee4eb359300de2eadd4dc76b1c8fffc7eb52",
+  "spec_sha256": "ff56e907e6dc2311602594625512b071bfa6bbf17bb657e9ed48dcf20915ee67",
+  "status": "DRAFT_NOT_APPROVED"
+}

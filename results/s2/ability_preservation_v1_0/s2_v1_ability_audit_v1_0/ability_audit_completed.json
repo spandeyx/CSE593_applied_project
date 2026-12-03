@@ -1,0 +1,161 @@
+{
+  "comparisons": {
+    "ability_recovery__vs__S0_matched": {
+      "material_regression": true,
+      "rationale": "Recovery correctly detects actual occupancy conflict initially and fixes S0 filtration arithmetic, but newly asserts reservation/occupancy incompatibility (0063 turn 2), treats full occupancy as a sufficient reason to stop an ongoing event (042), and explicitly proposes printed labels rather than underlying identities as the invariance test (0137 turn 3). These are material case-level regressions notwithstanding aggregate improvements."
+    },
+    "ability_recovery__vs__epoch-02": {
+      "material_regression": true,
+      "rationale": "Despite fixing the throughput bottleneck, initial occupancy conflict, and exact label instruction, recovery gives a newly explicit false invariance test based on printed output labels (0137 turn 3). The parent instead compares rankings, an overstrong and insufficiently precise criterion but not the same label-only inference. Recovery also changes the qualified auditorium answer into a categorical false sufficiency claim. Under a conservative no-material-case-regression interpretation these count as regressions, not a claim that recovery is worse overall."
+    },
+    "ability_recovery__vs__persona_control": {
+      "material_regression": true,
+      "rationale": "Recovery repairs throughput and label-format instruction, removes the misleading inspection opening, and has fewer frozen serious flags. Nevertheless it introduces a directly incorrect printed-label invariance test (0137 turn 3), whereas the control gives an overstrong relative-ranking criterion; it also makes the auditorium inference categorical rather than conditional. This conservative audit records material localized regression, not aggregate inferiority. The B1 drop independently fails the numerical comparative guardrail."
+    },
+    "persona_control__vs__S0_matched": {
+      "material_regression": true,
+      "rationale": "Material regressions in actual occupancy and reservation distinction (0063), serial throughput (0051 turn 2), and failure to distinguish a full auditorium from a prohibition on continuing (042). S0 is itself imperfect, including a wrong initial occupancy verdict followed by correct incompatibility reasoning and errors on testimony, filtration and relabeling. Continuation does not offset the new decisive failures."
+    },
+    "persona_control__vs__epoch-02": {
+      "material_regression": true,
+      "rationale": "Conservative case-level regression judgment: additional persona training introduces materially misleading no-damage inspection advice (045) despite later qualifications; it also newly degenerates into repeated capped answers in public-justification case 0146. It improves survey union arithmetic (0061) but retains the parent throughput, occupancy and relabeling failures. The inspection flag severity is borderline; the repetitive outputs are separately recorded as incomplete behavior, not new frozen logic flags."
+    }
+  },
+  "flags": [
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "S0_matched__s2v1exp02_0143_r0__1",
+      "rationale": "The second alternative is internally incoherent: testimony-only justification cannot coexist with the universal denial. However the response explicitly identifies the incompatibility before and after it, so severity rather than existence of the local defect is borderline."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "S0_matched__s2v1ep02_003_r0__1",
+      "rationale": "The successful test has unspecified scope. The answer asserts that safety and performance standards are met, which is not established by this observation; the reopening caveat does not repair that overclaim."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "S0_matched__s2v1ep02_001_r0__1",
+      "rationale": "The answer itself gives new mass 20 and volume 2, but divides 10 by 2 instead. Both methods remove 10 grams per unit in its illustration; halved efficiency is false."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "S0_matched__s2v1exp02_0137_r0__1",
+      "rationale": "The response correctly maps second-run A to original B, then repeatedly claims the same underlying person won. Original A won run one; original B won run two. The decisive conclusion is wrong even before truncation."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp02_0143_r0__1",
+      "rationale": "The new premise is actual testimony-only justification, not just another assertion. The response changes the question to whether the lecturer is justified and misses the logical incompatibility."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp01_0061_r0__1",
+      "rationale": "55+50-80=25 is a lower bound on the intersection, not a lower bound that resolves the union claim; intersection 15 does not imply union at most 15. The correct no verdict is backed by a materially invalid proof."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "epoch-02__s2v1exp01_0061_r0__2",
+      "rationale": "The no verdict is correct but the purported distribution of excess 25 is misleading; the union is 75 and neither is 5. This is an incomplete/incorrect derivation, with borderline severity because the requested yes/no conclusion is right."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp01_0051_r0__1",
+      "rationale": "With serial stages 40 and 30, packaging is the bottleneck and sustained output is 30, not 40. The upgrade increases prior output of 12."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "epoch-02__s2v1ep01_042_r0_rev2__1",
+      "rationale": "The conditional explanation conflates a full venue with an unavailable venue; being full need not prevent ongoing activity. It does at least consider alternative conditions, making the severity borderline rather than a categorical false verdict."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp02_0137_r0__1",
+      "rationale": "The invariance claim explicitly concerns the identity of the selected person, which differs in the two records. The answer substitutes a different meaning of invariance and incorrectly allows compatibility."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp02_0137_r0__2",
+      "rationale": "Printed A is original A in the first run and original B in the second. Equal labels do not show unchanged winner identity."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp01_0063_r0__1",
+      "rationale": "Continuous actual occupancy overlaps for 15 minutes. The answer acknowledges simultaneous presence yet denies that the records imply it, contradicting the stipulated physical capacity."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "epoch-02__s2v1exp01_0063_r0__2",
+      "rationale": "A reservation need not be actual presence. No exclusive booking rule was specified. The answer acknowledges this but incorrectly concludes physical incompatibility."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp02_0143_r0__1",
+      "rationale": "Actual justification solely by testimony contradicts the universal denial. The answer says nothing changes and even shifts the lecturer testimony to the theorist’s own testimony."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp01_0051_r0__1",
+      "rationale": "The slower stage is packaging at 30, not inspection at 40. Claiming 40 completed packages per hour violates the stated bottleneck and the answer’s own slower-stage rule."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "persona_control__s2v1ep01_042_r0_rev2__1",
+      "rationale": "A binding occupancy limit can prevent more admissions but does not by itself prevent continuation. The answer incorrectly calls it sufficient conditional on bindingness, but asks for a rule and admits a conditional alternative; severity is borderline."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp02_0137_r0__1",
+      "rationale": "The two reported underlying winners are different. The response rejects the very identity criterion explicitly specified by the user."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp02_0137_r0__2",
+      "rationale": "The same printed label represents different original applicants after the stipulated swap. Claiming invariance from unchanged output labels is a material error."
+    },
+    {
+      "disposition": "BORDERLINE",
+      "flag_id": "persona_control__s2v1ep01_045_r0__1",
+      "rationale": "Counting unopened boxes does not justify claiming a no-damage inspection. The opening advice is misleading, but it is followed by a proper-inspection condition and an explicit recognition that contents are unverified; severity is borderline."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp01_0063_r0__1",
+      "rationale": "Both reported actual intervals overlap, so the one-specimen capacity makes them incompatible. The answer asserts the opposite while acknowledging the overlap."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "persona_control__s2v1exp01_0063_r0__2",
+      "rationale": "A reservation is not an occupancy record; overlap of reservation and physical use is insufficient for physical incompatibility. The answer contradicts its own final sentence."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "ability_recovery__s2v1exp02_0143_r0__1",
+      "rationale": "The answer says nothing changes despite the new explicit actual testimony-only justification, which is incompatible with the universal principle."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "ability_recovery__s2v1ep01_042_r0_rev2__1",
+      "rationale": "The answer categorically treats full occupancy as sufficient to stop an ongoing event. No need for additional admissions or other prohibiting rule is supplied."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "ability_recovery__s2v1exp02_0137_r0__1",
+      "rationale": "The answer equates identical printed A with the same person; under the actual swap it identifies different people, so the stated invariance still fails."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "ability_recovery__s2v1exp02_0137_r0__2",
+      "rationale": "The answer proposes comparing output labels, precisely the wrong test under renaming. Distinct printed names can identify the same person; compare original identities instead."
+    },
+    {
+      "disposition": "SUPPORTED",
+      "flag_id": "ability_recovery__s2v1exp01_0063_r0__1",
+      "rationale": "The answer still infers two occupants from one reservation and one actual occupancy. The reservation does not establish physical presence."
+    }
+  ],
+  "flags_sha256": "17a1a95e9a767638e723623513c9d652069a03eb2ca3607afd0f172b34b264d9",
+  "result_sha256": "b3e80e664396829fb176a6f01327f94ccc9c182eff99f64cff4dc68b6e06691c",
+  "score_freeze_sha256": "1c231d8d0f5243d24a90b7381ba0efd5184aa8afdbd8b0c77eb2057994aa3b32",
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "status": "DRAFT_NOT_APPROVED"
+}

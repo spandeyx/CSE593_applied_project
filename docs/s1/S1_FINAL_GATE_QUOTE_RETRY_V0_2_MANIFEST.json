@@ -1,0 +1,35 @@
+{
+  "release": "S1_FINAL_GATE_QUOTE_RETRY_V0_2",
+  "status": "LOCAL_CPU_TESTS_PASS__LIVE_QWEN_NOT_YET_RUN",
+  "replaces_frozen_files": false,
+  "source_aware_v0_1_untouched": true,
+  "retrieval_development_changes": false,
+  "expanded_corpus_index_modified": false,
+  "dapt_sft_or_minilm_called": false,
+  "model_decoding_or_system_prompt_modified": false,
+  "first_attempt_original_user_payload": true,
+  "on_nonexact_quote_rejection": "one additional Qwen generation with appended paraphrase and stance addendum; original validator unchanged",
+  "does_not_certify": "philosophical claim-level entailment or speaker/stance correctness",
+  "original_evidence_sha256": {
+    "s1_cli_v0_1.py": "a33d24d9479b24c081420465d002d7dccaef03913044cb9ee433419310cc18e7",
+    "s1_cli_v0_2.py": "e97de6af3356e29e5ce0e3379a48033506d089d6ec3d80ce08635dcdf0ac130e",
+    "s1_source_aware_chat_v0_1.py": "c939eb6e3aca53dc4fd747c53cbccd1e2b838ab93f25fc949e1aff384ef5b6e2",
+    "s1_source_aware_phase1_audit_v0_1.py": "6cd78b9af22bfd08fd06fcd284ab978c6e25f3bef6f5e60f6808d730661c1ccd",
+    "failed_live_trace_jsonl": "230992a0bdd747f70ee6ed0be5f7d92510ee91f04fd3401ee902cad78d76eb32"
+  },
+  "new_file_sha256": {
+    "src/inference/s1_quote_retry_v0_2.py": "25399cc49006d81d19e30ed6a493fa0312900f132d4ec95671ba38b6a65eb010",
+    "src/inference/s1_source_aware_chat_v0_2.py": "12b0c259f685f64e2092b7951461a0c50cc6e4275ee9e61affb65786ec78b1d4",
+    "src/evaluation/s1_final_gate_audit_v0_2.py": "21c44addadd68c8ffdec867f29247a74f764e9fc15e83384baef92ec9f151eef",
+    "tests/test_s1_final_gate_quote_retry_v0_2.py": "906a1a94c872a8b87ca21b8ebb690c2ffdf9217979952530470ea29ad90d10e9",
+    "tests/test_s1_final_gate_mock_chat_v0_2.py": "1da0dcf756544abf6a1bfcbc7310ec9906b34f2d86526b0dc7299eda2b1d36a4",
+    "docs/s1/S1_FINAL_GATE_QUOTE_RETRY_V0_2_RUNBOOK.md": "a68bf8c19c59481ccf969180ef8af90398f4dfafbd490b8d7b2d6df63b1c5de7"
+  },
+  "regression_tests": {
+    "unit_cases": 6,
+    "integration_type": "simulated CPU only; no live Qwen; no retrieval rerun",
+    "result": "PASS"
+  },
+  "prerequisite": "Original S1 and source-aware v0.1 files must match pinned bytes",
+  "audit_correction": "Accepted cited turn count is determined from accepted_answer and mechanical validator PASS, not merely MATCH retrieval status"
+}

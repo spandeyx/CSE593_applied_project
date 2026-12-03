@@ -1,0 +1,82 @@
+{
+  "schema_name": "P1A_Evidence_v0.5.3_ThemeFacetContract",
+  "schema_version": "v0.3",
+  "theme_id": "the_nature_of_human_wisdom",
+  "theme_label": "the nature of human wisdom",
+  "theme_type": "INQUIRY",
+  "frozen_definition": "A philosophical inquiry into whether human beings can possess true wisdom, and what it means to know that one knows nothing",
+  "global_policy_reference": {
+    "policy_id": "P1A_v0.5.3_global_semantic_verification",
+    "policy_version": "v0.3",
+    "policy_file": "p1a_v0_5_3_global_semantic_verification_policy_v0_3.json",
+    "policy_sha256": "d8e00e5d19ee76e329f35c1e4e586019fd17d64c40c70bc350d877f906256e1d"
+  },
+  "source_candidate_reference": {
+    "candidate_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01",
+    "source_id": "plato_apology_jowett_gutenberg_1656",
+    "work": "Apology",
+    "candidate_file": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.4_smoke.jsonl",
+    "candidate_file_sha256_at_draft": "45ab204dd82f12b14dfd60ceb02f2239aa361e864d1b3fcceccb5350d7a0bed1",
+    "candidate_record_review_status_at_draft": "UNREVIEWED",
+    "candidate_record_structural_validation_at_draft": "STRUCTURALLY_VALID",
+    "definition_crosscheck": "Exact candidate_id, label, source_id, work, and candidate_definition agree with the v0.5 evidence-refined JSONL record."
+  },
+  "provenance": {
+    "development_exposure": "DEVELOPMENT_SET_INFORMED",
+    "prior_project_exposure_to_theme_passages_or_judgments": true,
+    "eligible_as_held_out_validation_evidence": false,
+    "note": "Apology themes and target passages appeared in earlier P1A development/calibration. This draft was formulated from the frozen candidate definition and global policy without opening target passages during this draft-design step. It is not held-out independent evidence and has not yet received human semantic calibration."
+  },
+  "review_basis": {
+    "worksheet": "the_nature_of_human_wisdom_manual_facet_calibration_v0_1.md",
+    "design_basis": "Initial facet proposal for human calibration, based on the exact v0.4 candidate_definition and frozen v0.3 global policy. No passage-level inference has been performed for this contract.",
+    "implemented_revisions": []
+  },
+  "facets": [
+    {
+      "facet_id": "F1",
+      "facet_role": "REQUIRED",
+      "decision_scope": "POSSIBILITY_OF_HUMAN_TRUE_WISDOM",
+      "facet_text": "The inquiry asks whether human beings can possess true wisdom.",
+      "review_note": "Evidence must materially address the possibility or impossibility of human possession of true wisdom; it need not settle the question affirmatively. A bare mention of wisdom does not establish this facet."
+    },
+    {
+      "facet_id": "F2",
+      "facet_role": "REQUIRED",
+      "decision_scope": "MEANING_OF_KNOWING_ONE_KNOWS_NOTHING",
+      "facet_text": "The inquiry asks what it means to know that one knows nothing.",
+      "review_note": "Evidence must materially examine or interpret this reflective knowledge-of-ignorance question. Simply saying one does not know an isolated fact, or merely repeating the phrase without examining its meaning, is insufficient."
+    }
+  ],
+  "alternative_groups": [],
+  "nondecisive_facets": [],
+  "decisive_obligations": [
+    {
+      "obligation_id": "O1",
+      "type": "FACET",
+      "reference": "F1"
+    },
+    {
+      "obligation_id": "O2",
+      "type": "FACET",
+      "reference": "F2"
+    }
+  ],
+  "direct_support_formula": "F1 AND F2",
+  "scope_notes": [
+    "DIRECT_SUPPORT for an INQUIRY means adequate coverage of both questions, not proof of a single philosophical doctrine.",
+    "Neither an affirmative nor a negative answer to whether humans can possess wisdom is required.",
+    "The definition does not require an additional third facet asserting a causal or logical link between F1 and F2.",
+    "The word \"whether\" introduces possible answers, not an alternative evidence obligation; therefore no ONE_OF group is proposed.",
+    "The existing global-policy context gating, exact-span evidence rules, theme-level INQUIRY CHALLENGES rule, and deterministic aggregation apply unchanged.",
+    "This draft is for semantic calibration only; no target passage has been verified against it."
+  ],
+  "exclusion_notes": [
+    "Do not require an affirmative claim that humans possess true wisdom.",
+    "Do not require a negative claim that humans are incapable of true wisdom.",
+    "Do not treat the phrase \"one knows nothing\" as a universal historical or philosophical fact that must be accepted.",
+    "Do not require a particular speaker, anecdote, oracle, deity, or comparison with other people as decisive evidence.",
+    "Do not add a mandatory doctrine about Socratic irony, divine wisdom, or epistemic humility unless the frozen definition itself requires it.",
+    "Do not treat a mere expression of ignorance or an incidental mention of wisdom as sufficient for either facet."
+  ]
+}

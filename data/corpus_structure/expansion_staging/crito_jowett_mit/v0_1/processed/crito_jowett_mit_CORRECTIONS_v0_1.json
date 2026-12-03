@@ -1,0 +1,38 @@
+{
+  "version": "0.1",
+  "edits": [
+    {
+      "old": "moreover. I have",
+      "new": "moreover, I have",
+      "category": "editorial_punctuation_fix",
+      "reference": "https://plato-scroll.com/s/crito-b/",
+      "original_turn_offset": 51,
+      "turn_id": "crito_t006"
+    },
+    {
+      "old": "affcting",
+      "new": "affecting",
+      "category": "word_typo_independently_corroborated",
+      "reference": "https://hume.ucdavis.edu/phi001/crito.htm",
+      "original_turn_offset": 62,
+      "turn_id": "crito_t047"
+    },
+    {
+      "old": "shan not",
+      "new": "shall not",
+      "category": "word_typo_independently_corroborated",
+      "reference": "https://hume.ucdavis.edu/phi001/crito.htm",
+      "original_turn_offset": 778,
+      "turn_id": "crito_t065"
+    },
+    {
+      "old": "law would sar",
+      "new": "law would say",
+      "category": "word_typo_independently_corroborated",
+      "reference": "https://hume.ucdavis.edu/phi001/crito.htm",
+      "original_turn_offset": 53,
+      "turn_id": "crito_t089"
+    }
+  ],
+  "policy": "All four corrections are reviewable; 3 independent typo corroborations, 1 editorial punctuation decision. Raw source preserved unchanged."
+}

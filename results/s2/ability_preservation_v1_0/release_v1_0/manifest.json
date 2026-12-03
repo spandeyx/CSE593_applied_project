@@ -1,0 +1,67 @@
+{
+  "approval_method": "Explicit owner terminal confirmation",
+  "approved_utc": "2026-11-30T00:39:52.017737+00:00",
+  "candidate_file_sha256": "d3722e0e3dc625c28cf31e44598a11084b6938a2e246702b95d9e42f2011268d",
+  "category_counts": {
+    "compatibility": 5,
+    "counterexample": 3,
+    "deduction": 4,
+    "instruction": 10,
+    "numerical": 5,
+    "quantification": 4,
+    "retention": 10,
+    "revision": 4
+  },
+  "code_hashes": {
+    "ability_common.py": "cd2f9f912b343cde1e1225ed78122d882daced06c6e7fad1834098650d1dd96d",
+    "ability_eval.py": "c86dab981e211642b583e52e775802fd3b3e5555d20b9334c108c065fe686854",
+    "ability_score.py": "14e848701abddeb4f6d3da268661bd41e85edc96b885311dd5b2442e5ad6cce2",
+    "ability_spec.json": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+    "ability_train.py": "975ae1cb48371cdc5c9a52991b80d72491cf8f269ebb374c5a761213a3f52fd0"
+  },
+  "files": {
+    "decision_ledger.jsonl": "cb72413cab16a851672a155f371ef95327d80289a048d6106bf69cd028523d9e",
+    "selected_candidates.jsonl": "a3c55868a75afab2f7cf0333c8d4fc9e4361eea11d3d6d0c2d3f62a0d36a2a12"
+  },
+  "private_counts": {
+    "BLOCK": 3,
+    "HOLD": 2,
+    "PASS": 45
+  },
+  "private_dispositions_sha256": "2a2e4691b7eb18db79da29af390136ec073bdc02c2e467c1d45822d09cafcb0d",
+  "private_final_benchmark_used": false,
+  "private_screen_binding": "Owner attests these exact candidate bytes were submitted under the previously frozen private procedure; disposition-only response cannot cryptographically attest semantic screening.",
+  "reviewer_provenance_sha256": "4961cad156da8b1ab5b1654fc0878f3230e2c3bd6780c58af92946acdf76e8c2",
+  "selected_count": 45,
+  "semantic_counts": {
+    "HOLD": 1,
+    "PASS": 49
+  },
+  "semantic_review_sha256": "b62f2dee8ce1c6e08476c6c17b50a32af3c9dfe32c1695f70aca1d73c9e1a794",
+  "spec_sha256": "d46f74c2b34ff3678ae3ae9a06bac12b48f8321d6da4314728c22d61d17c0a71",
+  "status": "OWNER_APPROVED_ABILITY_RELEASE",
+  "sweep_audit_sha256": "97b739dad91dd53e3af9f8dba37317d94e1635f89686195bdd94f26a73ccf95e",
+  "sweep_result_sha256": "88f50a3efaee9032454ed52e8afc5d5d20040b0b9d1b950d3e6e9232ba439e3c",
+  "sweep_selection_sha256": "31d68b4218dcb07db99cda26634c8adcddf9a210c54f40147b7f482687247e96",
+  "training": {
+    "control_sampling": "1–4 whole control dialogues per update, deterministic subset matching without replacement; dialogue counts may differ to match supervised token budget and optimizer updates",
+    "epochs": 1,
+    "learning_rate": 1e-05,
+    "max_grad_norm": 1.0,
+    "max_group_size": 4,
+    "max_group_token_relative_difference": 0.05,
+    "max_seq_length": 2048,
+    "max_total_token_relative_difference": 0.01,
+    "micro_batch_size": 1,
+    "min_instruction": 12,
+    "min_per_reasoning_category": 3,
+    "min_reasoning": 24,
+    "min_selected": 36,
+    "optimizer": "fresh AdamW, constant LR, no optimizer state inherited",
+    "precision": "NF4_double_quant_BF16",
+    "seed": 20261130,
+    "smoke_steps": 2,
+    "trainable_parameters": 33030144,
+    "weight_decay": 0.01
+  }
+}
