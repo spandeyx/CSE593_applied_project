@@ -15,6 +15,10 @@
         <p class="subtitle">A dialogue partner modelled on Plato's Socrates</p>
       </div>
     </div>
+    <div id="modes" class="modes" role="radiogroup" aria-label="Answer mode" hidden>
+      <button type="button" role="radio" data-mode="conversation" aria-checked="true">Conversation</button>
+      <button type="button" role="radio" data-mode="sources" aria-checked="false">Sources</button>
+    </div>
     <div id="status" class="status" data-state="loading" role="status" aria-live="polite">
       <span class="dot" aria-hidden="true"></span><span id="status-text">Starting…</span>
     </div>
@@ -24,10 +28,12 @@
     <section id="welcome" class="welcome">
       <p class="welcome-title">Examine a question together</p>
       <p class="welcome-text">Press <strong>Speak</strong> and ask a question, or type it below. Socrates answers aloud and usually replies with a question of his own.</p>
+      <p id="welcome-modes" class="welcome-text" hidden><strong>Conversation</strong> answers at once. <strong>Sources</strong> answers questions about the dialogues from Plato's text and shows the passages.</p>
       <div class="examples">
         <button type="button" class="example">Is courage the same as having no fear?</button>
         <button type="button" class="example">Is it ever right to break the law?</button>
         <button type="button" class="example">Can virtue be taught?</button>
+        <button type="button" class="example source-example" hidden>In the Apology, why does Socrates say he is wiser than others?</button>
       </div>
     </section>
   </main>
@@ -50,6 +56,7 @@
       <label class="toggle"><input id="voice-mode" type="checkbox" checked> Short spoken answers</label>
       <label class="toggle"><input id="speak-aloud" type="checkbox" checked> Read answers aloud</label>
     </div>
+    <p id="mode-note" class="fineprint" hidden></p>
     <p class="fineprint">Answers come from an AI model and can be wrong. <span id="voice-note"></span> Esc stops an answer.</p>
   </footer>
 

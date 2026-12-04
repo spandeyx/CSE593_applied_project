@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import hashlib
+import threading
 
 import numpy as np
 
 from avatar_demo.backend import InputBudgetError, Prepared, build_prompt
+from avatar_demo.grounded import GroundedCancelled, GroundedTurn, Route
 
 
 class FakeTokenizer:
@@ -91,7 +93,68 @@ class FakeBackend:
         }
 
 
-__all__ = ["FakeBackend", "FakeTokenizer", "InputBudgetError"]
+__all__ = ["FakeBackend", "FakeGroundedEngine", "FakeTokenizer", "InputBudgetError"]
+
+
+class FakeGroundedEngine:
+    """Stand-in for GroundedEngine. Script items are dicts (below), exceptions to raise, or "block".
+
+    A dict gives `status` (default GROUNDED_CANDIDATE), `mode`, `answer`, `speech`, `sources`,
+    `passages` and `history_text` (what the frozen rule stores; default `answer`). "block" waits
+    until the turn is cancelled. A cancelled turn raises GroundedCancelled, like the real engine.
+
+    `route`: a question naming "Republic" is not indexed; one naming Socrates, Plato or the Apology
+    is a source question; anything else is plain reasoning. `route_error` is raised instead.
+    """
+
+    works = ("Apology", "Crito")
+
+    def __init__(self, script=None, route_error=None):
+        self.script = list(script or [])
+        self.route_error = route_error
+        self.calls: list[tuple[list[dict], str, str]] = []
+        self.route_calls: list[tuple[list[dict], str]] = []
+        self.started = threading.Event()
+
+    def route(self, history, question):
+        self.route_calls.append((list(history), question))
+        if self.route_error is not None:
+            raise self.route_error
+        if "Republic" in question:
+            return Route("not_indexed", "names a text not indexed", ("Republic",))
+        if any(name in question for name in ("Socrates", "Plato", "Apology")):
+            return Route("source", "S1 rule")
+        return Route("inquiry", "S1 rule")
+
+    def turn(self, history, question, cancel=None, mode="auto"):
+        self.calls.append((list(history), question, mode))
+        self.started.set()
+        if cancel is not None and cancel.is_set():
+            raise GroundedCancelled  # stopped before the model ran: the script item stays
+        item = self.script.pop(0) if self.script else {"answer": "An answer [E1].", "speech": "An answer."}
+        if item == "block":
+            if cancel is None or not cancel.wait(10):
+                raise RuntimeError("test turn was never cancelled")
+            raise GroundedCancelled
+        if isinstance(item, BaseException):
+            raise item
+        answer = item.get("answer", "An answer [E1].")
+        return GroundedTurn(
+            status=item.get("status", "GROUNDED_CANDIDATE"),
+            mode=item.get("mode", "source"),
+            answer=answer,
+            speech=item.get("speech", answer),
+            history=[
+                *history,
+                {"role": "user", "content": question},
+                {"role": "assistant", "content": item.get("history_text", answer)},
+            ],
+            sources=item.get("sources", []),
+            passages=item.get("passages", []),
+            source_cards=item.get("source_cards", []),
+            record={"status": item.get("status", "GROUNDED_CANDIDATE"), "attempts": [], "history_dropped_pairs": 0},
+            elapsed_seconds=0.01,
+        )
 
 
 class FakeTranscriber:

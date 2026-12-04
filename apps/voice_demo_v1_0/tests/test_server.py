@@ -14,11 +14,11 @@ import urllib.request
 import wave
 
 import uvicorn
-from fakes import FakeBackend, FakeSpeaker, FakeTranscriber
+from fakes import FakeBackend, FakeGroundedEngine, FakeSpeaker, FakeTranscriber
 
 from avatar_demo.config import DemoConfig
-from avatar_demo.conversation import FALLBACKS
-from avatar_demo.server import SessionStore, StoreFullError, create_app, unspoken_tail
+from avatar_demo.conversation import FALLBACKS, SOURCES_NOTE
+from avatar_demo.server import HOLDING_SENTENCE, SessionStore, StoreFullError, create_app, unspoken_tail
 
 ANSWER = "Courage is not the absence of fear. It is acting well despite fear. What do you think?"
 
@@ -120,8 +120,9 @@ class LiveServer:
         status, text = self.call(method, path, body)
         return status, json.loads(text)
 
-    def session(self, voice=True):
-        status, data = self.json("POST", "/api/sessions", {"voice": voice})
+    def session(self, voice=True, mode=None):
+        body = {"voice": voice} if mode is None else {"voice": voice, "mode": mode}
+        status, data = self.json("POST", "/api/sessions", body)
         assert status == 201, (status, data)
         return data["session_id"]
 
@@ -402,6 +403,185 @@ class StreamControlTests(unittest.TestCase):
             srv.turn(a, "A?")
             srv.turn(b, "B?")
         self.assertEqual(len(backend.prepared[1].messages), 2)  # B does not see A's history
+
+
+SOURCE = {"marker": "[E1]", "work": "Apology", "speaker": "", "excerpt": "Excerpt.", "passage_id": "p1"}
+GROUNDED_ANSWER = {
+    "answer": "He knows that he does not know [E1]. So he keeps asking [E1].",
+    "speech": "He knows that he does not know. So he keeps asking.",
+    "sources": [SOURCE],
+}
+
+
+class ModesApiTests(unittest.TestCase):
+    """Conversation and Sources modes over HTTP, with a scripted engine (the engine itself: test_grounded.py)."""
+
+    def test_health_reports_answers_and_sources(self):
+        with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine()) as srv:
+            _, health = srv.json("GET", "/api/health")
+        self.assertEqual(
+            (health["answers"], health["sources"], health["source_works"]),
+            ("modes", "available", ["Apology", "Crito"]),
+        )
+        self.assertEqual(health["modes"], ["conversation", "sources"])
+        with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine(), answers="s1") as srv:
+            _, health = srv.json("GET", "/api/health")
+        self.assertEqual((health["answers"], health["modes"]), ("s1", []))
+        with LiveServer(FakeBackend()) as srv:  # no engine: plain answers
+            _, health = srv.json("GET", "/api/health")
+            _, data = srv.json("POST", "/api/sessions", {"voice": True})
+        self.assertEqual((health["answers"], health["sources"], health["source_works"]), ("plain", "unavailable", []))
+        self.assertEqual(data["answers"], "conversation")
+
+    def test_sessions_start_in_conversation_mode_and_switch(self):
+        backend = FakeBackend([{"raw": "Plain answer."}, {"raw": "Plain again."}])
+        engine = FakeGroundedEngine([GROUNDED_ANSWER])
+        with LiveServer(backend, grounded_engine=engine) as srv:
+            _, data = srv.json("POST", "/api/sessions", {"voice": True})
+            sid = data["session_id"]
+            self.assertEqual(data["answers"], "conversation")
+            first = srv.turn(sid, "Why does Socrates keep asking?")[1]
+            self.assertEqual(
+                srv.json("POST", f"/api/sessions/{sid}/mode", {"mode": "sources"}), (200, {"answers": "sources"})
+            )
+            second = srv.turn(sid, "Why does Socrates keep asking?")[1][-1]
+            self.assertEqual(
+                srv.json("POST", f"/api/sessions/{sid}/mode", {"mode": "conversation"}),
+                (200, {"answers": "conversation"}),
+            )
+            third = srv.turn(sid, "Is courage fearlessness?")[1][-1]
+            self.assertEqual(srv.call("POST", f"/api/sessions/{sid}/mode", {"mode": "s1"})[0], 422)
+            self.assertEqual(srv.call("POST", "/api/sessions/nope/mode", {"mode": "sources"})[0], 404)
+            self.assertIn(srv.call("POST", f"/api/sessions/{sid}/grounded", {"on": True})[0], (404, 405))
+        done = first[-1]
+        self.assertNotIn(HOLDING_SENTENCE, sentences(first))
+        self.assertIn("text", [e["type"] for e in first])  # streamed
+        self.assertEqual(
+            (done["grounded"], done["answers"], done["route"], done["note"]),
+            (False, "conversation", "source", SOURCES_NOTE),
+        )
+        self.assertEqual((second["grounded"], second["answers"], second["note"]), (True, "sources", ""))
+        self.assertEqual((third["grounded"], third["route"], third["note"]), (False, "inquiry", ""))
+
+    def test_sources_mode_needs_the_modes_server(self):
+        for kwargs in ({"grounded_engine": FakeGroundedEngine(), "answers": "s1"}, {}):
+            with self.subTest(kwargs=kwargs), LiveServer(FakeBackend(), **kwargs) as srv:
+                self.assertEqual(srv.call("POST", "/api/sessions", {"mode": "sources"})[0], 409)
+                self.assertEqual(len(srv.app.state.store), 0)  # no session was created
+                sid = srv.session()
+                self.assertEqual(srv.call("POST", f"/api/sessions/{sid}/mode", {"mode": "sources"})[0], 409)
+                status, data = srv.json("POST", f"/api/sessions/{sid}/mode", {"mode": "conversation"})
+                self.assertEqual((status, data["answers"]), (200, "s1" if kwargs else "conversation"))
+
+    def test_source_cards_are_sent(self):
+        card = {
+            "work": "Apology",
+            "lines": [{"role": "cited", "marker": "[E1]", "text": "Excerpt.", "passage_id": "p1"}],
+        }
+        engine = FakeGroundedEngine([{**GROUNDED_ANSWER, "source_cards": [card]}])
+        with LiveServer(FakeBackend(), grounded_engine=engine) as srv:
+            done = srv.turn(srv.session(mode="sources"), "Why does Socrates keep asking?")[1][-1]
+        self.assertEqual(done["source_cards"], [card])
+
+    def test_source_turn_streams_status_holding_line_sentences_and_done_with_sources(self):
+        backend = FakeBackend()
+        with LiveServer(backend, grounded_engine=FakeGroundedEngine([GROUNDED_ANSWER])) as srv:
+            status, data = srv.json("POST", "/api/sessions", {"voice": True, "mode": "sources"})
+            self.assertEqual((status, data["answers"]), (201, "sources"))
+            _, events = srv.turn(data["session_id"], "Why does Socrates keep asking?")
+        types = [e["type"] for e in events]
+        self.assertEqual((types[0], events[0]["status"]), ("status", "source"))
+        self.assertNotIn("text", types)  # nothing is shown before the checks
+        self.assertEqual(
+            sentences(events), [HOLDING_SENTENCE, "He knows that he does not know.", "So he keeps asking."]
+        )
+        done = events[-1]
+        self.assertEqual((done["type"], done["status"], done["is_answer"]), ("done", "OK", True))
+        self.assertEqual((done["answer"], done["sources"], done["passages"]), (GROUNDED_ANSWER["answer"], [SOURCE], []))
+        self.assertEqual(
+            (done["grounded"], done["grounded_status"], done["grounded_mode"], done["route"]),
+            (True, "GROUNDED_CANDIDATE", "source", "source"),
+        )
+        self.assertFalse(done["voice_mode"])
+        self.assertNotIn("grounded_record", done)
+        self.assertNotIn("raw", done)
+        self.assertEqual(backend.generate_calls, 0)
+
+    def test_plain_turn_streams_as_before(self):
+        backend = FakeBackend([{"raw": "Courage is steadiness. It is chosen."}])
+        with LiveServer(backend, grounded_engine=FakeGroundedEngine()) as srv:
+            _, events = srv.turn(srv.session(mode="sources"), "Is courage fearlessness?")
+        types = [e["type"] for e in events]
+        self.assertNotIn("status", types)
+        self.assertIn("text", types)
+        self.assertNotIn(HOLDING_SENTENCE, sentences(events))
+        done = events[-1]
+        self.assertEqual(
+            (done["status"], done["grounded"], done["route"], done["sources"]), ("OK", False, "inquiry", [])
+        )
+
+    def test_text_not_indexed_is_spoken_without_holding_line(self):
+        with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine()) as srv:
+            _, events = srv.turn(srv.session(mode="sources"), "What is justice in the Republic?")
+        done = events[-1]
+        self.assertEqual((done["status"], done["is_answer"], done["route"]), ("NOT_INDEXED", False, "not_indexed"))
+        self.assertEqual(" ".join(sentences(events)), done["answer"])
+        self.assertNotIn("status", [e["type"] for e in events])
+
+    def test_decline_is_spoken_and_lists_found_passages(self):
+        decline = {
+            "status": "EVIDENCE_ONLY_FALLBACK",
+            "answer": "I found passages. You can read them below.",
+            "passages": [SOURCE],
+        }
+        with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine([decline])) as srv:
+            _, events = srv.turn(srv.session(mode="sources"), "Why does Socrates doubt?")
+        self.assertEqual(" ".join(sentences(events)), f"{HOLDING_SENTENCE} {decline['answer']}")
+        done = events[-1]
+        self.assertEqual(
+            (done["status"], done["is_answer"], done["sources"], done["passages"]),
+            ("NO_SUPPORTED_ANSWER", False, [], [SOURCE]),
+        )
+
+    def test_answers_s1_has_no_holding_line(self):
+        with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine([GROUNDED_ANSWER]), answers="s1") as srv:
+            _, events = srv.turn(srv.session(), "Why does Socrates keep asking?")
+        self.assertEqual(events[0], {"type": "status", "status": "grounded"})
+        self.assertEqual(sentences(events), ["He knows that he does not know.", "So he keeps asking."])
+
+    def test_one_conversation_across_routes(self):
+        backend = FakeBackend([{"raw": "Plain one."}, {"raw": "Plain two."}])
+        engine = FakeGroundedEngine([GROUNDED_ANSWER])
+        with LiveServer(backend, grounded_engine=engine) as srv:
+            sid = srv.session(mode="sources")
+            plain = srv.turn(sid, "First?")[1][-1]
+            grounded = srv.turn(sid, "What would Socrates say?")[1][-1]
+            last = srv.turn(sid, "Third?")[1][-1]
+        self.assertEqual([plain["grounded"], grounded["grounded"], last["grounded"]], [False, True, False])
+        self.assertEqual((plain["sources"], plain["grounded_mode"]), ([], ""))
+        self.assertEqual(engine.calls[0][0][0], {"role": "user", "content": "First?"})  # the conversation is kept
+        self.assertIn("What would Socrates say?", [m["content"] for m in backend.prepared[-1].messages])
+
+    def test_stop_ends_a_grounded_turn_without_an_answer(self):
+        engine = FakeGroundedEngine(["block", GROUNDED_ANSWER])
+        with LiveServer(FakeBackend(), grounded_engine=engine) as srv:
+            sid = srv.session(mode="sources")
+            events = []
+
+            def read():
+                events.extend(srv.turn(sid, "Why does Socrates ask?")[1])
+
+            reader = threading.Thread(target=read, daemon=True)
+            reader.start()
+            self.assertTrue(engine.started.wait(5))
+            self.assertEqual(srv.json("POST", f"/api/sessions/{sid}/cancel"), (200, {"cancelled": True}))
+            reader.join(10)
+            self.assertFalse(reader.is_alive())
+            self.assertEqual((events[-1]["status"], events[-1]["answer"]), ("CANCELLED", ""))
+            self.assertEqual(sentences(events), [HOLDING_SENTENCE])  # spoken before the stop
+            after = srv.turn(sid, "Socrates again?")[1][-1]  # the session continues
+        self.assertEqual(after["status"], "OK")
+        self.assertEqual(engine.calls[1][0], [])  # the stopped turn left no history
 
 
 class SessionStoreTests(unittest.TestCase):

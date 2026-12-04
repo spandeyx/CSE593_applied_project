@@ -5,10 +5,11 @@ python -m avatar_demo.server --port 8001
 
 API (JSON):
   GET  /api/health                            model and server state
-  POST /api/sessions            {"voice": b}  -> {"session_id", "voice"}
+  POST /api/sessions            {"voice": b, "mode": m}  -> {"session_id", "voice", "answers"}
   POST /api/sessions/{id}/turn  {"text": s}   -> stream of JSON lines (below)
   POST /api/sessions/{id}/cancel              stop the running answer
   POST /api/sessions/{id}/voice {"on": b}     switch voice mode (from the next turn)
+  POST /api/sessions/{id}/mode  {"mode": m}   switch "conversation" / "sources" (from the next turn)
   POST /api/sessions/{id}/reset               new conversation in the same session
   POST /api/sessions/{id}/speech {"text": s} -> WAV audio of one sentence (Socrates' voice)
   POST /api/transcribe          WAV bytes     -> {"text", "audio_seconds", "elapsed_seconds"}
@@ -23,14 +24,33 @@ this computer by Kokoro (synthesize.py), and plays them in order.
 `/api/health` reports "speech_output": "local" when that is available, else
 "browser" (the page then uses the browser's built-in voices).
 
+Answers (--answers). "modes" (default): each session has two modes, switched
+by the page. "conversation" (the start): every turn is the plain (S0) answer,
+streamed; a turn that S1 would answer from Plato's texts carries a `note` that
+the answer is not checked against them. "sources": each turn is routed as S1 of
+the S0-S4 comparison routes it: plain reasoning gets the plain answer; a source
+question gets the grounded S1 answer (grounded.py), checked before it is shown,
+with the frozen checks' known false positives corrected (demo_checks.py); a
+question naming a text the index does not hold gets a message saying so.
+"s1": every turn is the exact S1 system (frozen checks), no switch. "plain":
+Plato's texts are not loaded; every turn is the plain answer. `/api/health`
+reports "answers", "sources" ("available" or "unavailable") and the searchable
+works; if Plato's texts cannot be loaded, the server answers plainly.
+
 Turn stream, one JSON object per line:
+  {"type": "status", "status": s}     a grounded turn has started (no text follows);
+                                      s is "source" (sources mode) or "grounded" (answers "s1")
   {"type": "text", "text": ...}       generated text as it arrives (for the screen)
   {"type": "sentence", "text": ...}   a complete sentence without Markdown (for speech)
   {"type": "done", ...}               the final result; always the last line
 
 The spoken sentences together equal the final answer: a tail cut off at the
-token limit or by an interruption is neither shown nor spoken. If the browser
-disconnects, generation stops. The server binds to 127.0.0.1 by default.
+token limit or by an interruption is neither shown nor spoken. One exception:
+a source question in sources mode first speaks a holding sentence (HOLDING_SENTENCE),
+not shown, while the answer is checked. A grounded answer is sent only after
+the checks: no text events, then its sentences, then "done" with the cited
+passages ("sources") or, when it declines, the passages found ("passages"). If the browser disconnects,
+generation stops. The server binds to 127.0.0.1 by default.
 """
 
 from __future__ import annotations
@@ -46,7 +66,7 @@ import time
 from collections.abc import AsyncIterator, Callable
 from dataclasses import dataclass
 from pathlib import Path
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, Literal
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import Response, StreamingResponse
@@ -56,6 +76,7 @@ from pydantic import BaseModel, Field
 from . import __version__
 from .config import APP_DIR, DemoConfig
 from .conversation import FALLBACKS, Backend, Conversation, TurnResult
+from .grounded import Engine
 from .runtime import OUTPUT_DIR, load_backend, new_session
 from .speech import SentenceChunker, clean_for_speech
 from .synthesize import DEFAULT_VOICE, MAX_SPEECH_CHARS, Speaker, SpeakerUnavailable, encode_wav
@@ -77,7 +98,19 @@ PUBLIC_RESULT_FIELDS = (
     "dropped_oldest_pairs",
     "elapsed_seconds",
     "first_text_seconds",
+    "grounded",
+    "grounded_status",
+    "grounded_mode",
+    "source_cards",
+    "route",
+    "answers",
+    "note",
+    "sources",
+    "passages",
 )
+SERVER_ANSWERS = ("modes", "s1", "plain")
+MODES_UNAVAILABLE = "Sources mode is not available on this server."
+HOLDING_SENTENCE = "Let me check the dialogues."  # spoken while a routed source answer is checked
 
 
 class RevalidatedStaticFiles(StaticFiles):
@@ -218,7 +251,20 @@ def run_turn_events(
             if spoken:
                 emit({"type": "sentence", "text": spoken})
 
-    result = conv.turn(text, on_text=on_text, cancel=cancel)
+    def on_status(status: str) -> None:
+        emit({"type": "status", "status": status})
+        if status == "source":
+            emit({"type": "sentence", "text": HOLDING_SENTENCE})
+
+    result = conv.turn(text, on_text=on_text, cancel=cancel, on_status=on_status)
+    if result.grounded:
+        # Nothing was streamed: speak the checked answer (or the decline) sentence by sentence.
+        if result.status != "CANCELLED":
+            whole = SentenceChunker()
+            for sentence in [*whole.feed(result.speech_text), *whole.flush()]:
+                emit({"type": "sentence", "text": sentence})
+        emit({"type": "done", **public_result(result)})
+        return
     if not result.is_answer:
         tail = result.answer  # a fallback message: nothing of it was streamed
     elif result.status == "CANCELLED":
@@ -234,6 +280,11 @@ def run_turn_events(
 # -------------------------------------------------------------- the app
 class SessionIn(BaseModel):
     voice: bool = True
+    mode: Literal["conversation", "sources"] = "conversation"
+
+
+class ModeIn(BaseModel):
+    mode: Literal["conversation", "sources"]
 
 
 class TurnIn(BaseModel):
@@ -258,9 +309,24 @@ def create_app(
     web_dir: Path | None = WEB_DIR,
     transcriber: Transcriber | None = None,
     speaker: Speaker | None = None,
+    grounded_engine: Engine | None = None,
+    answers: str = "modes",
 ) -> FastAPI:
+    """`answers` "modes" or "s1" needs `grounded_engine`; without one the server answers plainly."""
+    if answers not in SERVER_ANSWERS:
+        raise ValueError(f"Unknown answers {answers!r}; expected one of {SERVER_ANSWERS}")
+    if grounded_engine is None:
+        answers = "plain"
+
     def make_conversation(voice: bool) -> Conversation:
-        conv = new_session(backend, cfg, log_dir or OUTPUT_DIR / "sessions", label="web")
+        conv = new_session(
+            backend,
+            cfg,
+            log_dir or OUTPUT_DIR / "sessions",
+            label="web",
+            grounded_engine=grounded_engine,
+            answers="s1" if answers == "s1" else "conversation",
+        )
         conv.set_voice_mode(voice)
         return conv
 
@@ -286,15 +352,26 @@ def create_app(
             "sessions": len(store),
             "speech_input": "local" if transcriber is not None else "browser",
             "speech_output": "local" if speaker is not None else "browser",
+            "answers": answers,
+            "sources": "available" if grounded_engine is not None else "unavailable",
+            "source_works": list(grounded_engine.works) if grounded_engine is not None else [],
+            "modes": ["conversation", "sources"] if answers == "modes" else [],
         }
+
+    def check_mode(mode: str) -> None:
+        if mode == "sources" and answers != "modes":
+            raise HTTPException(409, MODES_UNAVAILABLE)
 
     @app.post("/api/sessions", status_code=201)
     async def create_session(body: SessionIn) -> dict[str, Any]:
+        check_mode(body.mode)
         try:
             session_id, session = await asyncio.to_thread(store.create, body.voice)
         except StoreFullError as exc:
             raise HTTPException(503, str(exc)) from None
-        return {"session_id": session_id, "voice": session.conv.voice_mode}
+        if answers == "modes":
+            session.conv.set_answers(body.mode)
+        return {"session_id": session_id, "voice": session.conv.voice_mode, "answers": session.conv.answers}
 
     @app.post("/api/sessions/{session_id}/turn")
     async def turn(session_id: str, body: TurnIn) -> StreamingResponse:
@@ -340,6 +417,14 @@ def create_app(
         session = session_or_404(session_id)
         session.conv.set_voice_mode(body.on)
         return {"voice": session.conv.voice_mode}
+
+    @app.post("/api/sessions/{session_id}/mode")
+    async def set_mode(session_id: str, body: ModeIn) -> dict[str, str]:
+        session = session_or_404(session_id)
+        check_mode(body.mode)
+        if answers == "modes":
+            session.conv.set_answers(body.mode)
+        return {"answers": session.conv.answers}
 
     @app.post("/api/sessions/{session_id}/reset")
     async def reset(session_id: str) -> dict[str, bool]:
@@ -431,6 +516,18 @@ def load_speaker(voice: str, cfg: DemoConfig) -> Speaker | None:
     return speaker
 
 
+def load_grounded(backend: Backend, cfg: DemoConfig, policy: str) -> Engine | None:
+    """The S1 system (Plato's texts), or None (with the reason) when it cannot be loaded."""
+    from .grounded import GroundedEngine, GroundedUnavailable
+
+    print(f"Loading Plato's texts (S1, grounded policy v1.1, {policy} checks) …", flush=True)
+    try:
+        return GroundedEngine(backend, cfg, policy=policy)
+    except GroundedUnavailable as exc:
+        print(f"Plato's texts are not available; answering plainly: {exc}", file=sys.stderr, flush=True)
+        return None
+
+
 def main(argv: list[str] | None = None) -> int:
     import uvicorn
 
@@ -452,6 +549,16 @@ def main(argv: list[str] | None = None) -> int:
         help="local: Kokoro voice on this computer (default); browser: the browser's built-in voices",
     )
     p.add_argument("--tts-voice", default=DEFAULT_VOICE, help=f"Kokoro voice (default {DEFAULT_VOICE}); see README")
+    p.add_argument(
+        "--answers",
+        choices=list(SERVER_ANSWERS),
+        default="modes",
+        help=(
+            "modes: the page switches between Conversation (plain answers) and Sources (source questions "
+            "answered by S1 with corrected checks) (default); s1: every turn is the exact S1 system; "
+            "plain: plain answers only"
+        ),
+    )
     a = p.parse_args(argv)
     cfg = DemoConfig().with_overrides(device=a.device)
     print("Loading model …", flush=True)
@@ -459,12 +566,24 @@ def main(argv: list[str] | None = None) -> int:
     warm_up(backend)
     transcriber = load_transcriber(backend, cfg) if a.speech_input == "local" else None
     speaker = load_speaker(a.tts_voice, cfg) if a.speech_output == "local" else None
-    app = create_app(backend, cfg, log_dir=a.log_dir, transcriber=transcriber, speaker=speaker)
+    grounded_engine = None
+    if a.answers != "plain":
+        grounded_engine = load_grounded(backend, cfg, "exact" if a.answers == "s1" else "corrected")
+    answers = a.answers if grounded_engine is not None else "plain"
+    app = create_app(
+        backend,
+        cfg,
+        log_dir=a.log_dir,
+        transcriber=transcriber,
+        speaker=speaker,
+        grounded_engine=grounded_engine,
+        answers=answers,
+    )
     voice_input = "on this computer (Whisper)" if transcriber else "by the browser"
     voice_output = f"Kokoro {speaker.info['voice']}" if speaker else "the browser's voices"
     print(
-        f"Ready on {backend.info['device']}; voice input {voice_input}; spoken answers with {voice_output}. "
-        f"Open http://{a.host}:{a.port}",
+        f"Ready on {backend.info['device']}; voice input {voice_input}; spoken answers with {voice_output}; "
+        f"answers {answers}. Open http://{a.host}:{a.port}",
         flush=True,
     )
     uvicorn.run(app, host=a.host, port=a.port, log_level="warning", timeout_graceful_shutdown=3)

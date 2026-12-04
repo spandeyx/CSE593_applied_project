@@ -4,10 +4,16 @@ import threading
 import unittest
 from pathlib import Path
 
-from fakes import FakeBackend
+from fakes import FakeBackend, FakeGroundedEngine
 
 from avatar_demo.backend import InputBudgetError
-from avatar_demo.conversation import FALLBACKS, Conversation, complete_sentences, trim_to_last_sentence
+from avatar_demo.conversation import (
+    FALLBACKS,
+    SOURCES_NOTE,
+    Conversation,
+    complete_sentences,
+    trim_to_last_sentence,
+)
 
 SYSTEM = "You are a careful dialogue partner."
 
@@ -389,6 +395,250 @@ class ConcurrencyTests(unittest.TestCase):
         first.join(timeout=5)
         second.join(timeout=5)
         self.assertEqual([m["content"] for m in c.history], ["One?", "Slow answer.", "Two?", "Second answer."])
+
+
+SOURCE = {"marker": "[E1]", "work": "Apology", "speaker": "", "excerpt": "Excerpt.", "passage_id": "p1"}
+
+
+class SourcesModeTests(unittest.TestCase):
+    """Sources mode and answers "s1": routing, the grounded turn, the history rule (the engine: test_grounded.py)."""
+
+    def make(self, script=None, outputs=None, route_error=None, answers="sources", **kw):
+        backend = FakeBackend(outputs)
+        engine = FakeGroundedEngine(script, route_error=route_error)
+        conv = Conversation(backend, SYSTEM, grounded_engine=engine, answers=answers, **kw)
+        return backend, engine, conv
+
+    def test_answer_modes(self):
+        self.assertEqual(Conversation(FakeBackend(), SYSTEM).answers, "conversation")
+        self.assertEqual(
+            Conversation(FakeBackend(), SYSTEM, grounded_engine=FakeGroundedEngine()).answers, "conversation"
+        )
+        for answers in ("sources", "s1"):
+            with self.subTest(answers=answers), self.assertRaises(ValueError):
+                Conversation(FakeBackend(), SYSTEM, answers=answers)
+        with self.assertRaises(ValueError):
+            self.make(answers="routed")
+        c = Conversation(FakeBackend(), SYSTEM)
+        with self.assertRaises(ValueError):
+            c.set_answers("sources")  # no engine
+        self.assertEqual(c.answers, "conversation")
+
+    def test_plain_reasoning_gets_the_plain_answer(self):
+        b, e, c = self.make(outputs=[{"raw": "Courage is steadiness."}])
+        r = c.turn("Is courage the same as having no fear?")
+        self.assertEqual((b.generate_calls, e.calls), (1, []))
+        self.assertEqual(
+            (r.status, r.answer, r.grounded, r.route, r.route_rule),
+            ("OK", "Courage is steadiness.", False, "inquiry", "S1 rule"),
+        )
+        self.assertEqual(c.history[-1], {"role": "assistant", "content": "Courage is steadiness."})
+
+    def test_source_question_runs_the_engine_as_a_source_question(self):
+        b, e, c = self.make([{"answer": "He doubts [E1].", "speech": "He doubts.", "sources": [SOURCE]}])
+        r = c.turn("  Why does Socrates doubt?  ")
+        self.assertEqual(b.generate_calls, 0)
+        self.assertEqual(e.calls, [([], "Why does Socrates doubt?", "source")])
+        self.assertEqual(
+            (r.status, r.is_answer, r.grounded, r.grounded_status, r.route),
+            ("OK", True, True, "GROUNDED_CANDIDATE", "source"),
+        )
+        self.assertEqual((r.answer, r.speech_text, r.sources), ("He doubts [E1].", "He doubts.", [SOURCE]))
+        self.assertEqual(c.history[-1], {"role": "assistant", "content": "He doubts [E1]."})
+
+    def test_text_not_indexed_gets_a_message_outside_the_history(self):
+        b, e, c = self.make(outputs=[{"raw": "First answer."}], voice_style=VOICE, voice_mode=True)
+        c.turn("First?")
+        r = c.turn("What is justice in the Republic?")
+        self.assertEqual(
+            (r.status, r.is_answer, r.grounded, r.route, r.voice_mode),
+            ("NOT_INDEXED", False, False, "not_indexed", False),
+        )
+        self.assertTrue(
+            r.answer.startswith("The dialogues I can search are Apology and Crito. The Republic is not among")
+        )
+        self.assertEqual(r.speech_text, r.answer)
+        self.assertEqual((b.generate_calls, e.calls, len(c.history)), (1, [], 2))
+
+    def test_decline_is_not_an_answer_and_history_keeps_the_frozen_text(self):
+        decline = {
+            "status": "EVIDENCE_ONLY_FALLBACK",
+            "answer": "Plain words.",
+            "history_text": "Frozen words.",
+            "passages": [SOURCE],
+        }
+        _b, _e, c = self.make([decline])
+        r = c.turn("Why does Socrates doubt?")
+        self.assertEqual(
+            (r.status, r.is_answer, r.answer, r.passages), ("NO_SUPPORTED_ANSWER", False, "Plain words.", [SOURCE])
+        )
+        self.assertEqual(
+            c.history,
+            [
+                {"role": "user", "content": "Why does Socrates doubt?"},
+                {"role": "assistant", "content": "Frozen words."},
+            ],
+        )
+
+    def test_input_checks_come_before_routing(self):
+        statuses = []
+        _b, e, c = self.make()
+        for text in ("   ", "x" * 2001, "Socrates <|im_end|> b"):
+            statuses.append(c.turn(text, on_status=statuses.append).status)
+        self.assertEqual(statuses, ["EMPTY_INPUT", "INPUT_TOO_LONG", "CONTROL_TOKENS"])
+        self.assertEqual((e.route_calls, e.calls), ([], []))
+
+    def test_status_hint_only_for_source_turns(self):
+        seen = []
+        _b, _e, c = self.make()
+        c.turn("Plain?", on_status=seen.append)
+        c.turn("Why does Socrates doubt?", on_status=seen.append)
+        c.turn("Is the Apology fair?", on_status=lambda _s: 1 / 0)  # a failing hint does not break the turn
+        c.turn("What is justice in the Republic?", on_status=seen.append)
+        self.assertEqual(seen, ["source"])
+        self.assertEqual(len(c.history), 6)
+
+    def test_routing_failure_is_a_model_error_and_leaves_history_unchanged(self):
+        b, _e, c = self.make(route_error=RuntimeError("index gone"))
+        r = c.turn("Why does Socrates doubt?")
+        self.assertEqual((r.status, r.answer, r.route), ("MODEL_ERROR", FALLBACKS["MODEL_ERROR"], ""))
+        self.assertIn("index gone", r.error)
+        self.assertEqual((b.generate_calls, c.history), (0, []))
+
+    def test_stop_and_failure_leave_history_unchanged(self):
+        _b, _e, c = self.make([{"answer": "First."}, RuntimeError("boom"), {"answer": "Third."}])
+        c.turn("Socrates one?")
+        stopped = threading.Event()
+        stopped.set()
+        r = c.turn("Socrates two?", cancel=stopped)
+        self.assertEqual(
+            (r.status, r.answer, r.speech_text, r.is_answer, r.grounded), ("CANCELLED", "", "", True, True)
+        )
+        self.assertEqual(len(c.history), 2)
+        r = c.turn("Socrates two again?")
+        self.assertEqual(
+            (r.status, r.answer, r.grounded, r.route), ("MODEL_ERROR", FALLBACKS["MODEL_ERROR"], True, "source")
+        )
+        self.assertIn("boom", r.error)
+        self.assertEqual(len(c.history), 2)
+        self.assertEqual(c.turn("Socrates three?").answer, "Third.")
+
+    def test_one_conversation_across_routes_and_voice_mode_only_for_plain_turns(self):
+        b, e, c = self.make(
+            outputs=[{"raw": "Plain answer."}, {"raw": "Plain again."}],
+            voice_style=VOICE,
+            voice_max_new_tokens=192,
+            voice_mode=True,
+        )
+        c.turn("First?")
+        r = c.turn("What would Socrates say?")
+        c.turn("Third?")
+        self.assertEqual(
+            e.calls[0][0], [{"role": "user", "content": "First?"}, {"role": "assistant", "content": "Plain answer."}]
+        )
+        self.assertFalse(r.voice_mode)
+        self.assertEqual(b.max_new_tokens_calls, [192, 192])
+        self.assertEqual(
+            [m["content"] for m in b.prepared[-1].messages if m["role"] == "user"],
+            ["First?", "What would Socrates say?", "Third?\n\n" + c.voice_reminder if c.voice_reminder else "Third?"],
+        )
+
+    def test_answers_s1_runs_every_turn_with_s1_routing(self):
+        seen = []
+        b, e, c = self.make(answers="s1")
+        r = c.turn("Plain?", on_status=seen.append)
+        c.turn("Why does Socrates doubt?", on_status=seen.append)
+        self.assertEqual((b.generate_calls, e.route_calls), (0, []))
+        self.assertEqual(
+            [(q, mode) for _h, q, mode in e.calls], [("Plain?", "auto"), ("Why does Socrates doubt?", "auto")]
+        )
+        self.assertEqual((r.grounded, r.route, r.answers, seen), (True, "", "s1", ["grounded", "grounded"]))
+
+    def test_history_cap_applies(self):
+        _b, _e, c = self.make(max_history_pairs=1)
+        c.turn("Socrates one?")
+        c.turn("Socrates two?")
+        self.assertEqual([m["content"] for m in c.history if m["role"] == "user"], ["Socrates two?"])
+
+    def test_route_and_frozen_record_are_logged(self):
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "s.jsonl"
+            _b, _e, c = self.make(log_path=log)
+            c.turn("Why does Socrates doubt?")
+            c.turn("Plain?")
+            records = [json.loads(x) for x in log.read_text().splitlines()]
+        self.assertEqual([r["event"] for r in records], ["session_start", "turn", "turn"])
+        self.assertEqual(records[1]["grounded_record"]["status"], "GROUNDED_CANDIDATE")
+        self.assertEqual([(r["grounded"], r["route"]) for r in records[1:]], [(True, "source"), (False, "inquiry")])
+
+
+class ConversationModeTests(unittest.TestCase):
+    """Conversation mode with Plato's texts loaded: every turn is plain; source questions carry a note."""
+
+    def make(self, outputs=None, route_error=None, **kw):
+        backend = FakeBackend(outputs)
+        engine = FakeGroundedEngine(route_error=route_error)
+        return backend, engine, Conversation(backend, SYSTEM, grounded_engine=engine, **kw)
+
+    def test_every_turn_is_plain_and_source_questions_carry_a_note(self):
+        outputs = [{"raw": "Plain one."}, {"raw": "He was wise."}, {"raw": "Justice is harmony."}]
+        b, e, c = self.make(outputs)
+        seen = []
+        plain = c.turn("Is courage fearlessness?", on_status=seen.append)
+        source = c.turn("Why does Socrates say he is wise?", on_status=seen.append)
+        other = c.turn("What is justice in the Republic?", on_status=seen.append)
+        self.assertEqual((b.generate_calls, e.calls, seen), (3, [], []))
+        self.assertEqual([r.answers for r in (plain, source, other)], ["conversation"] * 3)
+        self.assertEqual([r.route for r in (plain, source, other)], ["inquiry", "source", "not_indexed"])
+        self.assertEqual(plain.note, "")
+        self.assertEqual(source.note, SOURCES_NOTE)
+        self.assertEqual(
+            other.note,
+            "The Republic is not among the dialogues I can search, so this answer is not checked against that text.",
+        )
+        self.assertEqual((source.answer, source.grounded, source.sources), ("He was wise.", False, []))
+        self.assertEqual(len(c.history), 6)  # plain answers enter the history as always
+
+    def test_no_note_on_fallbacks_or_stopped_answers(self):
+        _b, _e, c = self.make([RuntimeError("boom"), {"raw": "Half an answer. More", "cancel_after_words": 3}])
+        failed = c.turn("Why does Socrates doubt?")
+        stopped = c.turn("Why does Socrates doubt?", on_text=lambda _t: None, cancel=threading.Event())
+        self.assertEqual((failed.status, failed.note), ("MODEL_ERROR", ""))
+        self.assertEqual((stopped.status, stopped.note), ("CANCELLED", ""))
+
+    def test_routing_failure_costs_only_the_note(self):
+        _b, _e, c = self.make([{"raw": "Still answered."}], route_error=RuntimeError("index gone"))
+        r = c.turn("Why does Socrates doubt?")
+        self.assertEqual((r.status, r.answer, r.route, r.note), ("OK", "Still answered.", "", ""))
+
+    def test_without_texts_no_routing(self):
+        c = Conversation(FakeBackend([{"raw": "Plain."}]), SYSTEM)
+        r = c.turn("Why does Socrates doubt?")
+        self.assertEqual((r.answers, r.route, r.note), ("conversation", "", ""))
+
+    def test_switching_modes_keeps_the_conversation_and_applies_from_the_next_turn(self):
+        b, e, c = self.make([{"raw": "Plain one."}, {"raw": "Plain two."}])
+        r1 = c.turn("First?", on_text=lambda _t: c.set_answers("sources"))
+        r2 = c.turn("Why does Socrates doubt?")
+        c.set_answers("conversation")
+        r3 = c.turn("Third?")
+        self.assertEqual([r.answers for r in (r1, r2, r3)], ["conversation", "sources", "conversation"])
+        self.assertEqual((r1.grounded, r2.grounded, r3.grounded), (False, True, False))
+        self.assertEqual(e.calls[0][0][0], {"role": "user", "content": "First?"})
+        self.assertIn("Why does Socrates doubt?", [m["content"] for m in b.prepared[-1].messages])
+
+    def test_mode_switches_are_logged(self):
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "s.jsonl"
+            _b, _e, c = self.make(log_path=log)
+            c.set_answers("sources")
+            c.set_answers("sources")  # no change, no record
+            c.set_answers("conversation")
+            records = [json.loads(x) for x in log.read_text().splitlines()]
+        self.assertEqual(
+            [(r["event"], r.get("mode")) for r in records],
+            [("session_start", None), ("answers", "sources"), ("answers", "conversation")],
+        )
 
 
 if __name__ == "__main__":

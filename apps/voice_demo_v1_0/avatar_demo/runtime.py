@@ -21,6 +21,7 @@ from .conversation import Backend, Conversation
 
 if TYPE_CHECKING:
     from .backend import LocalHFBackend
+    from .grounded import Engine
 
 OUTPUT_DIR = APP_DIR / "runtime_outputs"
 
@@ -35,7 +36,14 @@ def load_backend(cfg: DemoConfig) -> LocalHFBackend:
     return LocalHFBackend(cfg)
 
 
-def new_session(backend: Backend, cfg: DemoConfig, log_dir: Path | None = None, label: str = "chat") -> Conversation:
+def new_session(
+    backend: Backend,
+    cfg: DemoConfig,
+    log_dir: Path | None = None,
+    label: str = "chat",
+    grounded_engine: Engine | None = None,
+    answers: str | None = None,
+) -> Conversation:
     system_prompt = load_system_prompt(cfg.repo_root)
     # Loaded and hash-checked even when voice mode starts off.
     voice_style = load_voice_style()
@@ -49,6 +57,8 @@ def new_session(backend: Backend, cfg: DemoConfig, log_dir: Path | None = None, 
         "voice_reminder_sha256": VOICE_REMINDER_SHA256,
         "voice_max_new_tokens": cfg.voice_max_new_tokens,
         "backend": getattr(backend, "info", {}),
+        "grounded": getattr(grounded_engine, "info", None),
+        "answers": answers or "conversation",
     }
     return Conversation(
         backend,
@@ -61,4 +71,6 @@ def new_session(backend: Backend, cfg: DemoConfig, log_dir: Path | None = None, 
         voice_reminder=voice_reminder,
         voice_max_new_tokens=cfg.voice_max_new_tokens,
         voice_mode=cfg.voice_mode,
+        grounded_engine=grounded_engine,
+        answers=answers,
     )

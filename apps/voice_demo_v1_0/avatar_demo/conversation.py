@@ -3,7 +3,8 @@
 Guarantees (each covered by tests/test_conversation.py):
 - `Conversation.turn` never raises; every failure returns a fallback answer
   and the session continues;
-- only real model answers enter the history; fallback text never does;
+- in plain mode, only real model answers enter the history; fallback text
+  never does;
 - the stored history keeps complete user/assistant pairs, capped at
   `max_history_pairs`; the backend drops the oldest pairs per turn when the
   prompt would exceed the input limit;
@@ -15,11 +16,25 @@ Guarantees (each covered by tests/test_conversation.py):
   budget are exactly those of the research S0 runtime;
 - turns of one session run one at a time (`turn` and `reset` share a lock), so
   a server may call them from several threads; a voice-mode switch applies from
-  the next turn, and each result records the mode its turn started with.
+  the next turn, and each result records the mode its turn started with;
+- two answer modes, switchable per session (from the next turn; the history is
+  kept). "conversation" (the default): every turn gets the plain answer above.
+  When Plato's texts are loaded (grounded.py), each turn is also routed, and a
+  turn that S1 would answer from the texts gets a `note` saying the answer is
+  not checked against them. "sources": each turn is routed as S1 routes it.
+  Plain reasoning gets the plain answer. A source question runs the S1 system
+  (grounded): its answer is shown only after the checks, with the passages it
+  cites; the history follows the frozen rule (decline messages included, as in
+  S1); voice mode does not apply. A question naming a text the index does not
+  hold gets a message saying so, which does not enter the history. A stopped
+  or failed grounded turn leaves the history unchanged.
+- answers "s1" (fixed for the session): every turn runs the S1 system with its
+  own routing, as in the comparison.
 """
 
 from __future__ import annotations
 
+import contextlib
 import json
 import re
 import threading
@@ -33,6 +48,7 @@ from pathlib import Path
 from typing import Any, Protocol
 
 from .backend import InputBudgetError, Prepared
+from .grounded import Engine, GroundedCancelled, not_indexed_message, not_indexed_note
 from .speech import clean_for_speech
 
 FALLBACKS = {
@@ -44,6 +60,10 @@ FALLBACKS = {
     "EMPTY_OUTPUT": "I lost my train of thought. Could you ask that again?",
 }
 ANSWER_STATUSES = ("OK", "LIMIT", "CANCELLED")
+NO_SUPPORTED_ANSWER = "NO_SUPPORTED_ANSWER"  # a grounded turn declined (its message explains why)
+NOT_INDEXED = "NOT_INDEXED"  # the question names a text the index does not hold
+ANSWER_MODES = ("conversation", "sources", "s1")
+SOURCES_NOTE = "Not checked against Plato's text."
 
 
 class Backend(Protocol):
@@ -82,8 +102,20 @@ class TurnResult:
     first_text_seconds: float | None = None
     prompt_sha256: str = ""
     voice_mode: bool = False
-    speech_text: str = ""  # `answer` without Markdown, for text-to-speech
+    speech_text: str = ""  # `answer` without Markdown (and citation markers), for text-to-speech
     error: str = ""
+    answers: str = ""  # the answer mode the turn started with
+    route: str = ""  # "inquiry", "source" or "not_indexed" when routed; "" otherwise
+    route_rule: str = ""  # why the turn was routed so
+    note: str = ""  # conversation mode: the plain answer to a source question is not checked against the texts
+    # Grounded turns (Plato's texts) only.
+    grounded: bool = False
+    grounded_status: str = ""  # the frozen S1 status
+    grounded_mode: str = ""  # "source" or "inquiry" (S1's mode for the turn)
+    sources: list[dict] = field(default_factory=list)  # passages the answer cites
+    passages: list[dict] = field(default_factory=list)  # passages found for a declined source question
+    source_cards: list[dict] = field(default_factory=list)  # those passages in context, for the page
+    grounded_record: dict = field(default_factory=dict, repr=False)  # the frozen turn record (log only)
     time_utc: str = field(default_factory=lambda: datetime.now(UTC).isoformat())
 
     @property
@@ -125,6 +157,8 @@ class Conversation:
         voice_reminder: str | None = None,
         voice_max_new_tokens: int | None = None,
         voice_mode: bool = False,
+        grounded_engine: Engine | None = None,
+        answers: str | None = None,
     ):
         if not system_prompt.strip():
             raise ValueError("Empty system prompt")
@@ -136,12 +170,19 @@ class Conversation:
             raise ValueError("voice_max_new_tokens must be >= 1")
         if voice_mode and voice_style is None:
             raise ValueError("Voice mode needs a voice style")
+        answers = answers or "conversation"
+        self._check_answers(answers, grounded_engine)
         self.backend = backend
         self.system_prompt = system_prompt
         self.voice_style = voice_style.strip() if voice_style else None
         self.voice_reminder = voice_reminder.strip() if voice_reminder else None
         self.voice_max_new_tokens = voice_max_new_tokens
         self._voice_mode = False
+        self.grounded_engine = grounded_engine
+        self.answers = answers
+        self._route: tuple[str, str] = ("", "")
+        self._note = ""
+        self._turn_answers = answers
         self._lock = threading.Lock()  # serializes turn() and reset()
         self.max_user_chars = max_user_chars
         self.max_history_pairs = max_history_pairs
@@ -175,6 +216,20 @@ class Conversation:
             self._voice_mode = bool(on)
             self._log({"event": "voice_mode", "on": self._voice_mode, "time_utc": datetime.now(UTC).isoformat()})
 
+    @staticmethod
+    def _check_answers(answers: str, engine: Engine | None) -> None:
+        if answers not in ANSWER_MODES:
+            raise ValueError(f"Unknown answers mode {answers!r}; expected one of {ANSWER_MODES}")
+        if answers != "conversation" and engine is None:
+            raise ValueError(f"Answers {answers!r} need Plato's texts (a grounded engine)")
+
+    def set_answers(self, answers: str) -> None:
+        """Switch the answer mode for the following turns; the history is kept."""
+        self._check_answers(answers, self.grounded_engine)
+        if answers != self.answers:
+            self.answers = answers
+            self._log({"event": "answers", "mode": answers, "time_utc": datetime.now(UTC).isoformat()})
+
     def reset(self) -> None:
         """Clear the history; waits for a running turn to finish (cancel it first to be quick)."""
         with self._lock:
@@ -182,7 +237,11 @@ class Conversation:
             self._log({"event": "reset", "time_utc": datetime.now(UTC).isoformat()})
 
     def turn(
-        self, user_text: Any, on_text: Callable[[str], None] | None = None, cancel: threading.Event | None = None
+        self,
+        user_text: Any,
+        on_text: Callable[[str], None] | None = None,
+        cancel: threading.Event | None = None,
+        on_status: Callable[[str], None] | None = None,
     ) -> TurnResult:
         """Run one turn. With `on_text`, the answer is streamed fragment by fragment.
 
@@ -190,16 +249,27 @@ class Conversation:
         text produced so far, trimmed to its last complete sentence, enters the
         history because the user has already heard it. Concurrent calls wait
         for each other.
+
+        A grounded turn streams nothing (its answer is checked first); it calls
+        `on_status` when it starts, after the input checks and routing: "source" for a
+        source question in sources mode, "grounded" for a turn of answers "s1".
         """
         with self._lock:
-            return self._turn(user_text, on_text, cancel)
+            return self._turn(user_text, on_text, cancel, on_status)
 
     # ----------------------------------------------------------------- helpers
     def _turn(
-        self, user_text: Any, on_text: Callable[[str], None] | None, cancel: threading.Event | None
+        self,
+        user_text: Any,
+        on_text: Callable[[str], None] | None,
+        cancel: threading.Event | None,
+        on_status: Callable[[str], None] | None = None,
     ) -> TurnResult:
-        voice = self._voice_mode  # fixed for this turn, even if switched meanwhile
+        voice = self._voice_mode
         self.turns += 1
+        self._route = ("", "")  # recorded on this turn's result by _finish
+        self._note = ""  # likewise, on a plain answer only
+        self._turn_answers = mode = self.answers  # fixed for this turn, even if switched meanwhile
         text = user_text.strip() if isinstance(user_text, str) else ""
         if not text:
             return self._finish(self._fallback("EMPTY_INPUT", text), voice)
@@ -207,6 +277,36 @@ class Conversation:
             return self._finish(self._fallback("INPUT_TOO_LONG", text), voice)
         if any(tok in text for tok in getattr(self.backend, "special_tokens", ())):
             return self._finish(self._fallback("CONTROL_TOKENS", text), voice)
+        route, rule = "", ""
+        if mode == "s1":
+            return self._grounded_turn(text, cancel, on_status, "auto", route, rule)
+        engine = self.grounded_engine
+        if mode == "conversation" and engine is not None:
+            try:  # only for the note: a routing failure must not cost the plain answer
+                r = engine.route(self.history, text)
+                self._route = (r.kind, r.rule)
+                if r.kind == "source":
+                    self._note = SOURCES_NOTE
+                elif r.kind == "not_indexed":
+                    self._note = not_indexed_note(r.not_indexed)
+            except Exception:  # noqa: BLE001
+                self._route = ("", "")
+        if mode == "sources":
+            assert engine is not None  # checked when the mode was set
+            try:
+                r = engine.route(self.history, text)
+            except Exception as exc:  # noqa: BLE001 - a demo turn must never crash the session
+                return self._finish(self._fallback("MODEL_ERROR", text, error=self._describe(exc)), voice)
+            route, rule = r.kind, r.rule
+            self._route = (route, rule)
+            if r.kind == "source":
+                return self._grounded_turn(text, cancel, on_status, "source", route, rule)
+            if r.kind == "not_indexed":
+                message = not_indexed_message(r.not_indexed, engine.works)
+                result = TurnResult(
+                    turn_index=self.turns, status=NOT_INDEXED, user=text, answer=message, route=route, route_rule=rule
+                )
+                return self._finish(result, False)
         system = compose_system(self.system_prompt, self.voice_style if voice else None)
         max_new = self.voice_max_new_tokens if voice else None  # None = backend (research) default
         # The reminder goes into this prompt only; the history below stores `text`.
@@ -272,6 +372,60 @@ class Conversation:
             self.history = self.history[-2 * self.max_history_pairs :]
         return self._finish(result, voice)
 
+    def _grounded_turn(
+        self,
+        text: str,
+        cancel: threading.Event | None,
+        on_status: Callable[[str], None] | None,
+        mode: str,
+        route: str,
+        rule: str,
+    ) -> TurnResult:
+        engine = self.grounded_engine
+        assert engine is not None  # checked in __init__
+        if on_status is not None:
+            with contextlib.suppress(Exception):  # a status hint must never break the turn
+                on_status("source" if route == "source" else "grounded")
+        try:
+            g = engine.turn(self.history, text, cancel, mode)
+        except GroundedCancelled:
+            result = TurnResult(turn_index=self.turns, status="CANCELLED", user=text, answer="")
+            return self._finish(self._mark_grounded(result, route, rule), False)
+        except Exception as exc:  # noqa: BLE001 - a demo turn must never crash the session
+            result = self._fallback("MODEL_ERROR", text, error=self._describe(exc))
+            return self._finish(self._mark_grounded(result, route, rule), False)
+        attempts = g.record.get("attempts", [])
+        chosen = g.record.get("chosen_attempt")
+        result = TurnResult(
+            turn_index=self.turns,
+            status="OK" if g.is_answer else NO_SUPPORTED_ANSWER,
+            user=text,
+            answer=g.answer,
+            raw=attempts[chosen - 1]["raw"] if chosen else "",
+            input_tokens=max((a["input_tokens"] for a in attempts), default=0),
+            generated_tokens=sum(a["generated_tokens"] for a in attempts),
+            dropped_oldest_pairs=int(g.record.get("history_dropped_pairs", 0)),
+            elapsed_seconds=g.elapsed_seconds,
+            prompt_sha256=attempts[chosen - 1]["prompt_sha256"] if chosen else "",
+            speech_text=g.speech,
+            grounded_status=g.status,
+            grounded_mode=g.mode,
+            sources=g.sources,
+            passages=g.passages,
+            source_cards=g.source_cards,
+            grounded_record=g.record,
+        )
+        self.history = g.history
+        if len(self.history) > 2 * self.max_history_pairs:
+            self.history = self.history[-2 * self.max_history_pairs :]
+        return self._finish(self._mark_grounded(result, route, rule), False)
+
+    @staticmethod
+    def _mark_grounded(result: TurnResult, route: str, rule: str) -> TurnResult:
+        result.grounded = True
+        result.route, result.route_rule = route, rule
+        return result
+
     def _fallback(self, code: str, text: str, error: str = "", prepared: Prepared | None = None) -> TurnResult:
         return TurnResult(
             turn_index=self.turns,
@@ -291,7 +445,13 @@ class Conversation:
 
     def _finish(self, result: TurnResult, voice: bool) -> TurnResult:
         result.voice_mode = voice
-        result.speech_text = clean_for_speech(result.answer)
+        result.answers = self._turn_answers
+        if not result.route:
+            result.route, result.route_rule = self._route
+        if result.is_answer and not result.grounded and result.status != "CANCELLED" and result.route:
+            result.note = self._note
+        if not result.speech_text:  # grounded answers come with their own (marker-free) speech text
+            result.speech_text = clean_for_speech(result.answer)
         self._log({"event": "turn", **asdict(result)})
         return result
 

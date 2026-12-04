@@ -18,6 +18,8 @@
     reset: $("reset"),
     voice: $("voice-mode"),
     speak: $("speak-aloud"),
+    modes: $("modes"),
+    modeNote: $("mode-note"),
   };
 
   const state = {
@@ -30,6 +32,10 @@
     current: null, // promise of the running turn
     offline: false, // the last request could not reach the server
     micPermission: "unknown", // "granted" | "prompt" | "denied" | "unknown"
+    mode: "conversation", // "conversation" | "sources" (when the server offers both)
+    modes: false, // the server offers the two modes
+    serverAnswers: "plain", // "modes" | "s1" | "plain"
+    works: "Plato's dialogues",
   };
 
   // ------------------------------------------------------------ status
@@ -110,7 +116,9 @@
   }
 
   async function newSession() {
-    const response = await post("/api/sessions", { voice: ui.voice.checked });
+    const body = { voice: ui.voice.checked };
+    if (state.modes) body.mode = state.mode;
+    const response = await post("/api/sessions", body);
     state.sessionId = (await response.json()).session_id;
   }
 
@@ -166,6 +174,198 @@
     row.scrollIntoView({ block: "end" });
     return bubble;
   }
+
+  // ------------------------------------------------- answers and sources
+  // The final answer: **bold** and *italic* shown as such (built with DOM nodes, never HTML);
+  // the [E1] markers of a checked answer become buttons that show their passage.
+  // As in Markdown, emphasis needs no space just inside its asterisks and no letter or digit just
+  // outside them, so arithmetic ("2 * 3 * 4") and products ("a*b") stay as written.
+  const BOLD = /(?<![\w*])\*\*(?=[^\s*])[^*\n]+?(?<=[^\s*])\*\*(?![\w*])/;
+  const ITALIC = /(?<![\w*])\*(?=[^\s*])[^*\n]+?(?<=[^\s*])\*(?![\w*])/;
+  const EMPHASIS = new RegExp(`(${BOLD.source}|${ITALIC.source})`);
+
+  function appendEmphasis(parent, text) {
+    for (const part of text.split(EMPHASIS)) {
+      if (new RegExp(`^${BOLD.source}$`).test(part)) {
+        const strong = document.createElement("strong");
+        strong.textContent = part.slice(2, -2);
+        parent.append(strong);
+      } else if (new RegExp(`^${ITALIC.source}$`).test(part)) {
+        const em = document.createElement("em");
+        em.textContent = part.slice(1, -1);
+        parent.append(em);
+      } else if (part) {
+        parent.append(part);
+      }
+    }
+  }
+
+  function renderAnswer(bubble, row, text, markers) {
+    bubble.replaceChildren();
+    for (const part of text.split(/(\[E[1-9]\d*\])/)) {
+      if (!markers || !/^\[E[1-9]\d*\]$/.test(part)) {
+        appendEmphasis(bubble, part);
+        continue;
+      }
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "cite";
+      chip.textContent = part.slice(1, -1);
+      chip.title = "Show this passage";
+      chip.addEventListener("click", () => showPassage(row, part));
+      bubble.append(chip);
+    }
+  }
+
+  function showPassage(row, marker) {
+    const line = [...row.querySelectorAll(".source-line")].find((el) => el.dataset.marker === marker);
+    if (!line) return;
+    const box = line.closest("details");
+    if (box) box.open = true;
+    line.scrollIntoView({ block: "center", behavior: "smooth" });
+    line.classList.remove("flash");
+    void line.offsetWidth; // restart the animation
+    line.classList.add("flash");
+  }
+
+  const SPEAKER = /^([A-Z][A-Z]+(?: [A-Z]+)?):\s*/;
+
+  function sourceLine(line) {
+    const item = document.createElement("li");
+    item.className = `source-line ${line.role}`;
+    item.title = line.passage_id || "";
+    if (line.marker) {
+      item.dataset.marker = line.marker;
+      const chip = document.createElement("span");
+      chip.className = "marker";
+      chip.textContent = line.marker.slice(1, -1);
+      item.append(chip);
+    }
+    let text = line.text || "";
+    const speaker = text.match(SPEAKER);
+    if (speaker) {
+      const who = document.createElement("span");
+      who.className = "speaker";
+      who.textContent = speaker[1].toLowerCase();
+      item.append(who);
+      text = text.slice(speaker[0].length);
+    }
+    const body = document.createElement("span");
+    body.className = "line-text";
+    // The passage text is exact; "…" marks where it was cut from a longer passage.
+    body.textContent = (line.cut_start ? "… " : "") + text + (line.cut_end ? " …" : "");
+    item.append(body);
+    return item;
+  }
+
+  // Passages under a checked answer: those it cites, or, when it declines, those it found;
+  // each shown in its exchange, with nearby lines as context.
+  function showSources(row, done) {
+    const cards = Array.isArray(done.source_cards) ? done.source_cards : [];
+    if (cards.length) {
+      const cited = Boolean(done.sources && done.sources.length);
+      const lines = cards.flatMap((card) => card.lines || []);
+      const evidence = lines.filter((line) => line.role !== "context").length;
+      const box = document.createElement("details");
+      box.className = cited ? "sources" : "sources declined";
+      box.open = true;
+      const summary = document.createElement("summary");
+      summary.textContent = cited
+        ? `Sources cited (${evidence} ${evidence === 1 ? "passage" : "passages"})`
+        : `Passages found, not used as support (${evidence})`;
+      box.append(summary);
+      if (lines.some((line) => line.role === "context")) {
+        const legend = document.createElement("div");
+        legend.className = "sources-legend";
+        legend.textContent = cited
+          ? "Marked lines are cited by the answer; grey lines are the surrounding exchange, for context."
+          : "Grey lines are the surrounding exchange, for context.";
+        box.append(legend);
+      }
+      for (const card of cards) {
+        const section = document.createElement("section");
+        section.className = "source-card";
+        const head = document.createElement("div");
+        head.className = "source-work";
+        head.textContent = card.work || "";
+        const list = document.createElement("ol");
+        for (const line of card.lines || []) list.append(sourceLine(line));
+        section.append(head, list);
+        box.append(section);
+      }
+      row.append(box);
+    } else if (done.is_answer && done.grounded_mode === "inquiry") {
+      addRowNote(row, "Treated as a reasoning question, so no passages were used.");
+    }
+  }
+
+  function addRowNote(row, text, action) {
+    const note = document.createElement("div");
+    note.className = "answer-note";
+    note.append(text);
+    if (action) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "link";
+      button.textContent = action.label;
+      button.addEventListener("click", action.run);
+      note.append(" ", button);
+    }
+    row.append(note);
+  }
+
+  // --------------------------------------------------------------- modes
+  function modeNoteText() {
+    if (state.serverAnswers === "s1") {
+      return `Every answer comes from the research system S1: questions about Socrates, Plato or a dialogue are answered from passages of ${state.works}, shown under the answer. Answers are checked first, so they take about half a minute, and some are declined.`;
+    }
+    if (state.mode === "sources") {
+      return `Sources: questions about Socrates, Plato or a dialogue are answered from passages of ${state.works}, shown under the answer. These answers are checked first, so they take about half a minute, and some are declined. Other questions are answered at once.`;
+    }
+    return "Conversation: quick answers from the model alone, not checked against Plato's text. Switch to Sources for answers about the dialogues with their passages.";
+  }
+
+  function applyMode() {
+    for (const button of ui.modes.querySelectorAll("[data-mode]")) {
+      button.setAttribute("aria-checked", String(button.dataset.mode === state.mode));
+    }
+    ui.modeNote.textContent = modeNoteText();
+    ui.modeNote.hidden = state.serverAnswers === "plain";
+  }
+
+  // Returns whether the mode is now `mode`.
+  async function setMode(mode) {
+    if (!state.modes) return false;
+    if (mode === state.mode) return true;
+    const previous = state.mode;
+    state.mode = mode;
+    applyMode();
+    if (!state.sessionId) return true; // the next session is created with this mode
+    try {
+      await post(`/api/sessions/${state.sessionId}/mode`, { mode });
+    } catch (error) {
+      if (error.status === 404) {
+        state.sessionId = null; // the next session is created with this mode
+      } else {
+        state.mode = previous;
+        applyMode();
+        notice(error.message, "session");
+        return false;
+      }
+    }
+    return true;
+  }
+
+  for (const button of ui.modes.querySelectorAll("[data-mode]")) {
+    button.addEventListener("click", () => setMode(button.dataset.mode));
+  }
+
+  ui.modes.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    const next = state.mode === "conversation" ? "sources" : "conversation";
+    setMode(next).then(() => ui.modes.querySelector(`[data-mode="${next}"]`).focus());
+  });
 
   // ---------------------------------------------------- speech output
   // Two voices, chosen from /api/health at start:
@@ -376,7 +576,13 @@
     try {
       const response = await postTurn(text);
       await readEvents(response, (event) => {
-        if (event.type === "text") {
+        if (event.type === "status") {
+          // "source": a source question in Sources mode; "grounded": any turn of the S1 research mode.
+          bubble.textContent =
+            event.status === "source"
+              ? "Searching Plato's dialogues and checking the answer… (about half a minute)"
+              : "Checking the answer… (this can take about half a minute)";
+        } else if (event.type === "text") {
           shown += event.text;
           bubble.textContent = shown.trimStart();
         } else if (event.type === "sentence") {
@@ -386,8 +592,18 @@
         }
       });
       if (!done) throw new Error("The connection closed before the answer was complete. Please ask again.");
-      bubble.textContent = done.answer || (done.status === "CANCELLED" ? "(stopped)" : "");
+      if (done.is_answer && done.answer) renderAnswer(bubble, row, done.answer, Boolean(done.grounded));
+      else bubble.textContent = done.answer || (done.status === "CANCELLED" ? "(stopped)" : "");
       if (!done.is_answer) row.classList.add("info");
+      if (done.grounded) showSources(row, done);
+      if (done.note) {
+        const offer = state.modes && state.mode === "conversation" && done.route === "source";
+        const again = async () => {
+          if (await setMode("sources")) sendTurn(text); // never re-asked in the wrong mode
+        };
+        addRowNote(row, done.note, offer ? { label: "Ask again with sources", run: again } : null);
+      }
+      row.scrollIntoView({ block: "end" });
     } catch (error) {
       bubble.textContent = error.message || "Something went wrong. Please ask again.";
       row.classList.add("error");
@@ -846,6 +1062,15 @@
       watchPermission();
     }
     speechOutput = health?.speech_output === "local" ? "local" : "browser";
+    // Answer modes: Conversation and Sources when the server offers both (Plato's texts loaded).
+    state.serverAnswers = ["modes", "s1"].includes(health?.answers) ? health.answers : "plain";
+    state.modes = state.serverAnswers === "modes";
+    const works = Array.isArray(health?.source_works) ? health.source_works : [];
+    if (works.length > 1) state.works = `${works.slice(0, -1).join(", ")} and ${works.at(-1)}`;
+    ui.modes.hidden = !state.modes;
+    $("welcome-modes").hidden = !state.modes;
+    for (const example of document.querySelectorAll(".source-example")) example.hidden = state.serverAnswers === "plain";
+    applyMode();
     if (!canSpeak()) {
       ui.speak.checked = false;
       ui.speak.disabled = true;

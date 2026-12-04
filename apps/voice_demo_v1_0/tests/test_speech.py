@@ -27,6 +27,14 @@ class CleanForSpeechTests(unittest.TestCase):
     def test_dashes_become_pauses(self):
         self.assertEqual(clean_for_speech("Not fearlessness—but action."), "Not fearlessness, but action.")
 
+    def test_arithmetic_is_spoken(self):
+        self.assertEqual(
+            clean_for_speech("A square of side 2 has area 2 * 2 = 4, and (2 \u00d7 4) = 8."),
+            "A square of side 2 has area 2 times 2 equals 4, and (2 times 4) equals 8.",
+        )
+        self.assertEqual(clean_for_speech("Then 4*2*2 makes **16** feet."), "Then 4 times 2 times 2 makes 16 feet.")
+        self.assertEqual(clean_for_speech("* 2 apples\n* 3 pears"), "2 apples. 3 pears.")  # list markers
+
     def test_empty(self):
         self.assertEqual(clean_for_speech("  \n "), "")
 

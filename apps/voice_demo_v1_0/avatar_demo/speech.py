@@ -19,6 +19,10 @@ _EMPHASIS = re.compile(r"(\*\*|\*|`)(?=\S)(.+?)(?<=\S)\1")
 _UNDERSCORE_EMPHASIS = re.compile(r"(?<!\w)(__|_)(?=\S)(.+?)(?<=\S)\1(?!\w)")
 _LEFTOVER = re.compile(r"[*`#>|]+|(?<!\w)_+|_+(?!\w)")
 _SPACES = re.compile(r"[ \t]+")
+# Arithmetic is spoken, not stripped as markup: "2 * 2 = 4" -> "2 times 2 equals 4". Only between
+# numbers (or brackets), so emphasis and list markers are unaffected. \u00d7 is the multiplication sign.
+_TIMES = re.compile(r"(?<=[\d)])\s*[*\u00d7]\s*(?=[\d(])")
+_EQUALS = re.compile(r"(?<=[\d)])\s*=\s*(?=[\d(])")
 
 
 def clean_for_speech(text: str) -> str:
@@ -36,6 +40,8 @@ def clean_for_speech(text: str) -> str:
             line += "."
         lines.append(line)
     t = " ".join(lines)
+    t = _TIMES.sub(" times ", t)
+    t = _EQUALS.sub(" equals ", t)
     for _ in range(2):  # nested emphasis such as ***word***
         t = _EMPHASIS.sub(r"\2", t)
         t = _UNDERSCORE_EMPHASIS.sub(r"\2", t)

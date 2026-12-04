@@ -13,6 +13,8 @@
   --alert: #c8362f;
   --alert-soft: #fbeceb;
   --focus: #3a5ccc;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, serif;
+  --gold-soft: color-mix(in srgb, var(--gold) 14%, transparent);
   color-scheme: light;
 }
 
@@ -40,7 +42,7 @@ html, body { height: 100%; margin: 0; }
 body {
   display: flex;
   flex-direction: column;
-  max-width: 820px;
+  max-width: 880px;
   margin: 0 auto;
   background: var(--bg);
   color: var(--text);
@@ -52,6 +54,7 @@ body {
 /* ------------------------------------------------------------ header */
 .bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -59,7 +62,7 @@ body {
   border-bottom: 1px solid var(--line);
 }
 .identity { display: flex; align-items: center; gap: 12px; min-width: 0; }
-h1 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
+h1 { margin: 0; font: 600 1.35rem/1.2 var(--serif); letter-spacing: 0.01em; }
 .subtitle { margin: 0; color: var(--muted); font-size: 0.85rem; }
 
 .avatar {
@@ -80,6 +83,27 @@ h1 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
 .avatar[data-state="listening"] { border-color: var(--alert); }
 @keyframes glow { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold) 25%, transparent); } }
 
+/* Answer mode: two segments, Conversation and Sources. */
+.modes {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+}
+.modes[hidden] { display: none; }
+.modes button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.modes button[aria-checked="true"] { background: var(--accent); color: var(--accent-text); }
+.modes button:hover:not([aria-checked="true"]) { color: var(--text); }
+
 .status { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--muted); white-space: nowrap; }
 .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); }
 .status[data-state="idle"] .dot { background: var(--idle); }
@@ -92,11 +116,12 @@ h1 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
 /* -------------------------------------------------------- transcript */
 .transcript { flex: 1; overflow-y: auto; padding: 16px; }
 
-.welcome { max-width: 520px; margin: 12vh auto 0; text-align: center; }
-.welcome-title { margin: 0 0 6px; font-size: 1.15rem; font-weight: 600; }
+.welcome { max-width: 540px; margin: 10vh auto 0; text-align: center; }
+.welcome-title { margin: 0 0 8px; font: 600 1.4rem/1.3 var(--serif); }
 .welcome-text { margin: 0 0 18px; color: var(--muted); }
 .examples { display: flex; flex-direction: column; gap: 8px; align-items: center; }
-.example { width: 100%; max-width: 420px; text-align: left; border-radius: 12px; }
+.example { width: 100%; max-width: 440px; text-align: left; border-radius: 12px; }
+.example.source-example { border-left: 3px solid var(--gold); }
 
 .msg { display: flex; margin: 10px 0; }
 .msg p {
@@ -108,13 +133,57 @@ h1 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
   overflow-wrap: anywhere;
 }
 .msg.user { justify-content: flex-end; }
+.msg.assistant { flex-direction: column; align-items: flex-start; }
 .msg.user p { background: var(--user); }
-.msg.assistant p { background: var(--panel); border: 1px solid var(--line); }
+.msg.assistant p {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 12px 16px;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
 .msg.speaking p { border-color: var(--gold); box-shadow: inset 3px 0 0 var(--gold); }
 .msg.pending p { color: var(--muted); }
 .msg.live p { color: var(--muted); font-style: italic; }
 .msg.info p { font-style: italic; color: var(--muted); }
 .msg.error p { border-color: var(--alert); color: var(--alert); }
+
+/* Citation markers in a checked answer: each shows its passage. */
+.cite {
+  display: inline-block;
+  margin: 0 1px;
+  padding: 0 5px;
+  border: none;
+  border-radius: 6px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  font: 700 0.68em/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  vertical-align: 0.2em;
+  cursor: pointer;
+}
+.cite:hover { background: color-mix(in srgb, var(--gold) 28%, transparent); }
+
+/* Passages under a checked answer, each in its exchange. */
+.sources { width: min(100%, 720px); margin: 8px 0 0; font-size: 0.9rem; }
+.sources summary { cursor: pointer; color: var(--muted); font-weight: 600; font-size: 0.85rem; margin-bottom: 6px; }
+.sources-legend { margin: 0 0 8px; color: var(--muted); font-size: 0.78rem; }
+.source-card { margin: 0 0 10px; padding: 10px 12px 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.source-work { margin-bottom: 6px; color: var(--gold); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.source-card ol { margin: 0; padding: 0; list-style: none; }
+.source-line { position: relative; margin: 0 0 6px; padding: 4px 8px 4px 10px; border-left: 3px solid transparent; border-radius: 0 6px 6px 0; font-family: var(--serif); line-height: 1.5; }
+.source-line.cited { border-left-color: var(--gold); background: var(--gold-soft); }
+.source-line.found { border-left-color: var(--line); }
+.source-line.context { color: var(--muted); font-size: 0.92em; }
+.source-line .marker { display: inline-block; margin-right: 6px; padding: 0 5px; border-radius: 6px; background: var(--gold); color: var(--panel); font: 700 0.7rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; vertical-align: 0.1em; }
+.source-line .speaker { margin-right: 6px; font-variant: small-caps; font-weight: 700; letter-spacing: 0.04em; }
+.source-line .line-text { overflow-wrap: anywhere; }
+.source-line.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0%, 30% { box-shadow: 0 0 0 3px var(--gold); } 100% { box-shadow: 0 0 0 3px transparent; } }
+
+/* A line under an answer: an unchecked answer to a source question, or how a turn was treated. */
+.answer-note { max-width: 85%; margin: 6px 0 0 4px; font-size: 0.82rem; color: var(--muted); font-style: italic; }
+.link { padding: 0; border: none; background: none; color: var(--accent); font: inherit; font-style: normal; font-weight: 600; text-decoration: underline; cursor: pointer; }
 
 /* ---------------------------------------------------------- controls */
 .controls { padding: 12px 16px 14px; border-top: 1px solid var(--line); background: var(--bg); }
@@ -199,6 +268,11 @@ button:disabled { opacity: 0.45; cursor: default; }
 .notice ol { margin: 6px 0 0; padding-left: 20px; }
 
 .fineprint { margin: 10px 0 0; color: var(--muted); font-size: 0.75rem; }
+
+@media (max-width: 600px) {
+  .modes { order: 3; width: 100%; }
+  .modes button { flex: 1; }
+}
 
 @media (max-width: 480px) {
   .subtitle { display: none; }

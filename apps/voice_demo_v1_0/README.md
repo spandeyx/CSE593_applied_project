@@ -1,8 +1,8 @@
 # VideoAvatar voice demo v1.0 — local conversational backend
 
-The deployable part of the project: a Socratic dialogue partner that runs entirely on one laptop (Apple GPU), with no dependency on ASU Sol. It offers terminal conversation, streaming, a voice mode (short spoken-style answers), and a local web server with a browser page for speech in and out. Speech recognition (Whisper) and Socrates' voice (Kokoro) both run on the same computer.
+The deployable part of the project: a Socratic dialogue partner that runs entirely on one laptop (Apple GPU), with no dependency on ASU Sol. It offers terminal conversation, streaming, a voice mode (short spoken-style answers), and a local web server with a browser page for speech in and out. Speech recognition (Whisper) and Socrates' voice (Kokoro) both run on the same computer. The page has two modes: Conversation gives the fast plain answer to every turn and marks answers about Plato's dialogues as not checked; Sources answers those questions with the S1 system of the comparison, with the passages shown (see "Plato's texts").
 
-This folder is **new code**. It does not import or modify any frozen research file. It reuses two research pins: the model revision and the S0 v0.2 persona prompt (checked by SHA-256 at start-up). The speech models (Whisper for listening, Kokoro for speaking) are demo-only and pinned by revision. The voice mode texts in `prompts/` are demo-owned and pinned the same way.
+This folder is **new code**. It modifies no frozen research file. It reuses two research pins: the model revision and the S0 v0.2 persona prompt (checked by SHA-256 at start-up). Sources mode imports the frozen S1 runtime (integration v1.0 and grounded policy v1.1) read-only from the repository, checked against its SHA-256 pins. The speech models (Whisper for listening, Kokoro for speaking) are demo-only and pinned by revision. The voice mode texts in `prompts/` are demo-owned and pinned the same way.
 
 ## Layout
 
@@ -11,13 +11,16 @@ This folder is **new code**. It does not import or modify any frozen research fi
 | `avatar_demo/config.py` | Defaults (research parity), pinned model and prompt, prompt hash check |
 | `avatar_demo/model_identity.py` | Snapshot resolution, structural check, SHA-256 manifest |
 | `avatar_demo/backend.py` | `LocalHFBackend`: loads the model once; `prepare` / `generate` (same shape as the integration `Backend` protocol); pure `build_prompt` |
-| `avatar_demo/conversation.py` | `Conversation`: per-turn error handling, history rules, JSONL log |
+| `avatar_demo/conversation.py` | `Conversation`: per-turn error handling, history rules, JSONL log, voice switch, Conversation and Sources modes |
+| `avatar_demo/grounded.py` | Plato's texts: `GroundedEngine` runs the frozen S1 turn (`integration_v1_1.handle`) on the loaded model; per-turn routing; the passages behind each answer, grouped into cards; plainer decline messages |
+| `avatar_demo/demo_checks.py` | The frozen S1 checks with three known false positives corrected |
+| `avatar_demo/check_comparison.py` | Exact versus corrected checks on 20 new source questions, real model |
 | `avatar_demo/runtime.py` | Shared start-up helpers |
 | `avatar_demo/cli.py` | Terminal chat (interactive or scripted) |
 | `avatar_demo/bench.py` | Speed measurement |
 | `avatar_demo/verify_model.py` | Weight verification against `model_manifest.json` and Hugging Face metadata |
 | `avatar_demo/speech.py` | `clean_for_speech` (removes Markdown for text-to-speech) and `SentenceChunker` (streamed text → complete sentences) |
-| `avatar_demo/server.py` | Local web server (FastAPI): one model, short sessions, streamed turns, cancel, voice switch, reset; serves `web/` |
+| `avatar_demo/server.py` | Local web server (FastAPI): one model, short sessions, streamed turns, cancel, voice and mode switches, reset; serves `web/` |
 | `avatar_demo/transcribe.py` | On-device speech-to-text: WAV upload checks, silence gate, `WhisperTranscriber` (pinned `openai/whisper-small.en`) |
 | `avatar_demo/synthesize.py` | On-device text-to-speech: `KokoroSpeaker` (pinned `hexgrad/Kokoro-82M`, weights checked by SHA-256 at start), WAV encoding |
 | `web/` | Browser page (plain HTML, CSS and JavaScript; no dependencies): push-to-talk, spoken answers, typed fallback; `recorder-worklet.js` passes microphone audio to the page |
@@ -120,6 +123,7 @@ Start the server (above; the model loads in about 5 s, then a short warm-up), th
 - **Type:** the text box always works.
 - **Interrupt:** Stop or Esc stops speech and generation (Esc also discards a recording in progress); pressing the microphone while Socrates speaks does the same and starts listening.
 - **New conversation** clears the history. **Short spoken answers** switches voice mode (on by default). **Read answers aloud** mutes or unmutes speech.
+- **Modes:** **Conversation** (the start) answers every turn at once; an answer about Socrates, Plato or a dialogue carries the note "Not checked against Plato's text." and the button **Ask again with sources**. **Sources** answers those questions from the dialogues, checked, with the passages shown in cards under the answer; the markers in the answer ([E2]) open their passage. A note under the controls describes the current mode (see "Plato's texts").
 - **Privacy:** audio goes only to the server on this computer and is not stored; only the recognised text is logged, as the user's turn. Answers are spoken by a voice made on the same computer (see "Voice output"); nothing is sent to an outside service.
 
 Server behaviour (each covered by `tests/test_server.py`, which runs a real HTTP server with a fake model):
@@ -130,6 +134,7 @@ Server behaviour (each covered by `tests/test_server.py`, which runs a real HTTP
 - Messages over 4,000 characters are rejected (422); 2,001–4,000 characters get a polite fallback answer.
 - `/api/transcribe` accepts only mono 16-bit 16 kHz WAV up to 30 seconds (422 for other formats, 413 when larger, checked before the body is read); errors never expose internal details (500 with a plain message).
 - `/api/sessions/{id}/speech` returns one sentence as a WAV file (24 kHz); it needs a live session (404 otherwise), accepts 1–1,000 characters (422 otherwise), returns 503 when no voice is loaded and 500 with a plain message on failure.
+- Modes: `/api/health` reports `"answers"` (`modes`, `s1` or `plain`), `"modes"` (`["conversation", "sources"]` when switchable), and `"sources": "available"` with the searchable works (`source_works`), or `"unavailable"` (then every answer is plain). `POST /api/sessions` takes `"mode"` and `POST /api/sessions/{id}/mode` switches it from the next turn (409 for Sources when the server does not offer the modes; on an `s1` or `plain` server the answers stay as they are). A grounded turn streams `{"type": "status", "status": "source"}`, the holding sentence (Sources mode only), no text, then the checked answer's sentences, then `done` with `sources` (passages cited) or `passages` (passages found for a declined source question), `source_cards` (the same passages grouped with their context), `route`, `answers` and, in Conversation mode, `note`. The frozen turn record is logged but never sent to the browser.
 - The server listens on 127.0.0.1 only. A public link is not part of this version.
 
 ## Voice input (2026-12-01)
@@ -165,10 +170,73 @@ Measured on the M5 (2026-12-01):
 - Cost: while the voice is synthesizing, generation slows from 13.5 to about 10.4 tokens per second (CPU shared; measured with continuous synthesis, 4 threads; 2 threads did not help). In a real turn the voice works only in short bursts and the text stays far ahead of the speech, so this is not audible.
 - With the voice failing on purpose (fake server): the page switched to the browser's voice, read both sentences in order and showed the notice.
 
+## Plato's texts (two modes, 2026-12-03)
+
+The page has two modes, switched by the **Conversation / Sources** control in the header (`--answers modes`, the default). The mode applies from the next turn; the history is kept across a switch.
+
+| Turn | Conversation (the start) | Sources |
+|---|---|---|
+| Plain reasoning ("Is courage the same as having no fear?") | The plain answer (S0: the persona prompt, no passages), streamed; voice mode applies | The same |
+| Source question ("In the Apology, why does Socrates say he is wiser?") | The plain answer at once, with the note "Not checked against Plato's text." and the button **Ask again with sources**, which switches to Sources and asks the same question again | The S1 answer, shown only after its checks (about half a minute; meanwhile Socrates says "Let me check the dialogues."), with the passages it cites; if no answer passes, a decline with the passages found |
+| Question naming a text that is not indexed (the Republic, Phaedo, Symposium, Xenophon, ...) | The plain answer, with a note that the text is not among the dialogues that can be searched | A message naming the dialogues that can be searched; it does not enter the history |
+
+The two modes exist because a checked answer takes 20–45 seconds, too slow for a conversation, while a plain answer starts in about a second. Conversation mode keeps the talk fluent and says plainly which answers are not checked; Sources mode is for questions about the texts.
+
+**Routing** (`GroundedEngine.route`; in Conversation mode it only chooses the note). S1's own rule from the comparison (frozen `choose_mode` and the retrieval's explicit work): a turn is a source question when it, or the previous user turn, mentions Socrates, Plato, Xenophon, a dialogue, a quotation or a source, or one of the works. Two demo rules are added:
+1. A question that names a speaker of the nine dialogues who is not also a title (Nicias, Callicles, Polus, Critias, Meletus, Anytus, Chaerephon, Lysimachus, Melesias, Menexenus) is a source question, and so is its follow-up. S1 treated such a question as plain reasoning.
+2. A question that names a text not in the index (case-sensitive titles: Republic, Phaedo, Symposium, Phaedrus, Theaetetus, Timaeus, Ion, Euthydemus, Parmenides, Philebus, Cratylus, Memorabilia, Nicomachean Ethics) and no indexed dialogue is "not indexed"; so is any question naming Xenophon. Without this rule S1 retrieves passages from the other dialogues and declines or answers from the wrong work. "Laws", "Sophist", "Statesman", "Critias" and "Menexenus" are not in the list: they are ordinary words or speakers in the indexed dialogues (the Laws speak in the Crito).
+
+**The S1 answer** is S1 of the S0–S4 comparison v1.2: Qwen3-4B-Instruct-2507 with BM25 retrieval over Jowett's Plato (3,566 passages from nine dialogues: Apology, Charmides, Crito, Euthyphro, Gorgias, Laches, Lysis, Meno, Protagoras) and grounded policy v1.1. `grounded.py` runs the function that produced every S1 turn of the comparison, `integration_v1_1.handle`, from the frozen files (`experiments/s1_s3/integration_v1_0/`, `experiments/s1_s3/integration_v1_1/`; SHA-256 checked at start-up; if any differs, Sources mode is unavailable and every answer is plain). Retrieval, the grounded system prompt, the payload, the corrective retry, the fallbacks and the history rule are that code. The demo's model is the backend, behind the frozen backend protocol: same model, revision, chat template and prompt trimming (a test checks that the prompts equal those of the research code, including trimming), greedy decoding, 384 new tokens, 4,096 input tokens and the research token-limit flag.
+
+**Corrected checks** (`demo_checks.py`). The frozen checks have three known false positives. The demo runs the frozen checks first and lifts a finding only when its cause is one of these:
+1. **Quotation formatting.** The frozen check compares characters exactly, so a correct quotation is rejected when it differs from the excerpt only in form: the Gutenberg excerpts keep the line breaks of the printed text; the model writes typographic apostrophes and quotation marks (’ “ ”) where Jowett has straight ones; it capitalises the first word of a quotation taken from mid-sentence (or the reverse); it puts a comma, full stop, colon or semicolon before the closing quotation mark. Corrected: a quotation counts as one of a cited excerpt when it matches after runs of whitespace become one space, typographic marks become straight ones, one such closing mark is dropped and the case of its first letter is ignored. Every other character must match: an altered word, an omission marked with "...", a changed case inside the quotation, an added question mark and a quotation of an uncited passage are still rejected.
+2. **A title used as an ordinary word.** "apology", "republic" and "symposium" in lower case are common nouns, not references to a work (for `NO_SOURCE_CITATION` outside source mode, and for the quote rule's test "does the answer refer to a source").
+3. **Interval notation** such as `[10:00, 10:25)` or `[0, 1]` is mathematics, not citation syntax.
+
+Any other finding in the same draft still rejects it, and the decision order is the frozen one. Each lifted finding is logged with the turn (`demo_corrections`). The frozen `handle` and `run_turn` run unchanged (the same code objects) with only the check they call swapped; tests check this, and that the result equals the frozen one whenever no correction applies. `--answers s1` keeps the exact frozen checks.
+
+Replay of every recorded S1/S3 draft with both checks (no generation; comparison v1.2 development run, integration live run, the demo's own sessions): the frozen replay reproduces every recorded decision of the research runs, and the corrected check changes only drafts with one of the three causes. Development set: S1 2 of 4 declines and S3 1 of 3 would have been answered at the first attempt (an interval answer and an "apology" answer). The private benchmark outputs were not replayed.
+
+In Sources mode S1 runs only source questions, so correction 1 is the one that matters there. Corrections 2 and 3 concern plain-reasoning answers: in source mode every answer must cite, so correction 2 has no effect, and interval notation is rare. Both development cases above were plain-reasoning turns, which the demo answers with S0.
+
+**Exact versus corrected checks on 20 new source questions** (`python -m avatar_demo.check_comparison`; real model on the M5, 2026-12-03; records in `runtime_outputs/check_comparison/20261203T224249Z.jsonl`). All 20 were routed as source questions (two by the speaker rule). The run used correction 1 for line breaks only:
+- Exact checks: 6 of 20 answered, median 43 s per question.
+- Corrected (line breaks only): 12 of 20 answered, median 36 s. Every quotation in the six extra answers is Jowett's text.
+- Corrected (all formatting, as the demo now runs): **14 of 20**, from replaying the recorded drafts. The replay is exact for these turns: decoding is greedy, a first draft does not depend on the checks, and a retry prompt depends only on the first draft's findings, which the wider correction leaves unchanged where a second draft was replayed. Three drafts change: the oracle question is answered at the first attempt instead of the second; "Quote what Socrates says in the Apology about the unexamined life" is answered with the correct quotation (it had a capital first letter); the Meno question below is answered.
+
+Every answer was read (2026-12-03):
+- Sound (5): Nicias's definition of courage, Laches's first definition, why Socrates refuses exile, what Crito fears people will think, the unexamined life.
+- Small slips (2): Socrates' role in Athens calls him a "private teacher" (in the Apology he denies being anyone's teacher); the oracle answer says the excerpts do not give the oracle's words and only infers them (retrieval did not find Chaerephon's question).
+- Retrieval miss reported as absence (1): "How does Meno describe the effect Socrates has on him?" says the text has no such description; the passage (the torpedo fish) was not retrieved.
+- Misreadings that no mechanical check catches (6): the Gorgias answer says Socrates challenges the view that doing injustice is worse, the reverse of the passage it cites; the Euthyphro answer gives the gods' disagreement as the reason the first definition fails (Socrates rejects it as an example, not a definition); the Protagoras answer on teaching virtue is muddled; the Prometheus and Epimetheus answer says the excerpts hold no such story; the Lysis answer garbles the conclusion; the Meno geometry answer gets the geometry wrong. Of these, only the Gorgias answer was made visible by the corrections; the frozen checks accepted the other five.
+- Still declined (6): altered, spliced ("...") or uncited quotations (2); several findings in both attempts (3); Callicles, because retrieval found no passage from the Gorgias (1).
+
+**The passages shown** (`group_passages`). The index holds single speaker turns (median 69 characters; a third are under 40), so a cited line such as "BOY: Yes." means nothing alone. Under an answer:
+- Cited passages of one dialogue that lie within 4 passages of each other (and span fewer than 14) form one card, in the dialogue's order, with the passages between them shown as context (muted). When the first cited line is shorter than 120 characters, the line before it is shown too. A context line over 400 characters is shortened at a word, with "…".
+- Cited lines carry their marker ([E2]) and a gold border; the speaker is shown in small capitals. A cited line is the exact excerpt the model saw; "…" marks where that excerpt was cut from a longer passage.
+- The markers in the answer are buttons: pressing one opens the sources and highlights its line.
+- A decline shows the passages found, grouped the same way. Nothing is hidden or reordered by relevance: the checks verify markers and quotations, not whether a passage supports the sentence that cites it, so the page shows every cited passage in its context and lets the reader judge.
+- Answers render `*italic*` and `**bold**` as such (built as page elements, never as HTML), and Markdown is removed from speech.
+
+Browser checks (2026-12-03, real model):
+- Sources mode: a plain question was answered in 7 s and spoken; "What did Nicias say courage is?" was routed by the speaker rule and declined in 39 s with its four Laches passages shown (the first draft was rightly rejected: it said the soothsayer has the knowledge Nicias means, citing a line where Nicias asks a question). "What is justice in the Republic?" got the not-indexed message at once. "In the Meno, what does the demonstration with the slave boy show?" was answered with five cited passages; shown as single lines, three were only "BOY: Yes." or "BOY: I do." and one was about virtue in a child and a slave, not the demonstration. The cards above were designed for this: the same answer is shown as one Meno card of 11 lines with the exchange around the boy's replies.
+- Both modes: in Conversation, "In the Apology, why does Socrates say he is wiser than others?" was answered in 6.3 s with the note. **Ask again with sources** switched to Sources and answered in 23.5 s at the first attempt, citing [E2] and [E5], shown together in one Apology card; the marker buttons highlight their lines; italics render; the holding sentence and the answers were spoken; no errors in the browser console.
+
+Limitations:
+- **Declines remain.** S1 fell back on 14 of 50 private-benchmark turns; the corrections remove only the three known causes. A declined source question shows the passages found.
+- **Checks are not semantic.** A cited answer can still misread its source (six of 20 above), and an uncited sentence in a cited answer is not checked: the Apology answer above ends "what he calls *episteme*", a word Jowett's text does not use and a claim no passage supports. Relevance of each cited passage is not checked either; the cards make it visible.
+- **Conversation answers are not checked against sources.** In the private benchmark, S0 had 10 serious source flags and S1 none. The note marks the turns that S1 would have answered from the texts.
+- **Routing is by words, not meaning.** A question about the Republic's content that does not name it ("the allegory of the cave") is plain reasoning; "Is a republic the best government?" is a source question (S1's rule ignores case) and usually declines.
+- The holding sentence is spoken but not shown: the one exception to "the spoken sentences equal the answer".
+- Voice mode does not apply to S1 answers: they keep S1's length.
+- Apple GPU instead of the comparison's A100: greedy decoding can choose different tokens on different hardware, so answers can differ from the comparison's.
+
+`--answers s1` answers every turn with the exact S1 system and its own routing, with no switch (as in the comparison; start a new conversation for a turn exactly as in the study). `--answers plain` does not load Plato's texts and gives plain answers only.
+
 ## Behaviour guarantees
 
 - A turn never crashes the session. Empty input, over-long input, literal control tokens, an over-budget prompt, a model error (for example out of memory) and an empty model answer each return a short fallback answer; the next turn works normally.
-- Only real model answers enter the history. Fallback text never does.
+- Only real model answers enter the history. Fallback text never does. (S1 answers follow S1's own history rule instead; see below.)
 - When the prompt would exceed 4,096 tokens, the oldest complete user/assistant pairs are left out of that prompt (as in S0). The stored history is capped at 50 pairs.
 - An answer cut off by the token limit is trimmed back to its last complete sentence; the raw text is kept in the log.
 - Streaming (`Conversation.turn(..., on_text=callback, cancel=event)`) gives the same final answer as non-streamed generation. An interruption stops generation before the next token; only the complete sentences already produced enter the history. A failing consumer (for example a disconnected browser) stops generation and leaves the backend usable.
@@ -176,6 +244,7 @@ Measured on the M5 (2026-12-01):
 - Voice mode is off by default and can be switched per session (`--voice`, or `/voice on` and `/voice off` in the terminal chat). When on: the system message is the unchanged S0 prompt, a blank line, then the voice style rules; the latest user message in the prompt gets the one-line voice reminder (the history and the log keep the user's original words); the answer budget is 192 tokens. When off, prompt and budget are exactly those of the research S0 runtime. The history is kept across a switch, and each switch and turn records the mode in the log.
 - Every result carries `speech_text`: the answer with Markdown removed, ready for text-to-speech.
 - Turns of one session run one at a time: `turn` and `reset` share a lock, so a server can call them from several threads without interleaving the history. A voice-mode switch applies from the next turn; each result and log record carries the mode its turn started with.
+- Sources mode (each covered by `tests/test_grounded.py`, `tests/test_demo_checks.py`, `tests/test_conversation.py` and `tests/test_server.py`): with exact checks the turn record is exactly that of the frozen `handle`, apart from the retrieval's own timing field (checked with the real index), and with corrected checks it is the same whenever no correction applies; input checks run before routing; a stopped or failed S1 turn leaves the history unchanged; the history follows the frozen rule, including S1's decline messages; a message about a text that is not indexed stays out of the history; the spoken text has no `[E1]` markers; the mode, the route and, for S1 turns, the frozen record are logged with every turn, and each mode switch is logged. The mode is fixed when a turn starts; a switch applies from the next turn. A failure of the router in Conversation mode costs only the note. S1 turns of different sessions run one at a time.
 
 ## Differences from the research runtimes
 
@@ -189,6 +258,7 @@ Measured on the M5 (2026-12-01):
 | Control tokens in user text | Not checked | Refused (as in the foundation runtime) | UC-05 |
 | Weight identity | Revision directory only (DL-27) | SHA-256 manifest of every snapshot file, checked against Hugging Face metadata | Integrity |
 | Prompt, template, decoding | Same | Same: S0 v0.2 prompt (hash-checked), native template without thinking, greedy, 384 / 4,096 tokens | Parity |
+| Two modes (default) | S0 and S1 are separate systems; S1 = frozen integration `Context` + policy v1.1 `handle` on the A100 | Conversation: S0 for every turn, with a note on source questions. Sources: each turn routed by S1's rule plus two demo rules; plain reasoning gets S0, source questions S1 (its S3 adapter check skipped: S1 uses no adapter) with three known false positives of its checks corrected; decline messages reworded on screen only; generation can be stopped | Checked answers take half a minute: too slow for conversation, needed for questions about the texts |
 | Voice mode (off by default) | Not present | Voice style rules added after the unchanged S0 prompt; one-line reminder on the latest user message (prompt only); answer budget 192 tokens | Spoken answers must be short; the S0 prompt's own guidance ("roughly 60–150 words", one question) is not followed reliably, and cutting answers at a token limit removes the closing question. Measurements below. |
 
 Numerical results on MPS can differ slightly from CUDA results (different kernels), so demo transcripts are not research evidence.
