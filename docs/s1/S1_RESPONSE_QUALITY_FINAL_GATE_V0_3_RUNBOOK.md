@@ -46,7 +46,7 @@ rsync -avR \
   ./tests/test_s1_final_gate_mock_chat_v0_3.py \
   ./docs/s1/S1_RESPONSE_QUALITY_FINAL_GATE_V0_3_RUNBOOK.md \
   ./docs/s1/S1_RESPONSE_QUALITY_FINAL_GATE_V0_3_MANIFEST.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The SSH hostname is **`sol.asu.edu`**, not `sol1.asu.edu`.
@@ -54,9 +54,9 @@ The SSH hostname is **`sol.asu.edu`**, not `sol1.asu.edu`.
 ### SOL login node: CPU-only tests and pinned preflight
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_*v0_3.py' -v || exit 1
@@ -70,9 +70,9 @@ Preflight will refuse changed frozen S0/S1 dependencies, changed v0.1/v0.2 sourc
 ```bash
 salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 00:45:00
 srun --pty bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 nvidia-smi
@@ -92,8 +92,8 @@ Record the printed `Transcript saved:` path. The new trace is under `results/s1/
 ### SOL login node: audit the newly generated trace
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 BASE=results/s1/source_aware_phase1_v0_3
 TRACE=$(ls -t "$BASE"/sessions/s1_source_aware_session_*.jsonl 2>/dev/null | head -n 1)
 test -s "$TRACE" || { echo 'No v0.3 trace found'; exit 1; }
@@ -110,9 +110,9 @@ A **mechanical + risk-screen** PASS would be `PASS_MECHANICAL_HUMAN_REVIEW_PENDI
 In Mac terminal (not SOL), use the exact trace filename printed in the new session. E.g.:
 
 ```bash
-scp 'spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/source_aware_phase1_v0_3/sessions/s1_source_aware_session_*.jsonl' "$HOME/Downloads/"
-scp 'spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/source_aware_phase1_v0_3/s1_final_gate_live_audit_v0_3.json' "$HOME/Downloads/"
-scp 'spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/source_aware_phase1_v0_3/s1_final_gate_live_audit_v0_3_human_review.csv' "$HOME/Downloads/"
+scp 'ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/source_aware_phase1_v0_3/sessions/s1_source_aware_session_*.jsonl' "$HOME/Downloads/"
+scp 'ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/source_aware_phase1_v0_3/s1_final_gate_live_audit_v0_3.json' "$HOME/Downloads/"
+scp 'ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/source_aware_phase1_v0_3/s1_final_gate_live_audit_v0_3_human_review.csv' "$HOME/Downloads/"
 ```
 
 Review **every substantive claim**, citation, speaker, negation, philosophical conclusion and answer ending against the *actual supplied passages*. A PASS is `PASS_MECHANICAL_HUMAN_REVIEW_PENDING`, not `S1_READY_TO_FREEZE`.

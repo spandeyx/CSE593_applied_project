@@ -22,7 +22,7 @@
     "data/evaluation/s1/s1_dev_retrieval_queries_v0_2.jsonl": "aaae65e3855c96b65f0f034a88cbb4122d0f3b0847d1b54c9e40ef48ddf385ed",
     "data/evaluation/s1/s1_development_claim_audit_template_v0_2.csv": "ca73158bab6d2f65f1a5ed25caa9fb5b2d70482ec75db479b4209b9e52aaab10",
     "tests/test_s1_rerank_v0_2.py": "6b113fe5fba4abb7663b1078daed627a10b51b016f8b855e6512d28b1771a761",
-    "docs/s1/S1_V02_RETRIEVAL_RERANKING_RUNBOOK.md": "e24e5ac2347ce0170add0788253e53d3d8abc9c50e948a358b25b75f92208d8a"
+    "docs/s1/S1_V02_RETRIEVAL_RERANKING_RUNBOOK.md": "73a3e7b287eed182f578702b081d46c58dfc86c59c60a895a61c5251e15db40d"
   },
   "safeguards": [
     "Does not overwrite S0/S1v0.1/corpus/index/frozen contracts",

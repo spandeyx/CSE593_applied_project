@@ -33,7 +33,7 @@ rsync -avR ./src/inference/s0_cli_v0_1.py \
   ./docs/s0/S0_PERSONA_POLICY_REVIEW_v0_1.md \
   ./docs/s0/S0_IMPLEMENTATION_README_v0_1.md \
   ./tests/test_s0_cli_v0_1.py \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 Once Git is configured, use `git commit`, `git push` on Mac, and `git pull --ff-only` on SOL. Inspect `git status` first and **never force push or overwrite already tracked files**.
@@ -43,10 +43,10 @@ Once Git is configured, use `git commit`, `git push` on Mac, and `git pull --ff-
 On SOL login node, request a GPU allocation using your established SLURM request. Only run model inference on allocated GPU compute nodes, never on login nodes.
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 
 "$PYTHON" src/inference/s0_cli_v0_1.py preflight --repo-root .
 "$PYTHON" -m unittest discover -s tests -p 'test_s0_cli_v0_1.py' -v

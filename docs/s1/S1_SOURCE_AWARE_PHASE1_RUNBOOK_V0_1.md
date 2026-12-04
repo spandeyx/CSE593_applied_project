@@ -69,15 +69,15 @@ rsync -avR \
   ./docs/s1/S1_SOURCE_AWARE_PHASE1_RUNBOOK_V0_1.md \
   ./docs/s1/S1_SOURCE_AWARE_PHASE1_SIGNOFF_TEMPLATE_V0_1.md \
   ./docs/s1/S1_SOURCE_AWARE_PHASE1_INSTALL_MANIFEST_V0_1.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## Run the real 3,566-passage index checks on SOL (CPU, **no GPU**) 
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 
@@ -136,11 +136,11 @@ srun --pty bash
 On the compute node:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 
 "$PYTHON" src/inference/s1_source_aware_chat_v0_1.py chat \
   --repo-root . --max-turns 2
@@ -158,8 +158,8 @@ This is an integration test, not evidence of generalization accuracy. A comparin
 On SOL login node:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 TRACE=$(ls -t results/s1/source_aware_phase1_v0_1/sessions/*.jsonl | head -n 1)
 echo "$TRACE"
 "$PYTHON" src/evaluation/s1_source_aware_phase1_audit_v0_1.py audit-trace \

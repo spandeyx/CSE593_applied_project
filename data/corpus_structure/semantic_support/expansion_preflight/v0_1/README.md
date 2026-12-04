@@ -26,7 +26,7 @@ python3 data/corpus_structure/semantic_support/expansion_preflight/v0_1/audit_fo
 
 ### SOL audit
 
-Transfer only this new `expansion_preflight/v0_1/` directory from the Mac, preserving relative path with `rsync -avR`, then on SOL from `/scratch/spande96/VideoAvatar` run the same script with the available Python environment. Compare the printed per-contract statuses; do not copy fake attestations or rerun freeze just to satisfy the audit.
+Transfer only this new `expansion_preflight/v0_1/` directory from the Mac, preserving relative path with `rsync -avR`, then on SOL from `/scratch/ASURITE/VideoAvatar` run the same script with the available Python environment. Compare the printed per-contract statuses; do not copy fake attestations or rerun freeze just to satisfy the audit.
 
 The script is intentionally non-destructive and reports missing evidence rather than claiming a freeze occurred. It does not replace the existing v0.3 contract validators or freeze finalizers.
 

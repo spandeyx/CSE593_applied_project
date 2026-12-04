@@ -30,8 +30,8 @@ Seven local tests use synthetic inference/score fixtures and actual original dev
 ## 2. Mac — transfer only runtime files
 
 ```bash
-REMOTE=spande96@sol.asu.edu
-DEST=/scratch/spande96/VideoAvatar/s2_v1_adapter_recovery_v1_0
+REMOTE=ASURITE@sol.asu.edu
+DEST=/scratch/ASURITE/VideoAvatar/s2_v1_adapter_recovery_v1_0
 ssh "$REMOTE" "mkdir '$DEST'" && \
 scp "$REC"/runtime/*.py "$REC"/runtime/recovery_spec.json "$REMOTE:$DEST/" && \
 ssh "$REMOTE" "cd '$DEST' && sha256sum -c -" < "$REC/runtime/SHA256SUMS.txt"
@@ -42,7 +42,7 @@ No zip, scoring keys, duplicate datasets or adapter weights transferred. Destina
 ## 3. SOL — GPU preflight and precision run
 
 ```bash
-ssh spande96@sol.asu.edu
+ssh ASURITE@sol.asu.edu
 salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 02:00:00
 srun --cpu-bind=none --pty bash
 ```
@@ -50,10 +50,10 @@ srun --cpu-bind=none --pty bash
 In allocated shell:
 
 ```bash
-cd /scratch/spande96/VideoAvatar/s2_v1_adapter_recovery_v1_0
-ORIG=/scratch/spande96/VideoAvatar/s2_v1_intermediate_execution_v1_0
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+cd /scratch/ASURITE/VideoAvatar/s2_v1_adapter_recovery_v1_0
+ORIG=/scratch/ASURITE/VideoAvatar/s2_v1_intermediate_execution_v1_0
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 nvidia-smi
 "$PYTHON" recovery_inference.py preflight \
@@ -82,7 +82,7 @@ In a new Mac terminal, set PROJECT, ORIG, REC as in Step 1. Results live under t
 ```bash
 RESULTS="$PROJECT/results/s2/recovery_v1_0"
 mkdir -p "$RESULTS"
-test ! -e "$RESULTS/precision_v1_0" && scp -r spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/s2_v1_adapter_recovery_v1_0/runs/precision_v1_0 "$RESULTS/"
+test ! -e "$RESULTS/precision_v1_0" && scp -r ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/s2_v1_adapter_recovery_v1_0/runs/precision_v1_0 "$RESULTS/"
 RUN="$RESULTS/precision_v1_0"
 python3 "$REC/runtime/recovery_score.py" packet --original "$ORIG" --run "$RUN" --out "$RESULTS/precision_review.zip"
 ```
@@ -115,7 +115,7 @@ Type `APPROVE RECOVERY AUDIT` only if you accept the audit. Expected `PRECISION_
 Mac:
 
 ```bash
-scp "$RESULTS/precision_final/selection.json" spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/s2_v1_adapter_recovery_v1_0/precision_selection.json
+scp "$RESULTS/precision_final/selection.json" ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/s2_v1_adapter_recovery_v1_0/precision_selection.json
 ```
 
 Use a fresh GPU allocation as in Step 3, then reinitialize the same variables and run:

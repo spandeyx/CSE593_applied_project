@@ -9,7 +9,7 @@
   "expected_total_expanded_passage_count": 3566,
   "offline_test_result": "7 tests passed with synthetic fixtures; real SOL build/index/chat not yet run",
   "files": {
-    "docs/s1/S1_CRITO_CANONICAL_EXPANSION_RUNBOOK_V0_1.md": "4d5eacff4e6e7db808bb82b744220ee7de5e1a931ea9382f9543e1e6feda140d",
+    "docs/s1/S1_CRITO_CANONICAL_EXPANSION_RUNBOOK_V0_1.md": "a17e25e2a018900e5b7d6db83c6d02d3895bef25f970d4f4f5342d6f01378edc",
     "src/corpus_structure/s1_crito_canonical_expansion_v0_1.py": "fdb758887941a417463ba0078bc446444f78beb9445b67a2aeb8e1c1b846f43d",
     "src/evaluation/s1_crito_expansion_audit_v0_1.py": "2c8a8775ed6e5cb06086be5da870a07ce68b2f61a15c2d37c578ea22adc666b2",
     "src/inference/s1_expanded_bm25_crito_chat_v0_1.py": "511ffb72d4144a1d3019bfa7bf78e10a50b83ecaaebb8c9735db90d1c4006df5",

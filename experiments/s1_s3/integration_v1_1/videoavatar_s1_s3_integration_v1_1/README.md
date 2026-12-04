@@ -32,4 +32,4 @@ cd experiments/s1_s3/integration_v1_1/videoavatar_s1_s3_integration_v1_1 && ../.
 
 ## On Sol
 
-Copied next to the comparison package as `/scratch/spande96/VideoAvatar/videoavatar_s1_s3_integration_v1_1/`. The comparison pins `runtime/integration_v1_1.py` by SHA-256 and passes `--integration-v11-dir` (see its `jobs/comparison_paths.sh`).
+Copied next to the comparison package as `/scratch/ASURITE/VideoAvatar/videoavatar_s1_s3_integration_v1_1/`. The comparison pins `runtime/integration_v1_1.py` by SHA-256 and passes `--integration-v11-dir` (see its `jobs/comparison_paths.sh`).

@@ -18,7 +18,7 @@ rsync -avR \
   ./docs/s2/S2_LEGACY_SOURCE_PREFLIGHT_RUNBOOK_V0_1.md \
   ./docs/s2/S2_LEGACY_REVIEW_PACKAGE_MANIFEST.json \
   ./docs/archive/persona_sft_v0.1/persona_sft_source_plan_v0.1.csv \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The source plan is transferred only to its existing archived path. Do not run `build_persona_evidence_bank.py` at this stage. If the source-plan transfer is redundant, `rsync` will leave unchanged bytes unchanged.
@@ -26,8 +26,8 @@ The source plan is transferred only to its existing archived path. Do not run `b
 ## 2. SOL: CPU-only test + first read-only source preflight
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 
 "$PYTHON" -m unittest discover -s tests \
   -p 'test_s2_legacy_source_preflight_v0_1.py' -v || exit 1
@@ -42,7 +42,7 @@ Script prints `PREFLIGHT_COMPLETE_NOT_TRAINING_APPROVAL` if structurally unobstr
 ## 3. Mac: download inspection report
 
 ```bash
-scp spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s2/readiness_v0_1/s2_legacy_source_preflight_v0_1.json "$HOME/Downloads/"
+scp ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s2/readiness_v0_1/s2_legacy_source_preflight_v0_1.json "$HOME/Downloads/"
 ```
 
 Share the JSON for review. From it, decide which source-parsing modes need revision and prepare a new, non-overwriting evidence candidate builder; **do not automatically treat extracted candidates as approved SFT training rows**.

@@ -26,14 +26,14 @@ rsync -avR \
   ./tests/test_s2_readiness_inventory_v0_1.py \
   ./docs/s2/S2_KICKOFF_RUNBOOK_V0_1.md \
   ./docs/s2/S2_EXPERIMENT_CONTRACT_DRAFT_V0_1.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ### On SOL login node: inventory, no GPU allocation
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" -m unittest discover -s tests -p 'test_s2_readiness_inventory_v0_1.py' -v || exit 1
 "$PYTHON" src/evaluation/s2_readiness_inventory_v0_1.py \
   --repo-root . \

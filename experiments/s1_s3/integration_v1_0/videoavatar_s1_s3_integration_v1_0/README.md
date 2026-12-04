@@ -49,8 +49,8 @@ The local tests exercise fixture source data and mock generations; they do not e
 ## 2. Mac: transfer only runtime files
 
 ```bash
-REMOTE=spande96@sol.asu.edu
-DEST=/scratch/spande96/VideoAvatar/videoavatar_s1_s3_integration_v1_0
+REMOTE=ASURITE@sol.asu.edu
+DEST=/scratch/ASURITE/VideoAvatar/videoavatar_s1_s3_integration_v1_0
 ssh "$REMOTE" "mkdir '$DEST'" && \
 scp "$INT"/runtime/*.py "$INT"/runtime/*.json "$REMOTE:$DEST/" && \
 ssh "$REMOTE" "cd '$DEST' && sha256sum -c -" < "$INT/runtime/SHA256SUMS.txt"
@@ -61,11 +61,11 @@ Five runtime files only. If Duo interrupts the transfer, resume the remaining co
 ## 3. SOL: CPU preflight (no GPU required)
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 REPO="$PWD"
 INT="$REPO/videoavatar_s1_s3_integration_v1_0"
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 "$PYTHON" "$INT/integration_runtime.py" preflight --repo-root "$REPO" --cache-dir "$CACHE"
 ```
@@ -84,11 +84,11 @@ srun --cpu-bind=none --pty bash
 Reinitialize paths inside the compute shell if necessary:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 REPO="$PWD"
 INT="$REPO/videoavatar_s1_s3_integration_v1_0"
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 OUT="$REPO/results/s1_s3/integration_v1_0/live_v1_0"
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 nvidia-smi
@@ -121,7 +121,7 @@ PROJECT="$HOME/PycharmProjects/VideoAvatar"
 RESULTS="$PROJECT/results/s1_s3/integration_v1_0"
 mkdir -p "$RESULTS"
 test ! -e "$RESULTS/live_v1_0" && \
-scp -r spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1_s3/integration_v1_0/live_v1_0 "$RESULTS/"
+scp -r ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1_s3/integration_v1_0/live_v1_0 "$RESULTS/"
 cd "$RESULTS"
 test ! -e s1_s3_live_diagnostics_v1_0.zip && zip -r s1_s3_live_diagnostics_v1_0.zip live_v1_0
 unzip -t s1_s3_live_diagnostics_v1_0.zip

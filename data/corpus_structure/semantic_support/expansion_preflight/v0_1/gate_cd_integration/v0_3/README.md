@@ -51,7 +51,7 @@ BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_int
 rsync -avR \
   "./$BASE/v0_3/source_model_bridge_v0_3.py" \
   "./$BASE/v0_3/consolidate_gate_cd_evidence_v0_3.py" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The original v0.2 script and development traces remain in their existing paths.
@@ -60,11 +60,11 @@ No model weights, corpus, or contract JSONs need transferring again.
 ## 3. On SOL login node — prompt-only preflight
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" "$BASE/v0_3/source_model_bridge_v0_3.py" prompt-selftest
 ```
 
@@ -89,11 +89,11 @@ Use an existing granted GPU allocation or request one via your normal Sol Slurm
 procedure. Confirm `nvidia-smi` reports an allocated GPU before model loading.
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 mkdir -p "$BASE/v0_3/development_runs"
 
 "$PYTHON" "$BASE/v0_3/source_model_bridge_v0_3.py" model-run \
@@ -119,9 +119,9 @@ alter the output or relax the strict validator.
 Only after the fresh run creates its trace, run on **SOL**:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 mkdir -p "$BASE/v0_3/reports"
 "$PYTHON" "$BASE/v0_3/consolidate_gate_cd_evidence_v0_3.py" \
   --repo-root . \

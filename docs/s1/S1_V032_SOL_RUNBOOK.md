@@ -21,7 +21,7 @@ rsync -avR \
   ./docs/s1/S1_V032_FAILURE_FINDINGS.md \
   ./docs/s1/S1_V032_SOL_RUNBOOK.md \
   ./docs/s1/S1_V032_MANIFEST.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 `rsync -avR` retains the repository-relative layout. If an SSH/Duo prompt appears, complete authentication.
@@ -29,9 +29,9 @@ rsync -avR \
 ## B. CPU tests and preflight on SOL login node
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 
@@ -54,9 +54,9 @@ salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 00:45:00
 If allocation leaves you on the login node, run one `srun --cpu-bind=none --pty bash`. If your prompt already shows a compute host with an A100 accessible from `nvidia-smi`, do not nest another `srun`. Use `hostname`, `echo "$SLURM_JOB_ID"`, and `nvidia-smi` to confirm.
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 "$PYTHON" -u src/inference/s1_source_aware_chat_v0_3_2.py \
@@ -80,9 +80,9 @@ Do not erase an unsuccessful run. Every generation attempt and its risk flags re
 Return to the SOL repo root, preferably on the login node:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 BASE=results/s1/source_aware_phase1_v0_3_2
@@ -122,7 +122,7 @@ PY
 On **Mac local terminal**:
 
 ```bash
-scp spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/source_aware_phase1_v0_3_2/s1_v032_live_evidence.zip "$HOME/Downloads/"
+scp ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/source_aware_phase1_v0_3_2/s1_v032_live_evidence.zip "$HOME/Downloads/"
 ```
 
 Upload that ZIP. The historical v0.3.1 failure record is not overwritten or modified.

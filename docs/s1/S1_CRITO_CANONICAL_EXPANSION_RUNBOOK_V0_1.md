@@ -47,7 +47,7 @@ rsync -avR \
   ./tests/test_s1_crito_canonical_expansion_v0_1.py \
   ./docs/s1/S1_CRITO_CANONICAL_EXPANSION_RUNBOOK_V0_1.md \
   ./docs/s1/S1_CRITO_CANONICAL_EXPANSION_INSTALL_MANIFEST_V0_1.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 No *Crito* source file is transferred or overwritten: the original normalized Gutenberg file is already present and SHA-verified on SOL. The alternate MIT version remains in its independent staging directory.
@@ -55,9 +55,9 @@ No *Crito* source file is transferred or overwritten: the original normalized Gu
 ## C. SOL login node — preflight, build, verify and targeted BM25 retrieval
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_crito_canonical_expansion_v0_1.py' -v
@@ -107,10 +107,10 @@ srun --pty bash
 On the GPU compute node (`srun --pty bash` once):
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 nvidia-smi
 "$PYTHON" src/inference/s1_expanded_bm25_crito_chat_v0_1.py \
   chat --repo-root . --max-turns 2
@@ -126,8 +126,8 @@ A given question may retrieve passages from several works. The auditor checks th
 ## E. Audit the real transcript on SOL login node
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 TRACE=$(ls -t results/s1/crito_expansion_v0_1/sessions/*.jsonl | head -n 1)
 test -n "$TRACE" && test -s "$TRACE" || { echo 'ERROR: transcript not found'; exit 1; }
 echo "$TRACE"

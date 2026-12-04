@@ -33,10 +33,10 @@ BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1
 V03="$BASE/gate_cd_integration/v0_3"
 mkdir -p "$V03/reports" "$V03/development_runs"
 rsync -av \
-  "spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/$V03/reports/gate_cd_evidence_v03_001.json" \
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/$V03/reports/gate_cd_evidence_v03_001.json" \
   "$V03/reports/"
 rsync -av \
-  "spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/$V03/development_runs/courage_p00082_qwen_v03_001.json" \
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/$V03/development_runs/courage_p00082_qwen_v03_001.json" \
   "$V03/development_runs/"
 ```
 

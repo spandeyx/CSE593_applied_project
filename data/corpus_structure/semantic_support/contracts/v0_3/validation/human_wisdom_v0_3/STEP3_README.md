@@ -38,7 +38,7 @@ rsync -avR \
   ./data/corpus_structure/semantic_support/contracts/v0_3/themes/the_nature_of_human_wisdom/p1a_v0_5_3_theme_facet_contract_the_nature_of_human_wisdom_v0_3.json \
   ./data/corpus_structure/semantic_support/contracts/v0_3/themes/the_nature_of_human_wisdom/p1a_v0_5_3_theme_facet_contract_the_nature_of_human_wisdom_v0_3.sha256 \
   ./data/corpus_structure/semantic_support/contracts/v0_3/themes/the_nature_of_human_wisdom/the_nature_of_human_wisdom_manual_facet_calibration_v0_1_reviewed.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 Do **not** transfer the old policy or rhetoric contracts again; those are already frozen locally and on SOL.
@@ -46,8 +46,8 @@ Do **not** transfer the old policy or rhetoric contracts again; those are alread
 On SOL:
 
 ```bash
-cd /scratch/spande96/VideoAvatar
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python \
+cd /scratch/ASURITE/VideoAvatar
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python \
   data/corpus_structure/semantic_support/contracts/v0_3/validation/validate_human_wisdom_v0_3.py \
   --tag sol
 ```
@@ -56,7 +56,7 @@ cd /scratch/spande96/VideoAvatar
 
 ```bash
 rsync -av \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/data/corpus_structure/semantic_support/contracts/v0_3/validation/human_wisdom_v0_3/results_sol.json \
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/data/corpus_structure/semantic_support/contracts/v0_3/validation/human_wisdom_v0_3/results_sol.json \
   data/corpus_structure/semantic_support/contracts/v0_3/validation/human_wisdom_v0_3/
 ```
 

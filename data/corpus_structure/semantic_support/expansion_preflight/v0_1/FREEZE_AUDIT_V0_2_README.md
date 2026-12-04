@@ -19,7 +19,7 @@ BASE=data/corpus_structure/semantic_support/expansion_preflight/v0_1
 python3 "$BASE/audit_four_contract_freeze_evidence_v0_2.py" --repo-root .
 ```
 
-Run independently on SOL from `/scratch/spande96/VideoAvatar` using the same relative path and `--repo-root .`. Transfer the new script via `rsync -avR` from the Mac project root. No ZIP installation is required on SOL.
+Run independently on SOL from `/scratch/ASURITE/VideoAvatar` using the same relative path and `--repo-root .`. Transfer the new script via `rsync -avR` from the Mac project root. No ZIP installation is required on SOL.
 
 ## Results
 

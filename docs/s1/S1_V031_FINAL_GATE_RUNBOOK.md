@@ -27,15 +27,15 @@ rsync -avR \
   ./docs/s1/S1_V03_FAILURE_FORENSIC_FINDINGS_AND_V031_DECISION.md \
   ./docs/s1/S1_V031_FINAL_GATE_RUNBOOK.md \
   ./docs/s1/S1_V031_FINAL_GATE_MANIFEST.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## SOL login node: CPU-only tests/preflight
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_final_gate_v0_3_1.py' -v || exit 1
@@ -53,12 +53,12 @@ salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 00:45:00
 srun --pty bash
 ```
 
-Once your prompt is `spande96@sg...`, you are on a compute node: **do not run `srun` again**. If your shell is already on a compute node with an active GPU allocation, skip both allocation steps.
+Once your prompt is `ASURITE@sg...`, you are on a compute node: **do not run `srun` again**. If your shell is already on a compute node with an active GPU allocation, skip both allocation steps.
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 unset HF_HUB_CACHE
 nvidia-smi
@@ -75,8 +75,8 @@ The new session is written only to `results/s1/source_aware_phase1_v0_3_1/sessio
 ## Audit on SOL after chat
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 BASE=results/s1/source_aware_phase1_v0_3_1
 TRACE=$(ls -t "$BASE"/sessions/s1_source_aware_session_*.jsonl 2>/dev/null | head -n 1)
 test -s "$TRACE" || exit 1

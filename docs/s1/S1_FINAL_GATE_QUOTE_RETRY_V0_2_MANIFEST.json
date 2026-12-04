@@ -23,7 +23,7 @@
     "src/evaluation/s1_final_gate_audit_v0_2.py": "21c44addadd68c8ffdec867f29247a74f764e9fc15e83384baef92ec9f151eef",
     "tests/test_s1_final_gate_quote_retry_v0_2.py": "906a1a94c872a8b87ca21b8ebb690c2ffdf9217979952530470ea29ad90d10e9",
     "tests/test_s1_final_gate_mock_chat_v0_2.py": "1da0dcf756544abf6a1bfcbc7310ec9906b34f2d86526b0dc7299eda2b1d36a4",
-    "docs/s1/S1_FINAL_GATE_QUOTE_RETRY_V0_2_RUNBOOK.md": "a68bf8c19c59481ccf969180ef8af90398f4dfafbd490b8d7b2d6df63b1c5de7"
+    "docs/s1/S1_FINAL_GATE_QUOTE_RETRY_V0_2_RUNBOOK.md": "e21fd0c8e2a082e4c942da54a3ad53a28bc18c8e81c311553dd6ac8b9fa38abf"
   },
   "regression_tests": {
     "unit_cases": 6,

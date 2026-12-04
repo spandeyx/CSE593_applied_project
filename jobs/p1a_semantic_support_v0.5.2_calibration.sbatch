@@ -15,7 +15,7 @@ set -euo pipefail
 cd /scratch/$USER/VideoAvatar
 mkdir -p logs data/corpus_structure/semantic_support results/corpus_structure
 
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/$USER/.conda/envs/avatar-dapt-v01/bin/python
 export HF_HOME=/scratch/$USER/hf_cache
 export TOKENIZERS_PARALLELISM=false
 

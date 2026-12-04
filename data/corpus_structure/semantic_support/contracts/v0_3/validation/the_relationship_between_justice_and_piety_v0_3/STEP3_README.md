@@ -55,7 +55,7 @@ rsync -avR \
   "./$BASE/themes/the_relationship_between_justice_and_piety/p1a_v0_5_3_theme_facet_contract_the_relationship_between_justice_and_piety_v0_3.json" \
   "./$BASE/themes/the_relationship_between_justice_and_piety/p1a_v0_5_3_theme_facet_contract_the_relationship_between_justice_and_piety_v0_3.sha256" \
   "./$BASE/themes/the_relationship_between_justice_and_piety/the_relationship_between_justice_and_piety_manual_facet_calibration_v0_1.md" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 This leaves the existing frozen global policy, Rhetoric, Wisdom, and Epistemic contracts untouched on SOL.
@@ -63,9 +63,9 @@ This leaves the existing frozen global policy, Rhetoric, Wisdom, and Epistemic c
 ## Run on SOL
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python \
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python \
   "$BASE/validation/validate_the_relationship_between_justice_and_piety_v0_3.py" --tag sol
 ```
 
@@ -74,7 +74,7 @@ BASE=data/corpus_structure/semantic_support/contracts/v0_3
 ```bash
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
 rsync -av \
-  "spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/$BASE/validation/the_relationship_between_justice_and_piety_v0_3/results_sol.json" \
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/$BASE/validation/the_relationship_between_justice_and_piety_v0_3/results_sol.json" \
   "$BASE/validation/the_relationship_between_justice_and_piety_v0_3/"
 python3 "$BASE/validation/validate_the_relationship_between_justice_and_piety_v0_3.py" \
   --tag local --compare "$BASE/validation/the_relationship_between_justice_and_piety_v0_3/results_sol.json"

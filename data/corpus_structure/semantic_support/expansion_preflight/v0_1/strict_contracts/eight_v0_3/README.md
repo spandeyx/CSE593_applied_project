@@ -60,7 +60,7 @@ Share the resulting **root-key, facet-key and policy-key** lines. This step is i
 3. Execute the **same** completed validator on the Mac and SOL with identical inputs and compare full SHA-256 maps, validator hash, named checks, test counts, failures, and definitions. A report named `sol` by itself does not prove physical SOL execution.
 4. Only after both actual runs PASS and reports match, prepare **eight separate** human freeze signoffs and scoped evidence snapshots, then freeze without touching the existing four contracts.
 
-**Do not yet transfer this stage to SOL.** These previews are not schema-certified. Keeping them on Mac avoids clutter in `/scratch/spande96/VideoAvatar`.
+**Do not yet transfer this stage to SOL.** These previews are not schema-certified. Keeping them on Mac avoids clutter in `/scratch/ASURITE/VideoAvatar`.
 
 ## Scope
 

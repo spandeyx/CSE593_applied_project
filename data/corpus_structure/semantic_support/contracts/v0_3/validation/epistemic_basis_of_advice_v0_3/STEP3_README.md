@@ -62,7 +62,7 @@ rsync -avR \
   "./$BASE/themes/epistemic_basis_of_advice/p1a_v0_5_3_theme_facet_contract_epistemic_basis_of_advice_v0_3.json" \
   "./$BASE/themes/epistemic_basis_of_advice/p1a_v0_5_3_theme_facet_contract_epistemic_basis_of_advice_v0_3.sha256" \
   "./$BASE/themes/epistemic_basis_of_advice/epistemic_basis_of_advice_manual_facet_calibration_v0_1.md" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 No existing global-policy, Rhetoric, or Wisdom files are transferred or modified.
@@ -71,9 +71,9 @@ The source JSONL files already exist in SOL's canonical source directory.
 ## SOL validation
 
 ```bash
-cd /scratch/spande96/VideoAvatar
+cd /scratch/ASURITE/VideoAvatar
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python \
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python \
   "$BASE/validation/validate_epistemic_basis_of_advice_v0_3.py" --tag sol
 ```
 
@@ -84,7 +84,7 @@ This creates `results_sol.json` and `report_sol.md` under the same validation fo
 ```bash
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
 rsync -av \
-  "spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/$BASE/validation/epistemic_basis_of_advice_v0_3/results_sol.json" \
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/$BASE/validation/epistemic_basis_of_advice_v0_3/results_sol.json" \
   "$BASE/validation/epistemic_basis_of_advice_v0_3/"
 python3 "$BASE/validation/validate_epistemic_basis_of_advice_v0_3.py" \
   --tag local \

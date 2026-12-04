@@ -38,7 +38,7 @@ rsync -avR \
   "./$BASE/validation/finalize_epistemic_basis_of_advice_freeze_v0_3.py" \
   "./$BASE/themes/epistemic_basis_of_advice/epistemic_basis_of_advice_theme_contract_freeze_signoff_v0_3.md" \
   "./$BASE/validation/epistemic_basis_of_advice_v0_3/results_local.json" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The Step 3 validator, contract, worksheet and SOL result should already be in SOL from Step 3. If the finalizer indicates a missing input, resolve that particular missing prerequisite before freezing.
@@ -46,11 +46,11 @@ The Step 3 validator, contract, worksheet and SOL result should already be in SO
 ## 5. Verify and freeze on SOL
 
 ```bash
-cd /scratch/spande96/VideoAvatar
+cd /scratch/ASURITE/VideoAvatar
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_epistemic_basis_of_advice_freeze_v0_3.py"
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_epistemic_basis_of_advice_freeze_v0_3.py"
 # Only after VERIFIED:
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_epistemic_basis_of_advice_freeze_v0_3.py" --freeze
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_epistemic_basis_of_advice_freeze_v0_3.py" --freeze
 ```
 
 ## Results and limitations

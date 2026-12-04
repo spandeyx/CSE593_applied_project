@@ -27,14 +27,14 @@ rsync -avR \
   ./src/evaluation/s1_crito_expansion_contract_audit_v0_1.py \
   ./tests/test_s1_crito_expansion_contract_audit_v0_1.py \
   ./docs/s1/CRITO_CANONICAL_EXPANSION_RECONCILIATION_RUNBOOK_V0_1.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## SOL read-only audit
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_crito_expansion_contract_audit_v0_1.py' -v
 "$PYTHON" src/evaluation/s1_crito_expansion_contract_audit_v0_1.py \
   --repo-root . \
@@ -46,7 +46,7 @@ The report will explicitly fail closed if either baseline SHA-256 differs, a req
 ## Get exact repository contract bundle onto the Mac
 
 ```bash
-scp spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/crito_expansion_contract_v0_1/s1_crito_exact_repo_contract_review_v0_1.zip "$HOME/Downloads/"
+scp ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/crito_expansion_contract_v0_1/s1_crito_exact_repo_contract_review_v0_1.zip "$HOME/Downloads/"
 ```
 
 Upload this ZIP for exact implementation of canonical passages and a separately versioned BM25 index. No DAPT/P1A training or reannotation is involved. Original canonical hashes and experimental comparisons remain valid for the original corpus.

@@ -30,16 +30,16 @@ Run from the Mac project root **after successful Mac freeze**:
 
 ```bash
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-rsync -avR   "./$BASE/themes/the_nature_of_human_wisdom/wisdom_theme_contract_freeze_signoff_v0_3.md"   "./$BASE/validation/finalize_human_wisdom_freeze_v0_3.py"   "./$BASE/validation/human_wisdom_v0_3/results_local.json"   spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+rsync -avR   "./$BASE/themes/the_nature_of_human_wisdom/wisdom_theme_contract_freeze_signoff_v0_3.md"   "./$BASE/validation/finalize_human_wisdom_freeze_v0_3.py"   "./$BASE/validation/human_wisdom_v0_3/results_local.json"   ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 On SOL (the previously generated `results_sol.json` must still be present):
 
 ```bash
-cd /scratch/spande96/VideoAvatar
+cd /scratch/ASURITE/VideoAvatar
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_human_wisdom_freeze_v0_3.py"
-/home/spande96/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_human_wisdom_freeze_v0_3.py" --freeze
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_human_wisdom_freeze_v0_3.py"
+/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python "$BASE/validation/finalize_human_wisdom_freeze_v0_3.py" --freeze
 ```
 
 Run Step 4 only once per machine. On subsequent audits, confirm the pinned SHA-256 and consult preserved `freeze_evidence_v0_3`. For any substantive change, create a new version and hash rather than editing v0.3.

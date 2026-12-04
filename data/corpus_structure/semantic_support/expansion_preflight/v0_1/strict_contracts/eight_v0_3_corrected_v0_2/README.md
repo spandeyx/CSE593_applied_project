@@ -53,7 +53,7 @@ rsync -avR \
   "./$STAGE/candidate_manifest_v0_2.json" \
   "./$STAGE/candidate_json/" \
   "./$FACETS/eight_theme_facet_owner_decisions_v0_1.md" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The original v0.4/v0.5 source files and frozen policy/contracts must already exist on SOL with their pinned hashes. `--portable` still verifies all of them, the strict exemplar, all eight generated candidate JSONs, and the actual transferred signed worksheet bytes; it skips only the earlier draft/spec files not needed on SOL.
@@ -61,9 +61,9 @@ The original v0.4/v0.5 source files and frozen policy/contracts must already exi
 Run on SOL:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 STAGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/strict_contracts/eight_v0_3_corrected_v0_2
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" "$STAGE/validation/build_and_validate_eight_v0_2.py" validate --repo-root . --portable --tag sol --write-report
 ```
 
@@ -73,7 +73,7 @@ Return to your Mac terminal and fetch **only** SOL's JSON report:
 cd "$HOME/PycharmProjects/VideoAvatar" || exit 1
 STAGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/strict_contracts/eight_v0_3_corrected_v0_2
 rsync -av \
-  "spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/$STAGE/reports/results_sol.json" \
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/$STAGE/reports/results_sol.json" \
   "$STAGE/reports/"
 python3 "$STAGE/validation/build_and_validate_eight_v0_2.py" compare --repo-root . --other-report "$STAGE/reports/results_sol.json"
 ```

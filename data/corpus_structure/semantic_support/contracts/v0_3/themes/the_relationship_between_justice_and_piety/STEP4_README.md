@@ -66,7 +66,7 @@ rsync -avR \
   "./$BASE/validation/finalize_the_relationship_between_justice_and_piety_freeze_v0_3.py" \
   "./$BASE/themes/the_relationship_between_justice_and_piety/the_relationship_between_justice_and_piety_theme_contract_freeze_signoff_v0_3.md" \
   "./$BASE/validation/the_relationship_between_justice_and_piety_v0_3/results_local.json" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The frozen policy, previously frozen theme contracts, candidate JSON, worksheet and source snapshots were already sent for Step 3; this transfer does not overwrite them.
@@ -74,9 +74,9 @@ The frozen policy, previously frozen theme contracts, candidate JSON, worksheet 
 On SOL:
 
 ```bash
-cd /scratch/spande96/VideoAvatar
+cd /scratch/ASURITE/VideoAvatar
 BASE=data/corpus_structure/semantic_support/contracts/v0_3
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" "$BASE/validation/finalize_the_relationship_between_justice_and_piety_freeze_v0_3.py"
 # Only after VERIFIED: Ready to freeze
 "$PYTHON" "$BASE/validation/finalize_the_relationship_between_justice_and_piety_freeze_v0_3.py" --freeze

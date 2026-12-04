@@ -39,16 +39,16 @@ rsync -avR \
   ./tests/test_s0_cli_v0_2.py \
   ./docs/s0/S0_V02_IMPLEMENTATION_AND_REVIEW.md \
   ./docs/research/VIDEOAVATAR_SOCRATIC_RESEARCH_DECISIONS_v0_1.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 On the **allocated GPU compute node** (not `sol-login02`):
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/inference/s0_cli_v0_2.py preflight --repo-root .
 nvidia-smi
 "$PYTHON" src/inference/s0_cli_v0_2.py chat --repo-root . --max-turns 4

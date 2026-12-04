@@ -24,11 +24,11 @@ The second uses the actual repository's `theme_mapping_batches_v0.1.jsonl` corpu
 
 ### Optional exact tokenizer test on SOL (only if pinned tokenizer is locally cached)
 
-Transfer only this bridge script to SOL after Mac tests pass; do not transfer an archive and do not overwrite frozen artifacts. On SOL from `/scratch/spande96/VideoAvatar`, run:
+Transfer only this bridge script to SOL after Mac tests pass; do not transfer an archive and do not overwrite frozen artifacts. On SOL from `/scratch/ASURITE/VideoAvatar`, run:
 
 ```bash
 BRIDGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_1/gate_cd_bridge_v0_1.py
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" "$BRIDGE" --repo-root . --real-corpus-smoke --require-pinned-tokenizer
 ```
 

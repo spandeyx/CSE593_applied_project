@@ -61,7 +61,7 @@ unzip -n "$HOME/Downloads/videoavatar_s1_phase1_original_bm25_comparison_v0_2_CO
 rsync -avR \
   src/evaluation/s1_hydrate_original_bm25_qrels_v0_2.py \
   results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/ \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 Make sure the ASU VPN is connected before SSH/rsync. If your local project is stored elsewhere, substitute only the first `cd` path; do not change the destination paths within the repository.
@@ -69,8 +69,8 @@ Make sure the ASU VPN is connected before SSH/rsync. If your local project is st
 On **SOL**:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/evaluation/s1_hydrate_original_bm25_qrels_v0_2.py \
   --repo-root . \
   --list-candidates

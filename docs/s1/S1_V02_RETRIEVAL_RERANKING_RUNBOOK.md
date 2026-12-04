@@ -47,9 +47,9 @@ python3 src/retrieval/s1_fetch_reranker_v0_2.py
 REV=233902d25c440f23af6f7d6e94d2946bac0bee0a
 SNAP="$HF_HOME/hub/models--cross-encoder--ms-marco-MiniLM-L6-v2/snapshots/$REV"
 test -s "$SNAP/model.safetensors" || exit 1
-ssh spande96@sol.asu.edu "mkdir -p /scratch/spande96/p1a_qwen_hf_cache/hub/models--cross-encoder--ms-marco-MiniLM-L6-v2/snapshots/$REV"
+ssh ASURITE@sol.asu.edu "mkdir -p /scratch/ASURITE/p1a_qwen_hf_cache/hub/models--cross-encoder--ms-marco-MiniLM-L6-v2/snapshots/$REV"
 rsync -avL --partial --progress "$SNAP/" \
-  "spande96@sol.asu.edu:/scratch/spande96/p1a_qwen_hf_cache/hub/models--cross-encoder--ms-marco-MiniLM-L6-v2/snapshots/$REV/"
+  "ASURITE@sol.asu.edu:/scratch/ASURITE/p1a_qwen_hf_cache/hub/models--cross-encoder--ms-marco-MiniLM-L6-v2/snapshots/$REV/"
 ```
 
 The script records model file SHA-256 hashes in terminal output; archive them with the experiment record. Pinning by git commit and transferring with `rsync -L` prevents accidental model drift or symlink-only transfers. All model files reside **outside Git**.
@@ -71,7 +71,7 @@ rsync -avR \
   ./data/evaluation/s1/s1_development_claim_audit_template_v0_2.csv \
   ./tests/test_s1_rerank_v0_2.py \
   ./docs/s1/S1_V02_RETRIEVAL_RERANKING_RUNBOOK.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## 5. SOL CPU-only retrieval smoke test
@@ -79,10 +79,10 @@ rsync -avR \
 On SOL login node, no GPU allocation required:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 
 "$PYTHON" src/inference/s1_cli_v0_2.py preflight --repo-root .
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_rerank_v0_2.py' -v
@@ -123,9 +123,9 @@ Use the **same two development questions** as the existing S1 v0.1 courage conve
 salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 00:45:00
 srun --pty bash
 # Inside allocated node:
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache HF_HUB_OFFLINE=1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/inference/s1_cli_v0_2.py chat --repo-root . --max-turns 2
 ```
 

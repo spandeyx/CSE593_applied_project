@@ -32,7 +32,7 @@ rsync -avR \
   ./tests/test_s2_build_evidence_candidates_v0_2.py \
   ./docs/s2/S2_EXACT_SPAN_CANDIDATES_V0_2_RUNBOOK.md \
   ./docs/s2/S2_EXACT_SPAN_CANDIDATES_V0_2_MANIFEST.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 **Do not** use `rsync` from SOL back to the Mac with those arguments. Complete SSH / Duo authentication as needed.
@@ -40,8 +40,8 @@ rsync -avR \
 ## SOL login node — CPU-only tests
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 
 "$PYTHON" -m unittest discover -s tests \
   -p 'test_s2_build_evidence_candidates_v0_2.py' -v || exit 1
@@ -61,8 +61,8 @@ Result location: `results/s2/evidence_candidates_v0_2/`
 ## SOL — Integrity spot-check (CPU only)
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" -m json.tool \
   results/s2/evidence_candidates_v0_2/s2_evidence_candidates_manifest_v0_2.json
 sha256sum results/s2/evidence_candidates_v0_2/*
@@ -76,11 +76,11 @@ On Mac:
 
 ```bash
 scp \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s2/evidence_candidates_v0_2/s2_evidence_candidates_manifest_v0_2.json \
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s2/evidence_candidates_v0_2/s2_evidence_candidates_manifest_v0_2.json \
   "$HOME/Downloads/"
 
 scp \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s2/evidence_candidates_v0_2/s2_structural_review_sample_v0_2.csv \
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s2/evidence_candidates_v0_2/s2_structural_review_sample_v0_2.csv \
   "$HOME/Downloads/"
 ```
 

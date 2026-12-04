@@ -41,5 +41,5 @@ unzip -n "$ZIP" -d "$PWD"
 cd "$HOME/PycharmProjects/VideoAvatar" || exit 1
 rsync -avR \
   ./results/s1/source_aware_phase1_v0_1/comparison_original_bm25_v0_1/review_v0_2/ \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```

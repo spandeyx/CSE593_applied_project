@@ -18,7 +18,7 @@
     "src/evaluation/s1_final_gate_audit_v0_3.py": "375873d6f5170ee24a52deb5d4b7fa9cdd48e4f00c111950adc982791c8970ae",
     "tests/test_s1_response_quality_v0_3.py": "abc12e432d25677ab4745e6f3eef60ff8fb42df32b3b6a0857ddafbb0bb50e69",
     "tests/test_s1_final_gate_mock_chat_v0_3.py": "336a71c4ceba9d6f375b15e8aa74fb3746cb4479bfdbbdbfa43e2f85066cd960",
-    "docs/s1/S1_RESPONSE_QUALITY_FINAL_GATE_V0_3_RUNBOOK.md": "a7267eda0d953e402d31acaaa0500aa8f73a3f8f98fee51046315ad7adacb42a"
+    "docs/s1/S1_RESPONSE_QUALITY_FINAL_GATE_V0_3_RUNBOOK.md": "14dff6c7eb3c476e6961b71e31ac381a5424cef617199683d3ce4a9c897575b0"
   },
   "warnings": [
     "Passing a surface risk screen is not proof of philosophical entailment.",

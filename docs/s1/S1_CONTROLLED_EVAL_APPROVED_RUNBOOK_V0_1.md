@@ -30,7 +30,7 @@ rsync -avR \
   ./data/evaluation/s1/s1_blind_qrels_approved_v0_1.csv \
   ./data/evaluation/s1/s1_blind_qrels_approval_v0_1.json \
   ./docs/s1/S1_CONTROLLED_EVAL_APPROVED_RUNBOOK_V0_1.md \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## 2. On SOL (CPU compute node is sufficient for MiniLM; no Qwen inference)
@@ -38,9 +38,9 @@ rsync -avR \
 Existing S1 v0.2 code and the MiniLM checkpoint are required. Check that your known reranker cache is available in the same environment used for the S1 v0.2 retrieval preflight.
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 
 "$PYTHON" src/evaluation/s1_controlled_eval_v0_1.py --repo-root . --preflight-only
@@ -56,9 +56,9 @@ srun --pty bash
 On the allocated node, reset the repository and environment exports if necessary:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
 mkdir -p results/s1/v0_2/controlled_dev_eval_approved_v0_1
 set -o pipefail
@@ -95,7 +95,7 @@ From Mac:
 ```bash
 mkdir -p "$HOME/Downloads/videoavatar_s1_eval"
 rsync -av \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/s1/v0_2/controlled_dev_eval_approved_v0_1/ \
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/s1/v0_2/controlled_dev_eval_approved_v0_1/ \
   "$HOME/Downloads/videoavatar_s1_eval/"
 ```
 

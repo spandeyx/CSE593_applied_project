@@ -36,15 +36,15 @@ On Mac (the v0.1 bridge, all eight candidates and the actual corpus are already 
 cd "$HOME/PycharmProjects/VideoAvatar" || exit 1
 STAGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2
 rsync -avR "./$STAGE/source_model_bridge_v0_2.py" \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 On SOL:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 STAGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" "$STAGE/source_model_bridge_v0_2.py" selftest
 
 # Actual canonical passage ID / exact-span / independent packet checks with pinned Qwen tokenizer:
@@ -71,9 +71,9 @@ This is explicitly `PROMPT_PREVIEW_ONLY` and should not be counted as a model-ge
 The following is **not** appropriate for SOL login nodes. Use an allocation granted by your SOL configuration/department, then from the repository root run:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 STAGE=data/corpus_structure/semantic_support/expansion_preflight/v0_1/gate_cd_integration/v0_2
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 mkdir -p "$STAGE/development_runs"
 "$PYTHON" "$STAGE/source_model_bridge_v0_2.py" model-run \
   --repo-root . --theme courage_as_multifaceted_quality \

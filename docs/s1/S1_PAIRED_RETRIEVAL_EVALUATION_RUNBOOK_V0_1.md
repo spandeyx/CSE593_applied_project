@@ -36,14 +36,14 @@ rsync -avR \
   ./results/s1/source_aware_phase1_v0_1/paired_evaluation_v0_1/ \
   ./docs/s1/S1_PAIRED_RETRIEVAL_EVALUATION_RUNBOOK_V0_1.md \
   ./docs/s1/S1_PAIRED_RETRIEVAL_EVAL_MANIFEST_V0_1.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## Integrity verification on SOL (CPU/login node, no inference)
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/evaluation/s1_paired_retrieval_comparison_v0_1.py \
   --repo-root . --verify-only
 ```

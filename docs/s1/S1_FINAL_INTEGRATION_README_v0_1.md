@@ -35,14 +35,14 @@ rsync -avR \
   ./docs/s1/S1_FINAL_INTEGRATION_README_v0_1.md \
   ./docs/s1/S1_FINAL_S1_FREEZE_SIGNOFF_TEMPLATE_v0_1.md \
   ./docs/s1/S1_FINAL_INTEGRATION_MANIFEST_v0_1.json \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 ## C. Check 1: Crito / Apology index and candidate coverage (SOL login node, CPU only)
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_final_integration_audit_v0_1.py' -v
 "$PYTHON" src/evaluation/s1_final_integration_audit_v0_1.py coverage \
   --repo-root . \
@@ -60,8 +60,8 @@ The report defaults to `results/s1/final_integration_v0_1/coverage_v0_1.json`; i
 On SOL **login node** (not a GPU node):
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/inference/s1_cli_v0_2.py chat --help
 "$PYTHON" src/inference/s1_cli_v0_1.py chat --help
 ```
@@ -71,7 +71,7 @@ PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
 If `chat --help` has no explicit expanded-only mode, collect **only three source files** (no model weights, no index):
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 zip -j "$HOME/s1_expanded_chat_mode_source_review_v0_1.zip" \
   src/inference/s1_cli_v0_2.py \
   src/retrieval/s1_bm25_reranker_v0_2.py \
@@ -81,7 +81,7 @@ zip -j "$HOME/s1_expanded_chat_mode_source_review_v0_1.zip" \
 Then in **Mac terminal**:
 
 ```bash
-scp spande96@sol.asu.edu:~/s1_expanded_chat_mode_source_review_v0_1.zip "$HOME/Downloads/"
+scp ASURITE@sol.asu.edu:~/s1_expanded_chat_mode_source_review_v0_1.zip "$HOME/Downloads/"
 ```
 
 Share `chat --help` and, only if no mode exists, this small ZIP. The correction, if needed, is narrowly scoped to selecting and logging the *already implemented* `pool_only` top four, **not** a new retriever or bridge. No claims about live results until the corrected CLI is actually run.
@@ -91,7 +91,7 @@ Share `chat --help` and, only if no mode exists, this small ZIP. The correction,
 Allocate one GPU node (example matching earlier project allocations):
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 salloc -p htc -q public -N 1 -n 1 -c 4 --mem=32G -G a100:1 -t 00:45:00
 srun --pty bash
 ```
@@ -99,10 +99,10 @@ srun --pty bash
 Inside GPU node:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 nvidia-smi
 ```
 
@@ -118,8 +118,8 @@ Save the original JSONL transcript intact. Do **not** treat terminal output alon
 Use the exact new session path printed by the verified chat implementation; replace the example below only with that actual path:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/evaluation/s1_final_integration_audit_v0_1.py audit-trace \
   --repo-root . \
   --trace-file 'results/s1/EXACT_GENERATED_SESSION_PATH.jsonl' \

@@ -81,8 +81,8 @@ The script displays exact input/selected hashes, disposition/category counts, an
 ## 4. Mac: transfer only runtime and approved release
 
 ```bash
-REMOTE=spande96@sol.asu.edu
-DEST=/scratch/spande96/VideoAvatar/s2_v1_ability_preservation_v1_0
+REMOTE=ASURITE@sol.asu.edu
+DEST=/scratch/ASURITE/VideoAvatar/s2_v1_ability_preservation_v1_0
 ssh "$REMOTE" "mkdir '$DEST'" && \
 scp "$AP"/runtime/*.py "$AP/runtime/ability_spec.json" "$REMOTE:$DEST/" && \
 scp -r "$RESULTS/release_v1_0" "$REMOTE:$DEST/" && \
@@ -96,10 +96,10 @@ No ZIPs, raw review files, private benchmark, new model download, or duplicate o
 ## 5. SOL: actual tokenizer preflight (no GPU required)
 
 ```bash
-cd /scratch/spande96/VideoAvatar/s2_v1_ability_preservation_v1_0
-ORIG=/scratch/spande96/VideoAvatar/s2_v1_intermediate_execution_v1_0
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+cd /scratch/ASURITE/VideoAvatar/s2_v1_ability_preservation_v1_0
+ORIG=/scratch/ASURITE/VideoAvatar/s2_v1_intermediate_execution_v1_0
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 "$PYTHON" ability_train.py preflight \
   --original-runtime "$ORIG" --train-dir "$ORIG/runs/train_v1_0" \
@@ -120,10 +120,10 @@ srun --cpu-bind=none --pty bash
 Inside the compute shell set the same environment and variables as Step 5 (shell variables are not necessarily inherited). Verify `nvidia-smi`. Then:
 
 ```bash
-cd /scratch/spande96/VideoAvatar/s2_v1_ability_preservation_v1_0
-ORIG=/scratch/spande96/VideoAvatar/s2_v1_intermediate_execution_v1_0
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+cd /scratch/ASURITE/VideoAvatar/s2_v1_ability_preservation_v1_0
+ORIG=/scratch/ASURITE/VideoAvatar/s2_v1_intermediate_execution_v1_0
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 "$PYTHON" ability_train.py smoke \
   --original-runtime "$ORIG" --train-dir "$ORIG/runs/train_v1_0" \
@@ -152,7 +152,7 @@ Expected `ABILITY_TRAIN_COMPLETE`. Both arms independently reload the original p
   --original-runtime "$ORIG" --train-dir "$ORIG/runs/train_v1_0" \
   --cache-dir "$CACHE" --release release_v1_0 \
   --preflight-dir runs/preflight_v1_0 --continuation-dir runs/train_v1_0 \
-  --sweep-run /scratch/spande96/VideoAvatar/s2_v1_adapter_recovery_v1_0/runs/sweep_v1_0 \
+  --sweep-run /scratch/ASURITE/VideoAvatar/s2_v1_adapter_recovery_v1_0/runs/sweep_v1_0 \
   --output runs/development_v1_0
 cat runs/development_v1_0/result.json
 ```
@@ -162,8 +162,8 @@ Expected `ABILITY_GENERATED_NOT_SCORED`, 100 conversations / 232 turns. The scri
 ## 8. Mac: download evaluation and training diagnostics
 
 ```bash
-REMOTE=spande96@sol.asu.edu
-DEST=/scratch/spande96/VideoAvatar/s2_v1_ability_preservation_v1_0
+REMOTE=ASURITE@sol.asu.edu
+DEST=/scratch/ASURITE/VideoAvatar/s2_v1_ability_preservation_v1_0
 test ! -e "$RESULTS/development_v1_0" && scp -r "$REMOTE:$DEST/runs/development_v1_0" "$RESULTS/"
 mkdir -p "$RESULTS/training_diagnostics"
 scp "$REMOTE:$DEST/runs/train_v1_0/result.json" "$RESULTS/training_diagnostics/train_result.json"

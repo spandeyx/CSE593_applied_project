@@ -20,8 +20,8 @@ Read the acceptance criteria and scenario scripts before running. Do not transfe
 ## 2. Mac — stage only runtime on SOL
 
 ```bash
-REMOTE=spande96@sol.asu.edu
-DEST=/scratch/spande96/VideoAvatar/videoavatar_dialogue_foundation_v1_0
+REMOTE=ASURITE@sol.asu.edu
+DEST=/scratch/ASURITE/VideoAvatar/videoavatar_dialogue_foundation_v1_0
 ssh "$REMOTE" "mkdir '$DEST'" && \
 scp "$FOUND"/runtime/*.py "$FOUND"/runtime/*.json "$FOUND"/runtime/*.txt "$REMOTE:$DEST/" && \
 ssh "$REMOTE" "cd '$DEST' && sha256sum -c SHA256SUMS.txt"
@@ -32,11 +32,11 @@ Five files transferred (implementation, spec, prompt, scenarios, checksums). Thi
 ## 3. SOL — CPU preflight
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
+cd /scratch/ASURITE/VideoAvatar || exit 1
 REPO="$PWD"
 FOUND="$REPO/videoavatar_dialogue_foundation_v1_0"
-PYTHON=/scratch/spande96/s2-qlora-v01/bin/python
-CACHE=/scratch/spande96/p1a_qwen_hf_cache/hub
+PYTHON=/scratch/ASURITE/s2-qlora-v01/bin/python
+CACHE=/scratch/ASURITE/p1a_qwen_hf_cache/hub
 OUT="$REPO/results/dialogue_foundation/v1_0"
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 cd "$FOUND" && sha256sum -c SHA256SUMS.txt && \
@@ -75,7 +75,7 @@ PROJECT="$HOME/PycharmProjects/VideoAvatar"
 RESULTS="$PROJECT/results/dialogue_foundation/v1_0"
 mkdir -p "$RESULTS"
 test ! -e "$RESULTS/paired_v1_0" && \
-scp -r spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/results/dialogue_foundation/v1_0/paired_v1_0 "$RESULTS/"
+scp -r ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/results/dialogue_foundation/v1_0/paired_v1_0 "$RESULTS/"
 ```
 
 Review `review_conversations.json` and `review_scores.csv` separately from `arm_mapping_keep_separate.json` and labeled `turns.jsonl`. To preserve reviewer blindness, provide only the first two files plus the guide to the reviewer. The full output directory is for engineering diagnosis, not blind review. After review, archive the result directory (do not overwrite an existing archive):

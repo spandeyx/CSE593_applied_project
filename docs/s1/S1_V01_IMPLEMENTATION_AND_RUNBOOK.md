@@ -68,7 +68,7 @@ rsync -avR \
   ./configs/s1/s1_config_v0_1.json \
   ./docs/s1/S1_V01_IMPLEMENTATION_AND_RUNBOOK.md \
   ./tests/test_s1_cli_v0_1.py \
-  spande96@sol.asu.edu:/scratch/spande96/VideoAvatar/
+  ASURITE@sol.asu.edu:/scratch/ASURITE/VideoAvatar/
 ```
 
 The Mac and SOL repositories should eventually be synchronized through the same Git remote; rsync is a direct initial deployment path. Do **not** transfer model weight files into Git.
@@ -76,8 +76,8 @@ The Mac and SOL repositories should eventually be synchronized through the same 
 ## Phase A: SOL CPU-only preflight and search (LOGIN NODE OK)
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+cd /scratch/ASURITE/VideoAvatar || exit 1
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/inference/s1_cli_v0_1.py preflight --repo-root .
 "$PYTHON" -m unittest discover -s tests -p 'test_s1_cli_v0_1.py' -v
 "$PYTHON" src/inference/s1_cli_v0_1.py build-index --repo-root .
@@ -100,10 +100,10 @@ srun --pty bash
 After confirming `nvidia-smi` displays an A100:
 
 ```bash
-cd /scratch/spande96/VideoAvatar || exit 1
-export HF_HOME=/scratch/spande96/p1a_qwen_hf_cache
+cd /scratch/ASURITE/VideoAvatar || exit 1
+export HF_HOME=/scratch/ASURITE/p1a_qwen_hf_cache
 export HF_HUB_OFFLINE=1
-PYTHON=/home/spande96/.conda/envs/avatar-dapt-v01/bin/python
+PYTHON=/home/ASURITE/.conda/envs/avatar-dapt-v01/bin/python
 "$PYTHON" src/inference/s1_cli_v0_1.py chat --repo-root . --max-turns 2
 ```
 

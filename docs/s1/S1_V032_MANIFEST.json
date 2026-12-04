@@ -6,7 +6,7 @@
   "status": "CPU_REGRESSION_TESTS_ONLY_LIVE_NOT_RUN",
   "files": {
     "docs/s1/S1_V032_FAILURE_FINDINGS.md": "95f1200f091a0954779e17fe2c97e3bd9b0ece83591891dc88325937d58c0b6a",
-    "docs/s1/S1_V032_SOL_RUNBOOK.md": "2291705dbc194c97e45d03ce4ae3549260576b913dee89f66cc9897d3ce99594",
+    "docs/s1/S1_V032_SOL_RUNBOOK.md": "e6ac0bea4e9de8364c45ed4a0ad38b0eca7702c9d915588063b02629a1ba3f12",
     "src/evaluation/s1_final_gate_audit_v0_3_2.py": "efc516a25b8f603e1cca4a31c6189db8cbe0332805adc0ea7e1460c9611031d7",
     "src/inference/s1_quality_retry_v0_3_2.py": "649a1d0ba4b4501a42cd133281271c1e62d38d983a838b9324c48153be621b94",
     "src/inference/s1_source_aware_chat_v0_3_2.py": "fe71ed775512a2607993c4c1447fbf85165e8f45273b229a48d66a4ba1b0f39f",
