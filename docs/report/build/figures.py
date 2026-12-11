@@ -286,7 +286,7 @@ def fig_grounding() -> None:
     src = {a: res["arms"][a]["serious_error_flags"]["source"] for a in arms}
     declined = {"S1": 14, "S3": 12}  # SEVEN_DAY_PLAN.md log 2026-12-03: fallbacks S1 14/50, S3 12/50
     record("grounding", {"serious_source_flags": src, "declined_of_50": declined},
-           "private results.json (source flags); docs/implementation_plan/v1_0/SEVEN_DAY_PLAN.md log 2026-12-03 (fallbacks)")
+           "results/comparison/s0_s4_v1_2/private/results/results.json (serious source flags); declined turns: aggregate counts from the private run log of 2026-12-03 (the private transcripts are kept outside the repository)")
     s = Svg(700, 296, "Serious source errors and declined turns per system")
     top, rh = 50, 32
     panels = [(110, "Serious source errors (private, 50 turns)", src, 12), (430, "Turns declined, shows passages instead", declined, 20)]

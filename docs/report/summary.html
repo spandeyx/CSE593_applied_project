@@ -101,7 +101,7 @@
 
 
 <div class="find"><div class="v">55 %<small>lower development loss from persona fine-tuning, without better dialogue</small></div>
-<div><h4>A well-designed prompt matches a persona fine-tune.</h4><p>Lower supervised loss shortened answers and lost a target behaviour; no adapter beat the prompted baseline. Along the way the project diagnosed why Base-family LoRA chat models never end their turn (untrained chat-token embeddings) and fixed it.</p></div></div>
+<div><h4>A well-designed prompt matches a persona fine-tune.</h4><p>Lower supervised loss shortened answers and gave up a target behaviour, so the prompted baseline stayed the stronger choice. Along the way the project diagnosed why Base-family LoRA chat models never end their turn (untrained chat-token embeddings) and fixed it.</p></div></div>
 
 <div class="find"><div class="v">0.50<small>Hit@4, up from 0.275 on 40 new gold questions (exact p = 0.012)</small></div>
 <div><h4>Retrieving over evidence windows nearly doubles retrieval quality.</h4><p>Hybrid BM25 + dense retrieval over neighbouring-turn windows, with follow-up rewriting, brought the right passage to the model far more often. A support checker chosen by a pre-registered rule (FactCG) caught 21 of 22 constructed misreadings.</p></div></div>
