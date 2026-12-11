@@ -262,8 +262,8 @@
 <figcaption><b>Figure 12. The repeat guard on held-out scripts</b> (3 scripted visitors, 75 answers). Verbatim copies and repeated closing questions both fell from 7 to 1. The guard ships as a server option, with the stricter pre-registered phrase criterion (halving shared five-word phrases) as the bar for making it the default.</figcaption></figure>
 
 <h3><span class="num">8.4</span>The talking head</h3>
-<p>The face is a 3D head of Socrates built in Blender with the MPFB add-on from open assets (MakeHuman CC0 meshes, a CC0 beard, TalkingHead's MIT rig and mouth-shape targets). It is a generic older man styled after the ancient descriptions (snub nose, bald crown, beard), not a likeness of any real person. For each sentence the server returns the audio with Kokoro's own word timings, converted to 15 mouth shapes; the browser plays both on one clock, so the lips follow the voice actually heard.</p>
-<figure><img src="img/realism_before_after_close.png" alt="Face close-up" style="height:3.4in;width:auto;display:block;margin:0 auto">
+<p>The face is a 3D head of Socrates built in Blender with the MPFB add-on from open assets (MakeHuman CC0 meshes, a CC0 beard, TalkingHead's MIT rig and mouth-shape targets). It is a generic older man styled after the ancient descriptions (snub nose, bald crown, beard), not a likeness of any real person. For each sentence the server returns the audio with Kokoro's own word timings, converted to 15 mouth shapes; the browser plays both on one clock, so the lips follow the voice actually heard. The face was built entirely from open assets and renders in the visitor's browser, so the whole system runs at zero cost, with no paid rendering or hosting service; a photoreal hosted face can be added later on the same per-sentence audio.</p>
+<figure><img src="img/realism_before_after_close.png" alt="Face close-up" style="height:2.7in;width:auto;display:block;margin:0 auto">
 <figcaption><b>Figure 13. Two iterations of the look</b>, under the same camera and pose. The final pass derives a skin-relief map from the photographic skin texture and adds soft shadows from the key light.</figcaption></figure>
 <p><b>Cost.</b> The face shares the GPU with the language model. With the page visible, the final head drew at the display's 60 frames per second, also while the model generated; the same 384-token answer took 32.6 s with the earlier head and 32.7 s with the final one, within run-to-run spread. Against no face at all, drawing the face costs about 4–5 % of generation time.</p>
 
@@ -309,7 +309,7 @@
   <li>A commitment record that requires three items to raise a tension, measured again on the planted dialogues.</li>
   <li>A third annotator and a second human reviewer for the scenario suite.</li>
   <li>DAPT with grounded training dialogues, so that S4 can be compared with retrieval.</li>
-  <li>A photoreal face from a hosted service fed with the same per-sentence audio, and a small user study of whether a face helps at all.</li>
+  <li>An optional photoreal hosted face (section 8.4) and a small user study of how much a face helps.</li>
 </ol>
 
 <!-- ============================================================ 12 -->
