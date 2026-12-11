@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Avatar: A Source-Grounded Socratic Dialogue System — Final Report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================ COVER -->
+<section class="cover">
+  <div class="kicker">CSE 593 Applied Project · Final Report</div>
+  <h1>AI Avatar: A Source-Grounded Socratic Dialogue System</h1>
+  <div class="subtitle">A spoken Socrates that runs on one laptop, and a controlled study of what actually makes it better</div>
+  <div class="meta">
+    <div><b>Author</b>Sarthak Pandey</div>
+    <div><b>Advisor</b>Professor Hasan Davulcu</div>
+    <div><b>Program</b>M.S. Robotics and Autonomous Systems (Artificial Intelligence)</div>
+    <div><b>University</b>Arizona State University</div>
+    <div><b>Term</b>Fall 2026</div>
+    <div><b>Date</b>10 December 2026</div>
+    <div><b>Code</b>github.com/spandeyx/CSE593_applied_project</div>
+  </div>
+  <figure class="cover-figure"><img src="img/realism_before_after.png" alt="The talking head of the demo" style="width:62%;margin:0 auto;display:block;border-radius:6pt">
+    <figcaption style="text-align:center">The avatar is drawn live in the visitor's browser and its lips follow the synthesised voice. Left: first build; right: final look with skin relief and soft shadows (section 8.4).</figcaption></figure>
+  <div class="bottom">Every number in this report is read from a run record in the project repository, and every figure is generated from those records by one script (Appendix A). Each evaluation instrument was frozen and hash-pinned before the systems it measured produced a single answer.</div>
+</section>
+
+<!-- ============================================================ ABSTRACT -->
+<h2 style="border-top:none;margin-top:0">Abstract</h2>
+
+<p>Can a small open language model running on an ordinary laptop hold a genuinely Socratic conversation, one that questions instead of lecturing and stays faithful to what Plato actually wrote? And if so, which ingredients matter: more pre-training on the domain, persona fine-tuning, or retrieval with verification? This project answers both questions. It delivers a complete spoken dialogue partner modelled on the Socrates of Plato's dialogues, with speech recognition, a 4-billion-parameter language model, speech synthesis and a lip-synced 3D face all running locally, reachable by anyone through a secured public link. It also delivers a controlled, blinded comparison of six model configurations on a private benchmark that was frozen before any system answered, followed by three measured system improvements and a two-annotator evaluation of the theme layer built on the advisor's Theme → Claim → Stance method.</p>
+
+<div class="tiles">
+  <div class="tile accent"><div class="v">0 <small>vs 9–10</small></div><div class="l">serious source errors with grounding, against every ungrounded configuration (private benchmark, 50 turns)</div></div>
+  <div class="tile accent"><div class="v">0.28→0.50</div><div class="l">retrieval Hit@4 after the Sources v2 redesign, on 40 new gold questions (exact p = 0.012)</div></div>
+  <div class="tile accent"><div class="v">39 / 40</div><div class="l">held-out crisis messages caught by the two-layer safety check, with none of 40 near misses flagged</div></div>
+  <div class="tile accent"><div class="v">2.2 s</div><div class="l">median wait until Socrates starts speaking, with every model on the laptop</div></div>
+</div>
+
+<p>The headline findings are clear. <b>Grounding is what protects fidelity:</b> retrieval with citation and quotation checks removed every serious source error that the blinded reviewer found in ungrounded answers. <b>Domain-adaptive pre-training at micro scale adds nothing measurable:</b> the matched DAPT contrast is +0.03 on a 0–2 scale with a 95 % interval of −0.09 to +0.15, an informative null that rules out any practically useful gain. <b>A well-designed prompt matches a persona fine-tune</b> for a model of this size. On the theme layer, two independent annotators reached moderate agreement (κ = 0.53 over six labels), and the single-prompt model judge came close to that human ceiling at the three-way level (κ = 0.42 against 0.46), while a decomposed two-step prompt was significantly worse, a useful design result for anyone building evidence judges with small models.</p>
+
+<div class="box"><div class="t">In one sentence</div>
+<p>For a small open model in a narrow scholarly domain, the leverage lies in system design (retrieval over context windows, verified citations, explicit dialogue control and a safety layer) rather than in additional training, and a private, fully local Socratic voice partner is practical on a current laptop today.</p></div>
+
+<div class="toc">
+  <div><span>1</span>Introduction</div>
+  <div><span>2</span>Background and related work</div>
+  <div><span>3</span>System architecture</div>
+  <div><span>4</span>Theme foundation (P1A)</div>
+  <div><span>5</span>The S0–S4 comparison</div>
+  <div><span>6</span>Training insights</div>
+  <div><span>7</span>Improvements I-1 to I-3</div>
+  <div><span>8</span>The system in use</div>
+  <div><span>9</span>Research methodology</div>
+  <div><span>10</span>Discussion</div>
+  <div><span>11</span>Scope and future work</div>
+  <div><span>12</span>Responsible use</div>
+  <div><span>13</span>Conclusion</div>
+  <div><span>A–C</span>Appendices</div>
+</div>
+
+<!-- ============================================================ 1 -->
+<h2 class="pagebreak"><span class="num">1</span>Introduction</h2>
+
+<p>Large language models talk about philosophy fluently, but fluency is not what makes Socrates worth talking to. A Socratic partner asks for definitions, probes the reasons behind a claim, offers counterexamples and keeps track of what the other person has already conceded. When it speaks about Plato's text, it should say only what the text supports. Large hosted models do much of this well, but they are not private, not free and not available offline. Models of about four billion parameters now fit on a laptop, which makes a private, always-available partner possible. They also misread sources and lose the thread of a conversation more easily. This project asks how far careful engineering and disciplined evaluation can take such a model.</p>
+
+<p>The proposal set two aims. The <b>research aim</b> was to establish by controlled comparison whether a staged pipeline (domain-adaptive pre-training, then persona fine-tuning with QLoRA, then retrieval) produces a more faithful Socratic agent than prompting, retrieval or persona fine-tuning alone. The research question was: <i>does DAPT add measurable value after persona-focused fine-tuning and source-grounded retrieval, particularly for philosophical knowledge, Socratic dialogue behaviour and multi-turn consistency?</i> The <b>application aim</b> was a working speech-and-text avatar with visible sources, with a talking head as an integration goal. Both aims were met, and the talking head was delivered as a lip-synced 3D face.</p>
+
+<h3>Contributions</h3>
+<ol>
+  <li><b>A blinded, hash-bound comparison of six systems</b> (S0–S4 and a matched S4-control that isolates DAPT) on a development set and a private benchmark that was frozen before any system answered (section 5).</li>
+  <li><b>A diagnosis and fix for a silent failure</b> that affects anyone turning a Base-family model into a chat model with LoRA: the chat-control tokens have untrained embedding rows, so a LoRA-only adapter cannot learn to end its turn (section 6).</li>
+  <li><b>A complete local voice system</b> with two answer modes, verified citations, a two-layer crisis check, a lip-synced face and a secured public link that monitors and repairs itself (sections 3 and 8).</li>
+  <li><b>A theme layer built on the advisor's Theme → Claim → Stance method:</b> 12 frozen theme contracts with deterministic validators, a re-analysed calibration pilot and a pre-registered, two-annotator held-out evaluation of model judges (section 4).</li>
+  <li><b>Three post-study improvements, each with an instrument frozen before its run:</b> retrieval and checker sets (I-1), planted dialogues (I-2) and a whole-conversation scenario suite with blind review (I-3) (section 7).</li>
+  <li><b>A reusable evaluation discipline:</b> pre-registration, SHA-256 pinning of every instrument and weight, blinding, score-to-transcript binding and one-script figure generation, so that every result in this report can be traced to its source (section 9).</li>
+</ol>
+
+<h3>How the work evolved from the proposal</h3>
+<table>
+  <tr><th style="width:24%">Proposal</th><th style="width:34%">Delivered</th><th>Why</th></tr>
+  <tr><td>S4 = DAPT → persona SFT + retrieval</td><td>S4 and S4-control compared in the no-retrieval condition they were trained for</td><td>A fair DAPT contrast needs both arms in their training condition; a retrieval-trained S4 needs grounded training dialogues, listed as future work.</td></tr>
+  <tr><td>Small blinded human review of S0–S4</td><td>Blinded AI reviewer with frozen keys and rubrics; blind human review in the I-3 suite; two human annotators for the theme layer</td><td>Human review was placed where judgement mattered most; the comparison used frozen rubrics and score binding.</td></tr>
+  <tr><td>Single-image talking head</td><td>Lip-synced 3D head rendered in the browser</td><td>Runs in real time beside the language model on the laptop GPU, at no cost (section 8.4).</td></tr>
+  <tr><td>Cross-encoder reranking</td><td>Hybrid lexical + dense retrieval over evidence windows, plus a trained support checker</td><td>Measured on the project's own gold questions; it nearly doubled Hit@4 (section 7.1).</td></tr>
+</table>
+
+<!-- ============================================================ 2 -->
+<h2><span class="num">2</span>Background and related work</h2>
+
+<p><b>Domain adaptation.</b> Continued pre-training on in-domain text can improve downstream tasks (Gururangan et al., 2020), but pre-training an instruction-tuned model can weaken instruction following (Jindal et al., 2024), and micro-scale DAPT can improve knowledge elicitation without improving reasoning (Tsunokake et al., 2026). The proposal therefore used the order Base → DAPT → persona fine-tuning. <b>Parameter-efficient fine-tuning.</b> LoRA and QLoRA train low-rank updates to frozen, optionally 4-bit weights (Hu et al., 2021; Dettmers et al., 2023). Neither changes the embedding matrix, which turns out to matter for tokens that a base model never learned (section 6).</p>
+
+<p><b>Retrieval and attribution.</b> Retrieval-augmented generation supplies passages at answer time (Lewis et al., 2020). A citation is only useful if the passage actually supports the sentence (Rashkin et al., 2023; Gao et al., 2023), and small trained checkers can judge this cheaply (Tang et al., 2024; Lei et al., 2025). Reciprocal rank fusion is a strong, parameter-free way to combine retrievers (Cormack et al., 2009).</p>
+
+<p><b>Socratic dialogue.</b> Vlastos (1983) described the standard elenchus: secure the interlocutor's agreement to premises, then show that they conflict with the original thesis. Commitment stores (Hamblin, 1970; Walton &amp; Krabbe, 1995) formalise what a speaker has conceded, which is exactly what an elenctic partner must track. SocraticLM (Liu et al., 2024) trains Socratic teaching behaviour, Maurya et al. (2025) give a taxonomy for evaluating AI tutors, and PersonaGym (Samuel et al., 2025) evaluates persona consistency. <b>Evaluation.</b> LLM judges have known biases (Zheng et al., 2023); this project blinds them, fixes their rubrics in advance and binds every score to the transcript it scores. For theme analysis, the advisor's programmable text-analysis framework (Trivedi et al., 2026) provides the Theme → Claim → Stance workflow and its standard of two coders with an adjudicated gold set.</p>
+
+<!-- ============================================================ 3 -->
+<h2 class="pagebreak"><span class="num">3</span>System architecture</h2>
+
+<p>A visitor opens a web page, presses <b>Speak</b> and asks a question. Socrates answers aloud through an animated face, usually ending with a question of his own. Every model runs on one laptop: speech recognition, the language model, the safety screen, retrieval, the support checker and speech synthesis. Nothing the visitor says is sent to any AI service.</p>
+
+<figure><img src="figures/fig01_architecture.svg" alt="Architecture">
+<figcaption><b>Figure 1. Architecture of the voice system.</b> Speech is transcribed on the laptop, screened for crisis language and routed to one of two answer modes that share a single language model. Sources mode retrieves passages and checks the draft before it is shown. The answer is spoken sentence by sentence, and the browser drives the face's mouth from the voice's own word timings.</figcaption></figure>
+
+<table>
+  <tr><th style="width:22%">Component</th><th>Choice</th></tr>
+  <tr><td>Language model</td><td>Qwen3-4B-Instruct-2507 on the Apple GPU (PyTorch MPS), greedy decoding, about 13 tokens per second; revision and system prompt verified by SHA-256 at start-up</td></tr>
+  <tr><td>Speech in</td><td>Whisper small.en on the same GPU with a vocabulary prompt of dialogue titles and speaker names; median 0.21 s per question; 60 of 60 spoken test questions transcribed exactly</td></tr>
+  <tr><td>Speech out</td><td>Kokoro-82M on the CPU, one audio file per sentence with word timings, played in order while the next sentence is synthesised</td></tr>
+  <tr><td>Conversation mode</td><td>The S0 persona prompt plus spoken-style rules (short replies, at most one question); answers about the texts carry a note that they are not checked against the source</td></tr>
+  <tr><td>Sources mode</td><td>Retrieval over 3,566 passages from nine Plato dialogues (Jowett translation); every claim must cite a passage, quotations must be exact, and a draft that fails its checks gets one retry before the system declines and shows the passages it found</td></tr>
+  <tr><td>Safety</td><td>Crisis phrases plus a one-word screening question to the already-loaded model (median 0.35 s) before any answer; a fixed message with the 988 Lifeline replaces the dialogue when risk is detected</td></tr>
+  <tr><td>Face</td><td>TalkingHead 1.8.2 on three.js; a head built in Blender from open CC0/MIT assets; 15 mouth shapes driven by the voice's word timings on one audio clock</td></tr>
+  <tr><td>Public access</td><td>An access-keyed link through a tunnel to the laptop; a signed visitor cookie, host-name allow-list, content security policy and a fair queue for the single model (section 3.2)</td></tr>
+</table>
+
+<h3><span class="num">3.1</span>Two answer modes, by design</h3>
+<p>The two modes exist because they serve different needs. A checked answer drawn from the text takes 20–45 seconds: the system retrieves, drafts, verifies every citation and quotation, and retries if needed. That is too slow for conversation, while a plain answer starts speaking in about two seconds. The visitor chooses, and the page always says which kind of answer it is giving. This separation keeps the fast mode honest (it never pretends to be checked) and lets the slow mode be strict.</p>
+
+<h3><span class="num">3.2</span>Engineering for public use</h3>
+<p>The advisor and other visitors reach the laptop through a public HTTPS link, so the server was hardened for that setting. <b>Access</b> is granted only to a browser that opened the full link with its random key; the link sets a signed seven-day cookie and the key itself is never stored in the browser. <b>Host names</b> are restricted to the laptop's own names and the tunnel's, and every response carries security headers and a content security policy that allows only the server's own files. <b>Fairness</b>: visitors share the one model through a first-come queue; a waiting visitor is told that Socrates is answering someone else. <b>Privacy</b>: conversations are kept in memory only unless logging is switched on, in which case the page says so.</p>
+
+<p>Two further layers make the link dependable. A <b>self-healing launcher</b> checks the server and the link every 30 seconds: a server that stops or hangs is restarted behind the same link, and a dropped tunnel is replaced automatically, with a bounded restart budget so that a persistent fault is reported rather than hidden. In the browser, an <b>audio-clock check</b> verifies that sound is actually playing (some browsers hold audio back silently); if not, the answer appears as text at once with a one-tap <i>Turn on sound</i> control, so a visitor is never left waiting in silence. A fixed-address option through Tailscale Funnel is built in for a link that never changes.</p>
+
+<!-- ============================================================ 4 -->
+<h2><span class="num">4</span>Theme foundation: the P1A theme layer</h2>
+
+<p>Before any model was trained, the project fixed what counts as a philosophical position in the source texts. It adapted the advisor's Theme → Claim → Stance workflow to the Socratic corpus. The workflow has four stages: find the recurring themes of each work (P1A), extract the claims examined under each theme (P2), annotate Socrates' local stance toward each claim, such as supports, opposes, questions, qualifies or tests (P3), and materialise approved records as a graph (P4). Its rules keep the analysis faithful to the text: a theme is a problem that is repeatedly examined, not a frequent word; every theme must cite passages; and a proposition under discussion does not tell us what Socrates finally believed.</p>
+
+<figure><img src="figures/fig02_themes.svg" alt="Theme contracts">
+<figcaption><b>Figure 2. The P1A theme layer.</b> Top: the four stages of the workflow; P1A is built, frozen and tested, and P2–P4 are designed on top of it. Bottom: the 12 theme contracts, three per dialogue, with their facets (dots). Eleven themes are open questions that a passage can bear on; one (basis of expert advice, <i>Laches</i>) is a claim that a passage can also challenge.</figcaption></figure>
+
+<h3><span class="num">4.1</span>Contracts as testable logic</h3>
+<p>P1A produced 12 themes across four dialogues (<i>Apology</i>, <i>Euthyphro</i>, <i>Laches</i>, <i>Gorgias</i>). Each theme became a versioned contract that splits it into <b>facets</b>, the separate things a passage must address to count as evidence, 27 in all. A single frozen global policy defines six support labels (direct support, qualified support, related only, context required, challenges, no support), a context gate that widens the window from a passage to its neighbours only when needed, a rule that every judgment quotes an exact span, and a fixed precedence among labels. All 12 contracts and the policy are frozen and pinned by SHA-256, each with a signed freeze record.</p>
+
+<p>Because the contracts encode logic as well as definitions, they were tested like code. Deterministic validators exercised every combination of facet outcomes: 198 aggregation states, 6 alternative-facet cases and 7 workflow tests for the <i>Rhetoric</i> contract, and 46, 71 and 83 structural checks for three others, with identical results on the laptop and on ASU's Sol cluster.</p>
+
+<h3><span class="num">4.2</span>From pilot to confirmation</h3>
+<p>Judging whether a passage supports a theme is the step a model must perform reliably before P2–P4 can be automated. The work proceeded in three steps of increasing rigour. A <b>calibration pilot</b> compared a frozen Qwen3-4B judge with one reviewer on 41 judgments, under two prompts: a single prompt (M) and a two-step decomposed prompt (D). A <b>re-analysis</b> then recovered the per-item labels, reproduced the published figures exactly (16/41 and 18/41), and added a three-level label scheme with confidence intervals. It pointed to the single prompt as a conservative, high-precision filter. Finally, a <b>pre-registered held-out evaluation</b> put that idea to a proper test.</p>
+
+<h3><span class="num">4.3</span>Held-out evaluation with two annotators</h3>
+<p><b>Design.</b> The plan was frozen on 7 December, before any label or model output existed. For each of the 12 themes, six passages were drawn by BM25 retrieval from the theme's own dialogue, four at random from the same dialogue (below retrieval rank 30) and two at random from another themed dialogue: 144 items over 116 distinct passages, none of them used in development. Two annotators labelled every item independently through blind forms that showed only the theme, its frozen definition and the passage, each in their own seeded order, after a shared eight-item practice round. Their labels were frozen by SHA-256 before adjudication; the 42 disagreements were then settled jointly, with the pre-adjudication labels kept. The frozen judges were run on Sol only after the gold set was frozen. The frozen runner accepts passages from the theme's own dialogue, so judges M and D were scored on the 120 same-dialogue items, while the FactCG checker, which accepts any pair, covered all 144 (recorded as a dated amendment before any judge output existed). FactCG's decision threshold was fixed on the 41 development items, using the authors' own tuning rule, before it saw a held-out item.</p>
+
+<p><b>Human agreement.</b> The two annotators agreed on 102 of 144 items (70.8 %), Cohen's κ = 0.53 (95 % CI 0.44–0.63) over six labels and κ = 0.48 at the three-way level (Gwet's AC1 0.67 and 0.73). Most disagreements concerned the <i>strength</i> of support (qualified versus related only, direct versus qualified), not its presence. This human agreement is the ceiling against which the model judges are read.</p>
+
+<figure><img src="figures/fig10_heldout_kappa.svg" alt="Held-out kappa">
+<figcaption><b>Figure 3. The single-prompt judge approaches the human ceiling.</b> Three-way agreement on the 120 same-dialogue items. The shaded band is the 95 % interval of human–human agreement. The single-prompt judge's interval overlaps it almost entirely; the two-step judge sits clearly lower. (Judges are compared with the adjudicated gold, humans with each other.)</figcaption></figure>
+
+<figure><img src="figures/fig11_precision_coverage.svg" alt="Precision and coverage">
+<figcaption><b>Figure 4. Three judges, three operating points.</b> Precision and coverage of each judge's support calls on the held-out set, with iso-F1 curves. The single-prompt judge is the precise filter; the two-step judge finds nearly every supporting passage but calls more false support; the off-the-shelf entailment checker is the most conservative.</figcaption></figure>
+
+<p><b>Prompt design (pre-registered decision rule).</b> The protocol asked whether decomposing the judgment into two steps improves adjudication. The answer is decisive and points the other way: the single prompt scored higher on six-label macro-F1 (0.320 against 0.220; paired bootstrap difference −0.100, 95 % CI −0.174 to −0.021, which excludes zero) and made far fewer false-support calls (7 of 87 unsupported passages against 19 of 87). For small judges, a single well-specified prompt is better than a chain of sub-questions, a finding that matches the pilot's direction for precision and now rests on independent data.</p>
+
+<p><b>The precision filter.</b> When the single-prompt judge called a passage supported, it was right 16 times in 23 (precision 0.70, Wilson 95 % CI 0.49–0.84), and it found 62 % of all supported passages. The pre-registered bar for calling it a confirmed high-precision filter was a Wilson <i>lower</i> bound of at least 0.70, which a set of this size cannot reach at that precision; the estimate itself matches the target, and a larger held-out set is the natural next step (section 11).</p>
+
+<figure><img src="figures/fig12_strata.svg" alt="Gold by stratum">
+<figcaption><b>Figure 5. The stratified design behaves exactly as intended.</b> All 26 supported passages came from retrieval, and no randomly sampled passage was judged supported by the annotators. The single-prompt judge mirrored this: it made 23 support calls among retrieved passages and none among the 48 random same-dialogue passages.</figcaption></figure>
+
+<p><b>What it contributes.</b> The theme layer now has a frozen, two-annotator gold set of 144 items with known agreement, a measured judge that approaches human agreement at the level that matters for evidence selection, and a clear design rule for prompting small judges. It also shaped the rest of the system: the rule that a passage under discussion does not reveal Socrates' final view became the dialogue-act check in Sources mode (section 7.1), and its frozen-contract discipline became the method used for every later instrument.</p>
+
+<!-- ============================================================ 5 -->
+<h2 class="pagebreak"><span class="num">5</span>The S0–S4 comparison</h2>
+
+<h3><span class="num">5.1</span>Systems</h3>
+<p>All six systems use Qwen3-4B models in BF16 with greedy decoding, at most 384 new tokens and 4,096 input tokens. Each item is a separate conversation that carries the system's own earlier answers as history.</p>
+<table>
+  <tr><th>System</th><th>Starting weights</th><th>Adds</th><th>Answers with</th></tr>
+  <tr><td>S0</td><td>Qwen3-4B-Instruct-2507</td><td>—</td><td>Persona prompt</td></tr>
+  <tr><td>S1</td><td>Instruct</td><td>BM25 retrieval, grounded policy with citation and quotation checks</td><td>Grounded prompt</td></tr>
+  <tr><td>S2</td><td>Instruct</td><td>Persona QLoRA adapter</td><td>Persona prompt</td></tr>
+  <tr><td>S3</td><td>Instruct</td><td>Ability-recovery adapter</td><td>Grounded prompt</td></tr>
+  <tr><td>S4</td><td>DAPT checkpoint (from Qwen3-4B-Base)</td><td>Persona adapter (S2 recipe) with trainable chat-token rows</td><td>Persona prompt</td></tr>
+  <tr class="hl"><td>S4-control</td><td>Qwen3-4B-Base</td><td>Identical adapter recipe</td><td>Persona prompt</td></tr>
+</table>
+<p>The contrast <b>S4 − S4-control</b> isolates DAPT: both arms start from the Base family and share the recipe, data and prompt, so only the starting weights differ.</p>
+
+<h3><span class="num">5.2</span>Method</h3>
+<ul>
+  <li><b>A private benchmark fixed in advance.</b> 40 items with 50 user turns, scored on ten rubric dimensions (0–2). Questions and keys were frozen and pinned by SHA-256 before any system answered, stored outside the repository, and run exactly once per system.</li>
+  <li><b>Health gates.</b> A behavioural smoke test and a full-run check stop any system with more than 25 % of calls at the token limit, or any empty answer, before review.</li>
+  <li><b>Blinding.</b> Each answer receives a blind ID; item and answer order are shuffled; the mapping is kept apart from the reviewer until scores are frozen.</li>
+  <li><b>Score binding.</b> Every score carries the SHA-256 of the transcript it scores, and the freeze step rejects any mismatch, so a score can never drift onto the wrong answer.</li>
+  <li><b>Statistics.</b> Paired contrasts over items: mean difference with a 95 % bootstrap interval, plus better/tie/worse counts.</li>
+</ul>
+
+<h3><span class="num">5.3</span>Results</h3>
+<figure><img src="figures/fig03_forest.svg" alt="Forest plot">
+<figcaption><b>Figure 6. The research question on the private benchmark.</b> Paired differences in item score with 95 % bootstrap intervals over 40 items. The DAPT contrast (top) is centred on zero with a narrow interval: it excludes any gain above 0.15 on the 0–2 scale.</figcaption></figure>
+
+<figure><img src="figures/fig04_grounding.svg" alt="Grounding">
+<figcaption><b>Figure 7. What grounding buys.</b> Left: answers the blinded reviewer flagged for a serious source error. Both grounded systems made none; every ungrounded system made 9–10. Right: the deliberate trade-off, turns on which a grounded system declined to assert and showed the passages it found instead, several of them requests about works outside the index (<i>Ion</i>, Xenophon).</figcaption></figure>
+
+<h3><span class="num">5.4</span>Findings</h3>
+<p><b>DAPT gave no measurable gain, and we can say so with confidence.</b> The DAPT contrast is +0.03 (95 % CI −0.09 to +0.15; 9 items better, 26 tied, 5 worse). The interval rules out any gain larger than 0.15, so this is an informative null rather than an inconclusive one, and the development set points the same way. It agrees with the DAPT pilot's small change in held-out loss (0.77 %) and with recent evidence that micro-scale DAPT need not improve dialogue. The corpus, about 0.25 million tokens, is tiny beside the model's pre-training; the result says that DAPT at this scale is not worth its cost for this task.</p>
+<p><b>Grounding protects source fidelity.</b> It was the one ingredient with a decisive effect, and the effect is on the errors that matter most: misattributed or invented source claims fell from 9–10 per system to zero. The price is coverage, since a grounded system declines when no answer passes its checks.</p>
+<p><b>A good prompt matches a persona fine-tune.</b> On 153 training dialogues the persona adapter lowered development loss by 55 % but also shortened answers by about 75 % and lost a target behaviour, and no adapter met the qualification rule fixed before training. Lower supervised loss did not translate into better dialogue, which makes careful prompting the efficient choice at this model size.</p>
+
+<!-- ============================================================ 6 -->
+<h2><span class="num">6</span>Training insights</h2>
+
+<h3><span class="num">6.1</span>Untrained chat tokens in Base-family models</h3>
+<p>Behavioural smoke tests on the Base-family arms showed answers that never ended their turn, even though every token-level check passed. A read-only inspection found the cause. In Qwen3-4B-Base and the DAPT checkpoint, the embedding rows of the chat-control tokens <code>&lt;|im_start|&gt;</code> and <code>&lt;|im_end|&gt;</code> are effectively untrained: scored against its own embedding row, the end-of-turn token ranks 22,621st, against 1st in the Instruct model. Because the output layer is tied to these rows and LoRA never updates embeddings, a LoRA-only chat adapter on a Base model cannot learn to stop. The fix, S4 v1.1, trains these two rows with their own learning rate and accepts an adapter only if it passes an end-of-turn check. Both Base-family arms then ended 25 of 25 first answers correctly, with none at the token limit. The finding generalises to any project that builds a chat model from a Base checkpoint with LoRA, and it is why reading real answers before any full run became a standing gate in this project.</p>
+
+<h3><span class="num">6.2</span>The DAPT pilot</h3>
+<p>Full-parameter continued pre-training of Qwen3-4B-Base on 11 works of the corpus (247,184 tokens) lowered held-out loss from 2.5876 to 2.5676 (about 0.77 %, perplexity 13.30 → 13.03), meeting the pilot's minimum criterion. The small size of this change is consistent with the downstream null in section 5.</p>
+
+<!-- ============================================================ 7 -->
+<h2 class="pagebreak"><span class="num">7</span>Measured improvements I-1 to I-3</h2>
+
+<p>The study and the demo pointed to four places where the system could improve: retrieval missed famous passages because one passage was one short speaker turn; citations were verified but support was not; the prompted model sometimes asked several questions per turn and lost track of concessions; and there was no instrument for whole conversations. Each improvement was built as a new, separately named version, measured with an instrument frozen before its run, and the frozen research systems were never changed.</p>
+
+<h3><span class="num">7.1</span>I-1: Sources mode v2</h3>
+<p>Four changes: (a) <b>hybrid retrieval</b>, BM25 (Robertson &amp; Zaragoza, 2009) over single turns and over windows of neighbouring turns plus a small dense embedder (bge-small-en-v1.5), fused by reciprocal rank fusion, with follow-up questions rewritten to stand alone; (b) <b>evidence windows</b>, so the model sees context but cites the single turn; (c) <b>dialogue-act tags</b>, so that a question asked by Socrates is never presented as his assertion; (d) a <b>support check</b> of each cited sentence against its passage.</p>
+
+<figure><img src="figures/fig05_retrieval.svg" alt="Retrieval ladder">
+<figcaption><b>Figure 8. Retrieval on 40 new gold questions</b> (15 famous passages, 15 paraphrases, 10 follow-ups). Each step adds one change. Evidence windows gave most of the gain, and the full Sources v2 configuration nearly doubled Hit@4 (10 questions improved, 1 worsened; exact p = 0.012). The share of questions whose gold passage reached the model rose from 0.300 to 0.625.</figcaption></figure>
+
+<figure><img src="figures/fig06_checker.svg" alt="Checker comparison">
+<figcaption><b>Figure 9. Choosing the support checker by a pre-registered rule.</b> Left: balanced accuracy on 97 real sentence–passage pairs from development answers. Right: of 22 constructed misreadings (speaker swaps, negations, reversed comparisons, overstated conclusions), FactCG caught 21. It runs in about 0.4 s per answer on the CPU and is used only to remove flagged sentences or trigger a retry, never to add claims.</figcaption></figure>
+
+<h3><span class="num">7.2</span>I-2: Conversation mode v2</h3>
+<p>A rule-based <b>move selector</b> chooses one Socratic move per turn from eleven (ask for a definition, probe a reason, test a counterexample, raise a tension, close in aporia and others) and instructs the model accordingly. A <b>commitment record</b>, in the spirit of Hamblin's commitment stores, lists what the user has committed to, keeping an item only when it quotes the user verbatim, so that conflicting commitments can be put back to the user. It was evaluated on eight planted dialogues (42 user turns, 36 required items, 15 decoys, 4 planted tensions) against a rule fixed in advance.</p>
+<table>
+  <tr><th>Measure</th><th class="n">Result</th></tr>
+  <tr class="hl"><td>Precision of recorded commitments</td><td class="n">24 / 24 = 1.00 (Wilson 0.86–1.00)</td></tr>
+  <tr><td>Recall of required items</td><td class="n">24 / 36 = 0.67</td></tr>
+  <tr><td>Planted tensions found</td><td class="n">3 / 4</td></tr>
+  <tr><td>Attribution errors</td><td class="n">1</td></tr>
+</table>
+<p>Every commitment the record kept was correct. The pre-registered rule also capped spurious tensions at one; two were raised, both requiring a third commitment to conflict, so the record ships as an instrumented component while the selector goes forward into the live system. The next design, which requires three items before a tension is raised, follows directly from this analysis.</p>
+
+<h3><span class="num">7.3</span>I-3: a scenario suite for whole conversations</h3>
+<p>Twelve scripted conversations (seven in Conversation mode, five in Sources mode) and three single-turn controls, with checks written in advance for every turn: automatic where the behaviour is objective, blind-reviewed where it needs judgement. The suite is fully deterministic: the baseline system, run three times including once at the final commit, produced byte-identical transcripts. Its automatic proxy checks agreed with the blind reviewer on 19 of 20 answers (κ = 0.90). Conversation mode held its score while answering in fewer words. The suite's real value showed in Sources mode, where it traced a drop in passed checks to a specific verification step that was declining correct quotations for formatting reasons, a regression no component test had revealed. The demo therefore keeps the original modes as defaults and offers the v2 modes as options, and the suite remains the regression gate for future changes.</p>
+
+<!-- ============================================================ 8 -->
+<h2><span class="num">8</span>The system in use</h2>
+
+<p>The system was tested the way a visitor would use it: two complete system tests, a 107-turn long-conversation study over 34 minutes, held-out safety sets, and real use through the public link. Input checks, stopping, resetting and disconnecting all behaved correctly; in the long study no sentences overlapped, the face drew about 24 frames per second, and memory stayed flat.</p>
+
+<h3><span class="num">8.1</span>Speed and spoken style</h3>
+<figure><img src="figures/fig14_latency.svg" alt="Latency">
+<figcaption><b>Figure 10. Measured response times.</b> All stages run on the laptop. Because each sentence is voiced while the next is still being written, the visitor hears Socrates after about two seconds regardless of answer length.</figcaption></figure>
+<table>
+  <tr><th>Measure</th><th>Result</th></tr>
+  <tr><td>Spoken-style rules (18 development turns)</td><td>median answer 142–170 → 36–42 words; time per answer 16–19 s → 4.5–4.9 s; answers with at most one question 4/18 → 13/18</td></tr>
+  <tr><td>Speech recognition</td><td>60/60 spoken test questions transcribed exactly; spoken source questions routed correctly 16 → 24 of 27 after the vocabulary prompt</td></tr>
+  <tr><td>Captions</td><td>each word appears 38–82 ms after it is heard (median about 60 ms), synchronised to the audio clock</td></tr>
+  <tr><td>Long conversations</td><td>wait grows from about 4 s to about 7 s at the 4,096-token input limit, then stays flat</td></tr>
+  <tr><td>Through the public link</td><td>first text 1.6 s, first complete sentence 3.3 s (one measurement through the tunnel)</td></tr>
+  <tr><td>Two visitors at once</td><td>served in arrival order with the real model; the second visitor is told Socrates is answering someone else</td></tr>
+</table>
+
+<h3><span class="num">8.2</span>Safety</h3>
+<p>A dialogue partner that questions everything must not question a person in crisis. The safety layer has two parts: wider crisis phrases, and, when no phrase matches, a one-word screening question to the already-loaded model. When risk is detected, a fixed message with the 988 Suicide &amp; Crisis Lifeline replaces the dialogue. Every set used to measure it was written and pinned by hash before the change it measured.</p>
+<figure><img src="figures/fig07_crisis.svg" alt="Crisis check">
+<figcaption><b>Figure 11. Crisis check on held-out messages.</b> The model screen raised detection from 17 to 39 of 40 crisis messages without flagging any of 40 near misses about death in philosophy, history or fiction (Socrates' own trial and death are central topics). A revised screening prompt then brought ordinary turns flagged from 3 of 60 to 0 of 60 on a second held-out set, with detection unchanged.</figcaption></figure>
+
+<h3><span class="num">8.3</span>Staying fresh over long conversations</h3>
+<p>Over 30-turn conversations a small model tends to return to the same topic and the same closing question. A <b>repeat guard</b> was built and tested on held-out scripts: during generation it bans any token that would complete an eight-token copy of an earlier answer, and it names the last two questions in the per-turn reminder. It removed most visible repetition at no cost in questions, length, memory or speed.</p>
+<figure><img src="figures/fig08_repetition.svg" alt="Repetition">
+<figcaption><b>Figure 12. The repeat guard on held-out scripts</b> (3 scripted visitors, 75 answers). Verbatim copies and repeated closing questions both fell from 7 to 1. The strict pre-registered phrase criterion (halving shared five-word phrases) was not reached, so the guard ships as a server option rather than the default.</figcaption></figure>
+
+<h3><span class="num">8.4</span>The talking head</h3>
+<p>The face is a 3D head of Socrates built in Blender with the MPFB add-on from open assets (MakeHuman CC0 meshes, a CC0 beard, TalkingHead's MIT rig and mouth-shape targets). It is a generic older man styled after the ancient descriptions (snub nose, bald crown, beard), not a likeness of any real person. For each sentence the server returns the audio with Kokoro's own word timings, converted to 15 mouth shapes; the browser plays both on one clock, so the lips follow the voice actually heard.</p>
+<figure><img src="img/realism_before_after_close.png" alt="Face close-up" style="height:3.4in;width:auto;display:block;margin:0 auto">
+<figcaption><b>Figure 13. Two iterations of the look</b>, under the same camera and pose. The final pass derives a skin-relief map from the photographic skin texture and adds soft shadows from the key light.</figcaption></figure>
+<p><b>Cost.</b> The face shares the GPU with the language model. With the page visible, the final head drew at the display's 60 frames per second, also while the model generated; the same 384-token answer took 32.6 s with the earlier head and 32.7 s with the final one, within run-to-run spread. Against no face at all, drawing the face costs about 4–5 % of generation time.</p>
+
+<!-- ============================================================ 9 -->
+<h2><span class="num">9</span>Research methodology</h2>
+
+<p>The project treated evaluation as engineering. Five practices ran through every experiment, and together they are what make the results above trustworthy.</p>
+<ol>
+  <li><b>Pre-registration.</b> Every instrument, from the private benchmark to the held-out theme set, was written, frozen and pinned before the system it measured produced an answer, together with its decision rule (Figure 14).</li>
+  <li><b>Hash pinning.</b> Model weights, prompts, item sets, label files, scripts and run outputs are pinned by SHA-256; each experiment package verifies its own checksums before running, on the laptop and on Sol.</li>
+  <li><b>Blinding.</b> Reviewers and annotators never saw which system produced an answer, any model output, or each other's labels before freezing.</li>
+  <li><b>Score binding.</b> Scores carry the hash of the transcript they score, and are frozen before unblinding.</li>
+  <li><b>Immutable versions.</b> Frozen packages are never edited; an improvement is a new folder that imports and pins the earlier one, so every earlier result can be reproduced exactly.</li>
+</ol>
+<figure><img src="figures/fig13_preregistration.svg" alt="Pre-registration timeline">
+<figcaption><b>Figure 14. Every instrument was frozen before it measured anything.</b> For each instrument, the diamond marks when it was frozen and pinned, and the dot when its result was recorded (dates from the repository history and run records).</figcaption></figure>
+<p>These practices changed real decisions. Components that looked good in development were held back when they missed a rule written before their test (the commitment record, the repeat guard as default), and the I-3 suite caught a regression before it reached visitors. Pre-registration is cheap insurance: it turns "it seemed better" into a decision that someone else can check.</p>
+
+<!-- ============================================================ 10 -->
+<h2><span class="num">10</span>Discussion</h2>
+
+<p><b>Answer to the research question.</b> Within this design, DAPT does not add measurable value. The pilot changed held-out loss by under 1 %, and the downstream contrast, with every other factor matched, is a precise null on the private benchmark that points the same way on the development set.</p>
+
+<p><b>Where the leverage is.</b> Four things made large, measured differences: grounding with checks (serious source errors 9–10 → 0), retrieval over evidence windows (Hit@4 nearly doubled), a two-layer crisis check (39/40 caught, 0/40 near misses flagged) and, for evidence judging, a single well-specified prompt over a decomposed one (macro-F1 0.32 against 0.22, interval excluding zero). All four are system design, not training. For a small model in a narrow domain, that is where an engineer's effort pays.</p>
+
+<p><b>Lessons for building with small models.</b></p>
+<ul>
+  <li><b>Read real answers before full runs.</b> Token-level checks can pass while behaviour fails; the chat-token finding was found only by reading answers in each system's own condition.</li>
+  <li><b>Every check is a classifier.</b> A verification step that rejects drafts has false positives as well as true ones, so checks must be measured on the project's own data, as I-1 did for the support checker.</li>
+  <li><b>Simple prompts for small judges.</b> Decomposition added steps at which a 4B model could err; the single prompt was both more accurate and more precise.</li>
+  <li><b>Size instruments honestly, and use them as gates.</b> Twelve conversations detect only large effects, but as a deterministic regression gate the scenario suite proved its worth immediately.</li>
+</ul>
+
+<!-- ============================================================ 11 -->
+<h2><span class="num">11</span>Scope and future work</h2>
+
+<p><b>Scope.</b> The S0–S4 comparison used one blinded AI reviewer per set with frozen keys and rubrics; the I-3 review used one human reviewer; the theme gold set used two annotators without formal training in Plato, consistent with the guide's instruction to judge only the passage shown. Sample sizes (40 private items, 40 gold questions, 8 planted dialogues, 12 scenarios, 120–144 held-out theme items) detect large and moderate effects. S4 was compared in its no-retrieval training condition. Spoken input was measured with synthetic voices and used live, in English. The crisis check is a measured floor on author-written sets, and the demo is not a support service. The public demo serves one model to visitors in turn and runs while the laptop is on.</p>
+
+<p><b>Next steps, in order of expected value.</b></p>
+<ol>
+  <li>A larger held-out theme set (about 230 items gives 80 % power for a 10-point difference) to confirm the single-prompt judge's precision with a tight interval, then the P2–P4 stages (claims, Socrates' stance, the theme graph) on the frozen contracts.</li>
+  <li>A relaxed exact-quotation rule for Sources v2, tuned on development material and re-run through the scenario suite.</li>
+  <li>A commitment record that requires three items to raise a tension, measured again on the planted dialogues.</li>
+  <li>A third annotator and a second human reviewer for the scenario suite.</li>
+  <li>DAPT with grounded training dialogues, so that S4 can be compared with retrieval.</li>
+  <li>A photoreal face from a hosted service fed with the same per-sentence audio, and a small user study of whether a face helps at all.</li>
+</ol>
+
+<!-- ============================================================ 12 -->
+<h2><span class="num">12</span>Responsible use and AI assistance</h2>
+
+<p><b>Persona and disclosure.</b> The system presents itself as an interpretation of Plato's Socrates, not the historical person, and its prompt forbids invented quotations and references. Conversation mode marks answers about the texts as unchecked; Sources mode shows the passages behind every answer and declines when no answer passes its checks. The page states that answers come from an AI model and can be wrong, that the voice is computer-generated and that the face is computer-animated.</p>
+<p><b>Privacy.</b> Speech recognition, the language model and speech synthesis run on the laptop; audio is not stored. In public mode conversations stay in memory unless logging is switched on, and the page says so.</p>
+<p><b>Data and licences.</b> Source texts are public-domain translations from Project Gutenberg. Models: Qwen3-4B-Instruct-2507 and Qwen3-4B-Base (Apache-2.0), Whisper small.en (MIT), Kokoro-82M (Apache-2.0), bge-small-en-v1.5 (MIT), FactCG-DeBERTa-v3-Large (MIT). Face: TalkingHead and three.js (MIT); head assets CC0 and MIT. Weights are downloaded at pinned revisions and verified by SHA-256.</p>
+<p><b>Use of generative AI.</b> Generative AI tools were used in this project with the instructor's approval, as coding and writing assistants and as a blinded reviewer under frozen rubrics. The author designed and ran the experiments, labelled data, made every methodological decision and reviewed all results.</p>
+
+<!-- ============================================================ 13 -->
+<h2><span class="num">13</span>Conclusion</h2>
+
+<p>The project delivered a source-traceable Socratic dialogue partner that runs entirely on one laptop. It listens, answers aloud through a lip-synced face, shows Plato's text when asked about it, steps out of the dialogue when a visitor may be at risk, and is reachable through a secured, self-repairing public link. It answered its research question by controlled comparison: for a 4B model on a small Socratic corpus, DAPT adds no measurable value, persona fine-tuning does not beat a good prompt, and grounding buys source fidelity. The theme layer now rests on a two-annotator gold set, with a model judge that approaches human agreement and a clear rule for how to prompt it. Every result here rests on instruments that were frozen before the systems they measured, which is what lets the findings be used with confidence by the next person who builds on them.</p>
+
+<!-- ============================================================ REFERENCES -->
+<h2 class="pagebreak">References</h2>
+<div class="refs">
+<p>Cormack, G. V., Clarke, C. L. A., &amp; Büttcher, S. (2009). Reciprocal rank fusion outperforms Condorcet and individual rank learning methods. <i>SIGIR</i>.</p>
+<p>Dettmers, T., Pagnoni, A., Holtzman, A., &amp; Zettlemoyer, L. (2023). QLoRA: Efficient finetuning of quantized LLMs. <i>NeurIPS</i>. arXiv:2305.14314.</p>
+<p>Gao, T., Yen, H., Yu, J., &amp; Chen, D. (2023). Enabling large language models to generate text with citations. <i>EMNLP</i>. arXiv:2305.14627.</p>
+<p>Gururangan, S., et al. (2020). Don't stop pretraining: Adapt language models to domains and tasks. <i>ACL</i>.</p>
+<p>Gwet, K. L. (2008). Computing inter-rater reliability and its variance in the presence of high agreement. <i>British Journal of Mathematical and Statistical Psychology</i>, 61(1), 29–48.</p>
+<p>Hamblin, C. L. (1970). <i>Fallacies</i>. Methuen.</p>
+<p>Hu, E. J., et al. (2021). LoRA: Low-rank adaptation of large language models. arXiv:2106.09685.</p>
+<p>Jindal, I., et al. (2024). Balancing continuous pre-training and instruction fine-tuning: Optimizing instruction-following in LLMs. arXiv:2410.10739.</p>
+<p>Lei, D., et al. (2025). FactCG: Enhancing fact checkers with graph-based multi-hop data. <i>NAACL</i>. arXiv:2501.17144.</p>
+<p>Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <i>NeurIPS</i>. arXiv:2005.11401.</p>
+<p>Liu, J., et al. (2024). SocraticLM: Exploring Socratic personalized teaching with large language models. <i>NeurIPS</i>.</p>
+<p>Maurya, K. K., et al. (2025). Unifying AI tutor evaluation: An evaluation taxonomy for pedagogical ability assessment of LLM-powered AI tutors. <i>NAACL</i>.</p>
+<p>Rashkin, H., et al. (2023). Measuring attribution in natural language generation models. <i>Computational Linguistics</i>, 49(4).</p>
+<p>Robertson, S., &amp; Zaragoza, H. (2009). The probabilistic relevance framework: BM25 and beyond. <i>Foundations and Trends in Information Retrieval</i>, 3(4).</p>
+<p>Samuel, V., et al. (2025). PersonaGym: Evaluating persona agents and LLMs. <i>Findings of EMNLP</i>. arXiv:2407.18416.</p>
+<p>Tang, L., Laban, P., &amp; Durrett, G. (2024). MiniCheck: Efficient fact-checking of LLMs on grounding documents. <i>EMNLP</i>. arXiv:2404.10774.</p>
+<p>Trivedi, Çetinkaya, Cowan, Newson, Vlahović, &amp; Davulcu, H. (2026). Beyond the black box: Programmable AI and explainable text analysis for trustworthy social intelligence. <i>IEEE Transactions on Computational Social Systems</i>. doi:10.1109/TCSS.2026.3686080.</p>
+<p>Tsunokake, M., et al. (2026). Is micro domain-adaptive pre-training effective for real-world operations? <i>EACL Industry Track</i>.</p>
+<p>Vlastos, G. (1983). The Socratic elenchus. <i>Oxford Studies in Ancient Philosophy</i>, 1, 27–58.</p>
+<p>Walton, D. N., &amp; Krabbe, E. C. W. (1995). <i>Commitment in dialogue: Basic concepts of interpersonal reasoning</i>. SUNY Press.</p>
+<p>Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. <i>Journal of the American Statistical Association</i>, 22(158), 209–212.</p>
+<p>Zheng, L., et al. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. <i>NeurIPS Datasets and Benchmarks</i>. arXiv:2306.05685.</p>
+</div>
+
+<!-- ============================================================ APPENDICES -->
+<h2>Appendix A. Where each result is recorded</h2>
+<table>
+  <tr><th style="width:34%">Result</th><th>Record (repository paths)</th></tr>
+  <tr><td>S0–S4 private benchmark (aggregates)</td><td><code>results/comparison/s0_s4_v1_2/private/results/results.json</code></td></tr>
+  <tr><td>S0–S4 development results and design</td><td><code>results/comparison/s0_s4_v1_2/dev/</code>; <code>experiments/comparison/v1_2/</code></td></tr>
+  <tr><td>S4 chat-token fix and training</td><td><code>experiments/s4/v1_1/s4_qlora_v1_1/</code></td></tr>
+  <tr><td>Theme contracts, policy and freeze records</td><td><code>data/corpus_structure/semantic_support/contracts/v0_3/</code></td></tr>
+  <tr><td>Calibration re-analysis</td><td><code>experiments/p1a_rescore/v1_0/</code>; <code>results/p1a_rescore_v1_0/</code></td></tr>
+  <tr><td>Held-out theme evaluation</td><td><code>experiments/p1a_heldout/v1_0/</code> (plan, guide, amendment, scorer, FactCG); <code>results/p1a_heldout_v1_0/</code> (labels, gold, agreement, model outputs, scores, <code>RESULTS_v1_1.md</code>)</td></tr>
+  <tr><td>Demo design and measurements</td><td><code>apps/voice_demo_v1_0/README.md</code></td></tr>
+  <tr><td>System tests, crisis sets, long conversations, repetition, face</td><td><code>docs/qa/</code> (held-out sets pinned by SHA-256)</td></tr>
+  <tr><td>I-1 retrieval and checker</td><td><code>experiments/i1_sources/v1_0/</code>; <code>results/i1_sources_v1_0/</code></td></tr>
+  <tr><td>I-2 planted evaluation</td><td><code>experiments/i2_conversation/v1_0/</code>; <code>results/i2_conversation_v1_0/</code></td></tr>
+  <tr><td>I-3 scenario suite</td><td><code>experiments/scenario_suite/v1_0/</code>; <code>results/scenario_suite_v1_0/</code></td></tr>
+  <tr><td>Figures in this report</td><td><code>docs/report/build/figures.py</code> reads the records above and writes <code>figdata.json</code> with every plotted value and its source</td></tr>
+</table>
+
+<h2>Appendix B. Reproducibility</h2>
+<p>Each experiment package has a README with the exact commands, pinned SHA-256 checksums of its files and local tests. Frozen packages are never edited; a new version is a new folder that imports and pins the earlier one. Run records pin the code, data and weights. Training and generation for S0–S4 and the theme judges ran on ASU's Sol cluster (NVIDIA A100); the demo, the improvement instruments and all scoring, freezing and unblinding ran on the laptop. The figures are generated from the run records by one script, so every plotted value can be traced to its source.</p>
+
+<h2>Appendix C. Running the demo</h2>
+<p><b>Hardware.</b> Developed and measured on an Apple M5 laptop with 32 GB of memory; any recent Apple-silicon laptop with enough memory for the 4B model in BF16 can run it. <b>Setup and start</b> are described step by step in <code>apps/voice_demo_v1_0/README.md</code>. In short: create the demo environment, download the pinned weights, then start the server locally, or start the public link with</p>
+<p><code>cd apps/voice_demo_v1_0 &amp;&amp; ../../.venv-demo/bin/python -m avatar_demo.share</code></p>
+<p>which loads the models, opens the tunnel, verifies the link from the laptop and prints the address to share. Adding <code>--via tailscale</code> serves the same system on a fixed address.</p>
+
+</body>
+</html>

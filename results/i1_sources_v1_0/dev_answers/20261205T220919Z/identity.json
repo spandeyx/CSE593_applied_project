@@ -1,0 +1,104 @@
+{
+ "git": {
+  "commit": "f379bf79507b426b73c59491899e08926e7a7534",
+  "changed_or_untracked": [
+   "M apps/voice_demo_v1_0/avatar_demo/conversation.py",
+   " M apps/voice_demo_v1_0/avatar_demo/runtime.py",
+   " M experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/cli.py",
+   "?? apps/voice_demo_v1_0/avatar_demo/socratic_v2/",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/dev_answers.py",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/tests/test_dev_answers.py"
+  ],
+  "clean": false
+ },
+ "engine": {
+  "policy": "S1_S3_GROUNDED_POLICY_V1_1",
+  "checks": "frozen, three false positives corrected (demo_checks.py), then the support check",
+  "policy_sha256": "f9ed39a969cd9b3ecf467db65b79b5924ed83476acb4ab1a81b7131d45f2c707",
+  "frozen_sha256": {
+   "integration_core.py": "1c6e8c4a31f46eb9896c7cd1afeb5bbe1358dabcce0270a67c05259f765dd988",
+   "integration_runtime.py": "dd8c5dd4aa8a1ec38483f02daedc1a77bb7a5a213982e57b6c31ba8575187840",
+   "integration_spec.json": "ef7e5479fcfcfb15ef4cfa5e52da203284ed9115158ddf0dd3b3d0f75d5d928c"
+  },
+  "system_prompt_sha256": "d081cfafeecd1301fb585b2958b31b3a0efb1acdc53354c0ddb63bdf6ba879f5",
+  "passages": 3566,
+  "works": [
+   "Apology",
+   "Charmides",
+   "Crito",
+   "Euthyphro",
+   "Gorgias",
+   "Laches",
+   "Lysis",
+   "Meno",
+   "Protagoras"
+  ],
+  "sources_version": "SOURCES_V2_V1_0",
+  "retrieval": "hybrid_rewrite",
+  "checker": {
+   "model_id": "yaxili96/FactCG-DeBERTa-v3-Large",
+   "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+   "weights_sha256": {
+    "model.safetensors": "379a343d1ca25c9dfe24ae149f76cc958ea4f09c00dae88bd49bbbf58c749d5e"
+   }
+  },
+  "embedder": {
+   "model_id": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "weights_sha256": {
+    "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+   }
+  },
+  "support_threshold": 0.5,
+  "context": {
+   "max_turns": 6,
+   "max_chars": 1800
+  }
+ },
+ "selection": [
+  [
+   0,
+   "small slip: retrieval did not find Chaerephon's question; the answer inferred the oracle's words"
+  ],
+  [
+   5,
+   "sound"
+  ],
+  [
+   6,
+   "misreading: gives the gods' disagreement as the reason the first definition fails"
+  ],
+  [
+   8,
+   "misreading: gets the geometry wrong"
+  ],
+  [
+   9,
+   "retrieval miss reported as absence: the torpedo fish passage was not retrieved"
+  ],
+  [
+   10,
+   "sound"
+  ],
+  [
+   13,
+   "misreading: says Socrates challenges the view that doing injustice is worse"
+  ],
+  [
+   14,
+   "misreading: muddled"
+  ],
+  [
+   15,
+   "misreading: says the excerpts hold no such story"
+  ],
+  [
+   17,
+   "misreading: garbles the conclusion"
+  ],
+  [
+   18,
+   "follow-up to question 8 (v1 reading not separately recorded)"
+  ]
+ ]
+}

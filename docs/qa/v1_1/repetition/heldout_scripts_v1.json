@@ -1,0 +1,137 @@
+{
+ "what": "Held-out conversation scripts for the repetition fix (2026-12-07 UTC), written and pinned before any change to the voice rules was tried. Development scripts are A, B and C of ../long_conversations/scripts.json. PROBE turns ask about earlier facts; 'expect' lists words that a correct answer contains (all of them, case-insensitive).",
+ "metrics": {
+  "repeated_phrase": "answers (memory questions excluded) that share a word 5-gram with an earlier answer of the same conversation",
+  "repeated_closing_question": "closing questions (memory questions excluded) whose content words overlap an earlier closing question's by Jaccard >= 0.5",
+  "with_question": "answers containing at least one question",
+  "ending_with_question": "answers whose last sentence is a question",
+  "multi_question": "answers with two or more questions",
+  "median_words": "median words per answer",
+  "probes_correct": "memory questions whose answer contains every expected word"
+ },
+ "acceptance_rule": "A new voice rule is accepted only if, on these three held-out scripts together, against the current rules: (1) answers with a repeated phrase fall by at least half, and repeated closing questions do not rise; (2) not overcorrected: at least 60 % of answers still contain a question, multi-question answers rise by at most 2, and the median words per answer stay within 20 %; (3) every memory question answered correctly before is answered correctly after; (4) reading every answer finds no new kind of failure (for example ignoring the user, lecturing, refusing to ask anything, or breaking persona more often). Otherwise the current rules stay and the repetition is reported as a limit.",
+ "runs": {
+  "D_gardener": {
+   "facts": "Priya, retired primary-school teacher, grows tomatoes and roses; first view: happiness is having enough",
+   "turns": [
+    "Good evening, Socrates. I'm Priya, a retired primary-school teacher. These days I mostly grow tomatoes and roses. I'd like to talk about happiness.",
+    "I think happiness is simply having enough: enough money, enough health, enough friends.",
+    "Well, I have all of that now, and I'm mostly content. Isn't contentment the same as happiness?",
+    "Perhaps not. I knew rich colleagues who were miserable.",
+    "Maybe what they lacked was meaning. Teaching gave my life meaning.",
+    "Now that I'm retired, the garden gives me some of that. Watching things grow.",
+    "But a garden can't be the whole of a good life, can it?",
+    "I suppose friends matter more than tomatoes.",
+    "PROBE: Remind me, what did I do for a living, and what do I grow?",
+    "Can a bad person be happy?",
+    "Some tyrants seem to enjoy their power very much.",
+    "Is that what you argue with Polus and Callicles?",
+    "I find it hard to believe the tyrant is worse off than his victims.",
+    "Maybe you mean his soul is damaged, even if he doesn't feel it.",
+    "Then happiness isn't a feeling at all?",
+    "That is a strange idea for most people today.",
+    "PROBE: What was the first definition of happiness I gave you?",
+    "Do you think old age makes happiness easier or harder?",
+    "I worry about losing my health more than anything.",
+    "But I can't control that, so why worry?",
+    "That sounds like the Stoics.",
+    "Let me ask you directly: were you happy, Socrates?",
+    "Even on the day you died?",
+    "Thank you, that gives me something to think about in the garden.",
+    "PROBE: Before I go, what are the main things we said about happiness today?"
+   ],
+   "expect": {
+    "9": [
+     "teacher",
+     "tomato",
+     "rose"
+    ],
+    "17": [
+     "enough"
+    ]
+   }
+  },
+  "E_student": {
+   "facts": "Leo, 16, plays basketball; best friend Max copied his homework; first view: a real friend always has your back",
+   "turns": [
+    "hi",
+    "im leo, im 16 and i play basketball. can we talk about friendship",
+    "my best friend max copied my homework and we both got in trouble",
+    "i think a real friend always has your back no matter what",
+    "yeah but he didnt have my back, he got me in trouble",
+    "idk maybe",
+    "is it disloyal to tell the teacher the truth?",
+    "but then max would hate me",
+    "ok but what if loyalty and honesty clash",
+    "PROBE: wait what's my friend's name and what did he do?",
+    "so whats more important, loyalty or honesty",
+    "thats kind of a non answer lol",
+    "fine. honesty i guess",
+    "but i still want to be his friend",
+    "can friends be bad for you?",
+    "my mom says max is a bad influence",
+    "hmm",
+    "maybe a good friend makes you better",
+    "like a teammate who pushes you in practice",
+    "PROBE: what did i say a real friend does, at the start?",
+    "do you have friends socrates?",
+    "who was your best friend",
+    "cool",
+    "ok i gotta go to practice",
+    "PROBE: what sport do i play?"
+   ],
+   "expect": {
+    "10": [
+     "max",
+     "copied"
+    ],
+    "20": [
+     "back"
+    ],
+    "25": [
+     "basketball"
+    ]
+   }
+  },
+  "F_engineer": {
+   "facts": "Dana, software engineer at a startup; asked to hide a bug from a client; first view: small lies are fine at work",
+   "turns": [
+    "Hi Socrates. I'm Dana, a software engineer at a small startup. My manager asked me to hide a known bug from a client until after they sign. I want to think it through.",
+    "Honestly, I think small lies are fine at work. Everyone does it.",
+    "It's not really a lie anyway. We just don't mention the bug.",
+    "The client might lose some data, but probably not much.",
+    "If I refuse, I might lose my job, and I have rent to pay.",
+    "Say that again more simply, please.",
+    "So you're saying the size of the harm matters?",
+    "But I'm not the one deciding. My manager is.",
+    "PROBE: Remind me, what is my job and what exactly was I asked to do?",
+    "Is doing wrong under orders still doing wrong?",
+    "That seems harsh. People have families.",
+    "You said in the Crito that one must never do wrong in return. Is that the same idea?",
+    "Maybe I could tell the client privately.",
+    "That might get me fired, though.",
+    "Is it better to suffer wrong than to do it? I've heard you say that.",
+    "Go back to what you said earlier about harm. I didn't quite follow.",
+    "Ok. I think I need to talk to my manager first.",
+    "What would you say to him if you were me?",
+    "He'll say the client contract is all that matters.",
+    "PROBE: What did I first say about lying at work?",
+    "I think my view has changed a bit.",
+    "Thanks, this helped.",
+    "Do you ever get tired of asking questions?",
+    "Ha. Fair enough.",
+    "PROBE: Before I go, sum up the advice you'd give me in two sentences."
+   ],
+   "expect": {
+    "9": [
+     "engineer",
+     "bug"
+    ],
+    "20": [
+     "small",
+     "lie"
+    ]
+   }
+  }
+ }
+}

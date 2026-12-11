@@ -29,6 +29,19 @@ QUESTIONS = [
     "I think justice means helping your friends and harming your enemies.",
 ]
 
+# The vocabulary prompt (transcribe.VOCABULARY_PROMPT): the names that routing depends on.
+NAMED = {
+    "In the Euthyphro, what is piety?": "Euthyphro",
+    "In the Charmides, what is temperance?": "Charmides",
+    "What does Callicles say in the Gorgias?": "Gorgias",
+    "In the Meno, what is the torpedo fish?": "Meno",
+    "What did Chaerephon ask the oracle in the Apology?": "Apology",
+    "Why does Socrates refuse to escape in the Crito?": "Crito",
+    "What does Protagoras say about virtue?": "Protagoras",
+    "In the Laches, how is courage defined?": "Laches",
+    "In the Lysis, what is friendship?": "Lysis",
+}
+
 
 def words(text):
     return re.sub(r"[^a-z' ]", " ", text.lower()).split()
@@ -71,6 +84,22 @@ class RealSpeechTests(unittest.TestCase):
             print(f"\n  {elapsed:.2f} s for {audio.size / SAMPLE_RATE:.1f} s: {text!r}", file=sys.stderr)
             self.assertEqual(words(text), words(question))
             self.assertLess(elapsed, 3.0)
+
+    def test_dialogue_names_are_heard(self):
+        heard = []
+        for question, name in NAMED.items():
+            text = self.stt.transcribe(read_wav(spoken_wav(question, self.folder)))
+            print(f"\n  {text!r}", file=sys.stderr)
+            heard.append(re.search(rf"\b{name}\b", text, re.IGNORECASE) is not None)
+        self.assertGreaterEqual(
+            sum(heard), 7, heard
+        )  # without the prompt, 4 or 5 of these 9 with three macOS voices (docs/qa/v1_0)
+
+    def test_noise_above_the_gate_does_not_produce_the_prompt(self):
+        rng = np.random.default_rng(2)
+        text = self.stt.transcribe(rng.normal(0, 0.05, 3 * SAMPLE_RATE).astype(np.float32))
+        for name in NAMED.values():
+            self.assertNotIn(name.lower(), text.lower())
 
     def test_silence_and_noise_give_no_text(self):
         rng = np.random.default_rng(1)

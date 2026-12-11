@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Avatar: Project Summary — Methodology, Findings and Outcomes</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  @page :first { margin-top: 0.6in; }
+  .hdr { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2pt solid var(--ink); padding-bottom: 8pt; margin-bottom: 10pt; }
+  .hdr .k { font-family: var(--sans); text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--blue-dark); }
+  .hdr h1 { font-size: 21pt; margin: 4pt 0 2pt; }
+  .hdr .s { font-family: var(--sans); font-size: 10pt; color: var(--ink2); }
+  .hdr .who { font-family: var(--sans); font-size: 8.5pt; color: var(--ink2); text-align: right; line-height: 1.5; white-space: nowrap; padding-left: 14pt; }
+  .lede { font-size: 11pt; line-height: 1.55; }
+  /* methodology flow infographic */
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin: 10pt 0 6pt; font-family: var(--sans); break-inside: avoid; }
+  .step { position: relative; padding: 7pt 7pt 8pt 8pt; background: var(--tint); border-top: 3pt solid var(--blue); margin-right: 12pt; }
+  .step:not(:last-child)::after { content: ""; position: absolute; right: -12pt; top: 50%; transform: translateY(-50%); border-left: 9pt solid #b9d6f6; border-top: 9pt solid transparent; border-bottom: 9pt solid transparent; }
+  .step:last-child { margin-right: 0; background: #e6f0fc; border-top-color: var(--blue-dark); }
+  .step .n { font-size: 7pt; font-weight: 700; color: var(--blue); letter-spacing: .04em; white-space: nowrap; }
+  .step .h { font-size: 10pt; font-weight: 700; margin: 2pt 0 4pt; line-height: 1.2; }
+  .step .d { font-size: 7.6pt; color: var(--ink2); line-height: 1.35; }
+  .step .big { font-size: 15pt; font-weight: 700; color: var(--blue-dark); margin-top: 6pt; line-height: 1; }
+  .step .bl { font-size: 7.5pt; color: var(--ink2); }
+  .rail { display: grid; grid-template-columns: repeat(5, 1fr); font-family: var(--sans); font-size: 7.8pt; color: var(--ink2); margin: 0 0 12pt; }
+  .rail div { border-top: 1px dashed var(--rule); padding-top: 3pt; margin-right: 12pt; }
+  .rail div:last-child { margin-right: 0; }
+  /* discipline strip */
+  .disc { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8pt; font-family: var(--sans); margin: 6pt 0 12pt; break-inside: avoid; }
+  .disc div { border: 1px solid var(--rule); border-radius: 5pt; padding: 7pt 8pt; }
+  .disc b { display: block; font-size: 9pt; color: var(--blue-dark); margin-bottom: 2pt; }
+  .disc span { font-size: 7.8pt; color: var(--ink2); line-height: 1.35; display: block; }
+  /* findings cards */
+  .find { display: grid; grid-template-columns: 1.05in 1fr; gap: 10pt; border-top: 1px solid var(--rule); padding: 6pt 0; break-inside: avoid; }
+  .find .v { font-family: var(--sans); font-size: 20pt; font-weight: 700; color: var(--blue-dark); line-height: 1.05; }
+  .find .v small { display: block; font-size: 7.8pt; font-weight: 500; color: var(--ink2); margin-top: 3pt; line-height: 1.3; }
+  .find h4 { font-size: 10.5pt; margin: 0 0 2pt; }
+  .find p { margin: 0; font-size: 9.6pt; line-height: 1.45; }
+  .sf { margin: 2pt 0 8pt; }
+  .sf img { width: 76%; margin: 0 auto; }
+  .sf figcaption { text-align: center; }
+  .figrow figure { margin: 6pt 0; }
+  .out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9pt; font-family: var(--sans); margin: 8pt 0 10pt; break-inside: avoid; }
+  .out div { border-left: 3pt solid var(--blue); background: var(--tint); padding: 7pt 9pt; }
+  .out b { display: block; font-size: 9.5pt; margin-bottom: 3pt; }
+  .out span { font-size: 8.2pt; color: var(--ink2); line-height: 1.4; display: block; }
+  h2 { font-size: 13pt; margin-top: 14pt; }
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div>
+    <div class="k">CSE 593 Applied Project · Summary</div>
+    <h1>AI Avatar: A Source-Grounded Socratic Dialogue System</h1>
+    <div class="s">Methodology, key findings and outcomes</div>
+  </div>
+  <div class="who">Sarthak Pandey<br>Advisor: Prof. Hasan Davulcu<br>Arizona State University<br>10 December 2026</div>
+</div>
+
+<p class="lede">This project built a Socratic dialogue partner that listens, thinks and speaks entirely on one laptop, and used it to answer a research question with a controlled experiment: <b>for a small open language model, what actually makes a faithful Socratic agent: more domain pre-training, persona fine-tuning, or retrieval with verification?</b> The answer is clear and practically useful. Grounding and careful system design deliver the gains; additional training at this scale does not.</p>
+
+<div class="tiles">
+  <div class="tile accent"><div class="v">0 <small>vs 9–10</small></div><div class="l">serious source errors: grounded systems against every ungrounded one</div></div>
+  <div class="tile accent"><div class="v">×1.8</div><div class="l">retrieval Hit@4 after the Sources v2 redesign (0.28 → 0.50, p = 0.012)</div></div>
+  <div class="tile accent"><div class="v">0.42 <small>/ 0.46</small></div><div class="l">model judge vs human–human agreement on held-out theme evidence (κ)</div></div>
+  <div class="tile accent"><div class="v">2.2 s</div><div class="l">median wait until Socrates speaks, all models on the laptop</div></div>
+</div>
+
+<h2>Methodology at a glance</h2>
+<div class="flow">
+  <div class="step"><div class="n">1 · FOUNDATION</div><div class="h">Theme layer</div><div class="d">Advisor's Theme → Claim → Stance method applied to four Plato dialogues; contracts tested like code.</div><div class="big">12</div><div class="bl">frozen theme contracts, 27 facets</div></div>
+  <div class="step"><div class="n">2 · TRAINING</div><div class="h">Six systems</div><div class="d">Prompted, grounded, persona QLoRA, recovery adapter, DAPT + persona, matched control.</div><div class="big">S0–S4</div><div class="bl">plus S4-control to isolate DAPT</div></div>
+  <div class="step"><div class="n">3 · COMPARISON</div><div class="h">Blinded benchmark</div><div class="d">Private items frozen and hash-pinned before any answer; blind IDs; scores bound to transcripts.</div><div class="big">40 · 50</div><div class="bl">items · user turns, 10 rubric dimensions</div></div>
+  <div class="step"><div class="n">4 · IMPROVEMENT</div><div class="h">Measured upgrades</div><div class="d">Retrieval, dialogue control and a whole-conversation suite, each with its own pre-registered instrument.</div><div class="big">I-1 → I-3</div><div class="bl">plus a two-annotator held-out study</div></div>
+  <div class="step"><div class="n">5 · DEPLOYMENT</div><div class="h">Voice avatar</div><div class="d">Speech in, 4B model, speech out, lip-synced 3D face, safety layer; secured public link.</div><div class="big">100 %</div><div class="bl">local inference, zero hosting cost</div></div>
+</div>
+<div class="rail"><div>Gutenberg texts · 3,566 passages</div><div>ASU Sol · NVIDIA A100</div><div>Bootstrap CIs · paired contrasts</div><div>Wilson CIs · exact tests · κ</div><div>Apple M5 laptop · MPS</div></div>
+
+<p><b>Five practices ran through every experiment</b> and are what make the results checkable by anyone:</p>
+<div class="disc">
+  <div><b>Pre-registration</b><span>Instrument and decision rule frozen before the measured system answered.</span></div>
+  <div><b>Hash pinning</b><span>Weights, prompts, item sets, labels and scripts pinned by SHA-256.</span></div>
+  <div><b>Blinding</b><span>Reviewers and annotators never saw system identity or each other's labels.</span></div>
+  <div><b>Score binding</b><span>Each score carries the hash of the transcript it scores.</span></div>
+  <div><b>Immutable versions</b><span>Frozen packages never change; improvements are new versions.</span></div>
+</div>
+
+<figure class="pagebreak"><img src="figures/fig01_architecture.svg" alt="Architecture" style="width:80%;margin:0 auto">
+<figcaption><b>System architecture.</b> One language model serves two answer modes: a fast Conversation mode and a slower Sources mode that retrieves Plato's text and verifies every citation and quotation before speaking. A crisis screen runs before any answer.</figcaption></figure>
+
+<h2>Key findings</h2>
+
+<div class="find"><div class="v">0<small>serious source errors with grounding, against 9–10 for every ungrounded system</small></div>
+<div><h4>Grounding is what protects fidelity to the source.</h4><p>Retrieval with citation and quotation checks was the one ingredient with a decisive effect, and it acts on the errors that matter most: misattributed or invented claims about Plato. The deliberate trade-off is that a grounded system declines, and shows the passages it found, when no answer passes its checks.</p></div></div>
+<figure class="sf"><img src="figures/fig04_grounding.svg" alt=""><figcaption><b>Serious source errors (left) and grounded declines (right)</b> per system on the private benchmark, 50 turns.</figcaption></figure>
+
+<div class="find"><div class="v">+0.03<small>DAPT effect on a 0–2 scale, 95 % CI −0.09 to +0.15</small></div>
+<div><h4>Domain-adaptive pre-training at micro scale adds no measurable value.</h4><p>With weights the only difference between arms, the matched contrast is centred on zero and its interval excludes any practically useful gain, an informative null that answers the project's research question. It agrees with the pilot's 0.77 % change in held-out loss.</p></div></div>
+<figure class="sf"><img src="figures/fig03_forest.svg" alt=""><figcaption><b>Paired contrasts on the private benchmark</b> with 95 % bootstrap intervals. The DAPT contrast (top) is a precise null.</figcaption></figure>
+
+
+<div class="find"><div class="v">55 %<small>lower development loss from persona fine-tuning, without better dialogue</small></div>
+<div><h4>A well-designed prompt matches a persona fine-tune.</h4><p>Lower supervised loss shortened answers and lost a target behaviour; no adapter beat the prompted baseline. Along the way the project diagnosed why Base-family LoRA chat models never end their turn (untrained chat-token embeddings) and fixed it.</p></div></div>
+
+<div class="find"><div class="v">0.50<small>Hit@4, up from 0.275 on 40 new gold questions (exact p = 0.012)</small></div>
+<div><h4>Retrieving over evidence windows nearly doubles retrieval quality.</h4><p>Hybrid BM25 + dense retrieval over neighbouring-turn windows, with follow-up rewriting, brought the right passage to the model far more often. A support checker chosen by a pre-registered rule (FactCG) caught 21 of 22 constructed misreadings.</p></div></div>
+<figure class="sf"><img src="figures/fig05_retrieval.svg" alt=""><figcaption><b>Retrieval ladder on 40 new gold questions.</b> Each step adds one change; evidence windows give most of the gain.</figcaption></figure>
+
+
+<div class="find"><div class="v">0.42<small>κ for the single-prompt judge vs 0.46 human–human, 120 held-out items</small></div>
+<div><h4>A small model judge approaches human agreement on theme evidence, and simple prompts win.</h4><p>On a pre-registered, two-annotator held-out set, the single-prompt judge reached near-human three-way agreement with 70 % precision on its support calls and made no support call on any randomly sampled passage it judged. A decomposed two-step prompt was significantly worse (macro-F1 difference −0.10, CI excluding zero): for small judges, one well-specified prompt beats a chain of sub-questions.</p></div></div>
+<figure class="sf"><img src="figures/fig10_heldout_kappa.svg" alt=""><figcaption><b>Held-out theme judging.</b> The single-prompt judge sits within the band of human–human agreement.</figcaption></figure>
+
+<div class="find"><div class="v">39/40<small>held-out crisis messages caught; 0 of 40 near misses flagged</small></div>
+<div><h4>A two-layer safety check that is both sensitive and precise.</h4><p>Crisis phrases plus a one-word screening question to the already-loaded model (median 0.35 s) step out of the dialogue with the 988 Lifeline. It leaves Socrates free to discuss death in philosophy and history, a central topic of the dialogues.</p></div></div>
+
+<div class="find"><div class="v">24/24<small>recorded user commitments correct in planted dialogues</small></div>
+<div><h4>Explicit dialogue control makes the partner more Socratic.</h4><p>A move selector picks one Socratic move per turn (definition, reason, counterexample, tension, aporia), and a commitment record keeps only what the user said verbatim. A deterministic 12-conversation scenario suite with blind review (κ = 0.90 with its automatic checks) now guards every future change.</p></div></div>
+
+<h2>Outcomes</h2>
+<div class="out">
+  <div><b>A working spoken avatar</b><span>Whisper speech recognition, Qwen3-4B, Kokoro speech and a lip-synced 3D Socrates, all on one laptop. First words after about 2 s; captions about 60 ms behind the voice; flat memory over 100+ turns.</span></div>
+  <div><b>A public, secured demo</b><span>Access-keyed link with signed cookies, host allow-list, content security policy and a fair queue for the single model; a launcher that monitors and repairs the server and tunnel every 30 s.</span></div>
+  <div><b>A reproducible research record</b><span>Every instrument frozen and hash-pinned before use; every figure generated by one script from run records; clean public code with tests and per-package READMEs.</span></div>
+</div>
+
+<div class="box"><div class="t">What this means</div>
+<p>For a small open model in a narrow scholarly domain, the leverage is in system design (retrieval over evidence windows, verified citations, explicit dialogue control and a safety layer) rather than in further training. A private, free and fully local Socratic voice partner is practical on a current laptop today, and the theme layer is ready for its next stages: claim extraction, Socrates' stance, and the theme graph.</p></div>
+
+<p class="small" style="color:var(--ink2);margin-top:8pt"><b>Deliverables.</b> Final report (with methods, all figures, references and appendices) · code and records at <span style="white-space:nowrap">github.com/spandeyx/CSE593_applied_project</span> · live demo link supplied with the submission. Generative AI tools were used with the instructor's approval as coding and writing assistants and as a blinded reviewer under frozen rubrics; the author designed and ran the experiments and made all methodological decisions.</p>
+
+</body>
+</html>

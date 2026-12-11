@@ -1,0 +1,8 @@
+{
+ "what": "Browser (Chromium, app pane), face on, question 'Can virtue be taught?'. AudioBufferSourceNode.start/ended and AudioContext.suspend/resume were logged from the page. 'Show face' was turned off 1.6 s into the first sentence. 2026-12-06.",
+ "events_ms": [[4906,"start",7.8,1],[6529,"TOGGLE OFF"],[6529,"ctx.suspend"],[12908,"ctx.resume","suspended"],[12908,"start",8.4,2],[19070,"ended",7.8,1],[21315,"start",6,2],[21315,"ended",8.4,1]],
+ "max_sources_playing_at_once": 2,
+ "reading": "The first sentence froze at 6.5 s (context suspended by TalkingHead.stop()), 6.4 s of silence followed, then the next sentence started and the frozen one resumed: two voices at once from 12.9 s to 19.1 s.",
+ "control": {"what": "A new question typed while the face was speaking", "events_ms": [[10384,"start",5.6,1],[12239,"NEW QUESTION"],[12255,"ended",5.6,0],[15535,"start",5.6,1],[21134,"ended",5.6,0],[21171,"start",3.5,1],[24670,"ended",3.5,0],[24704,"start",5.4,1],[30105,"ended",5.4,0]], "max_sources_playing_at_once": 1},
+ "layout_px": {"phone_375x812": {"stage": [131,179], "transcript": [309,53], "controls": [363,449]}, "projector_1280x720": {"stage": [77,245], "transcript": [322,155], "controls": [477,243]}, "format": "[top, height]"}
+}

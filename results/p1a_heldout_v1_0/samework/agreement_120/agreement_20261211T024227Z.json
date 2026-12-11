@@ -1,0 +1,78 @@
+{
+  "what": "P1A held-out v1.0, human agreement before adjudication (PLAN 7A)",
+  "created_utc": "20261211T024227Z",
+  "inputs": {
+    "a": [
+      "results/p1a_heldout_v1_0/samework/annotator_A_samework_v1_1.csv",
+      "b86cb46c6dc1ea7b293557d88d6a2e64fc17e714a1cbf543e7a402893b6d0376"
+    ],
+    "b": [
+      "results/p1a_heldout_v1_0/samework/annotator_B_samework_v1_1.csv",
+      "3a58c326dedf8a6ef30a5bc910cfba6cf34ad4458346fb2fdef948b11b418f55"
+    ],
+    "key": [
+      "results/p1a_heldout_v1_0/samework/stratum_key_samework_v1_1.csv",
+      "adcfed146e6e3c0eb8ea6e159654fe30ff09dd039fb82a45ac2a59ac5c7b6c25"
+    ]
+  },
+  "six_way": {
+    "n": 120,
+    "agree": 80,
+    "agreement": 0.6666666666666666,
+    "agreement_wilson95": [
+      0.5783110162063498,
+      0.7446825949874156
+    ],
+    "kappa": 0.5168109522850816,
+    "kappa_bootstrap95": [
+      0.41797335689165344,
+      0.6176802923208058
+    ],
+    "ac1": 0.6136820925553319
+  },
+  "level1": {
+    "n": 120,
+    "agree": 90,
+    "agreement": 0.75,
+    "agreement_wilson95": [
+      0.665588633358744,
+      0.8189017834319043
+    ],
+    "kappa": 0.4561111950445687,
+    "kappa_bootstrap95": [
+      0.2916777875845462,
+      0.6085463122423574
+    ],
+    "ac1": 0.6754637037704807
+  },
+  "disagreements_by_label_pair": {
+    "QUALIFIED_SUPPORT vs RELATED_ONLY": 11,
+    "DIRECT_SUPPORT vs QUALIFIED_SUPPORT": 8,
+    "DIRECT_SUPPORT vs RELATED_ONLY": 5,
+    "CONTEXT_REQUIRED vs NO_SUPPORT": 4,
+    "CONTEXT_REQUIRED vs RELATED_ONLY": 3,
+    "CONTEXT_REQUIRED vs QUALIFIED_SUPPORT": 2,
+    "CHALLENGES vs DIRECT_SUPPORT": 2,
+    "NO_SUPPORT vs RELATED_ONLY": 2,
+    "CHALLENGES vs QUALIFIED_SUPPORT": 1,
+    "CONTEXT_REQUIRED vs DIRECT_SUPPORT": 1,
+    "NO_SUPPORT vs QUALIFIED_SUPPORT": 1
+  },
+  "annotator_label_counts": {
+    "A": {
+      "CHALLENGES": 3,
+      "CONTEXT_REQUIRED": 7,
+      "DIRECT_SUPPORT": 11,
+      "NO_SUPPORT": 59,
+      "RELATED_ONLY": 22,
+      "QUALIFIED_SUPPORT": 18
+    },
+    "B": {
+      "QUALIFIED_SUPPORT": 9,
+      "CONTEXT_REQUIRED": 7,
+      "RELATED_ONLY": 21,
+      "DIRECT_SUPPORT": 23,
+      "NO_SUPPORT": 60
+    }
+  }
+}

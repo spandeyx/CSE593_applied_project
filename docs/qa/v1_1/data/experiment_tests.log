@@ -1,0 +1,14 @@
+== scenario
+Ran 43 tests in 0.411s
+
+OK
+runtime/systems.py: FAILED
+shasum: WARNING: 1 computed checksum did NOT match
+== i1_sources/v1_0/i1_sources_v1_0
+Ran 49 tests in 0.840s
+
+OK
+== i2_conversation/v1_0/i2_conversation_v1_0
+Ran 10 tests in 0.015s
+
+OK

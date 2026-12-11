@@ -1,0 +1,8 @@
+..sssssss....
+----------------------------------------------------------------------
+Ran 13 tests in 0.060s
+
+OK (skipped=7)
+/home/spande96/.conda/envs/avatar-dapt-v01/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:   9%|▊         | 34/394 [00:00<00:01, 190.60it/s]Loading weights:  14%|█▎        | 54/394 [00:00<00:02, 137.28it/s]Loading weights:  18%|█▊        | 72/394 [00:00<00:02, 149.77it/s]Loading weights:  22%|██▏       | 88/394 [00:00<00:02, 106.64it/s]Loading weights:  26%|██▌       | 101/394 [00:00<00:02, 103.74it/s]Loading weights:  29%|██▊       | 113/394 [00:00<00:02, 99.41it/s] Loading weights:  31%|███▏      | 124/394 [00:01<00:03, 73.95it/s]Loading weights:  34%|███▍      | 133/394 [00:01<00:05, 47.48it/s]Loading weights:  37%|███▋      | 144/394 [00:01<00:04, 55.99it/s]Loading weights:  41%|████      | 162/394 [00:01<00:03, 76.64it/s]Loading weights:  44%|████▍     | 175/394 [00:02<00:02, 76.16it/s]Loading weights:  51%|█████     | 200/394 [00:02<00:01, 106.31it/s]Loading weights:  55%|█████▍    | 215/394 [00:02<00:01, 110.70it/s]Loading weights:  58%|█████▊    | 228/394 [00:02<00:01, 107.32it/s]Loading weights:  61%|██████    | 240/394 [00:02<00:01, 87.33it/s] Loading weights:  76%|███████▌  | 298/394 [00:02<00:00, 165.35it/s]Loading weights:  80%|████████  | 316/394 [00:02<00:00, 143.30it/s]Loading weights:  84%|████████▍ | 331/394 [00:03<00:00, 124.43it/s]Loading weights:  92%|█████████▏| 364/394 [00:03<00:00, 156.67it/s]Loading weights: 100%|██████████| 394/394 [00:03<00:00, 117.31it/s]

@@ -1,32 +1,56 @@
-# A Socratic Dialogue Partner: Retrieval, Persona Fine-Tuning and Domain-Adaptive Pre-Training
+# AI Avatar: A Source-Grounded Socratic Dialogue System
 
-CSE 593 Applied Project, M.S. in Robotics and Autonomous Systems (Artificial Intelligence), Arizona State University.
+**CSE 593 Applied Project** · M.S. Robotics and Autonomous Systems (Artificial Intelligence) · Arizona State University · Fall 2026
+Author: Sarthak Pandey · Advisor: Professor Hasan Davulcu
 
-This project builds a conversational partner modelled on Plato's Socrates, and runs a controlled study of what makes it better. The partner questions the user's claims rather than lecturing, and can ground source questions in Plato's dialogues.
+A spoken dialogue partner modelled on the Socrates of Plato's dialogues. It questions rather than lectures, stays faithful to what Plato actually wrote, and runs entirely on one laptop: speech recognition, a 4-billion-parameter language model, verified retrieval, a safety layer, speech synthesis and a lip-synced 3D face. Alongside the system, the project runs a controlled, blinded study of what actually makes a small model a better Socratic agent: domain-adaptive pre-training (DAPT), persona fine-tuning, or retrieval with verification.
 
-1. **Research question.** Does each ingredient improve the dialogue partner: retrieval of source passages, persona fine-tuning, and domain-adaptive pre-training (DAPT) on the Socratic corpus? The study compares six systems (S0–S4 and a control) on the same questions, scored blind.
-2. **Deliverable.** A voice demo that runs entirely on one laptop: speech in, Socratic answer, speech out (`apps/voice_demo_v1_0/`).
+| Deliverable | Where |
+|---|---|
+| Final report (24 pages) | [`docs/report/CSE593_Final_Report.pdf`](docs/report/CSE593_Final_Report.pdf) |
+| Project summary (4 pages) | [`docs/report/CSE593_Project_Summary.pdf`](docs/report/CSE593_Project_Summary.pdf) |
+| Voice demo | [`apps/voice_demo_v1_0/`](apps/voice_demo_v1_0/); the live public link is supplied with the submission |
 
-## Systems compared
+![Architecture](docs/report/figures/fig01_architecture.svg)
 
-All systems use Qwen3-4B models (Apache-2.0), BF16, greedy decoding, at most 384 new tokens per answer.
+## Key results
 
-| System | Starting model | Adds | Prompt and pipeline |
+| Finding | Evidence |
+|---|---|
+| **Grounding protects source fidelity** | 0 serious source errors for both grounded systems, against 9–10 for every ungrounded system (private benchmark, 50 turns, blinded review) |
+| **DAPT at micro scale adds no measurable value** | S4 − S4-control = +0.03 on a 0–2 scale, 95 % CI −0.09 to +0.15 (9 better, 26 tied, 5 worse), an informative null |
+| **A good prompt matches a persona fine-tune** | No persona adapter improved on the prompted Instruct model, with or without retrieval |
+| **Evidence windows nearly double retrieval quality** | Hit@4 0.275 → 0.500 on 40 new gold questions (10 improved, 1 worsened; exact p = 0.012) |
+| **A trained checker catches misreadings** | FactCG flagged 21 of 22 constructed misreadings; chosen by a pre-registered rule |
+| **A small judge approaches human agreement on theme evidence** | Three-way κ 0.42 for the single-prompt judge against 0.46 human–human (120 held-out items, two annotators); the single prompt beat a decomposed prompt on macro-F1 (difference −0.10, 95 % CI −0.17 to −0.02) |
+| **Sensitive and precise crisis detection** | 39 of 40 held-out crisis messages caught, 0 of 40 near misses flagged, 0 of 60 ordinary turns flagged |
+| **Responsive on a laptop** | Median 2.2 s until Socrates starts speaking; speech recognition 0.21 s; 60/60 spoken test questions transcribed exactly |
+
+<p>
+<img src="docs/report/figures/fig03_forest.svg" alt="Paired contrasts on the private benchmark" width="49%">
+<img src="docs/report/figures/fig04_grounding.svg" alt="Grounding and source errors" width="49%">
+</p>
+<p>
+<img src="docs/report/figures/fig05_retrieval.svg" alt="Retrieval ladder" width="49%">
+<img src="docs/report/figures/fig10_heldout_kappa.svg" alt="Held-out theme judging" width="49%">
+</p>
+
+## The study
+
+Six systems share Qwen3-4B models in BF16 with greedy decoding (at most 384 new tokens):
+
+| System | Starting model | Adds | Answers with |
 |---|---|---|---|
-| S0 | Qwen3-4B-Instruct-2507 | — | Persona prompt, no retrieval |
-| S1 | Instruct | Retrieval (BM25 over Jowett's Plato) and a grounded response policy with citation checks | Grounded |
-| S2 | Instruct | Persona QLoRA adapter (153 Socratic dialogues) | Persona prompt, no retrieval |
-| S3 | Instruct | Persona adapter (ability-recovery variant) | Grounded |
-| S4 | DAPT checkpoint (Qwen3-4B-Base continued on 247k tokens of Plato and Xenophon) | Persona adapter, S2 recipe | Persona prompt, no retrieval |
-| S4-control | Qwen3-4B-Base | Same adapter recipe | Same as S4 |
+| S0 | Qwen3-4B-Instruct-2507 | — | Persona prompt |
+| S1 | Instruct | BM25 retrieval over Jowett's Plato, grounded policy with citation and quotation checks | Grounded prompt |
+| S2 | Instruct | Persona QLoRA adapter (153 Socratic dialogues) | Persona prompt |
+| S3 | Instruct | Ability-recovery persona adapter | Grounded prompt |
+| S4 | DAPT checkpoint (Qwen3-4B-Base continued on 247k tokens of Plato and Xenophon) | Persona adapter, S2 recipe, trainable chat-token rows | Persona prompt |
+| S4-control | Qwen3-4B-Base | Identical adapter recipe | Persona prompt |
 
-**S4 − S4-control isolates DAPT:** the same Base family, adapter recipe, data and prompt; only the DAPT starting weights differ. Because the chat tokens are untrained in the Base family, both adapters also train those two embedding rows (`experiments/s4/v1_1/`).
+**S4 − S4-control isolates DAPT**: same Base family, recipe, data and prompt; only the starting weights differ. Building chat adapters on the Base family surfaced a general issue: the chat-control tokens have untrained embedding rows there, so a LoRA-only adapter cannot learn to end its turn. Both Base-family adapters therefore also train those two rows (`experiments/s4/v1_1/`).
 
-## Results
-
-Answers were blinded by system, scored by an AI reviewer against frozen rubrics and keys, frozen (every score bound to the SHA-256 of the transcript it scores), and only then unblinded. Contrasts are paired over items with 95 % bootstrap intervals.
-
-**Private final benchmark** (40 items, 50 user turns, 10-dimension rubric; run once):
+**Private benchmark** (40 items, 50 user turns, 10 rubric dimensions, frozen and hash-pinned before any system answered; each system answered once):
 
 | Contrast | What it measures | Difference | 95 % interval | Better / tie / worse |
 |---|---|---:|---|---|
@@ -37,51 +61,68 @@ Answers were blinded by system, scored by an AI reviewer against frozen rubrics 
 | S4-control − S2 | Base versus Instruct starting model | +0.03 | −0.20 to 0.24 | 14 / 17 / 9 |
 | S4 − S2 | DAPT-Base versus Instruct | +0.06 | −0.17 to 0.29 | 15 / 16 / 9 |
 
-Item score: mean of the applicable rubric dimensions (0–2).
+Item score: mean of the applicable rubric dimensions (0–2). Full tables: `results/comparison/s0_s4_v1_2/`.
 
-**Findings.**
+## After the study: measured improvements
 
-- **DAPT gave no measurable gain.** On the 0–2 scale, the private interval rules out a gain larger than 0.15 or a loss larger than 0.09. The development set points the same way (−0.3, interval −0.7 to 0.1).
-- **Grounding trades coverage for source safety.** Every ungrounded system made 9–10 serious source errors on the private set; the grounded systems S1 and S3 made none. In exchange, they scored lower on claim support, knowledge and task relevance, because they fell back to a fixed message on 12–14 of 50 turns.
-- **The persona adapters did not improve on the prompted Instruct model**, with or without retrieval; all intervals include zero.
+Each improvement is a new, separately named version with its own instrument, frozen and hash-pinned before its run.
 
-Development set (25 items, 58 user turns, S2's 4-dimension rubric), family-weighted primary score (0–2): S0 1.24, S1 1.37, S2 1.00, S3 1.00, S4 0.74, S4-control 1.05. The development set informed some design choices (see Limitations), so the private benchmark is the deciding test.
+- **I-1 Sources mode v2** (`experiments/i1_sources/`): hybrid BM25 + dense retrieval over evidence windows with reciprocal rank fusion, follow-up rewriting, dialogue-act tags so that Socrates' questions are never presented as his assertions, and a FactCG support check of every cited sentence.
+- **I-2 Conversation mode v2** (`experiments/i2_conversation/`): a rule-based selector of one Socratic move per turn, and a commitment record in the tradition of Hamblin's commitment stores (24/24 recorded commitments correct on planted dialogues).
+- **I-3 Scenario suite** (`experiments/scenario_suite/`): 12 scripted whole conversations with per-turn checks, deterministic transcripts and blind review (κ = 0.90 between automatic checks and reviewer); the regression gate for future changes.
+- **P1A theme layer** (`experiments/p1a_rescore/`, `experiments/p1a_heldout/`): the advisor's Theme → Claim → Stance workflow applied to Plato, with 12 frozen theme contracts, a re-analysed calibration pilot and a pre-registered two-annotator held-out evaluation of model judges (144 items, 116 passages, stratified by sampling method).
 
-Full tables: `results/comparison/s0_s4_v1_2/private/results/results.md` and `results/comparison/s0_s4_v1_2/dev/results/results.md`.
+## The voice demo
 
-## Repository layout
+`apps/voice_demo_v1_0/` is a FastAPI server and browser page. Whisper small.en transcribes speech, Qwen3-4B-Instruct-2507 answers in **Conversation** mode (fast, spoken style) or **Sources** mode (retrieves Plato's text and verifies citations and quotations before answering), Kokoro-82M speaks sentence by sentence, and a TalkingHead/three.js face lip-syncs to the voice's own word timings. A crisis screen runs before every answer.
 
-| Path | Contents |
-|---|---|
-| `apps/voice_demo_v1_0/` | The voice demo: local FastAPI server, browser page, on-device speech recognition (Whisper) and speech synthesis (Kokoro) |
-| `experiments/comparison/v1_2/` | The blinded S0–S4 comparison: generation, health gates, blinding, score freezing, unblinding |
-| `experiments/s1_s3/` | Grounded runtime for S1/S3 (`integration_v1_0`, frozen) and the grounded response policy v1.1 |
-| `experiments/s2/` | Persona fine-tuning (S2), its development evaluation and the ability-recovery study behind S3's adapter |
-| `experiments/s4/` | S4 and S4-control adapters with trainable chat-token rows, and the special-token diagnostic |
-| `experiments/dialogue_foundation/` | Conversational foundation study (bundle 1) |
-| `src/` | Corpus preparation, S0/S1 inference, retrieval and evaluation code used by the frozen packages |
-| `configs/` | S0, S1 and DAPT configurations |
-| `data/` | Source texts (Project Gutenberg), normalized corpus, passage and theme structure, data manifests |
-| `results/` | Run records and results of every included experiment |
-| `docs/` | Methods, data specifications, stage runbooks, the literature review and the P1A evidence-mapping studies (`docs/p1a/`) |
-| `jobs/` | Slurm jobs for the P1A studies on ASU Sol |
-| `tests/` | Unit tests for the code in `src/` |
-
-Each experiment package is self-describing: a README, pinned SHA-256 checksums (`SHA256SUMS.txt`) and local tests. Frozen packages are never edited; new versions are new folders that import and pin the earlier ones.
-
-## Running the demo
-
-Requirements: macOS on Apple silicon (or another machine with enough memory for a 4B model), Python 3.11 or later. Setup and use are described in `apps/voice_demo_v1_0/README.md`; in short, from the repository root after setup:
+Public mode adds an access-keyed link through a tunnel to the laptop, signed visitor cookies, a host allow-list, a content security policy, a fair queue for the single model, and a launcher that monitors and repairs the server and tunnel every 30 seconds.
 
 ```bash
 cd apps/voice_demo_v1_0 && ../../.venv-demo/bin/python -m avatar_demo.server
 ```
 
-then open `http://127.0.0.1:8000`.
+Then open `http://127.0.0.1:8000`. For a public link:
 
-## Reproducing the study
+```bash
+cd apps/voice_demo_v1_0 && ../../.venv-demo/bin/python -m avatar_demo.share
+```
 
-Training and generation ran on ASU's Sol cluster (NVIDIA A100); scoring, freezing and unblinding ran locally. Each package README lists the exact commands, and the run records in `results/` pin the code, data and weights that produced them. Model weights and adapters are not in the repository.
+Setup, model pins and every measurement are in [`apps/voice_demo_v1_0/README.md`](apps/voice_demo_v1_0/README.md). Developed on an Apple M5 laptop with 32 GB of memory.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `apps/voice_demo_v1_0/` | The voice avatar: server, browser page, face, speech, safety and public-link layers, tests |
+| `experiments/comparison/v1_2/` | The blinded S0–S4 comparison: generation, health gates, blinding, score freezing, unblinding |
+| `experiments/s1_s3/`, `s2/`, `s4/` | Grounded runtime and policy; persona fine-tuning and recovery; DAPT-based S4 with trainable chat-token rows |
+| `experiments/i1_sources/`, `i2_conversation/`, `scenario_suite/` | The three post-study improvements and their pre-registered instruments |
+| `experiments/p1a_rescore/`, `p1a_heldout/` | Theme-layer calibration re-analysis and held-out evaluation |
+| `experiments/dialogue_foundation/` | Conversational foundation study |
+| `src/` | Corpus preparation, inference, retrieval, theme-structure and evaluation code used by the frozen packages |
+| `configs/` | S0, S1 and DAPT configurations (the S0 prompt is pinned by SHA-256) |
+| `data/` | Source texts (Project Gutenberg), normalized corpus, passages, theme contracts and manifests |
+| `results/` | Run records of every experiment, each pinning the code, data and weights that produced it |
+| `docs/report/` | Final report, summary, figures and the script that generates every figure from `results/` |
+| `docs/qa/` | System tests, held-out safety sets, long-conversation and repetition studies, face measurements |
+| `docs/` (other) | Methods, data specifications, P1A protocols, architecture and the literature review |
+| `jobs/` | Slurm jobs for the P1A studies on ASU Sol |
+| `tests/` | Unit tests for `src/` |
+
+## Evaluation integrity
+
+- **Pre-registration.** Every instrument and decision rule was frozen before the system it measured produced an answer.
+- **Hash pinning.** Weights, prompts, item sets, labels, scripts and outputs are pinned by SHA-256; each package verifies its own checksums before running.
+- **Blinding.** Answers carry blind IDs in shuffled order; mappings stay apart from reviewers until scores are frozen. Annotators never saw model outputs or each other's labels before freezing.
+- **Score binding.** Each score carries the SHA-256 of the transcript it scores; the freeze step rejects any mismatch.
+- **Private benchmark.** Questions and keys were committed by hash before any system answered. They are kept outside this repository; only aggregate results are included.
+- **Immutable versions.** Frozen packages are never edited; a new version is a new folder that imports and pins the earlier one.
+- **Traceable figures.** `python3 docs/report/build/figures.py` regenerates every figure in the report from the run records and writes `figdata.json` with each plotted value and its source.
+
+## Reproducing
+
+Training and generation for S0–S4 and the theme judges ran on ASU's Sol cluster (NVIDIA A100); the demo, the improvement instruments and all scoring, freezing and unblinding ran on the laptop. Each package README lists the exact commands. Model weights and adapters are downloaded at pinned revisions and are not redistributed here.
 
 Local tests (no GPU needed), from the repository root:
 
@@ -93,33 +134,18 @@ Local tests (no GPU needed), from the repository root:
 cd apps/voice_demo_v1_0 && ../../.venv-demo/bin/python -m unittest discover -s tests
 ```
 
-```bash
-cd experiments/comparison/v1_2/s0_s4_comparison_v1_2 && ../../../../.venv-demo/bin/python -m unittest discover -s tests
-```
+Every experiment package is tested the same way from its own folder.
 
-The other packages are tested the same way from their own folders. The S2 packages' `test_local.py` scripts also need material kept out of the repository (the development scoring keys, private screening files) or the original Sol run folders; their READMEs say which.
+## Scope
 
-## Evaluation integrity
-
-- **Blinding.** Each answer got a blind ID; item order and the order of the six answers within each item were shuffled. The mapping was kept apart from the reviewer and opened only after the scores were frozen.
-- **Score binding.** Each returned score carries the SHA-256 of the transcript it scores; the freeze step rejects any score that does not match.
-- **Private benchmark.** Its questions and keys were frozen and publicly committed by hash before any system answered them. Each system answered once. The questions, keys and answers are not in this repository; only aggregate results are.
-- **Health gates.** A smoke test and a full-run check (token-limit hits and empty answers) stop a malfunctioning system before it reaches the reviewer.
-
-## Limitations
-
-- One AI reviewer per question set; no human rater, so no inter-rater agreement.
-- Small samples: 25 development and 40 private items detect only large differences.
-- The development set informed design choices: the S2 adapter epoch, the grounded response policy v1.1, and running S4 without retrieval. Development results are optimistic for these choices.
-- S4 is tested without retrieval only, the condition its training data covered.
-- Source questions were rare in the development set (2 of 58 turns) but common in the private set (13 of 50), and some private reference works (Ion, Xenophon) are not in the retrieval index.
-- The frozen v1.0 citation checks have known false positives (the title *Apology* matches a source-language pattern; interval notation such as `[10:00, 10:25)` is read as bracket syntax). They are kept unchanged in the study.
+The S0–S4 comparison used a blinded AI reviewer with frozen rubrics and keys; the scenario suite used a blind human reviewer; the theme gold set used two human annotators with adjudication. Sample sizes (40 private items, 40 gold questions, 8 planted dialogues, 12 scenarios, 120–144 held-out theme items) are sized to detect large and moderate effects. S4 was compared in the no-retrieval condition its training data covered. Next steps are listed in section 11 of the report.
 
 ## Data and model licences
 
 - Source texts: Plato (tr. B. Jowett) and Xenophon (tr. H. G. Dakyns) from Project Gutenberg, public domain in the United States.
-- Models: Qwen3-4B-Instruct-2507 and Qwen3-4B-Base (Apache-2.0), Whisper small.en (MIT), Kokoro-82M (Apache-2.0). Weights are downloaded at pinned revisions and verified by SHA-256; they are not redistributed here.
+- Models: Qwen3-4B-Instruct-2507 and Qwen3-4B-Base (Apache-2.0), Whisper small.en (MIT), Kokoro-82M (Apache-2.0), bge-small-en-v1.5 (MIT), FactCG-DeBERTa-v3-Large (MIT).
+- Face: TalkingHead and three.js (MIT, licences in `apps/voice_demo_v1_0/web/vendor/`); head built from MakeHuman CC0 assets.
 
 ## Use of generative AI
 
-The use of generative AI in this project was approved by the instructor. AI coding assistants were used to help write code, tests and documentation; all designs, runs and results were reviewed by the author. Blinded scoring was done by an AI reviewer (OpenAI ChatGPT), as recorded in each `reviewer_provenance.md`.
+Generative AI tools were used in this project with the instructor's approval, as coding and writing assistants and as a blinded reviewer under frozen rubrics. The author designed and ran the experiments, labelled data, made every methodological decision and reviewed all results.

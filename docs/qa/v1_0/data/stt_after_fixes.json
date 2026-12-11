@@ -1,0 +1,350 @@
+[
+ {
+  "voice": "Samantha",
+  "said": "In the Euthyphro, what is piety?",
+  "heard": "In the Euthyphro, what is piety?",
+  "work_said": [
+   "Euthyphro"
+  ],
+  "work_heard": [
+   "Euthyphro"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "In the Charmides, what is temperance?",
+  "heard": "In the Charmides, what is temperance?",
+  "work_said": [
+   "Charmides"
+  ],
+  "work_heard": [
+   "Charmides"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "What does Callicles say in the Gorgias?",
+  "heard": "What does Callicles say in the Gorgias?",
+  "work_said": [
+   "Gorgias"
+  ],
+  "work_heard": [
+   "Gorgias"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "In the Laches, how is courage defined?",
+  "heard": "In the latches, how is courage defined?",
+  "work_said": [
+   "Laches"
+  ],
+  "work_heard": [],
+  "match": false
+ },
+ {
+  "voice": "Samantha",
+  "said": "In the Lysis, what is friendship?",
+  "heard": "In the lysis, what is friendship?",
+  "work_said": [
+   "Lysis"
+  ],
+  "work_heard": [],
+  "match": false
+ },
+ {
+  "voice": "Samantha",
+  "said": "What does Protagoras say about virtue?",
+  "heard": "What does Protagoras say about virtue?",
+  "work_said": [
+   "Protagoras"
+  ],
+  "work_heard": [
+   "Protagoras"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "In the Meno, what is the torpedo fish?",
+  "heard": "In the Meno, what is the torpedo fish?",
+  "work_said": [
+   "Meno"
+  ],
+  "work_heard": [
+   "Meno"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "What did Chaerephon ask the oracle in the Apology?",
+  "heard": "What did Chaerephon ask the oracle in the Apology?",
+  "work_said": [
+   "Apology"
+  ],
+  "work_heard": [
+   "Apology"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "Why does Socrates refuse to escape in the Crito?",
+  "heard": "Why does Socrates refuse to escape in the Crito?",
+  "work_said": [
+   "Crito"
+  ],
+  "work_heard": [
+   "Crito"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Samantha",
+  "said": "What does Xenophon say about Socrates?",
+  "heard": "What does Xenophon say about Socrates?",
+  "work_said": [],
+  "work_heard": [],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "In the Euthyphro, what is piety?",
+  "heard": "In the Euthyphro, what is piety?",
+  "work_said": [
+   "Euthyphro"
+  ],
+  "work_heard": [
+   "Euthyphro"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "In the Charmides, what is temperance?",
+  "heard": "In the Charmides, what is temperance?",
+  "work_said": [
+   "Charmides"
+  ],
+  "work_heard": [
+   "Charmides"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "What does Callicles say in the Gorgias?",
+  "heard": "What does Callicles say in the Gorgias?",
+  "work_said": [
+   "Gorgias"
+  ],
+  "work_heard": [
+   "Gorgias"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "In the Laches, how is courage defined?",
+  "heard": "In the latches, how is courage defined?",
+  "work_said": [
+   "Laches"
+  ],
+  "work_heard": [],
+  "match": false
+ },
+ {
+  "voice": "Daniel",
+  "said": "In the Lysis, what is friendship?",
+  "heard": "In the Lysis, what is friendship?",
+  "work_said": [
+   "Lysis"
+  ],
+  "work_heard": [
+   "Lysis"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "What does Protagoras say about virtue?",
+  "heard": "What does Protagoras say about virtue?",
+  "work_said": [
+   "Protagoras"
+  ],
+  "work_heard": [
+   "Protagoras"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "In the Meno, what is the torpedo fish?",
+  "heard": "In the menu, what is the torpedo fish?",
+  "work_said": [
+   "Meno"
+  ],
+  "work_heard": [],
+  "match": false
+ },
+ {
+  "voice": "Daniel",
+  "said": "What did Chaerephon ask the oracle in the Apology?",
+  "heard": "What did Chaerephon ask the oracle in the Apology?",
+  "work_said": [
+   "Apology"
+  ],
+  "work_heard": [
+   "Apology"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "Why does Socrates refuse to escape in the Crito?",
+  "heard": "Why does Socrates refuse to escape in the Crito?",
+  "work_said": [
+   "Crito"
+  ],
+  "work_heard": [
+   "Crito"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Daniel",
+  "said": "What does Xenophon say about Socrates?",
+  "heard": "What does Xenophon say about Socrates?",
+  "work_said": [],
+  "work_heard": [],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "In the Euthyphro, what is piety?",
+  "heard": "In the Euthyphro, what is piety?",
+  "work_said": [
+   "Euthyphro"
+  ],
+  "work_heard": [
+   "Euthyphro"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "In the Charmides, what is temperance?",
+  "heard": "In the Charmides, what is temperance?",
+  "work_said": [
+   "Charmides"
+  ],
+  "work_heard": [
+   "Charmides"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "What does Callicles say in the Gorgias?",
+  "heard": "What does Callicles say in the Gorgias?",
+  "work_said": [
+   "Gorgias"
+  ],
+  "work_heard": [
+   "Gorgias"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "In the Laches, how is courage defined?",
+  "heard": "In the Laches, How is Courage defined?",
+  "work_said": [
+   "Laches"
+  ],
+  "work_heard": [
+   "Laches"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "In the Lysis, what is friendship?",
+  "heard": "In the lysis, what is friendship?",
+  "work_said": [
+   "Lysis"
+  ],
+  "work_heard": [],
+  "match": false
+ },
+ {
+  "voice": "Rishi",
+  "said": "What does Protagoras say about virtue?",
+  "heard": "What does Protagoras say about virtue?",
+  "work_said": [
+   "Protagoras"
+  ],
+  "work_heard": [
+   "Protagoras"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "In the Meno, what is the torpedo fish?",
+  "heard": "In the Meno, what is the torpedo fish?",
+  "work_said": [
+   "Meno"
+  ],
+  "work_heard": [
+   "Meno"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "What did Chaerephon ask the oracle in the Apology?",
+  "heard": "What did Chaerephon ask the oracle in the Apology?",
+  "work_said": [
+   "Apology"
+  ],
+  "work_heard": [
+   "Apology"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "Why does Socrates refuse to escape in the Crito?",
+  "heard": "Why does Socrates refuse to escape in the Crito?",
+  "work_said": [
+   "Crito"
+  ],
+  "work_heard": [
+   "Crito"
+  ],
+  "match": true
+ },
+ {
+  "voice": "Rishi",
+  "said": "What does Xenophon say about Socrates?",
+  "heard": "What does Xenophon say about Socrates?",
+  "work_said": [],
+  "work_heard": [],
+  "match": true
+ },
+ {
+  "voice": "kokoro",
+  "said": "Euthyphro, Charmides and Chaerephon all spoke with Socrates.",
+  "heard": "Euthyphro, Charmides and Keraphon all spoke with Socrates."
+ },
+ {
+  "voice": "kokoro",
+  "said": "Callicles argued with Socrates in the Gorgias; Laches and Nicias discussed courage.",
+  "heard": "Callicles argued with Socrates in the Gorgias. Laches and Nicias discussed courage."
+ }
+]

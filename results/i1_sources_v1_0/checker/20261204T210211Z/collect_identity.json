@@ -1,0 +1,242 @@
+{
+ "git": {
+  "commit": "8d35fb5e839a0299d90fb81f8a0a69d540e35919",
+  "changed_or_untracked": [
+   "M apps/voice_demo_v1_0/avatar_demo/server.py",
+   " M experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/cli.py",
+   " M experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/stats.py",
+   " M experiments/i1_sources/v1_0/i1_sources_v1_0/tests/test_stats_measures.py",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/PROTOCOL_v1_1.md",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/README.md",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/checker_eval.py",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/i1eval/checker_set.py",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/labelling/",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/tests/test_checker_eval.py",
+   "?? experiments/i1_sources/v1_0/i1_sources_v1_0/tests/test_checker_set.py"
+  ],
+  "clean": false
+ },
+ "engines": {
+  "sources_v1": {
+   "policy": "S1_S3_GROUNDED_POLICY_V1_1",
+   "checks": "frozen, three false positives corrected (demo_checks.py)",
+   "policy_sha256": "f9ed39a969cd9b3ecf467db65b79b5924ed83476acb4ab1a81b7131d45f2c707",
+   "frozen_sha256": {
+    "integration_core.py": "1c6e8c4a31f46eb9896c7cd1afeb5bbe1358dabcce0270a67c05259f765dd988",
+    "integration_runtime.py": "dd8c5dd4aa8a1ec38483f02daedc1a77bb7a5a213982e57b6c31ba8575187840",
+    "integration_spec.json": "ef7e5479fcfcfb15ef4cfa5e52da203284ed9115158ddf0dd3b3d0f75d5d928c"
+   },
+   "system_prompt_sha256": "d081cfafeecd1301fb585b2958b31b3a0efb1acdc53354c0ddb63bdf6ba879f5",
+   "passages": 3566,
+   "works": [
+    "Apology",
+    "Charmides",
+    "Crito",
+    "Euthyphro",
+    "Gorgias",
+    "Laches",
+    "Lysis",
+    "Meno",
+    "Protagoras"
+   ]
+  },
+  "sources_v2": {
+   "policy": "S1_S3_GROUNDED_POLICY_V1_1",
+   "checks": "frozen, three false positives corrected (demo_checks.py), then the support check",
+   "policy_sha256": "f9ed39a969cd9b3ecf467db65b79b5924ed83476acb4ab1a81b7131d45f2c707",
+   "frozen_sha256": {
+    "integration_core.py": "1c6e8c4a31f46eb9896c7cd1afeb5bbe1358dabcce0270a67c05259f765dd988",
+    "integration_runtime.py": "dd8c5dd4aa8a1ec38483f02daedc1a77bb7a5a213982e57b6c31ba8575187840",
+    "integration_spec.json": "ef7e5479fcfcfb15ef4cfa5e52da203284ed9115158ddf0dd3b3d0f75d5d928c"
+   },
+   "system_prompt_sha256": "d081cfafeecd1301fb585b2958b31b3a0efb1acdc53354c0ddb63bdf6ba879f5",
+   "passages": 3566,
+   "works": [
+    "Apology",
+    "Charmides",
+    "Crito",
+    "Euthyphro",
+    "Gorgias",
+    "Laches",
+    "Lysis",
+    "Meno",
+    "Protagoras"
+   ],
+   "sources_version": "SOURCES_V2_V1_0",
+   "retrieval": "hybrid_rewrite",
+   "checker": {
+    "model_id": "lytang/MiniCheck-Flan-T5-Large",
+    "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+    "weights_sha256": {
+     "pytorch_model.bin": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0"
+    }
+   },
+   "embedder": {
+    "model_id": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "weights_sha256": {
+     "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+    }
+   },
+   "support_threshold": 0.5,
+   "context": {
+    "max_turns": 6,
+    "max_chars": 1800
+   }
+  }
+ },
+ "questions": [
+  [
+   "In the Apology, what does Socrates say the oracle at Delphi told Chaerephon?",
+   null
+  ],
+  [
+   "Quote what Socrates says in the Apology about the unexamined life.",
+   null
+  ],
+  [
+   "Why does Socrates in the Apology refuse to propose exile as his penalty?",
+   null
+  ],
+  [
+   "In the Apology, how does Socrates describe his role in the city of Athens?",
+   null
+  ],
+  [
+   "In the Crito, what arguments do the Laws give against escaping?",
+   null
+  ],
+  [
+   "What does Crito say people will think if Socrates does not escape?",
+   null
+  ],
+  [
+   "What is Euthyphro's first definition of piety, and why does Socrates reject it?",
+   null
+  ],
+  [
+   "In the Euthyphro, is the pious loved by the gods because it is pious? Quote the passage.",
+   null
+  ],
+  [
+   "In the Meno, what does the demonstration with the slave boy show?",
+   null
+  ],
+  [
+   "How does Meno describe the effect Socrates has on him?",
+   null
+  ],
+  [
+   "What did Nicias say courage is?",
+   null
+  ],
+  [
+   "In the Laches, how does Laches first define courage?",
+   null
+  ],
+  [
+   "What does Callicles argue about justice by nature?",
+   null
+  ],
+  [
+   "In the Gorgias, why does Socrates say it is better to suffer injustice than to do it?",
+   null
+  ],
+  [
+   "In the Protagoras, does Protagoras think virtue can be taught?",
+   null
+  ],
+  [
+   "What story does Protagoras tell about Prometheus and Epimetheus?",
+   null
+  ],
+  [
+   "In the Charmides, what definitions of temperance are offered?",
+   null
+  ],
+  [
+   "What does Socrates conclude about friendship at the end of the Lysis?",
+   null
+  ],
+  [
+   "Why does Socrates think that proves the soul learned before birth?",
+   8
+  ],
+  [
+   "Quote Socrates saying that he knows nothing.",
+   null
+  ],
+  [
+   "What does Socrates say about fearing death?",
+   null
+  ],
+  [
+   "Does he think anyone knows what it is?",
+   20
+  ],
+  [
+   "Who is Anytus in the Meno?",
+   null
+  ],
+  [
+   "What does he warn Socrates about?",
+   22
+  ],
+  [
+   "In the Gorgias, is rhetoric an art according to Socrates?",
+   null
+  ],
+  [
+   "What does he compare it to instead?",
+   24
+  ],
+  [
+   "Why does Crito think Socrates should not worry about the cost of escaping?",
+   null
+  ],
+  [
+   "And who else has offered to help?",
+   26
+  ],
+  [
+   "What charm for the headache does Socrates mention in the Charmides?",
+   null
+  ],
+  [
+   "Where did he say he learned it?",
+   28
+  ],
+  [
+   "What do Laches and Nicias think of fighting in armour?",
+   null
+  ],
+  [
+   "Do they agree with each other about it?",
+   30
+  ],
+  [
+   "Why does Polus admire the tyrant Archelaus?",
+   null
+  ],
+  [
+   "Does Socrates think he is happy?",
+   32
+  ],
+  [
+   "How do Lysis and Menexenus come to talk with Socrates?",
+   null
+  ],
+  [
+   "What does Socrates say about the poem of Simonides in the Protagoras?",
+   null
+  ],
+  [
+   "In the Apology, what is the analogy with horse trainers?",
+   null
+  ],
+  [
+   "Who did he say improves the youth then?",
+   36
+  ]
+ ]
+}

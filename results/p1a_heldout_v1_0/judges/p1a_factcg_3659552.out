@@ -1,0 +1,17 @@
+=== P1A held-out FactCG, MODE=calibrate ===
+Job ID: 3659552  Node: sg002
+2026-12-10T19:10:27-07:00
+factcg_heldout.py: OK
+tests/test_factcg.py: OK
+jobs/factcg_job.sbatch: OK
+jobs/heldout_judges_job.sbatch: OK
+{
+ "threshold": 0.23,
+ "dev_level2_bacc": 0.7115384615384616,
+ "level2": {
+  "n": 33,
+  "supported": 26,
+  "not_supported": 7
+ }
+}
+2026-12-10T19:11:07-07:00

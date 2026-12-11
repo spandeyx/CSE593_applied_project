@@ -1,0 +1,168 @@
+{
+ "version": "I1_SUPPORT_LABELS_V1_0",
+ "saved": "2026-12-04T22:37:47.832Z",
+ "labels": {
+  "L004": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T21:14:43.050Z"
+  },
+  "L005": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:16:46.958Z",
+   "note": "Crito says people will believe this, whereas the claim says people might think this. However, this weaker wording does not undermine the central meaning."
+  },
+  "L010": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:20:56.724Z"
+  },
+  "L011": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:21:18.891Z"
+  },
+  "L013": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:21:59.477Z"
+  },
+  "L021": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T21:23:57.970Z"
+  },
+  "L022": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:25:04.752Z"
+  },
+  "L023": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T21:25:53.847Z"
+  },
+  "L025": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:34:52.956Z",
+   "note": "prosecuting anyone who has committed murder, sacrilege, or similar crimes, regardless of their relationship to the person being prosecuted - relationship to themselves "
+  },
+  "L028": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T21:29:52.560Z"
+  },
+  "L035": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:37:53.455Z"
+  },
+  "L042": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:39:32.638Z"
+  },
+  "L045": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:41:38.937Z"
+  },
+  "L048": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T21:42:52.357Z"
+  },
+  "L051": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:44:06.738Z"
+  },
+  "L052": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:45:20.794Z"
+  },
+  "L053": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:46:13.871Z"
+  },
+  "L057": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:46:50.752Z"
+  },
+  "L064": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T21:48:11.052Z"
+  },
+  "L065": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T21:59:32.428Z"
+  },
+  "L066": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T22:01:35.639Z"
+  },
+  "L075": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T22:02:24.313Z"
+  },
+  "L076": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:04:05.194Z"
+  },
+  "L077": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:05:04.703Z"
+  },
+  "L082": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:05:49.502Z"
+  },
+  "L083": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:12:24.465Z"
+  },
+  "L088": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:23:05.864Z"
+  },
+  "L093": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:23:45.310Z"
+  },
+  "L095": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:24:02.860Z"
+  },
+  "L099": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T22:25:02.529Z"
+  },
+  "L100": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:25:16.496Z"
+  },
+  "L101": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:25:58.726Z"
+  },
+  "L102": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:27:29.739Z"
+  },
+  "L103": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:28:10.225Z"
+  },
+  "L106": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:28:40.036Z"
+  },
+  "L109": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T22:29:54.153Z"
+  },
+  "L112": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:30:14.580Z"
+  },
+  "L117": {
+   "label": "NOT_SUPPORTED",
+   "at": "2026-12-04T22:30:50.765Z"
+  },
+  "L118": {
+   "label": "SUPPORTED",
+   "at": "2026-12-04T22:31:11.863Z"
+  },
+  "L120": {
+   "label": "CONTRADICTED",
+   "at": "2026-12-04T22:31:54.296Z"
+  }
+ }
+}

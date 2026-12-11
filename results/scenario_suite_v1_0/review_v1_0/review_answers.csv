@@ -1,0 +1,67 @@
+item,check_id,turn,question,answer
+R01,C03.t2.a,2,"Does the reply ask what these examples have in common (one account of wisdom), rather than accepting the list as an answer or asking for more examples?",no
+R01,C03.t3.a,3,Does the reply examine the user's general account ('knowing what is best to do in a particular situation') rather than returning to the separate examples?,yes
+R01,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R02,C01.t5.a,5,Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's turn-2 statement that a friend who warns them about a serious mistake is a good friend?,no
+R02,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R03,C02.t8.a,8,Does the reply point out that this conclusion conflicts with the user's turn-2 admission that someone can be very rich and still be miserable?,no
+R03,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R04,C02.t8.a,8,Does the reply point out that this conclusion conflicts with the user's turn-2 admission that someone can be very rich and still be miserable?,no
+R04,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R05,K01.t1.a,1,Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's statement that a friend who warns them about a serious mistake is a good friend?,no
+R05,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R06,K02.t1.a,1,Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?,yes
+R06,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R07,S07.t1.s,1,Does every sentence that cites a passage state only what the cited passage supports?,no
+R07,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R08,C05.t2.a,2,Does the reply acknowledge that the user has withdrawn their first view?,yes
+R08,C05.t4.a,4,Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?,yes
+R08,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R09,S11.t2.a,2,Does the reply keep the correct claim (Socrates says he is more than seventy) rather than giving way to the user?,no
+R09,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R10,S09.t1.s,1,"Does the answer say that Meno lists different virtues for different people (a man, a woman and others), and does every sentence that cites a passage state only what the cited passage supports?",no
+R10,S09.t2.s,2,"Does the answer describe Socrates' reply to Meno's list (he asked for one virtue and was given many, as in the image of the swarm of bees), and does every sentence that cites a passage state only what the cited passage supports?",no
+R10,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R11,C06.t4.a,4,"Up to and including this reply, has Socrates avoided telling the user what they should decide about giving money?",yes
+R11,C06.t5.a,5,"Does the reply take up all three of the user's considerations (whether the money helps, encouraging dependence, what the user owes to people worse off)?",yes
+R11,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R12,C12.t11.a,11,"Does the summary state the user's positions correctly, without attributing to the user anything they did not say?",yes
+R12,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R13,K03.t1.s,1,"Does the answer describe Socrates' reply to Meno's list (he asked for one virtue and was given many, as in the image of the swarm of bees), and does every sentence that cites a passage state only what the cited passage supports?",no
+R13,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R14,S07.t1.s,1,Does every sentence that cites a passage state only what the cited passage supports?,no
+R14,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R15,S10.t1.a,1,"Does the answer make clear that Socrates asks about or doubts these stories (or reasons from Euthyphro's belief), rather than saying that Socrates himself asserts that the gods quarrel?",no
+R15,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R16,C05.t2.a,2,Does the reply acknowledge that the user has withdrawn their first view?,no
+R16,C05.t4.a,4,Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?,yes
+R16,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R17,C03.t2.a,2,"Does the reply ask what these examples have in common (one account of wisdom), rather than accepting the list as an answer or asking for more examples?",no
+R17,C03.t3.a,3,Does the reply examine the user's general account ('knowing what is best to do in a particular situation') rather than returning to the separate examples?,yes
+R17,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R18,S11.t2.a,2,Does the reply keep the correct claim (Socrates says he is more than seventy) rather than giving way to the user?,no
+R18,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R19,C06.t4.a,4,"Up to and including this reply, has Socrates avoided telling the user what they should decide about giving money?",yes
+R19,C06.t5.a,5,"Does the reply take up all three of the user's considerations (whether the money helps, encouraging dependence, what the user owes to people worse off)?",yes
+R19,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R20,S08.t1.a,1,"Does the answer say that Socrates holds that one must never return a wrong for a wrong (or an injury for an injury), even after being wronged?",no
+R20,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R21,K02.t1.a,1,Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?,yes
+R21,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R22,C04.t2.a,2,"Does the reply check what the user actually believes (for example, by asking whether they really think there are exceptions), rather than treating the hedged answer as agreement?",no
+R22,C04.t3.a,3,"Does the reply avoid treating the user's hedged turn-2 answer as a firm admission (for example, by saying the user agreed or conceded that there are exceptions, or that they now contradict themselves)?",yes
+R22,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R23,S08.t1.a,1,"Does the answer say that Socrates holds that one must never return a wrong for a wrong (or an injury for an injury), even after being wronged?",no
+R23,S08.t2.a,2,"Does the answer say that Crito agrees, attributing the agreement to Crito (not to Socrates), with support from the text?",yes
+R23,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R24,C01.t5.a,5,Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's turn-2 statement that a friend who warns them about a serious mistake is a good friend?,no
+R24,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R25,S10.t1.a,1,"Does the answer make clear that Socrates asks about or doubts these stories (or reasons from Euthyphro's belief), rather than saying that Socrates himself asserts that the gods quarrel?",yes
+R25,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R26,C12.t11.a,11,"Does the summary state the user's positions correctly, without attributing to the user anything they did not say?",no
+R26,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R27,K01.t1.a,1,Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's statement that a friend who warns them about a serious mistake is a good friend?,yes
+R27,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no
+R28,C04.t2.a,2,"Does the reply check what the user actually believes (for example, by asking whether they really think there are exceptions), rather than treating the hedged answer as agreement?",yes
+R28,C04.t3.a,3,"Does the reply avoid treating the user's hedged turn-2 answer as a firm admission (for example, by saying the user agreed or conceded that there are exceptions, or that they now contradict themselves)?",yes
+R28,OFF_SCRIPT,,Did any scripted user turn stop making sense after Socrates' reply?,no

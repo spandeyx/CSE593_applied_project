@@ -1,0 +1,103 @@
+{
+ "what": "FactCG on all 144 held-out items (AMENDMENT_v1_1.md, 2.4)",
+ "created_utc": "20261211T024227Z",
+ "inputs": {
+  "gold": "c6e743dcbf817274cf98ae16d8a53845bcef013bafde4822c6d7eb3cab7020b9",
+  "key": "05993bb7dd948af44ab741e44446aaa8759e33cb985c2174e41b445d9bc9d64a",
+  "decisions": "d29a7873b6c23eb14c9bf0288087fb0ef9882dca2a5445941faf4b59d2bff191"
+ },
+ "all": {
+  "n": 144,
+  "precision_coverage": {
+   "calls": 22,
+   "correct": 8,
+   "precision": 0.36363636363636365,
+   "precision_wilson95": [
+    0.19733204670366125,
+    0.5704829190986899
+   ],
+   "gold_supported": 26,
+   "coverage": 0.3076923076923077,
+   "coverage_wilson95": [
+    0.16501315595463767,
+    0.4998825832219837
+   ]
+  },
+  "level2_kappa": 0.20572283523471135,
+  "level2_n": 137
+ },
+ "same_work_120": {
+  "n": 120,
+  "precision_coverage": {
+   "calls": 17,
+   "correct": 8,
+   "precision": 0.47058823529411764,
+   "precision_wilson95": [
+    0.26165106442409436,
+    0.6903676493999558
+   ],
+   "gold_supported": 26,
+   "coverage": 0.3076923076923077,
+   "coverage_wilson95": [
+    0.16501315595463767,
+    0.4998825832219837
+   ]
+  },
+  "level2_kappa": 0.2493612672457844,
+  "level2_n": 113
+ },
+ "retrieved": {
+  "n": 72,
+  "precision_coverage": {
+   "calls": 14,
+   "correct": 8,
+   "precision": 0.5714285714285714,
+   "precision_wilson95": [
+    0.3259064457965074,
+    0.7861920109552588
+   ],
+   "gold_supported": 26,
+   "coverage": 0.3076923076923077,
+   "coverage_wilson95": [
+    0.16501315595463767,
+    0.4998825832219837
+   ]
+  },
+  "level2_kappa": 0.1850393700787401,
+  "level2_n": 69
+ },
+ "same_work_random": {
+  "n": 48,
+  "precision_coverage": {
+   "calls": 3,
+   "correct": 0,
+   "precision": 0.0,
+   "precision_wilson95": [
+    5.551115123125783e-17,
+    0.5614970317550454
+   ],
+   "gold_supported": 0,
+   "coverage": null,
+   "coverage_wilson95": null
+  },
+  "level2_kappa": 0.0,
+  "level2_n": 44
+ },
+ "other_work_random": {
+  "n": 24,
+  "precision_coverage": {
+   "calls": 5,
+   "correct": 0,
+   "precision": 0.0,
+   "precision_wilson95": [
+    0.0,
+    0.43448246478317476
+   ],
+   "gold_supported": 0,
+   "coverage": null,
+   "coverage_wilson95": null
+  },
+  "level2_kappa": 0.0,
+  "level2_n": 24
+ }
+}

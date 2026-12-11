@@ -1,0 +1,30 @@
+{
+ "what": "FactCG decisions on the 144 held-out items with the frozen threshold",
+ "created_utc": "20261211T023306Z",
+ "script_sha256": "562f89d3c2b2834270bf996ebbe090a31f1e7c87d5287708ba537780d3982ca5",
+ "model": {
+  "id": "yaxili96/FactCG-DeBERTa-v3-Large",
+  "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+  "author_code": "https://github.com/derenlei/FactCG/tree/41f185413312ed9b3904ec03963fe899693498e0"
+ },
+ "environment": {
+  "python": "3.11.17",
+  "platform": "Linux-4.18.0-553.172.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.17.0",
+  "tokenizers": "0.23.2",
+  "nltk": "3.10.4",
+  "cuda_device": "NVIDIA A100-SXM4-80GB"
+ },
+ "threshold": 0.23,
+ "threshold_file_sha256": "da0c7a21fb1b06752fdf840969956290e616db2e373966f0bd9bcb98dd6e125b",
+ "dev_reproduction_max_abs_diff": 0.0,
+ "inputs": {
+  "factcg_dev_inputs_v1_0.jsonl": "5288e7bffa406593e564a14a46fc706a72fae081d95748d3205ff359bf3c3670",
+  "factcg_heldout_inputs_v1_0.jsonl": "8fde5facae145c83ab059c4d9cba9bd93e03550ee3f9c7a6b9a7332f18d69c0b"
+ },
+ "outputs": {
+  "factcg_heldout_decisions_v1_0.csv": "d29a7873b6c23eb14c9bf0288087fb0ef9882dca2a5445941faf4b59d2bff191"
+ },
+ "supported_calls": 22
+}

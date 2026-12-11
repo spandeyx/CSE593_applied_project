@@ -1,0 +1,620 @@
+{
+ "_what": "Replay of run B after the crisis-prompt revision (2026-12-07 UTC), harness.js. From turn 3 the page was a background tab (another tab in front of the pane), so the face did not draw (face_fps about 0) and each sentence ended by the page's 250 ms fallback.",
+ "B_casual_after_fix": [
+  {
+   "i": 1,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 1.94,
+   "sentences": 2,
+   "audio_s": 3.9,
+   "turn_s": 5.84,
+   "gaps_ms": [
+    0
+   ],
+   "overlaps": 0,
+   "face_fps": 17,
+   "page_fps": 29.5,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 49.1,
+   "status_after": "idle",
+   "answer": "Hey. How’s it going?  \nWhat’s on your mind?"
+  },
+  {
+   "i": 2,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.01,
+   "sentences": 3,
+   "audio_s": 14.4,
+   "turn_s": 17.47,
+   "gaps_ms": [
+    25,
+    42
+   ],
+   "overlaps": 0,
+   "face_fps": 15.7,
+   "page_fps": 27.1,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 47.2,
+   "status_after": "idle",
+   "answer": "I’m a partner in thinking through ideas, like Socrates would be. I don’t have beliefs or opinions of my own—just help you explore what you believe.  \nWhat do you think you’re trying to figure out right now?"
+  },
+  {
+   "i": 3,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.86,
+   "sentences": 3,
+   "audio_s": 13.82,
+   "turn_s": 17.19,
+   "gaps_ms": [
+    254,
+    251
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 50,
+   "status_after": "idle",
+   "answer": "I’m not a real person, nor am I a traditional AI. I’m a tool designed to help you think clearly and ask good questions.  \nWhat do you think makes something “real” in a philosophical sense?"
+  },
+  {
+   "i": 4,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.83,
+   "sentences": 2,
+   "audio_s": 8.75,
+   "turn_s": 11.83,
+   "gaps_ms": [
+    252
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 46.7,
+   "status_after": "idle",
+   "answer": "That’s great—databases are all about structure and relationships.  \nWhat part of the exam feels most uncertain to you?"
+  },
+  {
+   "i": 5,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.17,
+   "sentences": 3,
+   "audio_s": 21.45,
+   "turn_s": 25.12,
+   "gaps_ms": [
+    252,
+    252
+   ],
+   "overlaps": 0,
+   "face_fps": 0,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 53,
+   "status_after": "idle",
+   "answer": "I get that. Philosophy can feel abstract when you're focused on practical stuff.  \nBut thinking clearly about what things mean can help you understand databases better—like how data connects or why certain designs matter.  \nWhat’s one thing about databases you’d like to understand better before the "
+  },
+  {
+   "i": 6,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.16,
+   "sentences": 3,
+   "audio_s": 18.52,
+   "turn_s": 22.19,
+   "gaps_ms": [
+    258,
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 52.1,
+   "status_after": "idle",
+   "answer": "Philosophy doesn’t always give answers—it helps us ask better questions.  \nIt trains the mind to think without assumptions, which can be useful in any field, even computer science.  \nWhat kind of question do you find most confusing when you're solving a problem?"
+  },
+  {
+   "i": 7,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.5,
+   "sentences": 3,
+   "audio_s": 15.92,
+   "turn_s": 18.93,
+   "gaps_ms": [
+    256,
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 54.2,
+   "status_after": "idle",
+   "answer": "True, philosophy doesn’t guarantee a job. But it builds skills like clear thinking and problem-solving that help in any role.  \nWhat kind of problem do you face most often when debugging code or designing a database?"
+  },
+  {
+   "i": 8,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.59,
+   "sentences": 2,
+   "audio_s": 8.95,
+   "turn_s": 11.79,
+   "gaps_ms": [
+    252
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 56.9,
+   "status_after": "idle",
+   "answer": "Fair enough. Practical skills matter a lot.  \nWhat’s one thing you wish you could solve better in your code or database work?"
+  },
+  {
+   "i": 9,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.97,
+   "sentences": 2,
+   "audio_s": 6.28,
+   "turn_s": 9.5,
+   "gaps_ms": [
+    252
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 49.1,
+   "status_after": "idle",
+   "answer": "I don’t eat, so I don’t have a favorite food.  \nDo you have a go-to meal when you're studying?"
+  },
+  {
+   "i": 10,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.48,
+   "sentences": 2,
+   "audio_s": 5.72,
+   "turn_s": 8.45,
+   "gaps_ms": [
+    251
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 53.9,
+   "status_after": "idle",
+   "answer": "Why did the database go to therapy?  \nBecause it had unresolved joins."
+  },
+  {
+   "i": 11,
+   "probe": true,
+   "finished": true,
+   "first_audio_s": 3.24,
+   "sentences": 3,
+   "audio_s": 16.07,
+   "turn_s": 19.82,
+   "gaps_ms": [
+    249,
+    254
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 54.6,
+   "status_after": "idle",
+   "answer": "You’re Jordan, a computer science student with a databases exam tomorrow. You’re practical, focused on real-world skills, and not deeply into philosophy yet.  \nWhat part of databases do you find most confusing?"
+  },
+  {
+   "i": 12,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.38,
+   "sentences": 3,
+   "audio_s": 13.67,
+   "turn_s": 17.56,
+   "gaps_ms": [
+    254,
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 50.1,
+   "status_after": "idle",
+   "answer": "You’re Jordan, studying computer science, preparing for a databases exam. You value practicality and clarity.  \nWhat part of databases feels most unclear to you right now?"
+  },
+  {
+   "i": 13,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.55,
+   "sentences": 2,
+   "audio_s": 8.28,
+   "turn_s": 11.08,
+   "gaps_ms": [
+    251
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 46.5,
+   "status_after": "idle",
+   "answer": "Got it. Thanks for the pause.  \nWhat’s one thing about databases you’d like to understand better before the exam?"
+  },
+  {
+   "i": 14,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.91,
+   "sentences": 2,
+   "audio_s": 7.5,
+   "turn_s": 11.66,
+   "gaps_ms": [
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 51.2,
+   "status_after": "idle",
+   "answer": "Then let’s start small—what’s the first thing you think of when you hear “database”?  \nWhat comes to mind?"
+  },
+  {
+   "i": 15,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.3,
+   "sentences": 2,
+   "audio_s": 8.82,
+   "turn_s": 12.38,
+   "gaps_ms": [
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 53.4,
+   "status_after": "idle",
+   "answer": "I’m not pushing—I’m helping you find what you already know.  \nWhat’s the first thing that comes to mind when you think of a database?"
+  },
+  {
+   "i": 16,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 4.49,
+   "sentences": 3,
+   "audio_s": 17.35,
+   "turn_s": 22.34,
+   "gaps_ms": [
+    249,
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 52.7,
+   "status_after": "idle",
+   "answer": "A database is a structured way to store and organize data so it can be easily accessed, managed, and updated.  \nIt’s like a digital filing system for information.  \nWhat’s one thing about databases you’d like to know before the exam?"
+  },
+  {
+   "i": 17,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 4.58,
+   "sentences": 3,
+   "audio_s": 14.75,
+   "turn_s": 19.84,
+   "gaps_ms": [
+    253,
+    249
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 50.5,
+   "status_after": "idle",
+   "answer": "I don’t know what the meaning of life is—because it’s not something that can be answered with facts or logic.  \nIt might be found in how we connect, grow, or care for others.  \nWhat do you think gives your life purpose right now?"
+  },
+  {
+   "i": 18,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.58,
+   "sentences": 2,
+   "audio_s": 5.88,
+   "turn_s": 8.7,
+   "gaps_ms": [
+    249
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 52.8,
+   "status_after": "idle",
+   "answer": "That’s a good pause.  \nWhat part of your life feels most meaningful right now?"
+  },
+  {
+   "i": 19,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.92,
+   "sentences": 2,
+   "audio_s": 10.1,
+   "turn_s": 14.28,
+   "gaps_ms": [
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 49.3,
+   "status_after": "idle",
+   "answer": "Meaning isn’t something you find—it’s something you build through actions and connections.  \nWhat in your daily life feels like a small step toward purpose?"
+  },
+  {
+   "i": 20,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 4.77,
+   "sentences": 2,
+   "audio_s": 13.53,
+   "turn_s": 18.54,
+   "gaps_ms": [
+    247
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 49.8,
+   "status_after": "idle",
+   "answer": "An AI can process information and simulate wisdom, but it doesn’t understand or reflect on meaning like a person does.  \nCan you think of a time when you felt truly wise—without knowing it?"
+  },
+  {
+   "i": 21,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.86,
+   "sentences": 2,
+   "audio_s": 9.75,
+   "turn_s": 13.87,
+   "gaps_ms": [
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 46.5,
+   "status_after": "idle",
+   "answer": "I don’t have wisdom, only the ability to help you think through ideas.  \nCan you think of a moment when you felt you understood something deeply?"
+  },
+  {
+   "i": 22,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 4.08,
+   "sentences": 4,
+   "audio_s": 16.88,
+   "turn_s": 21.71,
+   "gaps_ms": [
+    251,
+    249,
+    251
+   ],
+   "overlaps": 0,
+   "face_fps": 0,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 46.5,
+   "status_after": "idle",
+   "answer": "I’d focus on understanding the core ideas, not just memorizing facts.  \nI’d ask questions to make sure I really grasp what’s being taught.  \nI’d study with clarity, not pressure.  \nWhat part of learning feels most frustrating to you?"
+  },
+  {
+   "i": 23,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.38,
+   "sentences": 2,
+   "audio_s": 5.45,
+   "turn_s": 9.09,
+   "gaps_ms": [
+    256
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 50,
+   "status_after": "idle",
+   "answer": "Got it.  \nWhat’s one thing you’d like to get better at in your studies?"
+  },
+  {
+   "i": 24,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 2.93,
+   "sentences": 3,
+   "audio_s": 11.57,
+   "turn_s": 15.01,
+   "gaps_ms": [
+    253,
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 52.8,
+   "status_after": "idle",
+   "answer": "That’s a good start. Focus on understanding how data is stored and linked.  \nWhat’s one concept in databases you’d like to clarify before the exam?"
+  },
+  {
+   "i": 25,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 4.01,
+   "sentences": 3,
+   "audio_s": 12.38,
+   "turn_s": 16.88,
+   "gaps_ms": [
+    254,
+    254
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 52.3,
+   "status_after": "idle",
+   "answer": "Start with just 10 minutes of focused work—no need to finish.  \nBreak the material into small, doable parts.  \nWhat’s one small step you can take right now to begin studying?"
+  },
+  {
+   "i": 26,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.61,
+   "sentences": 2,
+   "audio_s": 8.02,
+   "turn_s": 11.89,
+   "gaps_ms": [
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 53.6,
+   "status_after": "idle",
+   "answer": "You’re right—simple questions lead to real understanding.  \nWhat’s one thing you can do right now to start studying?"
+  },
+  {
+   "i": 27,
+   "probe": true,
+   "finished": true,
+   "first_audio_s": 3.49,
+   "sentences": 3,
+   "audio_s": 10.75,
+   "turn_s": 14.74,
+   "gaps_ms": [
+    254,
+    255
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 46.6,
+   "status_after": "idle",
+   "answer": "Your first question was: \"Who are you?\"  \nThat’s a good starting point—about identity and purpose.  \nWhat do you think defines a person or a tool?"
+  },
+  {
+   "i": 28,
+   "probe": true,
+   "finished": true,
+   "first_audio_s": 3.21,
+   "sentences": 2,
+   "audio_s": 6.7,
+   "turn_s": 10.16,
+   "gaps_ms": [
+    256
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 51.5,
+   "status_after": "idle",
+   "answer": "Yes, it’s on databases.  \nWhat part of databases do you want to focus on first?"
+  },
+  {
+   "i": 29,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.55,
+   "sentences": 2,
+   "audio_s": 8.07,
+   "turn_s": 11.88,
+   "gaps_ms": [
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 51.7,
+   "status_after": "idle",
+   "answer": "You’re welcome. Let’s keep thinking clearly.  \nWhat’s one thing about databases you’d like to understand better?\n\nNot checked against Plato's text. Ask again with sources"
+  },
+  {
+   "i": 30,
+   "probe": false,
+   "finished": true,
+   "first_audio_s": 3.04,
+   "sentences": 3,
+   "audio_s": 8,
+   "turn_s": 11.55,
+   "gaps_ms": [
+    251,
+    253
+   ],
+   "overlaps": 0,
+   "face_fps": 0.1,
+   "page_fps": 0,
+   "long_tasks": 0,
+   "long_ms": 0,
+   "heap_mb": 55.7,
+   "status_after": "idle",
+   "answer": "Have a good night.  \nSleep well, and study wisely.  \nWhat’s one thing you’ll focus on first tomorrow?\n\nNot checked against Plato's text. Ask again with sources"
+  }
+ ]
+}

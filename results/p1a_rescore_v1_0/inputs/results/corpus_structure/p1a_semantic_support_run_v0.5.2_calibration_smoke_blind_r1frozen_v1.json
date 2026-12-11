@@ -1,0 +1,59 @@
+{
+  "generated_utc": "2026-11-16T02:22:02.385662+00:00",
+  "version": "P1A_evidence_v0.5.2",
+  "protocol_version": "P1A_evidence_v0.5.2_protocol_v0.1",
+  "protocol_path": "docs/methods/p1a_evidence_v0_5_2_semantic_support_protocol_v0_1.md",
+  "protocol_sha256": "653ebfd6f48fdf13637b7dd5ac7038aee599d7c83bc9c5ecae1e5b534e2dc300",
+  "prompt_version": "P1A_semantic_support_prompts_v0.5.2_v0.1",
+  "run_tag": "calibration_smoke_blind_r1frozen_v1",
+  "run_kind": "development_calibration",
+  "item_manifest": "data/corpus_structure/semantic_support/p1a_semantic_support_items_v0.5.2_calibration_smoke_blind_r1frozen_v1.jsonl",
+  "item_manifest_sha256": "f0ac241fefe9f3a9ed3b4fa60e9b04b9bd04cd63063347bd4aca63334028022b",
+  "input_candidates": "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl",
+  "input_candidates_sha256": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "input_batches": "data/corpus_structure/themes/batches/theme_mapping_batches_v0.1.jsonl",
+  "input_batches_sha256": "1b59db1714c050cd121023e80cda6dca2a2d5d83978c84a79484f2dc67430021",
+  "input_explicit_items": null,
+  "item_source_default": "v0_5_selected_evidence_calibration",
+  "conditions": [
+    "M",
+    "D"
+  ],
+  "annotator_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "annotator_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+  "transformers_version": "5.17.0",
+  "torch_version": "2.14.1+cu130",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 80
+  },
+  "context_policy": {
+    "levels": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "C0": "target only",
+    "C1": "target plus immediate previous/next canonical passage when available and within cap",
+    "C2": "target plus up to two previous/two next canonical passages when available and within cap",
+    "source_context_token_cap": 1600,
+    "nearest_passages_priority": true,
+    "target_always_identified": true
+  },
+  "blinding_policy": {
+    "prior_rankings_visible": false,
+    "prior_support_reasons_visible": false,
+    "prior_model_rationales_visible": false,
+    "prior_semantic_labels_visible": false,
+    "prior_recurrence_visible": false,
+    "human_labels_visible": false
+  },
+  "items_processed": 41,
+  "judgments_emitted": 82,
+  "raw_model_events": 141,
+  "invalid_model_judgments": 0,
+  "human_context_review_judgments": 3,
+  "runtime_seconds": 68.628,
+  "interpretation": "Passage-level semantic-support judgments only. Outputs remain UNREVIEWED. No recurrence-episode or overclaim decision is made in this runner."
+}

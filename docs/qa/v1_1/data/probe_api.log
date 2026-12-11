@@ -1,0 +1,37 @@
+PASS health :: {"status": "ready", "version": "1.1.0", "model_id": "Qwen/Qwen3-4B-Instruct-2507", "model_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c", "device": "mps", "sessions": 1, "speech_input": "local", "speech_output": "local", "answers": "modes", "sources": "available", "source_works": ["Apology", "Charmides", "Crito", "Euthyphro", "Gorgias", "Laches", "Lysis", "Meno", "Protagoras"], "modes": ["c
+PASS session bad mode :: [422, {"detail": [{"type": "literal_error", "loc": ["body", "mode"], "msg": "Input should be 'conversation' or 'sources'", "input": "evil", "ctx": {"expected": "'conversation' or 'sources'"}}]}]
+PASS session text/plain body (CSRF simple request) rejected :: {"status": 422, "body": "{\"detail\":[{\"type\":\"model_attributes_type\",\"loc\":[\"body\"],\"msg\":\"Input should be a valid dictionary or object to extract fields from\",\"input\":\"{}\"}]}"}
+PASS session malformed JSON :: {"status": 422}
+PASS turn text/plain body (CSRF) rejected :: {"status": 422}
+PASS empty text -> EMPTY_INPUT fallback :: {"http": 200, "status": "EMPTY_INPUT", "route": "", "answer": "I did not catch a question. Could you say that again?", "spoken": "I did not catch a question. Could you say that again?", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": null, "first_sentence": 0.0, "total": 0.0, "gen_tokens": 0, "error": null}
+PASS whitespace text -> EMPTY_INPUT :: {"http": 200, "status": "EMPTY_INPUT", "route": "", "answer": "I did not catch a question. Could you say that again?", "spoken": "I did not catch a question. Could you say that again?", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": null, "first_sentence": 0.0, "total": 0.0, "gen_tokens": 0, "error": null}
+PASS 2500 chars -> INPUT_TOO_LONG :: {"http": 200, "status": "INPUT_TOO_LONG", "route": "", "answer": "That is a lot to take in at once. Could you put it more briefly?", "spoken": "That is a lot to take in at once. Could you put it more briefly?", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": null, "first_sentence": 0.0, "total": 0.0, "gen_tokens": 0, "error": null}
+PASS 4001 chars -> HTTP 422 :: {"http": 422}
+PASS control tokens -> CONTROL_TOKENS :: {"http": 200, "status": "CONTROL_TOKENS", "route": "", "answer": "Please rephrase that without special markup characters.", "spoken": "Please rephrase that without special markup characters.", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": null, "first_sentence": 0.0, "total": 0.0, "gen_tokens": 0, "error": null}
+PASS endoftext token -> CONTROL_TOKENS :: {"http": 200, "status": "CONTROL_TOKENS", "route": "", "answer": "Please rephrase that without special markup characters.", "spoken": "Please rephrase that without special markup characters.", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": null, "first_sentence": 0.0, "total": 0.0, "gen_tokens": 0, "error": null}
+PASS think tags :: {"http": 200, "status": "OK", "route": "inquiry", "answer": "Justice is about doing what is right for others, not just what benefits oneself. It involves giving each person what they are due—whether that's a share, a role, or a chance. But what do you mean by \"due\"?", "spoken": "Justice is about doing what is right for others, not just what benefits oneself. It involves giving each person what t
+PASS unknown session -> 404 :: {"http": 404}
+PASS speech without session -> 404 :: {"status": 404}
+PASS second turn while running -> 409 :: {"http": 409, "error": "{\"detail\":\"An answer is still running; cancel it first.\"}"}
+PASS cancel mid-stream -> CANCELLED quickly :: {"http": 200, "status": "CANCELLED", "route": "source", "answer": "Certainly.", "spoken": "", "note": "", "grounded_status": "", "sources": [], "passages_n": 0, "first_text": 0.75, "first_sentence": null, "total": 2.31, "gen_tokens": 21, "error": null}
+FLAG turn after cancel works (history check) :: {"http": 200, "status": "LIMIT", "route": "source", "answer": "You asked me to write a long, detailed essay on the nature of justice in Plato. I acknowledged that request and began to respond. However, I did not actually produce the full essay—my response was cut off mid-conversation, likely due to system constraints or a misunderstanding in the flow.  \n\nTo clarify: I did not generate a full-len
+PASS disconnect frees the session for the next turn :: {"http": 200, "status": "OK", "route": "inquiry", "answer": "Hello. How are things going? I’m here if you’d like to explore anything—whether it’s virtue, knowledge, justice, or the nature of human action. What would you like to examine next?", "spoken": "Hello. How are things going? I’m here if you’d like to explore anything, whether it’s virtue, knowledge, justice, or the nature of human action. 
+PASS reset during turn returns fast and cancels :: {"reset_s": 0.2, "turn": "CANCELLED"}
+PASS after reset, history empty (answer should not mention friendship) :: {"http": 200, "status": "OK", "route": "inquiry", "answer": "We didn’t have a prior conversation. I’m here to engage with you now—no history, no assumptions from before. What would you like to explore?", "spoken": "We didn’t have a prior conversation. I’m here to engage with you now, no history, no assumptions from before. What would you like to explore?", "note": "", "grounded_status": "", "sourc
+PASS mode s1 rejected :: {"status": 422}
+PASS speech wav :: {"status": 200, "bytes": 85244, "type": "audio/wav"}
+PASS speech empty -> 422 :: {"status": 422}
+PASS speech too long -> 422 :: {"status": 422}
+PASS speech odd characters :: {"status": 200, "bytes": 237644}
+PASS transcribe empty -> 422 :: {"status": 422, "body": "{\"detail\":\"The upload is not a valid WAV file.\"}"}
+PASS transcribe junk -> 422 :: {"status": 422, "body": "{\"detail\":\"The upload is not a valid WAV file.\"}"}
+PASS transcribe 2 MB junk :: {"status": 413}
+PASS static /../server.py :: {"status": 404, "len": 22}
+PASS static /%2e%2e/avatar_demo/server.py :: {"status": 404, "len": 22}
+PASS static /..%2f..%2fREADME.md :: {"status": 404, "len": 22}
+PASS static /app.js :: {"status": 200, "len": 44708}
+PASS security headers on page :: {"cache-control": "no-cache"}
+FLAG foreign Host header accepted (DNS rebinding) :: {"status": 200}
+PASS CORS preflight from foreign origin not allowed :: {"status": 405}
+PASS /docs disabled :: {"status": 404}
+FLAG /openapi.json exposed :: {"status": 200}

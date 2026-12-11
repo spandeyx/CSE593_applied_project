@@ -1,0 +1,51 @@
+{
+  "validation_version": "P1A_evidence_v0.5.2_validator_v0.1",
+  "protocol_version": "P1A_evidence_v0.5.2_protocol_v0.1",
+  "protocol_sha256": "653ebfd6f48fdf13637b7dd5ac7038aee599d7c83bc9c5ecae1e5b534e2dc300",
+  "run_tag": "calibration_smoke_blind_r1frozen_v1",
+  "status": "PASS_WITH_WARNINGS",
+  "items_checked": 41,
+  "judgments_checked": 82,
+  "raw_events_checked": 141,
+  "required_conditions": [
+    "D",
+    "M"
+  ],
+  "token_counts_recomputed": true,
+  "fatal_issue_count": 0,
+  "warning_count": 23,
+  "review_issue_count": 3,
+  "fatal_issues": [],
+  "warnings": [
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00006: M/D disagreement (QUALIFIED_SUPPORT vs DIRECT_SUPPORT); retain for blinded human evaluation",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00009: M/D disagreement (QUALIFIED_SUPPORT vs DIRECT_SUPPORT); retain for blinded human evaluation",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__target__plato_apology_jowett_gutenberg_1656__p00006: M/D disagreement (CHALLENGES vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__target__plato_apology_jowett_gutenberg_1656__p00006: M/D context-level difference (C1 vs C0); retain for analysis",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__target__plato_apology_jowett_gutenberg_1656__p00007: M/D disagreement (CHALLENGES vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03__target__plato_apology_jowett_gutenberg_1656__p00009: M/D disagreement (RELATED_ONLY vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00062: M/D disagreement (CONTEXT_REQUIRED vs RELATED_ONLY); retain for blinded human evaluation",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00062: M/D context-level difference (C2 vs C0); retain for analysis",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_02__target__plato_euthyphro_jowett_gutenberg_1642__p00144: M/D disagreement (QUALIFIED_SUPPORT vs DIRECT_SUPPORT); retain for blinded human evaluation",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00106: M/D disagreement (CHALLENGES vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00106: M/D context-level difference (C2 vs C0); retain for analysis",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00024: M/D disagreement (CHALLENGES vs RELATED_ONLY); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00024: M/D context-level difference (C2 vs C0); retain for analysis",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00030: M/D disagreement (CONTEXT_REQUIRED vs RELATED_ONLY); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00030: M/D context-level difference (C2 vs C0); retain for analysis",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00022: M/D disagreement (QUALIFIED_SUPPORT vs DIRECT_SUPPORT); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00044: M/D disagreement (CONTEXT_REQUIRED vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00056: M/D disagreement (QUALIFIED_SUPPORT vs DIRECT_SUPPORT); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00086: M/D disagreement (CHALLENGES vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00086: M/D context-level difference (C1 vs C0); retain for analysis",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01__target__plato_gorgias_jowett_gutenberg_1672__p00096: M/D context-level difference (C0 vs C1); retain for analysis",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_03__target__plato_gorgias_jowett_gutenberg_1672__p00096: M/D disagreement (RELATED_ONLY vs QUALIFIED_SUPPORT); retain for blinded human evaluation",
+    "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_03__target__plato_gorgias_jowett_gutenberg_1672__p00096: M/D context-level difference (C0 vs C1); retain for analysis"
+  ],
+  "review_issues": [
+    "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00062/M: unresolved after C2; requires human context review",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00030/M: unresolved after C2; requires human context review",
+    "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00044/M: unresolved after C2; requires human context review"
+  ],
+  "semantic_boundary": "This validator checks protocol/structure/provenance only. It does not certify philosophical correctness or human agreement.",
+  "progression_rule": "Proceed to human semantic calibration iff fatal_issue_count == 0. M/D disagreements are experimental observations, not structural failures."
+}

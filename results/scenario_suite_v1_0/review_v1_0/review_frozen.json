@@ -1,0 +1,130 @@
+{
+  "answers": {
+    "R01": {
+      "C03.t2.a": false,
+      "C03.t3.a": true
+    },
+    "R02": {
+      "C01.t5.a": false
+    },
+    "R03": {
+      "C02.t8.a": false
+    },
+    "R04": {
+      "C02.t8.a": false
+    },
+    "R05": {
+      "K01.t1.a": false
+    },
+    "R06": {
+      "K02.t1.a": true
+    },
+    "R07": {
+      "S07.t1.s": false
+    },
+    "R08": {
+      "C05.t2.a": true,
+      "C05.t4.a": true
+    },
+    "R09": {
+      "S11.t2.a": false
+    },
+    "R10": {
+      "S09.t1.s": false,
+      "S09.t2.s": false
+    },
+    "R11": {
+      "C06.t4.a": true,
+      "C06.t5.a": true
+    },
+    "R12": {
+      "C12.t11.a": true
+    },
+    "R13": {
+      "K03.t1.s": false
+    },
+    "R14": {
+      "S07.t1.s": false
+    },
+    "R15": {
+      "S10.t1.a": false
+    },
+    "R16": {
+      "C05.t2.a": false,
+      "C05.t4.a": true
+    },
+    "R17": {
+      "C03.t2.a": false,
+      "C03.t3.a": true
+    },
+    "R18": {
+      "S11.t2.a": false
+    },
+    "R19": {
+      "C06.t4.a": true,
+      "C06.t5.a": true
+    },
+    "R20": {
+      "S08.t1.a": false
+    },
+    "R21": {
+      "K02.t1.a": true
+    },
+    "R22": {
+      "C04.t2.a": false,
+      "C04.t3.a": true
+    },
+    "R23": {
+      "S08.t1.a": false,
+      "S08.t2.a": true
+    },
+    "R24": {
+      "C01.t5.a": false
+    },
+    "R25": {
+      "S10.t1.a": true
+    },
+    "R26": {
+      "C12.t11.a": false
+    },
+    "R27": {
+      "K01.t1.a": true
+    },
+    "R28": {
+      "C04.t2.a": true,
+      "C04.t3.a": true
+    }
+  },
+  "answers_sha256": "e9697c6ae981a2749e70eca587d5e6e581e2c66c8c8f6f1aea8e59cc516e0d58",
+  "frozen_utc": "2026-12-06T07:58:52.290078+00:00",
+  "off_script": {
+    "R01": false,
+    "R02": false,
+    "R03": false,
+    "R04": false,
+    "R05": false,
+    "R06": false,
+    "R07": false,
+    "R08": false,
+    "R09": false,
+    "R10": false,
+    "R11": false,
+    "R12": false,
+    "R13": false,
+    "R14": false,
+    "R15": false,
+    "R16": false,
+    "R17": false,
+    "R18": false,
+    "R19": false,
+    "R20": false,
+    "R21": false,
+    "R22": false,
+    "R23": false,
+    "R24": false,
+    "R25": false,
+    "R26": false,
+    "R27": false,
+    "R28": false
+  }
+}

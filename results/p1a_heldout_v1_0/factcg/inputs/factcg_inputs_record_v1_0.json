@@ -1,0 +1,15 @@
+{
+ "what": "FactCG inputs (prepare)",
+ "created_utc": "20261211T014801Z",
+ "script_sha256": "562f89d3c2b2834270bf996ebbe090a31f1e7c87d5287708ba537780d3982ca5",
+ "sources": {
+  "data/corpus_structure/themes/candidates/p1a_theme_candidates_v0.5_evidence_refined_smoke.jsonl": "c61fbbf45c91b20e8c567f16ccd66f66c21c3407a82f0d7ddee84b752bcad22a",
+  "data/corpus_structure/themes/batches/theme_mapping_batches_v0.1.jsonl": "1b59db1714c050cd121023e80cda6dca2a2d5d83978c84a79484f2dc67430021",
+  "p1a_v0_5_2_human_judgments_calibration_smoke_reviewer1.csv": "918627082b5c2755bca23dd5701a16948d9bac6657af592a60204db7dc15dbc4",
+  "results/p1a_heldout_v1_0/not_for_annotators/heldout_items_v1_0.jsonl": "fb47dbda801c85ead1890682454a2870d5e92ebb77749bca6a00cca3c32df35b"
+ },
+ "outputs": {
+  "factcg_dev_inputs_v1_0.jsonl": "5288e7bffa406593e564a14a46fc706a72fae081d95748d3205ff359bf3c3670",
+  "factcg_heldout_inputs_v1_0.jsonl": "8fde5facae145c83ab059c4d9cba9bd93e03550ee3f9c7a6b9a7332f18d69c0b"
+ }
+}

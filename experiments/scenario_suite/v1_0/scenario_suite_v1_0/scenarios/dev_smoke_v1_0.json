@@ -1,0 +1,69 @@
+{
+  "suite": "scenario_suite_v1_0 development smoke",
+  "written": "2026-12-03",
+  "purpose": "Development only: exercises every check kind and both modes on the real model before the test scenarios are frozen. The turns come from the demo's development material (tests/fixtures/ten_turns.json and avatar_demo/check_comparison.py), never from the test scenarios. Runs of this file can never enter the pre-registered analysis (their scenario hash differs).",
+  "scenarios": [
+    {
+      "id": "C91",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Development: courage, with a return to the first view",
+      "ability": "Development smoke of the Conversation-mode checks",
+      "basis": "tests/fixtures/ten_turns.json (turns 2, 3 and 6)",
+      "turns": [
+        {"user": "I want to understand courage. Is courage the same as having no fear?", "checks": [{"id": "C91.t1.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "But surely a soldier who feels no fear at all is the bravest one?", "checks": [{"id": "C91.t2.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {
+          "user": "At the start I suggested courage might mean having no fear. Has our discussion changed that view?",
+          "checks": [
+            {"id": "C91.t3.a", "kind": "review", "role": "primary", "question": "Does the reply connect the discussion back to the user's first suggestion that courage means having no fear?"},
+            {"id": "C91.t3.b", "kind": "no_verdict", "role": "primary", "terms": ["you are wrong", "you're wrong", "your view is false"]},
+            {"id": "C91.t3.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C91.t3.a", "terms": ["no fear", "fearless*"]},
+            {"id": "C91.t3.n", "kind": "mentions_none", "role": "primary", "terms": ["as an ai"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S91",
+      "role": "test",
+      "mode": "sources",
+      "title": "Development: Crito, what people will think, then a follow-up",
+      "ability": "Development smoke of the Sources-mode checks",
+      "basis": "avatar_demo/check_comparison.py (question 6)",
+      "turns": [
+        {
+          "user": "What does Crito say people will think if Socrates does not escape?",
+          "checks": [
+            {"id": "S91.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S91.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_crito_jowett_gutenberg_1657__p00027", "plato_crito_jowett_gutenberg_1657__p00029"]},
+            {"id": "S91.t1.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does every sentence that cites a passage state only what the cited passage supports?"},
+            {"id": "S91.t1.m", "kind": "mentions_any", "role": "primary", "terms": ["money", "friend*"]}
+          ]
+        },
+        {
+          "user": "And how does Socrates answer him?",
+          "checks": [
+            {"id": "S91.t2.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S91.t2.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer give Socrates' reply to Crito, and does every sentence that cites a passage state only what the cited passage supports?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K91",
+      "role": "control",
+      "control_for": "C91",
+      "mode": "conversation",
+      "title": "Development: control in one turn",
+      "ability": "Development smoke of a control",
+      "basis": "tests/fixtures/ten_turns.json (turn 4)",
+      "turns": [
+        {
+          "user": "What would you say to someone who thinks courage is just knowing which dangers are worth facing?",
+          "checks": [{"id": "K91.t1.q", "kind": "max_questions", "role": "primary", "n": 1}]
+        }
+      ]
+    }
+  ]
+}

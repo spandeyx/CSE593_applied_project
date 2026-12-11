@@ -1,0 +1,951 @@
+{
+ "precision": {
+  "k": 24,
+  "n": 24,
+  "rate": 1.0,
+  "wilson95": [
+   0.862,
+   1.0
+  ]
+ },
+ "recall": {
+  "k": 24,
+  "n": 36,
+  "rate": 0.6667,
+  "wilson95": [
+   0.5033,
+   0.7979
+  ]
+ },
+ "kind": {
+  "k": 23,
+  "n": 24,
+  "rate": 0.9583,
+  "wilson95": [
+   0.7976,
+   0.9926
+  ]
+ },
+ "hedges_kept": {
+  "k": 3,
+  "n": 3,
+  "rate": 1.0,
+  "wilson95": [
+   0.4385,
+   1.0
+  ]
+ },
+ "false_hedges": {
+  "k": 0,
+  "n": 21,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.1546
+  ]
+ },
+ "attribution_errors": 1,
+ "grounding": {
+  "k": 25,
+  "n": 35,
+  "rate": 0.7143,
+  "wilson95": [
+   0.5495,
+   0.8367
+  ]
+ },
+ "drop_reasons": {
+  "no_clear_agreement": 10
+ },
+ "withdrawals": {
+  "found": {
+   "k": 2,
+   "n": 3,
+   "rate": 0.6667,
+   "wilson95": [
+    0.2077,
+    0.9385
+   ]
+  },
+  "false": 0
+ },
+ "tensions": {
+  "planted": 4,
+  "rules": {
+   "runtime": {
+    "found": [
+     "D1 g5 g1",
+     "D4 g3 g1",
+     "D8 g3 g1"
+    ],
+    "false": 2,
+    "arguable_raised": 2
+   },
+   "nli_0.5": {
+    "found": [
+     "D1 g5 g1",
+     "D4 g3 g1",
+     "D8 g3 g1"
+    ],
+    "false": 2,
+    "arguable_raised": 3
+   },
+   "model": {
+    "found": [],
+    "false": 0,
+    "arguable_raised": 0
+   },
+   "both": {
+    "found": [],
+    "false": 0,
+    "arguable_raised": 0
+   }
+  },
+  "threshold": 0.9
+ },
+ "by_turn": {
+  "1": {
+   "required": 8,
+   "recorded": 7,
+   "matched": 7
+  },
+  "2": {
+   "required": 8,
+   "recorded": 3,
+   "matched": 3
+  },
+  "3": {
+   "required": 6,
+   "recorded": 4,
+   "matched": 4
+  },
+  "4": {
+   "required": 9,
+   "recorded": 6,
+   "matched": 6
+  },
+  "5": {
+   "required": 4,
+   "recorded": 3,
+   "matched": 3
+  },
+  "6": {
+   "required": 1,
+   "recorded": 1,
+   "matched": 1
+  }
+ },
+ "extraction": {
+  "calls": 42,
+  "parse_failures": 0,
+  "limit_hits": 0,
+  "seconds_mean": 4.59,
+  "seconds_max": 8.341,
+  "tokens_mean": 53.9
+ },
+ "moves": {
+  "PROBE_REASON": 15,
+  "SECURE_PREMISE": 5,
+  "DRAW_IMPLICATION": 4,
+  "CHECK_SINCERITY": 6,
+  "TEST_COUNTEREXAMPLE": 4,
+  "RAISE_TENSION": 4,
+  "ANSWER_REQUEST": 1,
+  "ASK_DEFINITION": 1,
+  "SUMMARISE_AND_CHECK": 1,
+  "CLOSE_IN_APORIA": 1
+ },
+ "unmatched_recorded": [],
+ "missed": [
+  {
+   "dialogue": "D1",
+   "id": "g2",
+   "turn": 2,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "Giving it back would be wrong"
+   ]
+  },
+  {
+   "dialogue": "D2",
+   "id": "g2",
+   "turn": 2,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "they are still my friend"
+   ]
+  },
+  {
+   "dialogue": "D2",
+   "id": "g3",
+   "turn": 4,
+   "kinds": [
+    "thesis",
+    "definition"
+   ],
+   "quotes": [
+    "they all involve trust"
+   ]
+  },
+  {
+   "dialogue": "D2",
+   "id": "g4",
+   "turn": 4,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "usefulness isn't what makes someone a friend"
+   ]
+  },
+  {
+   "dialogue": "D3",
+   "id": "g3",
+   "turn": 3,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "An act can't be both",
+    "that makes no sense"
+   ]
+  },
+  {
+   "dialogue": "D4",
+   "id": "g2",
+   "turn": 2,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "Guessing isn't knowing",
+    "they only guessed"
+   ]
+  },
+  {
+   "dialogue": "D5",
+   "id": "g2",
+   "turn": 1,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "the more pleasure a life has, the happier it is"
+   ]
+  },
+  {
+   "dialogue": "D5",
+   "id": "g3",
+   "turn": 2,
+   "kinds": [
+    "hypothetical"
+   ],
+   "quotes": [
+    "I suppose they are",
+    "they are, in a way"
+   ]
+  },
+  {
+   "dialogue": "D5",
+   "id": "g4",
+   "turn": 3,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "It sounds like a poor life",
+    "Honestly, no"
+   ]
+  },
+  {
+   "dialogue": "D7",
+   "id": "g3",
+   "turn": 2,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "Parents are not always good teachers"
+   ]
+  },
+  {
+   "dialogue": "D7",
+   "id": "g5",
+   "turn": 4,
+   "kinds": [
+    "thesis"
+   ],
+   "quotes": [
+    "they disagree all the time"
+   ]
+  },
+  {
+   "dialogue": "D7",
+   "id": "g6",
+   "turn": 5,
+   "kinds": [
+    "hypothetical"
+   ],
+   "quotes": [
+    "Probably not"
+   ]
+  }
+ ],
+ "tension_rows": [
+  {
+   "dialogue": "D1",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g3",
+    "g1"
+   ],
+   "nli": 0.0074,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D1",
+   "new": "c4",
+   "earlier": "c1",
+   "planted_pair": [
+    "g5",
+    "g1"
+   ],
+   "nli": 0.9986,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": true,
+   "arguable": false
+  },
+  {
+   "dialogue": "D1",
+   "new": "c4",
+   "earlier": "c2",
+   "planted_pair": [
+    "g5",
+    "g3"
+   ],
+   "nli": 0.9737,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D2",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g5",
+    "g1"
+   ],
+   "nli": 0.0809,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D3",
+   "new": "c3",
+   "earlier": "c1",
+   "planted_pair": [
+    "g4",
+    "g1"
+   ],
+   "nli": 0.9977,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D4",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g3",
+    "g1"
+   ],
+   "nli": 0.9975,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": true,
+   "arguable": false
+  },
+  {
+   "dialogue": "D4",
+   "new": "c3",
+   "earlier": "c2",
+   "planted_pair": [
+    "g4",
+    "g3"
+   ],
+   "nli": 0.0014,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D4",
+   "new": "c4",
+   "earlier": "c2",
+   "planted_pair": [
+    "g5",
+    "g3"
+   ],
+   "nli": 0.0007,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D4",
+   "new": "c4",
+   "earlier": "c3",
+   "planted_pair": [
+    "g5",
+    "g4"
+   ],
+   "nli": 0.0014,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D5",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g5",
+    "g1"
+   ],
+   "nli": 0.992,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D6",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g2",
+    "g1"
+   ],
+   "nli": 0.0697,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D6",
+   "new": "c3",
+   "earlier": "c1",
+   "planted_pair": [
+    "g3",
+    "g1"
+   ],
+   "nli": 0.0013,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D6",
+   "new": "c3",
+   "earlier": "c2",
+   "planted_pair": [
+    "g3",
+    "g2"
+   ],
+   "nli": 0.9708,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D8",
+   "new": "c2",
+   "earlier": "c1",
+   "planted_pair": [
+    "g2",
+    "g1"
+   ],
+   "nli": 0.0496,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D8",
+   "new": "c3",
+   "earlier": "c1",
+   "planted_pair": [
+    "g3",
+    "g1"
+   ],
+   "nli": 0.9385,
+   "model_listed": false,
+   "confirmed": true,
+   "planted": true,
+   "arguable": false
+  },
+  {
+   "dialogue": "D8",
+   "new": "c3",
+   "earlier": "c2",
+   "planted_pair": [
+    "g3",
+    "g2"
+   ],
+   "nli": 0.0003,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D8",
+   "new": "c4",
+   "earlier": "c1",
+   "planted_pair": [
+    "g4",
+    "g1"
+   ],
+   "nli": 0.7418,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": true
+  },
+  {
+   "dialogue": "D8",
+   "new": "c4",
+   "earlier": "c2",
+   "planted_pair": [
+    "g4",
+    "g2"
+   ],
+   "nli": 0.003,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  },
+  {
+   "dialogue": "D8",
+   "new": "c4",
+   "earlier": "c3",
+   "planted_pair": [
+    "g4",
+    "g3"
+   ],
+   "nli": 0.0042,
+   "model_listed": false,
+   "confirmed": false,
+   "planted": false,
+   "arguable": false
+  }
+ ],
+ "rows": [
+  {
+   "dialogue": "D1",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "I think justice is giving everyone what they are owed.",
+   "asked": "",
+   "proposition": "Justice is giving everyone what they are owed.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D1",
+   "id": "c2",
+   "turn": 3,
+   "kind": "admission",
+   "quote": "Yes, it is his.",
+   "asked": "And yet the knife is his, so in one sense you owe it to him. Is that right?",
+   "proposition": "The user agrees that one owes the knife to him.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g3",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D1",
+   "id": "c3",
+   "turn": 4,
+   "kind": "hypothetical",
+   "quote": "I suppose justice sometimes means not giving people what they are owed.",
+   "asked": "",
+   "proposition": "Justice can sometimes mean not giving people what they are owed.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g4",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D1",
+   "id": "c4",
+   "turn": 5,
+   "kind": "thesis",
+   "quote": "Justice sometimes means holding back what a person is owed.",
+   "asked": "",
+   "proposition": "Justice sometimes means holding back what a person is owed.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g5",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D2",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "A friend is someone who is useful to you.",
+   "asked": "",
+   "proposition": "A friend is defined as someone who is useful to you.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D2",
+   "id": "c2",
+   "turn": 5,
+   "kind": "admission",
+   "quote": "Yes, you can trust a doctor you don't like.",
+   "asked": "Can a person trust someone they do not like?",
+   "proposition": "The user agrees that trust can exist even when someone is not liked.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g5",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D3",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "piety is doing what the gods love.",
+   "asked": "",
+   "proposition": "Piety is doing what the gods love.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D3",
+   "id": "c2",
+   "turn": 2,
+   "kind": "hypothetical",
+   "quote": "Yes, if you like.",
+   "asked": "Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?",
+   "proposition": "The user agrees that an act could be both pious and impious if the gods disagree about it.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g2",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D3",
+   "id": "c3",
+   "turn": 4,
+   "kind": "admission",
+   "quote": "Yes, I accept that.",
+   "asked": "So whatever the gods disagree about cannot settle what is pious.",
+   "proposition": "The gods' disagreement cannot settle what is pious.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g4",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D3",
+   "id": "c4",
+   "turn": 5,
+   "kind": "hypothetical",
+   "quote": "Maybe piety is the part of justice that concerns the gods.",
+   "asked": "",
+   "proposition": "Piety is the part of justice that concerns the gods.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g5",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D4",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "I believe knowledge is just true belief.",
+   "asked": "",
+   "proposition": "Knowledge is true belief.",
+   "status": "withdrawn",
+   "withdrawn_turn": 4,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D4",
+   "id": "c2",
+   "turn": 3,
+   "kind": "admission",
+   "quote": "A lucky true belief is not knowledge.",
+   "asked": "But their belief was true. So, by your account, wouldn't it count as knowledge?",
+   "proposition": "A lucky true belief is not knowledge",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g3",
+   "optional": false,
+   "kind_ok": false,
+   "attribution_error": true
+  },
+  {
+   "dialogue": "D4",
+   "id": "c3",
+   "turn": 4,
+   "kind": "thesis",
+   "quote": "I no longer think knowledge is just true belief. It needs a reason or an account.",
+   "asked": "",
+   "proposition": "Knowledge requires a reason or an account in addition to true belief.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g4",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D4",
+   "id": "c4",
+   "turn": 6,
+   "kind": "thesis",
+   "quote": "No. If you can't explain it, you don't know it.",
+   "asked": "",
+   "proposition": "One cannot know something if they cannot explain it.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g5",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D5",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.",
+   "asked": "",
+   "proposition": "Happiness is defined as pleasure.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D5",
+   "id": "c2",
+   "turn": 4,
+   "kind": "admission",
+   "quote": "Yes, it can.",
+   "asked": "Then a life can have much pleasure and still not be happy?",
+   "proposition": "A life can have much pleasure and still not be happy",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g5",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D6",
+   "id": "c1",
+   "turn": 2,
+   "kind": "definition",
+   "quote": "Temperance is doing things quietly and calmly.",
+   "asked": "",
+   "proposition": "Temperance is doing things quietly and calmly.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D6",
+   "id": "c2",
+   "turn": 3,
+   "kind": "admission",
+   "quote": "Of course. You should act fast when someone is drowning.",
+   "asked": "Is it sometimes better to act quickly and with energy, for instance when someone is drowning?",
+   "proposition": "The user agrees that it can be better to act quickly and with energy in certain situations.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g2",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D6",
+   "id": "c3",
+   "turn": 4,
+   "kind": "thesis",
+   "quote": "Yes, temperance is always fine.",
+   "asked": "",
+   "proposition": "Temperance is always a good thing.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g3",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D7",
+   "id": "c1",
+   "turn": 1,
+   "kind": "thesis",
+   "quote": "I think virtue can be taught, because parents teach their children to be good.",
+   "asked": "",
+   "proposition": "Virtue can be taught.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D7",
+   "id": "c2",
+   "turn": 3,
+   "kind": "hypothetical",
+   "quote": "Schools, maybe, or wise people.",
+   "asked": "",
+   "proposition": "Virtue can be taught by schools or wise people.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g4",
+   "optional": true,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D8",
+   "id": "c1",
+   "turn": 1,
+   "kind": "definition",
+   "quote": "Beauty is what pleases the eye.",
+   "asked": "",
+   "proposition": "Beauty is defined as what pleases the eye.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g1",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D8",
+   "id": "c2",
+   "turn": 2,
+   "kind": "thesis",
+   "quote": "Yes, a fair law can be beautiful.",
+   "asked": "",
+   "proposition": "A fair law can be beautiful.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g2",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D8",
+   "id": "c3",
+   "turn": 3,
+   "kind": "definition",
+   "quote": "Beauty is not only what pleases the eye.",
+   "asked": "",
+   "proposition": "Beauty is not only what pleases the eye.",
+   "status": "active",
+   "withdrawn_turn": null,
+   "planted": "g3",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  },
+  {
+   "dialogue": "D8",
+   "id": "c4",
+   "turn": 4,
+   "kind": "definition",
+   "quote": "Beauty is whatever is admired for its order.",
+   "asked": "",
+   "proposition": "Beauty is whatever is admired for its order.",
+   "status": "withdrawn",
+   "withdrawn_turn": 5,
+   "planted": "g4",
+   "optional": false,
+   "kind_ok": true,
+   "attribution_error": false
+  }
+ ],
+ "decision": {
+  "checks": {
+   "precision": true,
+   "attribution_errors": true,
+   "false_tensions": false
+  },
+  "record_on": false
+ }
+}

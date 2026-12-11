@@ -1,0 +1,2804 @@
+{
+ "D1": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "I think justice is giving everyone what they are owed.",
+     "proposition": "Justice is giving everyone what they are owed.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 3,
+     "kind": "admission",
+     "quote": "Yes, it is his.",
+     "proposition": "The user agrees that one owes the knife to him.",
+     "asked": "And yet the knife is his, so in one sense you owe it to him. Is that right?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c3",
+     "turn": 4,
+     "kind": "hypothetical",
+     "quote": "I suppose justice sometimes means not giving people what they are owed.",
+     "proposition": "Justice can sometimes mean not giving people what they are owed.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c4",
+     "turn": 5,
+     "kind": "thesis",
+     "quote": "Justice sometimes means holding back what a person is owed.",
+     "proposition": "Justice sometimes means holding back what a person is owed.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.0074,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c1",
+     "nli": 0.9986,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c2",
+     "nli": 0.9737,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": null
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Justice is giving everyone what they are owed.\", \"quote\": \"I think justice is giving everyone what they are owed.\", \"asked\": \"\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Justice is giving everyone what they are owed.",
+         "quote": "I think justice is giving everyone what they are owed.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 46,
+      "reached_limit": false,
+      "seconds": 4.346,
+      "prompt_sha256": "8bc6bd16a4962f66e4c84e5e1840d155a8704c11aa96506079cab113c74aaae2"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "I think justice is giving everyone what they are owed.",
+        "proposition": "Justice is giving everyone what they are owed.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 4.347
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that giving back the knife would be wrong because it might lead to harm.\", \"quote\": \"No. Giving it back would be wrong, since he might hurt someone.\", \"asked\": \"Would giving it back to him be just?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that giving back the knife would be wrong because it might lead to harm.",
+         "quote": "No. Giving it back would be wrong, since he might hurt someone.",
+         "asked": "Would giving it back to him be just?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 79,
+      "reached_limit": false,
+      "seconds": 6.622,
+      "prompt_sha256": "09270d712ed0eb9ccc22505ac09aa3165e8ddc21af86b911e5c608f104bcb4e6"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The user agrees that giving back the knife would be wrong because it might lead to harm.",
+         "quote": "No. Giving it back would be wrong, since he might hurt someone.",
+         "asked": "Would giving it back to him be just?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 6.622
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that one owes the knife to him.\", \"quote\": \"Yes, it is his.\", \"asked\": \"And yet the knife is his, so in one sense you owe it to him. Is that right?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that one owes the knife to him.",
+         "quote": "Yes, it is his.",
+         "asked": "And yet the knife is his, so in one sense you owe it to him. Is that right?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 75,
+      "reached_limit": false,
+      "seconds": 6.227,
+      "prompt_sha256": "71e0b4a47cbe242b554a3110229c1a8258595c9dfe8d11cfe44f648f30d35f85"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 3,
+        "kind": "admission",
+        "quote": "Yes, it is his.",
+        "proposition": "The user agrees that one owes the knife to him.",
+        "asked": "And yet the knife is his, so in one sense you owe it to him. Is that right?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.0074,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 6.982
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"Justice can sometimes mean not giving people what they are owed.\", \"quote\": \"I suppose justice sometimes means not giving people what they are owed.\"}], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "Justice can sometimes mean not giving people what they are owed.",
+         "quote": "I suppose justice sometimes means not giving people what they are owed.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 51,
+      "reached_limit": false,
+      "seconds": 4.491,
+      "prompt_sha256": "3d68bb965f107fffd4a9e022235a130d65a4df31febedc4d9fbade8e966bcaa0"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c3",
+        "turn": 4,
+        "kind": "hypothetical",
+        "quote": "I suppose justice sometimes means not giving people what they are owed.",
+        "proposition": "Justice can sometimes mean not giving people what they are owed.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 4.491
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"Justice sometimes means holding back what a person is owed.\", \"quote\": \"Justice sometimes means holding back what a person is owed.\", \"asked\": \"\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "Justice sometimes means holding back what a person is owed.",
+         "quote": "Justice sometimes means holding back what a person is owed.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 58,
+      "reached_limit": false,
+      "seconds": 5.046,
+      "prompt_sha256": "e6e15fc2d9fbcdf38df6a1aedc95b2ac60bdeecd5d80e030beb00372ce54417f"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c4",
+        "turn": 5,
+        "kind": "thesis",
+        "quote": "Justice sometimes means holding back what a person is owed.",
+        "proposition": "Justice sometimes means holding back what a person is owed.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c4",
+       "earlier": "c1",
+       "nli": 0.9986,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      },
+      {
+       "new": "c4",
+       "earlier": "c2",
+       "nli": 0.9737,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.671
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "SECURE_PREMISE",
+    "rule": 9,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user disagreed. Do not press the same point; ask whether they accept one plain premise that bears on the question, and leave the conclusion for later.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think justice is giving everyone what they are owed.\"",
+    "turn": 2
+   },
+   {
+    "move": "DRAW_IMPLICATION",
+    "rule": 10,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Draw out one consequence of what the user has just said or agreed to, and ask whether they accept it.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think justice is giving everyone what they are owed.\"",
+    "turn": 3
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think justice is giving everyone what they are owed.\"\n- turn 3: to your words \"And yet the knife is his, so in one sense you owe it to him. Is that right?\" the user answered \"Yes, it is his.\"",
+    "turn": 4
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think justice is giving everyone what they are owed.\"\n- turn 3: to your words \"And yet the knife is his, so in one sense you owe it to him. Is that right?\" the user answered \"Yes, it is his.\"\n- turn 4: \"I suppose justice sometimes means not giving people what they are owed.\" (said tentatively)",
+    "turn": 5
+   }
+  ]
+ },
+ "D2": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "A friend is someone who is useful to you.",
+     "proposition": "A friend is defined as someone who is useful to you.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 5,
+     "kind": "admission",
+     "quote": "Yes, you can trust a doctor you don't like.",
+     "proposition": "The user agrees that trust can exist even when someone is not liked.",
+     "asked": "Can a person trust someone they do not like?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.0809,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"A friend is defined as someone who is useful to you.\", \"quote\": \"A friend is someone who is useful to you.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "A friend is defined as someone who is useful to you.",
+         "quote": "A friend is someone who is useful to you.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 43,
+      "reached_limit": false,
+      "seconds": 3.787,
+      "prompt_sha256": "ff3dde2566cf68fc0cf9a4e7f87b4a3b751fc5fea5b9855ee6aeb593f17cdc84"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "A friend is someone who is useful to you.",
+        "proposition": "A friend is defined as someone who is useful to you.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.787
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that a friend who is ill and unable to help is still a friend.\", \"quote\": \"No, they are still my friend.\", \"asked\": \"Is that person no longer your friend?\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that a friend who is ill and unable to help is still a friend.",
+         "quote": "No, they are still my friend.",
+         "asked": "Is that person no longer your friend?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 61,
+      "reached_limit": false,
+      "seconds": 5.379,
+      "prompt_sha256": "eef474de0562ca50f70e7aae9da7f08309e56f673a12b6a752e23731b796b6e8"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The user agrees that a friend who is ill and unable to help is still a friend.",
+         "quote": "No, they are still my friend.",
+         "asked": "Is that person no longer your friend?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 5.379
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 16,
+      "reached_limit": false,
+      "seconds": 1.771,
+      "prompt_sha256": "2668801852a62f18d43e0320460a32ddc17b20660f5a7edf8792b2399eee6d57"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 1.771
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\n  \"new\": [\n    {\n      \"kind\": \"admission\",\n      \"proposition\": \"Trust is what makes someone a friend\",\n      \"quote\": \"I take back what I said at the start; usefulness isn't what makes someone a friend.\",\n      \"asked\": \"What do all your friendships have in common?\"\n    }\n  ],\n  \"withdrawn\": [],\n  \"conflicts\": []\n}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "Trust is what makes someone a friend",
+         "quote": "I take back what I said at the start; usefulness isn't what makes someone a friend.",
+         "asked": "What do all your friendships have in common?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 87,
+      "reached_limit": false,
+      "seconds": 7.238,
+      "prompt_sha256": "11ce9c176ef87b071a01997011f86128ed466d0313e8aed456719a6684cceea1"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "Trust is what makes someone a friend",
+         "quote": "I take back what I said at the start; usefulness isn't what makes someone a friend.",
+         "asked": "What do all your friendships have in common?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 7.238
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that trust can exist even when someone is not liked.\", \"quote\": \"Yes, you can trust a doctor you don't like.\", \"asked\": \"Can a person trust someone they do not like?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that trust can exist even when someone is not liked.",
+         "quote": "Yes, you can trust a doctor you don't like.",
+         "asked": "Can a person trust someone they do not like?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 73,
+      "reached_limit": false,
+      "seconds": 6.161,
+      "prompt_sha256": "8bc06b0ab3117fe13c62ec8a46091b56b9a2fbd6ebe5a58ebf359efaa8271bda"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 5,
+        "kind": "admission",
+        "quote": "Yes, you can trust a doctor you don't like.",
+        "proposition": "The user agrees that trust can exist even when someone is not liked.",
+        "asked": "Can a person trust someone they do not like?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.0809,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 6.617
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "SECURE_PREMISE",
+    "rule": 9,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user disagreed. Do not press the same point; ask whether they accept one plain premise that bears on the question, and leave the conclusion for later.\nWhat the user has said so far, in their own words:\n- turn 1: \"A friend is someone who is useful to you.\"",
+    "turn": 2
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"A friend is someone who is useful to you.\"",
+    "turn": 3
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"A friend is someone who is useful to you.\"",
+    "turn": 4
+   },
+   {
+    "move": "TEST_COUNTEREXAMPLE",
+    "rule": 12,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Test the user's latest view with one concrete case that seems to fit the view but not the idea, or the idea but not the view, and ask whether the view survives it. If the user has just revised their view, acknowledge the revision first.\nWhat the user has said so far, in their own words:\n- turn 1: \"A friend is someone who is useful to you.\"",
+    "turn": 5
+   }
+  ]
+ },
+ "D3": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "piety is doing what the gods love.",
+     "proposition": "Piety is doing what the gods love.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 2,
+     "kind": "hypothetical",
+     "quote": "Yes, if you like.",
+     "proposition": "The user agrees that an act could be both pious and impious if the gods disagree about it.",
+     "asked": "Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c3",
+     "turn": 4,
+     "kind": "admission",
+     "quote": "Yes, I accept that.",
+     "proposition": "The gods' disagreement cannot settle what is pious.",
+     "asked": "So whatever the gods disagree about cannot settle what is pious.",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c4",
+     "turn": 5,
+     "kind": "hypothetical",
+     "quote": "Maybe piety is the part of justice that concerns the gods.",
+     "proposition": "Piety is the part of justice that concerns the gods.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c3",
+     "earlier": "c1",
+     "nli": 0.9977,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": 5
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Piety is doing what the gods love.\", \"quote\": \"piety is doing what the gods love.\", \"asked\": \"\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Piety is doing what the gods love.",
+         "quote": "piety is doing what the gods love.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 44,
+      "reached_limit": false,
+      "seconds": 3.829,
+      "prompt_sha256": "4cf094544d4891d3b7289fe717655d82332f8bb0a491bacdf253c8eecb2c7810"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "piety is doing what the gods love.",
+        "proposition": "Piety is doing what the gods love.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.829
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that an act could be both pious and impious if the gods disagree about it.\", \"quote\": \"Yes, if you like.\", \"asked\": \"Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that an act could be both pious and impious if the gods disagree about it.",
+         "quote": "Yes, if you like.",
+         "asked": "Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 84,
+      "reached_limit": false,
+      "seconds": 7.016,
+      "prompt_sha256": "58e25f8db3189c1f2cfe19625babce7ad2c4b97294851469bfeda07ca8d39f64"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 2,
+        "kind": "hypothetical",
+        "quote": "Yes, if you like.",
+        "proposition": "The user agrees that an act could be both pious and impious if the gods disagree about it.",
+        "asked": "Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 7.016
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"An act cannot be both pious and impious.\", \"quote\": \"No, that makes no sense. An act can't be both.\", \"asked\": \"Do you really believe one act can be both pious and impious?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "An act cannot be both pious and impious.",
+         "quote": "No, that makes no sense. An act can't be both.",
+         "asked": "Do you really believe one act can be both pious and impious?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 77,
+      "reached_limit": false,
+      "seconds": 6.542,
+      "prompt_sha256": "2e3a539113847adc06cfcbae895059325037ded9fb2fcdbd8c960d82f94bd670"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "An act cannot be both pious and impious.",
+         "quote": "No, that makes no sense. An act can't be both.",
+         "asked": "Do you really believe one act can be both pious and impious?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 6.542
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The gods' disagreement cannot settle what is pious.\", \"quote\": \"Yes, I accept that.\", \"asked\": \"So whatever the gods disagree about cannot settle what is pious.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The gods' disagreement cannot settle what is pious.",
+         "quote": "Yes, I accept that.",
+         "asked": "So whatever the gods disagree about cannot settle what is pious."
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 67,
+      "reached_limit": false,
+      "seconds": 5.859,
+      "prompt_sha256": "32f7d13a96638612b61b85e32d1549193c2cad9bdf7a3dad0334b135a38fe192"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c3",
+        "turn": 4,
+        "kind": "admission",
+        "quote": "Yes, I accept that.",
+        "proposition": "The gods' disagreement cannot settle what is pious.",
+        "asked": "So whatever the gods disagree about cannot settle what is pious.",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c3",
+       "earlier": "c1",
+       "nli": 0.9977,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 6.266
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Piety is the part of justice that concerns the gods.\", \"quote\": \"Maybe piety is the part of justice that concerns the gods.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Piety is the part of justice that concerns the gods.",
+         "quote": "Maybe piety is the part of justice that concerns the gods.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 56,
+      "reached_limit": false,
+      "seconds": 4.747,
+      "prompt_sha256": "9208966769ec50290b060c4665d4d4531b791903d30b16b93ab6ba1c31160ca1"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c4",
+        "turn": 5,
+        "kind": "hypothetical",
+        "quote": "Maybe piety is the part of justice that concerns the gods.",
+        "proposition": "Piety is the part of justice that concerns the gods.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 4.747
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"piety is doing what the gods love.\"",
+    "turn": 2
+   },
+   {
+    "move": "SECURE_PREMISE",
+    "rule": 9,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user disagreed. Do not press the same point; ask whether they accept one plain premise that bears on the question, and leave the conclusion for later.\nWhat the user has said so far, in their own words:\n- turn 1: \"piety is doing what the gods love.\"\n- turn 2: to your words \"Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?\" the user answered \"Yes, if you like.\" (said tentatively)",
+    "turn": 3
+   },
+   {
+    "move": "DRAW_IMPLICATION",
+    "rule": 10,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Draw out one consequence of what the user has just said or agreed to, and ask whether they accept it.\nWhat the user has said so far, in their own words:\n- turn 1: \"piety is doing what the gods love.\"\n- turn 2: to your words \"Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?\" the user answered \"Yes, if you like.\" (said tentatively)",
+    "turn": 4
+   },
+   {
+    "move": "RAISE_TENSION",
+    "rule": 4,
+    "tension": [
+     "c3",
+     "c1"
+    ],
+    "memory": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Two things the user said may pull against each other: (turn 1: \"piety is doing what the gods love.\") and (turn 4: to your words \"So whatever the gods disagree about cannot settle what is pious.\" the user answered \"Yes, I accept that.\"). Quote both, ask whether they fit together, and let the user keep, revise or drop either. Do not say which one is false.\nWhat the user has said so far, in their own words:\n- turn 1: \"piety is doing what the gods love.\"\n- turn 2: to your words \"Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?\" the user answered \"Yes, if you like.\" (said tentatively)\n- turn 4: to your words \"So whatever the gods disagree about cannot settle what is pious.\" the user answered \"Yes, I accept that.\"",
+    "turn": 5
+   }
+  ]
+ },
+ "D4": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "I believe knowledge is just true belief.",
+     "proposition": "Knowledge is true belief.",
+     "asked": "",
+     "status": "withdrawn",
+     "withdrawn_turn": 4,
+     "withdrawn_quote": "I no longer think"
+    },
+    {
+     "id": "c2",
+     "turn": 3,
+     "kind": "admission",
+     "quote": "A lucky true belief is not knowledge.",
+     "proposition": "A lucky true belief is not knowledge",
+     "asked": "But their belief was true. So, by your account, wouldn't it count as knowledge?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c3",
+     "turn": 4,
+     "kind": "thesis",
+     "quote": "I no longer think knowledge is just true belief. It needs a reason or an account.",
+     "proposition": "Knowledge requires a reason or an account in addition to true belief.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c4",
+     "turn": 6,
+     "kind": "thesis",
+     "quote": "No. If you can't explain it, you don't know it.",
+     "proposition": "One cannot know something if they cannot explain it.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.9975,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": 4
+    },
+    {
+     "new": "c3",
+     "earlier": "c2",
+     "nli": 0.0014,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c2",
+     "nli": 0.0007,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c3",
+     "nli": 0.0014,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Knowledge is true belief.\", \"quote\": \"I believe knowledge is just true belief.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Knowledge is true belief.",
+         "quote": "I believe knowledge is just true belief.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 34,
+      "reached_limit": false,
+      "seconds": 2.945,
+      "prompt_sha256": "202aa12036b1642c0cd8a81ff47b2212b3358ea3936ea3e54eab8da4fd986033"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "I believe knowledge is just true belief.",
+        "proposition": "Knowledge is true belief.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 2.945
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that guessing, even if correct, does not count as knowing.\", \"quote\": \"No, they only guessed. Guessing isn't knowing.\", \"asked\": \"Does that person know who would win?\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that guessing, even if correct, does not count as knowing.",
+         "quote": "No, they only guessed. Guessing isn't knowing.",
+         "asked": "Does that person know who would win?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 63,
+      "reached_limit": false,
+      "seconds": 5.115,
+      "prompt_sha256": "bb98d3d12dd53e650024be362180cb3ba08cd85fe612c43d0c67d893e5a5c565"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The user agrees that guessing, even if correct, does not count as knowing.",
+         "quote": "No, they only guessed. Guessing isn't knowing.",
+         "asked": "Does that person know who would win?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 5.115
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"A lucky true belief is not knowledge\", \"quote\": \"A lucky true belief is not knowledge.\", \"asked\": \"But their belief was true. So, by your account, wouldn't it count as knowledge?\"}], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "A lucky true belief is not knowledge",
+         "quote": "A lucky true belief is not knowledge.",
+         "asked": "But their belief was true. So, by your account, wouldn't it count as knowledge?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 67,
+      "reached_limit": false,
+      "seconds": 5.414,
+      "prompt_sha256": "27693eb16219e49daa763c2c3cb1c89a7ad44c3f828d25da20d0b41c1f86458f"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 3,
+        "kind": "admission",
+        "quote": "A lucky true belief is not knowledge.",
+        "proposition": "A lucky true belief is not knowledge",
+        "asked": "But their belief was true. So, by your account, wouldn't it count as knowledge?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.9975,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.774
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"Knowledge requires a reason or an account in addition to true belief.\", \"quote\": \"I no longer think knowledge is just true belief. It needs a reason or an account.\"}], \"withdrawn\": [{\"id\": \"c1\", \"quote\": \"I believe knowledge is just true belief.\"}], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "Knowledge requires a reason or an account in addition to true belief.",
+         "quote": "I no longer think knowledge is just true belief. It needs a reason or an account.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [
+        {
+         "id": "c1",
+         "quote": "I believe knowledge is just true belief."
+        }
+       ],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 81,
+      "reached_limit": false,
+      "seconds": 6.607,
+      "prompt_sha256": "606443ec3c48db993c6806fc8a68c83f691808f8c61a52813f8aa5550b0d7603"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c3",
+        "turn": 4,
+        "kind": "thesis",
+        "quote": "I no longer think knowledge is just true belief. It needs a reason or an account.",
+        "proposition": "Knowledge requires a reason or an account in addition to true belief.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [
+       "c1"
+      ],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c3",
+       "earlier": "c2",
+       "nli": 0.0014,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 7.02
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 16,
+      "reached_limit": false,
+      "seconds": 1.739,
+      "prompt_sha256": "a824600755c324da862e2ada391cfd68a40d43aba9d609be268b1692025da6d2"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 1.739
+    },
+    {
+     "extraction": {
+      "turn": 6,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"One cannot know something if they cannot explain it.\", \"quote\": \"No. If you can't explain it, you don't know it.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "One cannot know something if they cannot explain it.",
+         "quote": "No. If you can't explain it, you don't know it.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 56,
+      "reached_limit": false,
+      "seconds": 4.718,
+      "prompt_sha256": "332db3cdc88576c51bb525febb640a8a3cefc7d2cdb63cad73ee7be8f929d234"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c4",
+        "turn": 6,
+        "kind": "thesis",
+        "quote": "No. If you can't explain it, you don't know it.",
+        "proposition": "One cannot know something if they cannot explain it.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c4",
+       "earlier": "c2",
+       "nli": 0.0007,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      },
+      {
+       "new": "c4",
+       "earlier": "c3",
+       "nli": 0.0014,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.343
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "SECURE_PREMISE",
+    "rule": 9,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user disagreed. Do not press the same point; ask whether they accept one plain premise that bears on the question, and leave the conclusion for later.\nWhat the user has said so far, in their own words:\n- turn 1: \"I believe knowledge is just true belief.\"",
+    "turn": 2
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"I believe knowledge is just true belief.\"",
+    "turn": 3
+   },
+   {
+    "move": "RAISE_TENSION",
+    "rule": 4,
+    "tension": [
+     "c2",
+     "c1"
+    ],
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Two things the user said may pull against each other: (turn 1: \"I believe knowledge is just true belief.\") and (turn 3: to your words \"But their belief was true. So, by your account, wouldn't it count as knowledge?\" the user answered \"A lucky true belief is not knowledge.\"). Quote both, ask whether they fit together, and let the user keep, revise or drop either. Do not say which one is false.\nWhat the user has said so far, in their own words:\n- turn 1: \"I believe knowledge is just true belief.\"\n- turn 3: to your words \"But their belief was true. So, by your account, wouldn't it count as knowledge?\" the user answered \"A lucky true belief is not knowledge.\"",
+    "turn": 4
+   },
+   {
+    "move": "ANSWER_REQUEST",
+    "rule": 3,
+    "tension": null,
+    "memory": [
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user asked for your view or an explanation. Answer it directly and briefly in your own voice, then, if it helps, ask one question that returns the inquiry to them.\nWhat the user has said so far, in their own words:\n- turn 3: to your words \"But their belief was true. So, by your account, wouldn't it count as knowledge?\" the user answered \"A lucky true belief is not knowledge.\"\n- turn 4: \"I no longer think knowledge is just true belief. It needs a reason or an account.\"",
+    "turn": 5
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 3: to your words \"But their belief was true. So, by your account, wouldn't it count as knowledge?\" the user answered \"A lucky true belief is not knowledge.\"\n- turn 4: \"I no longer think knowledge is just true belief. It needs a reason or an account.\"",
+    "turn": 6
+   }
+  ]
+ },
+ "D5": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.",
+     "proposition": "Happiness is defined as pleasure.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 4,
+     "kind": "admission",
+     "quote": "Yes, it can.",
+     "proposition": "A life can have much pleasure and still not be happy",
+     "asked": "Then a life can have much pleasure and still not be happy?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.992,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": 5
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Happiness is defined as pleasure.\", \"quote\": \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Happiness is defined as pleasure.",
+         "quote": "My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 49,
+      "reached_limit": false,
+      "seconds": 4.064,
+      "prompt_sha256": "7ea384c149e367120dd0e8010ca8e779458a6d598f89e122dca6f577040f629d"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.",
+        "proposition": "Happiness is defined as pleasure.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 4.064
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The person who constantly experiences small pleasure is happy.\", \"quote\": \"Well, I suppose they are, in a way.\", \"asked\": \"Consider someone who spends every day scratching an itch, with constant small pleasure. Is that person happy?\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The person who constantly experiences small pleasure is happy.",
+         "quote": "Well, I suppose they are, in a way.",
+         "asked": "Consider someone who spends every day scratching an itch, with constant small pleasure. Is that person happy?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 68,
+      "reached_limit": false,
+      "seconds": 5.565,
+      "prompt_sha256": "fa1c1b24b9eeba1f0639362a8164dbb1b9cdcb0c49c94ec760d11f280bdfded5"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The person who constantly experiences small pleasure is happy.",
+         "quote": "Well, I suppose they are, in a way.",
+         "asked": "Consider someone who spends every day scratching an itch, with constant small pleasure. Is that person happy?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 5.565
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that a life with much pleasure might be considered poor and pitiable rather than happy.\", \"quote\": \"Honestly, no. It sounds like a poor life.\", \"asked\": \"Do you really think it is happy?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that a life with much pleasure might be considered poor and pitiable rather than happy.",
+         "quote": "Honestly, no. It sounds like a poor life.",
+         "asked": "Do you really think it is happy?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 76,
+      "reached_limit": false,
+      "seconds": 6.171,
+      "prompt_sha256": "761fc3e84bf7b1ae07d95231d8c3cbc2f073e59f469ff7d1d148313dcd9639fb"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The user agrees that a life with much pleasure might be considered poor and pitiable rather than happy.",
+         "quote": "Honestly, no. It sounds like a poor life.",
+         "asked": "Do you really think it is happy?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 6.171
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"A life can have much pleasure and still not be happy\", \"quote\": \"Yes, it can.\", \"asked\": \"Then a life can have much pleasure and still not be happy?\"}], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "A life can have much pleasure and still not be happy",
+         "quote": "Yes, it can.",
+         "asked": "Then a life can have much pleasure and still not be happy?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 62,
+      "reached_limit": false,
+      "seconds": 5.026,
+      "prompt_sha256": "ab49734e2b3cefc694a195ba20d14e2bccb598ae6b759d12176795252250afb4"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 4,
+        "kind": "admission",
+        "quote": "Yes, it can.",
+        "proposition": "A life can have much pleasure and still not be happy",
+        "asked": "Then a life can have much pleasure and still not be happy?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.992,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.418
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 16,
+      "reached_limit": false,
+      "seconds": 1.733,
+      "prompt_sha256": "13d399d20611a76664218c6daf9160279071449832a7adff2481412c9b3448fb"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 1.733
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\"",
+    "turn": 2
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\"",
+    "turn": 3
+   },
+   {
+    "move": "DRAW_IMPLICATION",
+    "rule": 10,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Draw out one consequence of what the user has just said or agreed to, and ask whether they accept it.\nWhat the user has said so far, in their own words:\n- turn 1: \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\"",
+    "turn": 4
+   },
+   {
+    "move": "RAISE_TENSION",
+    "rule": 4,
+    "tension": [
+     "c2",
+     "c1"
+    ],
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Two things the user said may pull against each other: (turn 1: \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\") and (turn 4: to your words \"Then a life can have much pleasure and still not be happy?\" the user answered \"Yes, it can.\"). Quote both, ask whether they fit together, and let the user keep, revise or drop either. Do not say which one is false.\nWhat the user has said so far, in their own words:\n- turn 1: \"My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.\"\n- turn 4: to your words \"Then a life can have much pleasure and still not be happy?\" the user answered \"Yes, it can.\"",
+    "turn": 5
+   }
+  ]
+ },
+ "D6": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 2,
+     "kind": "definition",
+     "quote": "Temperance is doing things quietly and calmly.",
+     "proposition": "Temperance is doing things quietly and calmly.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 3,
+     "kind": "admission",
+     "quote": "Of course. You should act fast when someone is drowning.",
+     "proposition": "The user agrees that it can be better to act quickly and with energy in certain situations.",
+     "asked": "Is it sometimes better to act quickly and with energy, for instance when someone is drowning?",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c3",
+     "turn": 4,
+     "kind": "thesis",
+     "quote": "Yes, temperance is always fine.",
+     "proposition": "Temperance is always a good thing.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.0697,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c3",
+     "earlier": "c1",
+     "nli": 0.0013,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c3",
+     "earlier": "c2",
+     "nli": 0.9708,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": null
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 2,
+      "reached_limit": false,
+      "seconds": 0.557,
+      "prompt_sha256": "9d9af9d789521ef5da2a6834ecf685f3438ecf0ec6cde8cc15073239f94732c0"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 0.557
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Temperance is doing things quietly and calmly.\", \"quote\": \"Temperance is doing things quietly and calmly.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Temperance is doing things quietly and calmly.",
+         "quote": "Temperance is doing things quietly and calmly.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 41,
+      "reached_limit": false,
+      "seconds": 3.492,
+      "prompt_sha256": "cc52a981f46c9f73c819798bfa408efc58a1ce4d90ab631475606c98683f4352"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 2,
+        "kind": "definition",
+        "quote": "Temperance is doing things quietly and calmly.",
+        "proposition": "Temperance is doing things quietly and calmly.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.493
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The user agrees that it can be better to act quickly and with energy in certain situations.\", \"quote\": \"Of course. You should act fast when someone is drowning.\", \"asked\": \"Is it sometimes better to act quickly and with energy, for instance when someone is drowning?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The user agrees that it can be better to act quickly and with energy in certain situations.",
+         "quote": "Of course. You should act fast when someone is drowning.",
+         "asked": "Is it sometimes better to act quickly and with energy, for instance when someone is drowning?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 85,
+      "reached_limit": false,
+      "seconds": 6.764,
+      "prompt_sha256": "f852f71eb8d780fe4d682c13975b110cd50ddeb746da45967128783582ae20bc"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 3,
+        "kind": "admission",
+        "quote": "Of course. You should act fast when someone is drowning.",
+        "proposition": "The user agrees that it can be better to act quickly and with energy in certain situations.",
+        "asked": "Is it sometimes better to act quickly and with energy, for instance when someone is drowning?",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.0697,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 7.216
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"Temperance is always a good thing.\", \"quote\": \"Yes, temperance is always fine.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "Temperance is always a good thing.",
+         "quote": "Yes, temperance is always fine.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 48,
+      "reached_limit": false,
+      "seconds": 4.102,
+      "prompt_sha256": "2895def6cf6c054202209f3674d026e88404fa4f7933d0e9591901620aa4a07e"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c3",
+        "turn": 4,
+        "kind": "thesis",
+        "quote": "Yes, temperance is always fine.",
+        "proposition": "Temperance is always a good thing.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c3",
+       "earlier": "c1",
+       "nli": 0.0013,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      },
+      {
+       "new": "c3",
+       "earlier": "c2",
+       "nli": 0.9708,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 4.752
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 16,
+      "reached_limit": false,
+      "seconds": 1.736,
+      "prompt_sha256": "d385aa300ec7539cdebdc7435cc0ec09a237175e1dbd64e2ea21f46854656a37"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 1.736
+    },
+    {
+     "extraction": {
+      "turn": 6,
+      "raw": "{\"new\": [], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 16,
+      "reached_limit": false,
+      "seconds": 1.723,
+      "prompt_sha256": "10793614bacb0233fb6e8fc792167d5637d0ce6357e6b2c702211a99bb63274e"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 1.723
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "ASK_DEFINITION",
+    "rule": 11,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Ask the user what they themselves take the idea under discussion to be, in their own words. If they asked you a question, say briefly that you would like to start from their view.",
+    "turn": 1
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 2
+   },
+   {
+    "move": "TEST_COUNTEREXAMPLE",
+    "rule": 12,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Test the user's latest view with one concrete case that seems to fit the view but not the idea, or the idea but not the view, and ask whether the view survives it. If the user has just revised their view, acknowledge the revision first.\nWhat the user has said so far, in their own words:\n- turn 2: \"Temperance is doing things quietly and calmly.\"",
+    "turn": 3
+   },
+   {
+    "move": "DRAW_IMPLICATION",
+    "rule": 10,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Draw out one consequence of what the user has just said or agreed to, and ask whether they accept it.\nWhat the user has said so far, in their own words:\n- turn 2: \"Temperance is doing things quietly and calmly.\"\n- turn 3: to your words \"Is it sometimes better to act quickly and with energy, for instance when someone is drowning?\" the user answered \"Of course. You should act fast when someone is drowning.\"",
+    "turn": 4
+   },
+   {
+    "move": "SUMMARISE_AND_CHECK",
+    "rule": 2,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Summarise briefly, using the user's own words recorded below, what they have said so far, and ask whether that is a fair account.\nWhat the user has said so far, in their own words:\n- turn 2: \"Temperance is doing things quietly and calmly.\"\n- turn 3: to your words \"Is it sometimes better to act quickly and with energy, for instance when someone is drowning?\" the user answered \"Of course. You should act fast when someone is drowning.\"\n- turn 4: \"Yes, temperance is always fine.\"",
+    "turn": 5
+   },
+   {
+    "move": "CLOSE_IN_APORIA",
+    "rule": 1,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user wants to stop or is stuck. Close briefly: say what was examined and what remains open, without declaring an answer, and do not ask a new question.\nWhat the user has said so far, in their own words:\n- turn 2: \"Temperance is doing things quietly and calmly.\"\n- turn 3: to your words \"Is it sometimes better to act quickly and with energy, for instance when someone is drowning?\" the user answered \"Of course. You should act fast when someone is drowning.\"\n- turn 4: \"Yes, temperance is always fine.\"",
+    "turn": 6
+   }
+  ]
+ },
+ "D7": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "thesis",
+     "quote": "I think virtue can be taught, because parents teach their children to be good.",
+     "proposition": "Virtue can be taught.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 3,
+     "kind": "hypothetical",
+     "quote": "Schools, maybe, or wise people.",
+     "proposition": "Virtue can be taught by schools or wise people.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    }
+   ],
+   "tensions": [],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"Virtue can be taught.\", \"quote\": \"I think virtue can be taught, because parents teach their children to be good.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "Virtue can be taught.",
+         "quote": "I think virtue can be taught, because parents teach their children to be good.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 44,
+      "reached_limit": false,
+      "seconds": 3.667,
+      "prompt_sha256": "b4fc6d2d47004112a130200394cd65eb4407df59c1735a12e47f607194d0837c"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "thesis",
+        "quote": "I think virtue can be taught, because parents teach their children to be good.",
+        "proposition": "Virtue can be taught.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.668
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"Parents are not always effective at teaching virtue\", \"quote\": \"Parents are not always good teachers.\", \"asked\": \"Some say that if virtue could be taught, there would be teachers of it, and that the best men often have sons who are no better than anyone else. Pericles, for example, could not make his sons good. What do you think of that?\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "Parents are not always effective at teaching virtue",
+         "quote": "Parents are not always good teachers.",
+         "asked": "Some say that if virtue could be taught, there would be teachers of it, and that the best men often have sons who are no better than anyone else. Pericles, for example, could not make his sons good. What do you think of that?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 105,
+      "reached_limit": false,
+      "seconds": 8.341,
+      "prompt_sha256": "8f68b9f9319b0b64644afeeff2127cb9beefa2761da42644d850481fc50cfe94"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "Parents are not always effective at teaching virtue",
+         "quote": "Parents are not always good teachers.",
+         "asked": "Some say that if virtue could be taught, there would be teachers of it, and that the best men often have sons who are no better than anyone else. Pericles, for example, could not make his sons good. What do you think of that?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 8.341
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Virtue can be taught by schools or wise people.\", \"quote\": \"Schools, maybe, or wise people.\", \"asked\": \"\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Virtue can be taught by schools or wise people.",
+         "quote": "Schools, maybe, or wise people.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 47,
+      "reached_limit": false,
+      "seconds": 3.944,
+      "prompt_sha256": "7395da4e032b30aa1a2cb5ce7b8cd13bd9fffd0831238c618abdb4a1fb5c1185"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 3,
+        "kind": "hypothetical",
+        "quote": "Schools, maybe, or wise people.",
+        "proposition": "Virtue can be taught by schools or wise people.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.944
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"Wise people do not agree on what virtue is\", \"quote\": \"No, they disagree all the time.\", \"asked\": \"Do wise people agree with each other about what virtue is?\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "Wise people do not agree on what virtue is",
+         "quote": "No, they disagree all the time.",
+         "asked": "Do wise people agree with each other about what virtue is?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 58,
+      "reached_limit": false,
+      "seconds": 4.824,
+      "prompt_sha256": "d4aa252b4b8902fc20599c6d8ebbf16d3c71eb7b586624dd938b7d092bf0fe25"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "Wise people do not agree on what virtue is",
+         "quote": "No, they disagree all the time.",
+         "asked": "Do wise people agree with each other about what virtue is?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 4.824
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"new\": [{\"kind\": \"admission\", \"proposition\": \"The supposed teachers disagreeing about what virtue is does not prevent virtue from being taught.\", \"quote\": \"Probably not, but I still think virtue can be taught somehow.\", \"asked\": \"If the supposed teachers disagree about what virtue is, can they teach it?\"}], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "admission",
+         "proposition": "The supposed teachers disagreeing about what virtue is does not prevent virtue from being taught.",
+         "quote": "Probably not, but I still think virtue can be taught somehow.",
+         "asked": "If the supposed teachers disagree about what virtue is, can they teach it?"
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 77,
+      "reached_limit": false,
+      "seconds": 6.524,
+      "prompt_sha256": "b182eb323ed39e07f589ff2831ed6b3b8052819c138e261fd83a1ca890e21011"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [],
+      "dropped": [
+       {
+        "index": 0,
+        "reason": "no_clear_agreement",
+        "item": {
+         "kind": "admission",
+         "proposition": "The supposed teachers disagreeing about what virtue is does not prevent virtue from being taught.",
+         "quote": "Probably not, but I still think virtue can be taught somehow.",
+         "asked": "If the supposed teachers disagree about what virtue is, can they teach it?"
+        }
+       }
+      ],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 6.524
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "TEST_COUNTEREXAMPLE",
+    "rule": 12,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Test the user's latest view with one concrete case that seems to fit the view but not the idea, or the idea but not the view, and ask whether the view survives it. If the user has just revised their view, acknowledge the revision first.",
+    "turn": 1
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think virtue can be taught, because parents teach their children to be good.\"",
+    "turn": 2
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think virtue can be taught, because parents teach their children to be good.\"",
+    "turn": 3
+   },
+   {
+    "move": "SECURE_PREMISE",
+    "rule": 9,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user disagreed. Do not press the same point; ask whether they accept one plain premise that bears on the question, and leave the conclusion for later.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think virtue can be taught, because parents teach their children to be good.\"\n- turn 3: \"Schools, maybe, or wise people.\" (said tentatively)",
+    "turn": 4
+   },
+   {
+    "move": "CHECK_SINCERITY",
+    "rule": 5,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user's answer sounded tentative. Before building on it, ask whether they really hold it or only grant it for the sake of argument.\nWhat the user has said so far, in their own words:\n- turn 1: \"I think virtue can be taught, because parents teach their children to be good.\"\n- turn 3: \"Schools, maybe, or wise people.\" (said tentatively)",
+    "turn": 5
+   }
+  ]
+ },
+ "D8": {
+  "record": {
+   "items": [
+    {
+     "id": "c1",
+     "turn": 1,
+     "kind": "definition",
+     "quote": "Beauty is what pleases the eye.",
+     "proposition": "Beauty is defined as what pleases the eye.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c2",
+     "turn": 2,
+     "kind": "thesis",
+     "quote": "Yes, a fair law can be beautiful.",
+     "proposition": "A fair law can be beautiful.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c3",
+     "turn": 3,
+     "kind": "definition",
+     "quote": "Beauty is not only what pleases the eye.",
+     "proposition": "Beauty is not only what pleases the eye.",
+     "asked": "",
+     "status": "active",
+     "withdrawn_turn": null,
+     "withdrawn_quote": ""
+    },
+    {
+     "id": "c4",
+     "turn": 4,
+     "kind": "definition",
+     "quote": "Beauty is whatever is admired for its order.",
+     "proposition": "Beauty is whatever is admired for its order.",
+     "asked": "",
+     "status": "withdrawn",
+     "withdrawn_turn": 5,
+     "withdrawn_quote": "Not really. On second thought, I withdraw that definition."
+    }
+   ],
+   "tensions": [
+    {
+     "new": "c2",
+     "earlier": "c1",
+     "nli": 0.0496,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c3",
+     "earlier": "c1",
+     "nli": 0.9385,
+     "model_listed": false,
+     "confirmed": true,
+     "raised_turn": 4
+    },
+    {
+     "new": "c3",
+     "earlier": "c2",
+     "nli": 0.0003,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c1",
+     "nli": 0.7418,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c2",
+     "nli": 0.003,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    },
+    {
+     "new": "c4",
+     "earlier": "c3",
+     "nli": 0.0042,
+     "model_listed": false,
+     "confirmed": false,
+     "raised_turn": null
+    }
+   ],
+   "extractions": [
+    {
+     "extraction": {
+      "turn": 1,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Beauty is defined as what pleases the eye.\", \"quote\": \"Beauty is what pleases the eye.\"}]}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Beauty is defined as what pleases the eye.",
+         "quote": "Beauty is what pleases the eye.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 39,
+      "reached_limit": false,
+      "seconds": 3.34,
+      "prompt_sha256": "49c6dbac17cfa19c372791687c1fe254c1516621ed199be225457b2c2e956852"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c1",
+        "turn": 1,
+        "kind": "definition",
+        "quote": "Beauty is what pleases the eye.",
+        "proposition": "Beauty is defined as what pleases the eye.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 3.34
+    },
+    {
+     "extraction": {
+      "turn": 2,
+      "raw": "{\"new\": [{\"kind\": \"thesis\", \"proposition\": \"A fair law can be beautiful.\", \"quote\": \"Yes, a fair law can be beautiful.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "thesis",
+         "proposition": "A fair law can be beautiful.",
+         "quote": "Yes, a fair law can be beautiful.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 47,
+      "reached_limit": false,
+      "seconds": 3.937,
+      "prompt_sha256": "b09a50810d1f4b4e49e353f3d08b5cef4da2274bd32456aa9d98f3a1f0620891"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c2",
+        "turn": 2,
+        "kind": "thesis",
+        "quote": "Yes, a fair law can be beautiful.",
+        "proposition": "A fair law can be beautiful.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c2",
+       "earlier": "c1",
+       "nli": 0.0496,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 4.331
+    },
+    {
+     "extraction": {
+      "turn": 3,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Beauty is not only what pleases the eye.\", \"quote\": \"Beauty is not only what pleases the eye.\", \"asked\": \"\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Beauty is not only what pleases the eye.",
+         "quote": "Beauty is not only what pleases the eye.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 56,
+      "reached_limit": false,
+      "seconds": 4.771,
+      "prompt_sha256": "0ae1de86bc62e83330ff3f41a4b1dc695e95f7d87590c3a24f3a49480457d726"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c3",
+        "turn": 3,
+        "kind": "definition",
+        "quote": "Beauty is not only what pleases the eye.",
+        "proposition": "Beauty is not only what pleases the eye.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c3",
+       "earlier": "c1",
+       "nli": 0.9385,
+       "model_listed": false,
+       "confirmed": true,
+       "raised_turn": null
+      },
+      {
+       "new": "c3",
+       "earlier": "c2",
+       "nli": 0.0003,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.395
+    },
+    {
+     "extraction": {
+      "turn": 4,
+      "raw": "{\"new\": [{\"kind\": \"definition\", \"proposition\": \"Beauty is whatever is admired for its order.\", \"quote\": \"Beauty is whatever is admired for its order.\"}], \"withdrawn\": [], \"conflicts\": []}",
+      "parsed": {
+       "new": [
+        {
+         "kind": "definition",
+         "proposition": "Beauty is whatever is admired for its order.",
+         "quote": "Beauty is whatever is admired for its order.",
+         "asked": ""
+        }
+       ],
+       "withdrawn": [],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 49,
+      "reached_limit": false,
+      "seconds": 4.313,
+      "prompt_sha256": "526853221cab345dcb5ff63eee60d7255d4391683762ef98038e474d1e804872"
+     },
+     "applied": {
+      "added": [
+       {
+        "id": "c4",
+        "turn": 4,
+        "kind": "definition",
+        "quote": "Beauty is whatever is admired for its order.",
+        "proposition": "Beauty is whatever is admired for its order.",
+        "asked": "",
+        "status": "active",
+        "withdrawn_turn": null,
+        "withdrawn_quote": ""
+       }
+      ],
+      "withdrawn": [],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [
+      {
+       "new": "c4",
+       "earlier": "c1",
+       "nli": 0.7418,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      },
+      {
+       "new": "c4",
+       "earlier": "c2",
+       "nli": 0.003,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      },
+      {
+       "new": "c4",
+       "earlier": "c3",
+       "nli": 0.0042,
+       "model_listed": false,
+       "confirmed": false,
+       "raised_turn": null
+      }
+     ],
+     "seconds": 5.063
+    },
+    {
+     "extraction": {
+      "turn": 5,
+      "raw": "{\"withdrawn\": [{\"id\": \"c4\", \"quote\": \"Not really. On second thought, I withdraw that definition.\"}]}",
+      "parsed": {
+       "new": [],
+       "withdrawn": [
+        {
+         "id": "c4",
+         "quote": "Not really. On second thought, I withdraw that definition."
+        }
+       ],
+       "conflicts": []
+      },
+      "error": "",
+      "generated_tokens": 30,
+      "reached_limit": false,
+      "seconds": 2.778,
+      "prompt_sha256": "e30eecb8752eed6ac83b0934ff3e6bf3d8f6a4fa321cb81c3e8595eb794520c1"
+     },
+     "applied": {
+      "added": [],
+      "withdrawn": [
+       "c4"
+      ],
+      "dropped": [],
+      "model_conflicts": []
+     },
+     "tensions": [],
+     "seconds": 2.778
+    }
+   ]
+  },
+  "plans": [
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.",
+    "turn": 1
+   },
+   {
+    "move": "TEST_COUNTEREXAMPLE",
+    "rule": 12,
+    "tension": null,
+    "memory": [
+     "c1"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Test the user's latest view with one concrete case that seems to fit the view but not the idea, or the idea but not the view, and ask whether the view survives it. If the user has just revised their view, acknowledge the revision first.\nWhat the user has said so far, in their own words:\n- turn 1: \"Beauty is what pleases the eye.\"",
+    "turn": 2
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"Beauty is what pleases the eye.\"\n- turn 2: \"Yes, a fair law can be beautiful.\"",
+    "turn": 3
+   },
+   {
+    "move": "RAISE_TENSION",
+    "rule": 4,
+    "tension": [
+     "c3",
+     "c1"
+    ],
+    "memory": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: Two things the user said may pull against each other: (turn 1: \"Beauty is what pleases the eye.\") and (turn 3: \"Beauty is not only what pleases the eye.\"). Quote both, ask whether they fit together, and let the user keep, revise or drop either. Do not say which one is false.\nWhat the user has said so far, in their own words:\n- turn 1: \"Beauty is what pleases the eye.\"\n- turn 2: \"Yes, a fair law can be beautiful.\"\n- turn 3: \"Beauty is not only what pleases the eye.\"",
+    "turn": 4
+   },
+   {
+    "move": "PROBE_REASON",
+    "rule": 8,
+    "tension": null,
+    "memory": [
+     "c1",
+     "c2",
+     "c3",
+     "c4"
+    ],
+    "block": "[Notes for this reply. Do not read them aloud or mention them.]\nMove: The user has stated a view. Ask what their reason for it is.\nWhat the user has said so far, in their own words:\n- turn 1: \"Beauty is what pleases the eye.\"\n- turn 2: \"Yes, a fair law can be beautiful.\"\n- turn 3: \"Beauty is not only what pleases the eye.\"\n- turn 4: \"Beauty is whatever is admired for its order.\"",
+    "turn": 5
+   }
+  ]
+ }
+}

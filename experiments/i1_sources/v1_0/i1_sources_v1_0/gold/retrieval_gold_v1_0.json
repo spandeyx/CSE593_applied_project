@@ -1,0 +1,510 @@
+{
+ "version": "I1_RETRIEVAL_GOLD_V1_0",
+ "created": "2026-12-04",
+ "corpus": {
+  "canonical_index_sha256": "db601ad3f34b188f81752d232a1262d1cebbabdbd2d39dfacfdd688622fe9f3a",
+  "passages": 3566
+ },
+ "items": [
+  {
+   "id": "R01",
+   "kind": "famous",
+   "work": "Apology",
+   "context": [],
+   "query": "What did Socrates do when the Thirty ordered him to arrest Leon of Salamis?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00060"
+   ],
+   "note": "The Leon of Salamis episode: he went home instead (one long passage)."
+  },
+  {
+   "id": "R02",
+   "kind": "famous",
+   "work": "Apology",
+   "context": [],
+   "query": "In the Apology, which comedy does Socrates blame for people's false picture of him?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00004"
+   ],
+   "note": "Aristophanes' Clouds named as the source of the old slander."
+  },
+  {
+   "id": "R03",
+   "kind": "famous",
+   "work": "Crito",
+   "context": [],
+   "query": "What dream does Socrates describe to Crito in his prison cell?",
+   "gold": [
+    "plato_crito_jowett_gutenberg_1657__p00023",
+    "plato_crito_jowett_gutenberg_1657__p00024"
+   ],
+   "note": "The woman in white and the line about Phthia."
+  },
+  {
+   "id": "R04",
+   "kind": "famous",
+   "work": "Euthyphro",
+   "context": [],
+   "query": "Why is Euthyphro taking his own father to court?",
+   "gold": [
+    "plato_euthyphro_jowett_gutenberg_1642__p00033"
+   ],
+   "note": "The labourer in Naxos who died in the ditch."
+  },
+  {
+   "id": "R05",
+   "kind": "famous",
+   "work": "Euthyphro",
+   "context": [],
+   "query": "In the Euthyphro, why does Socrates say he is like his ancestor Daedalus?",
+   "gold": [
+    "plato_euthyphro_jowett_gutenberg_1642__p00139",
+    "plato_euthyphro_jowett_gutenberg_1642__p00140",
+    "plato_euthyphro_jowett_gutenberg_1642__p00141",
+    "plato_euthyphro_jowett_gutenberg_1642__p00142",
+    "plato_euthyphro_jowett_gutenberg_1642__p00226"
+   ],
+   "note": "Arguments that walk away, like Daedalus' statues."
+  },
+  {
+   "id": "R06",
+   "kind": "famous",
+   "work": "Laches",
+   "context": [],
+   "query": "What happened to Stesilaus and his strange weapon during the sea fight?",
+   "gold": [
+    "plato_laches_jowett_gutenberg_1584__p00014"
+   ],
+   "note": "Laches' story of Stesilaus' scythe-spear caught in the rigging."
+  },
+  {
+   "id": "R07",
+   "kind": "famous",
+   "work": "Charmides",
+   "context": [],
+   "query": "What remedy does Socrates claim to have for Charmides' headache?",
+   "gold": [
+    "plato_charmides_jowett_gutenberg_1580__p00031"
+   ],
+   "note": "A leaf that needs a charm."
+  },
+  {
+   "id": "R08",
+   "kind": "famous",
+   "work": "Lysis",
+   "context": [],
+   "query": "In the Lysis, why won't the boy's parents let him drive the chariot?",
+   "gold": [
+    "plato_lysis_jowett_gutenberg_1579__p00100",
+    "plato_lysis_jowett_gutenberg_1579__p00101"
+   ],
+   "note": "The reason is a lack of knowledge, not of years."
+  },
+  {
+   "id": "R09",
+   "kind": "famous",
+   "work": "Meno",
+   "context": [],
+   "query": "Why did Themistocles fail to make his son a good man?",
+   "gold": [
+    "plato_meno_jowett_gutenberg_1643__p00453",
+    "plato_meno_jowett_gutenberg_1643__p00455"
+   ],
+   "note": "Cleophantus was taught horsemanship but not virtue."
+  },
+  {
+   "id": "R10",
+   "kind": "famous",
+   "work": "Meno",
+   "context": [],
+   "query": "In the Meno, how do the statues of Daedalus illustrate the difference between true opinion and knowledge?",
+   "gold": [
+    "plato_meno_jowett_gutenberg_1643__p00523",
+    "plato_meno_jowett_gutenberg_1643__p00525",
+    "plato_meno_jowett_gutenberg_1643__p00527"
+   ],
+   "note": "Statues that run away unless fastened."
+  },
+  {
+   "id": "R11",
+   "kind": "famous",
+   "work": "Gorgias",
+   "context": [],
+   "query": "Why does Socrates say rhetoric is a kind of flattery, like cookery?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00249",
+    "plato_gorgias_jowett_gutenberg_1672__p00265",
+    "plato_gorgias_jowett_gutenberg_1672__p00266",
+    "plato_gorgias_jowett_gutenberg_1672__p00272"
+   ],
+   "note": "Rhetoric as a knack; cookery is to medicine as rhetoric is to justice."
+  },
+  {
+   "id": "R12",
+   "kind": "famous",
+   "work": "Gorgias",
+   "context": [],
+   "query": "In the myth at the end of the Gorgias, how are souls judged after death?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p01108",
+    "plato_gorgias_jowett_gutenberg_1672__p01109",
+    "plato_gorgias_jowett_gutenberg_1672__p01111"
+   ],
+   "note": "Judged naked by Minos, Rhadamanthus and Aeacus."
+  },
+  {
+   "id": "R13",
+   "kind": "famous",
+   "work": "Gorgias",
+   "context": [],
+   "query": "What is the image of the leaky jars that Socrates offers Callicles?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00712"
+   ],
+   "note": "The temperate and intemperate lives as sound and leaky jars."
+  },
+  {
+   "id": "R14",
+   "kind": "famous",
+   "work": "Protagoras",
+   "context": [],
+   "query": "Why does Hippocrates wake Socrates before dawn?",
+   "gold": [
+    "plato_protagoras_jowett_gutenberg_1591__p00025",
+    "plato_protagoras_jowett_gutenberg_1591__p00029"
+   ],
+   "note": "He knocks before daybreak: Protagoras has come."
+  },
+  {
+   "id": "R15",
+   "kind": "famous",
+   "work": "Protagoras",
+   "context": [],
+   "query": "Which line of Simonides' poem do Socrates and Protagoras argue about?",
+   "gold": [
+    "plato_protagoras_jowett_gutenberg_1591__p00250",
+    "plato_protagoras_jowett_gutenberg_1591__p00254",
+    "plato_protagoras_jowett_gutenberg_1591__p00259"
+   ],
+   "note": "'Hardly can a man become truly good.'"
+  },
+  {
+   "id": "R16",
+   "kind": "paraphrase",
+   "work": "Apology",
+   "context": [],
+   "query": "Where did Socrates serve as a soldier, according to his defence speech?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00056"
+   ],
+   "note": "Potidaea, Amphipolis and Delium."
+  },
+  {
+   "id": "R17",
+   "kind": "paraphrase",
+   "work": "Apology",
+   "context": [],
+   "query": "When Socrates presses his accuser about who makes young people better, what does the accuser finally claim?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00029",
+    "plato_apology_jowett_gutenberg_1656__p00030"
+   ],
+   "note": "Every Athenian except Socrates."
+  },
+  {
+   "id": "R18",
+   "kind": "paraphrase",
+   "work": "Apology",
+   "context": [],
+   "query": "How does Socrates show that the charge of not believing in gods contradicts itself?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00053"
+   ],
+   "note": "Sons of gods imply gods (the mules argument)."
+  },
+  {
+   "id": "R19",
+   "kind": "paraphrase",
+   "work": "Crito",
+   "context": [],
+   "query": "In the Crito, whose judgement should someone training their body listen to?",
+   "gold": [
+    "plato_crito_jowett_gutenberg_1657__p00040",
+    "plato_crito_jowett_gutenberg_1657__p00041",
+    "plato_crito_jowett_gutenberg_1657__p00044"
+   ],
+   "note": "One man only, the physician or trainer, as Socrates asks and Crito agrees."
+  },
+  {
+   "id": "R20",
+   "kind": "paraphrase",
+   "work": "Crito",
+   "context": [],
+   "query": "Who has offered money to get Socrates out of prison?",
+   "gold": [
+    "plato_crito_jowett_gutenberg_1657__p00033"
+   ],
+   "note": "Crito's means, Simmias the Theban, Cebes and others."
+  },
+  {
+   "id": "R21",
+   "kind": "paraphrase",
+   "work": "Euthyphro",
+   "context": [],
+   "query": "Does Euthyphro end up treating religion as an exchange of favours with the gods?",
+   "gold": [
+    "plato_euthyphro_jowett_gutenberg_1642__p00216",
+    "plato_euthyphro_jowett_gutenberg_1642__p00217"
+   ],
+   "note": "Socrates' 'art of doing business'; Euthyphro's reluctant assent."
+  },
+  {
+   "id": "R22",
+   "kind": "paraphrase",
+   "work": "Euthyphro",
+   "context": [],
+   "query": "When piety is described as looking after the gods, what examples does Socrates use to test that idea?",
+   "gold": [
+    "plato_euthyphro_jowett_gutenberg_1642__p00162",
+    "plato_euthyphro_jowett_gutenberg_1642__p00164",
+    "plato_euthyphro_jowett_gutenberg_1642__p00166",
+    "plato_euthyphro_jowett_gutenberg_1642__p00168",
+    "plato_euthyphro_jowett_gutenberg_1642__p00174",
+    "plato_euthyphro_jowett_gutenberg_1642__p00176"
+   ],
+   "note": "Horses, dogs and oxen: care benefits what it tends."
+  },
+  {
+   "id": "R23",
+   "kind": "paraphrase",
+   "work": "Laches",
+   "context": [],
+   "query": "In the Laches, why do two fathers feel they need advice about raising their sons?",
+   "gold": [
+    "plato_laches_jowett_gutenberg_1584__p00001"
+   ],
+   "note": "Their own famous fathers neglected them."
+  },
+  {
+   "id": "R24",
+   "kind": "paraphrase",
+   "work": "Laches",
+   "context": [],
+   "query": "Why does Laches say he only enjoys talk about virtue from people whose lives match their words?",
+   "gold": [
+    "plato_laches_jowett_gutenberg_1584__p00053",
+    "plato_laches_jowett_gutenberg_1584__p00132"
+   ],
+   "note": "Harmony of words and deeds (the Dorian mode)."
+  },
+  {
+   "id": "R25",
+   "kind": "paraphrase",
+   "work": "Lysis",
+   "context": [],
+   "query": "Why do the young men tease Hippothales when Socrates arrives?",
+   "gold": [
+    "plato_lysis_jowett_gutenberg_1579__p00017",
+    "plato_lysis_jowett_gutenberg_1579__p00029"
+   ],
+   "note": "He deafens them with songs about Lysis."
+  },
+  {
+   "id": "R26",
+   "kind": "paraphrase",
+   "work": "Meno",
+   "context": [],
+   "query": "What threat does Anytus make when Socrates criticises famous Athenians?",
+   "gold": [
+    "plato_meno_jowett_gutenberg_1643__p00464"
+   ],
+   "note": "Anytus warns Socrates to be careful."
+  },
+  {
+   "id": "R27",
+   "kind": "paraphrase",
+   "work": "Meno",
+   "context": [],
+   "query": "If virtue is neither taught nor inborn, where does it come from, according to the end of the Meno?",
+   "gold": [
+    "plato_meno_jowett_gutenberg_1643__p00573",
+    "plato_meno_jowett_gutenberg_1643__p00575"
+   ],
+   "note": "By divine dispensation (an instinct given by God)."
+  },
+  {
+   "id": "R28",
+   "kind": "paraphrase",
+   "work": "Gorgias",
+   "context": [],
+   "query": "Does Polus believe that a ruler who seized power through crimes can still be happy?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00386",
+    "plato_gorgias_jowett_gutenberg_1672__p00398",
+    "plato_gorgias_jowett_gutenberg_1672__p00615"
+   ],
+   "note": "Polus holds that Archelaus is happy."
+  },
+  {
+   "id": "R29",
+   "kind": "paraphrase",
+   "work": "Gorgias",
+   "context": [],
+   "query": "Why does Callicles think adults who keep doing philosophy deserve contempt?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00637"
+   ],
+   "note": "Philosophy is fine in youth, unmanly in a grown man."
+  },
+  {
+   "id": "R30",
+   "kind": "paraphrase",
+   "work": "Protagoras",
+   "context": [],
+   "query": "Does Socrates think people act against what they know is best because pleasure overwhelms them?",
+   "gold": [
+    "plato_protagoras_jowett_gutenberg_1591__p00354",
+    "plato_protagoras_jowett_gutenberg_1591__p00382",
+    "plato_protagoras_jowett_gutenberg_1591__p00388"
+   ],
+   "note": "Being 'overcome by pleasure' is ignorance."
+  },
+  {
+   "id": "R31",
+   "kind": "follow_up",
+   "work": "Euthyphro",
+   "context": [
+    "Why is Euthyphro taking his own father to court?"
+   ],
+   "query": "And how does his family feel about that?",
+   "gold": [
+    "plato_euthyphro_jowett_gutenberg_1642__p00033"
+   ],
+   "note": "His father and family are angry with him."
+  },
+  {
+   "id": "R32",
+   "kind": "follow_up",
+   "work": "Crito",
+   "context": [
+    "What dream does Socrates describe to Crito in his prison cell?"
+   ],
+   "query": "What does he think it means?",
+   "gold": [
+    "plato_crito_jowett_gutenberg_1657__p00021",
+    "plato_crito_jowett_gutenberg_1657__p00024",
+    "plato_crito_jowett_gutenberg_1657__p00026"
+   ],
+   "note": "He will die on the third day; the ship comes tomorrow."
+  },
+  {
+   "id": "R33",
+   "kind": "follow_up",
+   "work": "Apology",
+   "context": [
+    "What did Socrates do when the Thirty ordered him to arrest Leon of Salamis?"
+   ],
+   "query": "Why was he not punished for refusing?",
+   "gold": [
+    "plato_apology_jowett_gutenberg_1656__p00060"
+   ],
+   "note": "The Thirty fell shortly afterwards."
+  },
+  {
+   "id": "R34",
+   "kind": "follow_up",
+   "work": "Gorgias",
+   "context": [
+    "Does Polus believe that a ruler who seized power through crimes can still be happy?"
+   ],
+   "query": "How did that ruler get to the throne?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00398"
+   ],
+   "note": "Archelaus' crimes (Alcetas, his son, the young brother)."
+  },
+  {
+   "id": "R35",
+   "kind": "follow_up",
+   "work": "Protagoras",
+   "context": [
+    "Why does Hippocrates wake Socrates before dawn?"
+   ],
+   "query": "What does Socrates warn him about on the way?",
+   "gold": [
+    "plato_protagoras_jowett_gutenberg_1591__p00072",
+    "plato_protagoras_jowett_gutenberg_1591__p00074"
+   ],
+   "note": "The Sophist sells food for the soul; take care."
+  },
+  {
+   "id": "R36",
+   "kind": "follow_up",
+   "work": "Meno",
+   "context": [
+    "Why did Themistocles fail to make his son a good man?"
+   ],
+   "query": "Did the other great statesmen do any better with their sons?",
+   "gold": [
+    "plato_meno_jowett_gutenberg_1643__p00457",
+    "plato_meno_jowett_gutenberg_1643__p00459",
+    "plato_meno_jowett_gutenberg_1643__p00461",
+    "plato_meno_jowett_gutenberg_1643__p00463"
+   ],
+   "note": "Aristides, Pericles and Thucydides."
+  },
+  {
+   "id": "R37",
+   "kind": "follow_up",
+   "work": "Laches",
+   "context": [
+    "What happened to Stesilaus and his strange weapon during the sea fight?"
+   ],
+   "query": "What does Laches conclude from that about the art?",
+   "gold": [
+    "plato_laches_jowett_gutenberg_1584__p00014"
+   ],
+   "note": "Not worth learning; a coward becomes rash."
+  },
+  {
+   "id": "R38",
+   "kind": "follow_up",
+   "work": "Charmides",
+   "context": [
+    "What remedy does Socrates claim to have for Charmides' headache?"
+   ],
+   "query": "Why does he say the head cannot be treated on its own?",
+   "gold": [
+    "plato_charmides_jowett_gutenberg_1580__p00041"
+   ],
+   "note": "Zalmoxis: cure the whole, and the soul first."
+  },
+  {
+   "id": "R39",
+   "kind": "follow_up",
+   "work": "Lysis",
+   "context": [
+    "In the Lysis, why won't the boy's parents let him drive the chariot?"
+   ],
+   "query": "So what are they happy to let him do?",
+   "gold": [
+    "plato_lysis_jowett_gutenberg_1579__p00095",
+    "plato_lysis_jowett_gutenberg_1579__p00097"
+   ],
+   "note": "Reading, writing and the lyre."
+  },
+  {
+   "id": "R40",
+   "kind": "follow_up",
+   "work": "Gorgias",
+   "context": [
+    "What is the image of the leaky jars that Socrates offers Callicles?"
+   ],
+   "query": "Does Callicles accept the comparison?",
+   "gold": [
+    "plato_gorgias_jowett_gutenberg_1672__p00713"
+   ],
+   "note": "No: a filled man lives the life of a stone."
+  }
+ ]
+}

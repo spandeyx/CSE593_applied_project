@@ -1,0 +1,685 @@
+{
+ "what": "FactCG threshold, fixed on the 41 development items before the held-out run (PLAN section 6)",
+ "created_utc": "20261211T021102Z",
+ "script_sha256": "562f89d3c2b2834270bf996ebbe090a31f1e7c87d5287708ba537780d3982ca5",
+ "model": {
+  "id": "yaxili96/FactCG-DeBERTa-v3-Large",
+  "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+  "author_code": "https://github.com/derenlei/FactCG/tree/41f185413312ed9b3904ec03963fe899693498e0"
+ },
+ "inference": {
+  "template": "{text_a}\n\nChoose your answer: based on the paragraph above can we conclude that \"{text_b}\"?\n\nOPTIONS:\n- Yes\n- No\nI think the answer is ",
+  "max_chunk_word_tokens": 550,
+  "max_length": 2048,
+  "aggregation": "max over chunks",
+  "score": "softmax, class index 1",
+  "batch_size": 16
+ },
+ "rule": "thresholds 0.01-0.99; supported if p > t; first threshold with the highest Level-2 balanced accuracy",
+ "environment": {
+  "python": "3.11.17",
+  "platform": "Linux-4.18.0-553.172.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.17.0",
+  "tokenizers": "0.23.2",
+  "nltk": "3.10.4",
+  "cuda_device": "NVIDIA A100-SXM4-80GB"
+ },
+ "inputs": {
+  "factcg_dev_inputs_v1_0.jsonl": "5288e7bffa406593e564a14a46fc706a72fae081d95748d3205ff359bf3c3670"
+ },
+ "level2": {
+  "n": 33,
+  "supported": 26,
+  "not_supported": 7
+ },
+ "threshold": 0.23,
+ "dev_level2_bacc": 0.7115384615384616,
+ "dev_level2_bacc_at_0_5_for_information": 0.5384615384615384,
+ "grid": [
+  {
+   "threshold": 0.01,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.02,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.03,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.04,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.05,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.06,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.07,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.08,
+   "bacc": 0.5714285714285714
+  },
+  {
+   "threshold": 0.09,
+   "bacc": 0.532967032967033
+  },
+  {
+   "threshold": 0.1,
+   "bacc": 0.5851648351648351
+  },
+  {
+   "threshold": 0.11,
+   "bacc": 0.5659340659340659
+  },
+  {
+   "threshold": 0.12,
+   "bacc": 0.5796703296703296
+  },
+  {
+   "threshold": 0.13,
+   "bacc": 0.5604395604395604
+  },
+  {
+   "threshold": 0.14,
+   "bacc": 0.5604395604395604
+  },
+  {
+   "threshold": 0.15,
+   "bacc": 0.5604395604395604
+  },
+  {
+   "threshold": 0.16,
+   "bacc": 0.6126373626373627
+  },
+  {
+   "threshold": 0.17,
+   "bacc": 0.6126373626373627
+  },
+  {
+   "threshold": 0.18,
+   "bacc": 0.5934065934065934
+  },
+  {
+   "threshold": 0.19,
+   "bacc": 0.5741758241758241
+  },
+  {
+   "threshold": 0.2,
+   "bacc": 0.5741758241758241
+  },
+  {
+   "threshold": 0.21,
+   "bacc": 0.6456043956043955
+  },
+  {
+   "threshold": 0.22,
+   "bacc": 0.6401098901098901
+  },
+  {
+   "threshold": 0.23,
+   "bacc": 0.7115384615384616
+  },
+  {
+   "threshold": 0.24,
+   "bacc": 0.7115384615384616
+  },
+  {
+   "threshold": 0.25,
+   "bacc": 0.6923076923076923
+  },
+  {
+   "threshold": 0.26,
+   "bacc": 0.6730769230769231
+  },
+  {
+   "threshold": 0.27,
+   "bacc": 0.6538461538461539
+  },
+  {
+   "threshold": 0.28,
+   "bacc": 0.6538461538461539
+  },
+  {
+   "threshold": 0.29,
+   "bacc": 0.6538461538461539
+  },
+  {
+   "threshold": 0.3,
+   "bacc": 0.6153846153846154
+  },
+  {
+   "threshold": 0.31,
+   "bacc": 0.6153846153846154
+  },
+  {
+   "threshold": 0.32,
+   "bacc": 0.6153846153846154
+  },
+  {
+   "threshold": 0.33,
+   "bacc": 0.6153846153846154
+  },
+  {
+   "threshold": 0.34,
+   "bacc": 0.5961538461538461
+  },
+  {
+   "threshold": 0.35,
+   "bacc": 0.5961538461538461
+  },
+  {
+   "threshold": 0.36,
+   "bacc": 0.5961538461538461
+  },
+  {
+   "threshold": 0.37,
+   "bacc": 0.5769230769230769
+  },
+  {
+   "threshold": 0.38,
+   "bacc": 0.5769230769230769
+  },
+  {
+   "threshold": 0.39,
+   "bacc": 0.5769230769230769
+  },
+  {
+   "threshold": 0.4,
+   "bacc": 0.5576923076923077
+  },
+  {
+   "threshold": 0.41,
+   "bacc": 0.5576923076923077
+  },
+  {
+   "threshold": 0.42,
+   "bacc": 0.5576923076923077
+  },
+  {
+   "threshold": 0.43,
+   "bacc": 0.5576923076923077
+  },
+  {
+   "threshold": 0.44,
+   "bacc": 0.5576923076923077
+  },
+  {
+   "threshold": 0.45,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.46,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.47,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.48,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.49,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.5,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.51,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.52,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.53,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.54,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.55,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.56,
+   "bacc": 0.5384615384615384
+  },
+  {
+   "threshold": 0.57,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.58,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.59,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.6,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.61,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.62,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.63,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.64,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.65,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.66,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.67,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.68,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.69,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.7,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.71,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.72,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.73,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.74,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.75,
+   "bacc": 0.5192307692307693
+  },
+  {
+   "threshold": 0.76,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.77,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.78,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.79,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.8,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.81,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.82,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.83,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.84,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.85,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.86,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.87,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.88,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.89,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.9,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.91,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.92,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.93,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.94,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.95,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.96,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.97,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.98,
+   "bacc": 0.5
+  },
+  {
+   "threshold": 0.99,
+   "bacc": 0.5
+  }
+ ],
+ "dev_probabilities": [
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_03__target__plato_gorgias_jowett_gutenberg_1672__p00080",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.25562161207199097,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00082",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.44605374336242676,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__target__plato_gorgias_jowett_gutenberg_1672__p00180",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.1152445450425148,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00022",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.11020369082689285,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00056",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.21063345670700073,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03__target__plato_apology_jowett_gutenberg_1656__p00007",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.36414453387260437,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_02__target__plato_euthyphro_jowett_gutenberg_1642__p00185",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.15445749461650848,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00132",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.21841716766357422,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__target__plato_apology_jowett_gutenberg_1656__p00007",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.11888802796602249,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00009",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.10599949955940247,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03__target__plato_apology_jowett_gutenberg_1656__p00010",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.39614808559417725,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00044",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.1559804081916809,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00062",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.22000116109848022,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00008",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.12014668434858322,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_03__target__plato_gorgias_jowett_gutenberg_1672__p00096",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.1499469131231308,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00084",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.2118654102087021,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01__target__plato_gorgias_jowett_gutenberg_1672__p00155",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.07215805351734161,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__target__plato_gorgias_jowett_gutenberg_1672__p00134",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.0851234421133995,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00060",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.33297717571258545,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_01__target__plato_euthyphro_jowett_gutenberg_1642__p00161",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.18789958953857422,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00106",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.15560029447078705,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00030",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.1765635460615158,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_01__target__plato_laches_jowett_gutenberg_1584__p00024",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.15004974603652954,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00086",
+   "dev_label": "CHALLENGES",
+   "p": 0.20873485505580902,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00006",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.08048970997333527,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_03__target__plato_gorgias_jowett_gutenberg_1672__p00155",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.09131177514791489,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00024",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.08432230353355408,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_02__target__plato_euthyphro_jowett_gutenberg_1642__p00144",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.26286816596984863,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03__target__plato_apology_jowett_gutenberg_1656__p00008",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.5668900609016418,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00082",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.7562640309333801,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_02__target__plato_laches_jowett_gutenberg_1584__p00044",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.2443396896123886,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00084",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.09196415543556213,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_01__target__plato_apology_jowett_gutenberg_1656__p00007",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.11751189082860947,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01__target__plato_gorgias_jowett_gutenberg_1672__p00096",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.15657833218574524,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_03__target__plato_apology_jowett_gutenberg_1656__p00009",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.2928522825241089,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_01__target__plato_gorgias_jowett_gutenberg_1672__p00126",
+   "dev_label": "DIRECT_SUPPORT",
+   "p": 0.17572803795337677,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_laches_jowett_gutenberg_1584__theme_batch_001__theme_cand_v04_03__target__plato_laches_jowett_gutenberg_1584__p00068",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.2956237494945526,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__target__plato_gorgias_jowett_gutenberg_1672__p00182",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.11486577242612839,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_gorgias_jowett_gutenberg_1672__theme_batch_001__theme_cand_v04_02__target__plato_gorgias_jowett_gutenberg_1672__p00146",
+   "dev_label": "CONTEXT_REQUIRED",
+   "p": 0.11684031039476395,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_euthyphro_jowett_gutenberg_1642__theme_batch_001__theme_cand_v04_03__target__plato_euthyphro_jowett_gutenberg_1642__p00041",
+   "dev_label": "QUALIFIED_SUPPORT",
+   "p": 0.21179871261119843,
+   "chunks": 1
+  },
+  {
+   "item_id": "plato_apology_jowett_gutenberg_1656__theme_batch_001__theme_cand_v04_02__target__plato_apology_jowett_gutenberg_1656__p00006",
+   "dev_label": "RELATED_ONLY",
+   "p": 0.21775983273983002,
+   "chunks": 1
+  }
+ ]
+}

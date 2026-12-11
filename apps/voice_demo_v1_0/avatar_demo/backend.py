@@ -32,6 +32,16 @@ from .model_identity import check_snapshot
 CONTROL_TOKENS = ("<|im_start|>", "<|im_end|>", "<|endoftext|>")
 # Maximum wait for the next streamed text fragment (covers prompt processing).
 STREAM_TIMEOUT_SECONDS = 120.0
+REPEAT_NGRAM_TOKENS = 8  # the repeat guard blocks copying this many tokens (about six words) from an earlier answer
+
+
+def ngram_table(sequences: list[list[int]], n: int) -> dict[tuple[int, ...], set[int]]:
+    """Map each (n-1)-token prefix in `sequences` to the tokens that followed it."""
+    table: dict[tuple[int, ...], set[int]] = {}
+    for seq in sequences:
+        for k in range(len(seq) - n + 1):
+            table.setdefault(tuple(seq[k : k + n - 1]), set()).add(seq[k + n - 1])
+    return table
 
 
 class InputBudgetError(ValueError):
@@ -220,6 +230,45 @@ class LocalHFBackend:
             args["max_new_tokens"] = int(max_new_tokens)
         return args
 
+    def _avoid_args(self, prepared: Prepared, avoid: list[str] | None) -> dict:
+        """Repeat guard (2026-12-07 UTC): a logits processor that bans the token which would complete an
+        n-gram (REPEAT_NGRAM_TOKENS) of one of the `avoid` texts inside the newly generated tokens. Greedy
+        decoding then takes the next most likely token, so long word-for-word copies of earlier answers
+        cannot be generated; shorter shared phrases are still possible."""
+        if not avoid:
+            return {}
+        from transformers import LogitsProcessor, LogitsProcessorList
+
+        n = REPEAT_NGRAM_TOKENS
+        tok = self.tokenizer
+        seqs = [tok(t, add_special_tokens=False)["input_ids"] for t in avoid if t]
+        table = ngram_table(seqs, n)
+        start = prepared.input_tokens
+        # A banned word is also banned with or without its leading space: otherwise greedy decoding can
+        # pick the other spelling and glue it to the previous word ("can take" -> "cantake", dev run r2).
+        spellings: dict[int, set[int]] = {}
+        for banned in table.values():
+            for t in list(banned):
+                if t not in spellings:
+                    word = tok.decode([t]).strip()
+                    found = {t}
+                    for variant in (word, " " + word) if word else ():
+                        ids = tok(variant, add_special_tokens=False)["input_ids"]
+                        if len(ids) == 1:
+                            found.add(ids[0])
+                    spellings[t] = found
+                banned |= spellings[t]
+
+        class _BlockRepeats(LogitsProcessor):
+            def __call__(self, input_ids: Any, scores: Any) -> Any:
+                if input_ids.shape[1] - start >= n - 1:
+                    banned = table.get(tuple(input_ids[0, 1 - n :].tolist()))
+                    if banned:
+                        scores[:, list(banned)] = -float("inf")
+                return scores
+
+        return {"logits_processor": LogitsProcessorList([_BlockRepeats()])}
+
     def _result(self, prepared: Prepared, out: Any, max_new: int, elapsed: float, cancelled: bool) -> dict:
         if out.shape[0] != 1 or out[0, : prepared.input_tokens].tolist() != prepared.input_ids:
             raise RuntimeError("Generated sequence does not start with the prompt")
@@ -232,8 +281,8 @@ class LocalHFBackend:
             "elapsed_seconds": round(elapsed, 3),
         }
 
-    def generate(self, prepared: Prepared, max_new_tokens: int | None = None) -> dict:
-        args = self._decode_args(max_new_tokens)
+    def generate(self, prepared: Prepared, max_new_tokens: int | None = None, avoid: list[str] | None = None) -> dict:
+        args = self._decode_args(max_new_tokens) | self._avoid_args(prepared, avoid)
         input_ids, attention = self._inputs(prepared)
         with self.gpu_lock:
             self._sync()
@@ -250,6 +299,7 @@ class LocalHFBackend:
         on_text: Callable[[str], None],
         cancel: threading.Event | None = None,
         max_new_tokens: int | None = None,
+        avoid: list[str] | None = None,
     ) -> dict:
         """Generate like `generate`, calling `on_text` with each new text fragment.
 
@@ -264,7 +314,7 @@ class LocalHFBackend:
         from transformers import StoppingCriteria, StoppingCriteriaList, TextIteratorStreamer
 
         torch = self.torch
-        args = self._decode_args(max_new_tokens)
+        args = self._decode_args(max_new_tokens) | self._avoid_args(prepared, avoid)
         input_ids, attention = self._inputs(prepared)
         stop = threading.Event()
 

@@ -1,0 +1,159 @@
+{
+ "version": "SOURCES_V2_MODELS_V1_0",
+ "recorded": "2026-12-04",
+ "source": "Hugging Face Hub, downloaded at the pinned revisions; only the files listed were fetched",
+ "models": {
+  "BAAI/bge-small-en-v1.5": {
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "license": "mit",
+   "files": {
+    "1_Pooling/config.json": {
+     "sha256": "d1caf60c96f5fba2157c0c26b76d80818fad6cf0b8eb5e73ec372ff9818eba5c",
+     "bytes": 190
+    },
+    "config.json": {
+     "sha256": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+     "bytes": 743
+    },
+    "config_sentence_transformers.json": {
+     "sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+     "bytes": 124
+    },
+    "model.safetensors": {
+     "sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+     "bytes": 133466304
+    },
+    "modules.json": {
+     "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+     "bytes": 349
+    },
+    "sentence_bert_config.json": {
+     "sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+     "bytes": 52
+    },
+    "special_tokens_map.json": {
+     "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+     "bytes": 125
+    },
+    "tokenizer.json": {
+     "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+     "bytes": 711396
+    },
+    "tokenizer_config.json": {
+     "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+     "bytes": 366
+    },
+    "vocab.txt": {
+     "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+     "bytes": 231508
+    }
+   }
+  },
+  "lytang/MiniCheck-Flan-T5-Large": {
+   "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+   "license": "mit",
+   "files": {
+    "added_tokens.json": {
+     "sha256": "4b1c1345a66fdd00264819c5adfc3142debfbd3b03767a04f95a39ac2277ca21",
+     "bytes": 2634
+    },
+    "config.json": {
+     "sha256": "d8e91aa8739d845d2572fa8db9cb6523d06208c14fedb8f7623f49283a305653",
+     "bytes": 826
+    },
+    "generation_config.json": {
+     "sha256": "3c4ec6a75c47200afbecd413ee6719007f701821d07b6c11a6c30237d3f9c854",
+     "bytes": 112
+    },
+    "pytorch_model.bin": {
+     "sha256": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+     "bytes": 3132786242
+    },
+    "special_tokens_map.json": {
+     "sha256": "47389dd56434a0d7d32f736ba34e895b331461980af760e955b62d5c39912626",
+     "bytes": 2239
+    },
+    "spiece.model": {
+     "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+     "bytes": 791656
+    },
+    "tokenizer.json": {
+     "sha256": "ece24e1e7d9b5a26f4e68a9519b6ea1451474811b52a9da419c9145f1f458fc0",
+     "bytes": 2422290
+    },
+    "tokenizer_config.json": {
+     "sha256": "284a01dc7b81f159449b96cd0d8814f6da64bbdb59833fe3b8398ea36a860550",
+     "bytes": 20917
+    }
+   }
+  },
+  "yaxili96/FactCG-DeBERTa-v3-Large": {
+   "revision": "0430e3509dbd28d2dff7a117c0eae25359ff3e80",
+   "license": "mit",
+   "files": {
+    "added_tokens.json": {
+     "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f",
+     "bytes": 23
+    },
+    "config.json": {
+     "sha256": "6cd7a7f11c44516a4a8e4378514ee0c18e4bf5fa252857fd56254db2e4279184",
+     "bytes": 883
+    },
+    "model.safetensors": {
+     "sha256": "379a343d1ca25c9dfe24ae149f76cc958ea4f09c00dae88bd49bbbf58c749d5e",
+     "bytes": 1740304440
+    },
+    "special_tokens_map.json": {
+     "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+     "bytes": 286
+    },
+    "spm.model": {
+     "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+     "bytes": 2464616
+    },
+    "tokenizer.json": {
+     "sha256": "05402ffae6dd382a8491b1d29bfc139bec5d332662e86a026f433ce54c25c202",
+     "bytes": 8656646
+    },
+    "tokenizer_config.json": {
+     "sha256": "557b3d33d3f41b81ad769244e506549e98a1857d41dd58160aacd4d98d710b5a",
+     "bytes": 1284
+    }
+   }
+  },
+  "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli": {
+   "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+   "license": "mit",
+   "files": {
+    "added_tokens.json": {
+     "sha256": "cd0141b19e809eb963a8f8244fad72530233f729e1f6960d281e1fbb3537b2fb",
+     "bytes": 18
+    },
+    "config.json": {
+     "sha256": "7f9d420b616691c5b575bab8839719aefbddc656d8e1316519414b097ce43e3d",
+     "bytes": 1056
+    },
+    "model.safetensors": {
+     "sha256": "c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b",
+     "bytes": 870182606
+    },
+    "special_tokens_map.json": {
+     "sha256": "fcfbeb4e25cd37fb5b8030406394253b245230fd3b552750092bab7d24d827da",
+     "bytes": 156
+    },
+    "spm.model": {
+     "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+     "bytes": 2464616
+    },
+    "tokenizer.json": {
+     "sha256": "7aa118770f066a74530d161c7d0b994d0629cc0ff3a0df213f184192773f960a",
+     "bytes": 8648889
+    },
+    "tokenizer_config.json": {
+     "sha256": "556a192d83e3edb45a09a6207095dd9295c3b2279062e5cc430feac4cb7a0817",
+     "bytes": 395
+    }
+   }
+  }
+ }
+}

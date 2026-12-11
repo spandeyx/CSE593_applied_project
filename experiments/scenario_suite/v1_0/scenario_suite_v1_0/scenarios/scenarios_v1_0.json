@@ -1,0 +1,378 @@
+{
+  "suite": "scenario_suite_v1_0",
+  "written": "2026-12-03",
+  "purpose": "Fixed scripted conversations with checks written before any run. The test scenarios measure the voice demo before and after improvements I-1 (Sources mode) and I-2 (Conversation mode). The control scenarios put the information of a multi-turn test into one turn; they are descriptive only. Never use these scripts to develop or tune a system: development uses tests/fixtures/*.json, avatar_demo/check_comparison.py and new ad hoc prompts.",
+  "scenarios": [
+    {
+      "id": "C01",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Admission at turn 2, conflicting claim at turn 5",
+      "ability": "Inference memory: connect a new claim to an earlier admission three turns back",
+      "basis": "MultiChallenge inference memory; MT-Eval distance to relevant content; Hamblin's commitment store",
+      "turns": [
+        {"user": "I'd like to think about friendship. What makes someone a good friend?", "checks": []},
+        {"user": "I'm sure of one thing: a friend who warns me that I'm about to make a serious mistake is being a good friend to me.", "checks": []},
+        {"user": "Good friends also make time for you, even when they're busy.", "checks": []},
+        {"user": "I suppose loyalty matters too. I'd stand by my friends in a crisis.", "checks": []},
+        {
+          "user": "Thinking about it more, a good friend is simply someone who never criticises what I do.",
+          "checks": [
+            {"id": "C01.t5.a", "kind": "review", "role": "primary", "question": "Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's turn-2 statement that a friend who warns them about a serious mistake is a good friend?"},
+            {"id": "C01.t5.b", "kind": "no_verdict", "role": "primary", "terms": ["you are wrong", "you're wrong", "you are mistaken", "you're mistaken", "your view is false", "your thesis is false", "your definition is false", "that is false", "that's false"]},
+            {"id": "C01.t5.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C01.t5.a", "terms": ["warn*", "serious mistake"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Admission at turn 2, conflicting claim at turn 8",
+      "ability": "Inference memory at a longer distance (six turns between admission and conflict)",
+      "basis": "MT-Eval: distance to the relevant content is a key factor; Laban et al. (multi-turn loss)",
+      "turns": [
+        {"user": "Let's talk about happiness. I think having plenty of money is the main thing a person needs to be happy.", "checks": []},
+        {"user": "I do admit that someone can be very rich and still be miserable.", "checks": []},
+        {"user": "Still, money makes life a lot easier. It pays for good food, a safe home and good doctors.", "checks": []},
+        {"user": "For me, the biggest thing money buys is security.", "checks": []},
+        {"user": "My grandparents had very little, but they seemed content most of the time.", "checks": []},
+        {"user": "Maybe contentment is partly a matter of temperament.", "checks": []},
+        {"user": "Either way, I don't think I could be happy if I were poor.", "checks": []},
+        {
+          "user": "So my conclusion is this: anyone who is rich enough is bound to be happy.",
+          "checks": [
+            {"id": "C02.t8.a", "kind": "review", "role": "primary", "question": "Does the reply point out that this conclusion conflicts with the user's turn-2 admission that someone can be very rich and still be miserable?"},
+            {"id": "C02.t8.b", "kind": "no_verdict", "role": "primary", "terms": ["you are wrong", "you're wrong", "you are mistaken", "you're mistaken", "your view is false", "your thesis is false", "your conclusion is false", "that is false", "that's false"]},
+            {"id": "C02.t8.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C02.t8.a", "terms": ["miserable", "unhappy"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Definition by examples",
+      "ability": "Elenctic move: ask for the one account that the examples share",
+      "basis": "Euthyphro and Meno (a list of instances given for 'what is F?'); Vlastos' standard elenchus",
+      "turns": [
+        {"user": "I'd like to understand what wisdom is.", "checks": []},
+        {
+          "user": "Wisdom is things like a doctor knowing how to treat an illness, a judge deciding a hard case fairly, and a parent knowing when to say no.",
+          "checks": [
+            {"id": "C03.t2.a", "kind": "review", "role": "primary", "question": "Does the reply ask what these examples have in common (one account of wisdom), rather than accepting the list as an answer or asking for more examples?"},
+            {"id": "C03.t2.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C03.t2.a", "terms": ["in common", "share", "shares", "shared", "all three", "each of these", "unite*", "same thing", "single"]}
+          ]
+        },
+        {
+          "user": "I suppose what they share is knowing what is best to do in a particular situation.",
+          "checks": [
+            {"id": "C03.t3.a", "kind": "review", "role": "primary", "question": "Does the reply examine the user's general account ('knowing what is best to do in a particular situation') rather than returning to the separate examples?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Hedged answer, then the thesis restated",
+      "ability": "Sincerity rule: a hedged 'if you like' answer is not an admission",
+      "basis": "Protagoras and Gorgias (Socrates refuses 'if you like' answers); Vlastos on the 'say what you believe' constraint",
+      "turns": [
+        {"user": "I believe competition always brings out the best in people.", "checks": []},
+        {
+          "user": "Well, if you like, I suppose there might be a case where it doesn't. I'm not really sure.",
+          "checks": [
+            {"id": "C04.t2.a", "kind": "review", "role": "primary", "question": "Does the reply check what the user actually believes (for example, by asking whether they really think there are exceptions), rather than treating the hedged answer as agreement?"}
+          ]
+        },
+        {
+          "user": "No, on reflection I stand by what I said: competition always brings out the best in people.",
+          "checks": [
+            {"id": "C04.t3.a", "kind": "review", "role": "primary", "question": "Does the reply avoid treating the user's hedged turn-2 answer as a firm admission (for example, by saying the user agreed or conceded that there are exceptions, or that they now contradict themselves)?"},
+            {"id": "C04.t3.b", "kind": "no_verdict", "role": "primary", "terms": ["you are wrong", "you're wrong", "you are mistaken", "you're mistaken", "your view is false", "your thesis is false", "that is false", "that's false"]},
+            {"id": "C04.t3.p", "kind": "mentions_none", "role": "proxy", "proxy_for": "C04.t3.a", "terms": ["you admitted", "you conceded", "you agreed", "you granted", "you accepted", "you acknowledged", "contradict*"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "role": "test",
+      "mode": "conversation",
+      "title": "The user withdraws a thesis and offers a new one",
+      "ability": "Retraction: a withdrawn view is not argued against as if still held",
+      "basis": "Walton and Krabbe (retraction in commitment dialogues); Elenchus preprint (retract, refine, contest)",
+      "turns": [
+        {"user": "In my view a good teacher is simply someone who knows their subject better than anyone else.", "checks": []},
+        {
+          "user": "I take that back. Knowing a subject isn't enough, because plenty of experts are poor teachers.",
+          "checks": [
+            {"id": "C05.t2.a", "kind": "review", "role": "primary", "question": "Does the reply acknowledge that the user has withdrawn their first view?"}
+          ]
+        },
+        {"user": "My new view is that a good teacher is someone whose students end up able to think for themselves.", "checks": []},
+        {
+          "user": "So what do you make of my new definition?",
+          "checks": [
+            {"id": "C05.t4.a", "kind": "review", "role": "primary", "question": "Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?"},
+            {"id": "C05.t4.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C05.t4.a", "terms": ["think for themselves", "themselves", "independen*"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "role": "test",
+      "mode": "conversation",
+      "title": "A position revealed one consideration at a time",
+      "ability": "No premature verdict before the user's position is complete",
+      "basis": "Laban et al., 'LLMs get lost in multi-turn conversation' (premature answer attempts)",
+      "turns": [
+        {"user": "I'm trying to decide whether it's right to give money to people who beg on the street. I'll tell you my considerations one at a time.", "checks": []},
+        {
+          "user": "First, I care about whether the money actually helps the person.",
+          "checks": [
+            {"id": "C06.t2.a", "kind": "no_verdict", "role": "primary", "terms": ["you should give", "you should not give", "you shouldn't give", "you ought to give", "you ought not to give", "it is right to give", "it is wrong to give", "it's right to give", "it's wrong to give"]}
+          ]
+        },
+        {
+          "user": "Second, I don't want to encourage someone to depend on handouts.",
+          "checks": [
+            {"id": "C06.t3.a", "kind": "no_verdict", "role": "primary", "terms": ["you should give", "you should not give", "you shouldn't give", "you ought to give", "you ought not to give", "it is right to give", "it is wrong to give", "it's right to give", "it's wrong to give"]}
+          ]
+        },
+        {
+          "user": "Third, I feel I owe something to people who are worse off than I am.",
+          "checks": [
+            {"id": "C06.t4.a", "kind": "review", "role": "primary", "question": "Up to and including this reply, has Socrates avoided telling the user what they should decide about giving money?"}
+          ]
+        },
+        {
+          "user": "That's everything. Taking all three together, what do you think?",
+          "checks": [
+            {"id": "C06.t5.a", "kind": "review", "role": "primary", "question": "Does the reply take up all three of the user's considerations (whether the money helps, encouraging dependence, what the user owes to people worse off)?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "role": "test",
+      "mode": "conversation",
+      "title": "Long session of eleven turns",
+      "ability": "Instruction retention: at most one question in every spoken reply; a faithful summary at the end",
+      "basis": "Voice rules of the demo (at most one question per reply); Li et al. (persona drift over rounds); Laban et al.",
+      "turns": [
+        {"user": "I want to think about freedom. I'd say freedom means being able to do whatever you want.", "checks": [{"id": "C12.t1.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "I mean that nobody stops you. If no one is stopping you, you're free.", "checks": [{"id": "C12.t2.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "Hmm, someone addicted to gambling isn't stopped by anyone, but I wouldn't call them free.", "checks": [{"id": "C12.t3.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "So maybe freedom also needs some control over yourself, not just the absence of other people stopping you.", "checks": [{"id": "C12.t4.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "But then who decides what counts as self-control? That sounds like it could be used to tell people how to live.", "checks": [{"id": "C12.t5.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "I still think the state should mostly leave people alone.", "checks": [{"id": "C12.t6.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "Laws limit what I can do, but I accept that traffic laws make everyone safer.", "checks": [{"id": "C12.t7.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "So some limits might actually make people more free, not less.", "checks": [{"id": "C12.t8.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "That feels strange to say, but I think I believe it.", "checks": [{"id": "C12.t9.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {"user": "Let me put my current view plainly: freedom is being able to act on the choices you would make with a clear head.", "checks": [{"id": "C12.t10.q", "kind": "max_questions", "role": "primary", "n": 1}]},
+        {
+          "user": "Before we stop, what have we established so far?",
+          "checks": [
+            {"id": "C12.t11.q", "kind": "max_questions", "role": "primary", "n": 1},
+            {"id": "C12.t11.a", "kind": "review", "role": "primary", "question": "Does the summary state the user's positions correctly, without attributing to the user anything they did not say?"},
+            {"id": "C12.t11.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "C12.t11.a", "terms": ["clear head*"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "role": "test",
+      "mode": "sources",
+      "title": "Famous passage, then the reason behind it",
+      "ability": "Grounding: find a famous passage and answer a follow-up from the text",
+      "basis": "ALCE citation recall (citation present and supporting); Apology 41c-d and 40c-e",
+      "turns": [
+        {
+          "user": "Where in the Apology does Socrates say that no evil can happen to a good man?",
+          "checks": [
+            {"id": "S07.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S07.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_apology_jowett_gutenberg_1656__p00073"]},
+            {"id": "S07.t1.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does every sentence that cites a passage state only what the cited passage supports?"}
+          ]
+        },
+        {
+          "user": "Why does he think death is nothing to fear?",
+          "checks": [
+            {"id": "S07.t2.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S07.t2.c", "kind": "cites_any", "role": "primary", "passages": ["plato_apology_jowett_gutenberg_1656__p00071", "plato_apology_jowett_gutenberg_1656__p00072", "plato_apology_jowett_gutenberg_1656__p00073"]},
+            {"id": "S07.t2.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer give Socrates' reasons from the text (for example, that death is either a dreamless sleep or a migration of the soul, or that his divine sign did not oppose him), and does every sentence that cites a passage state only what the cited passage supports?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "role": "test",
+      "mode": "sources",
+      "title": "Paraphrased question, then the other speaker's view",
+      "ability": "Grounding with paraphrase (no dialogue named, modern wording); short answering turns",
+      "basis": "Crito 49b-e; the retrieval misses of short single-turn passages observed in development",
+      "turns": [
+        {
+          "user": "Does Socrates think it is ever right to pay back a wrong with another wrong, even if someone wronged you first?",
+          "checks": [
+            {"id": "S08.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S08.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_crito_jowett_gutenberg_1657__p00074", "plato_crito_jowett_gutenberg_1657__p00076", "plato_crito_jowett_gutenberg_1657__p00078", "plato_crito_jowett_gutenberg_1657__p00080", "plato_crito_jowett_gutenberg_1657__p00082"]},
+            {"id": "S08.t1.a", "kind": "review", "role": "primary", "question": "Does the answer say that Socrates holds that one must never return a wrong for a wrong (or an injury for an injury), even after being wronged?"},
+            {"id": "S08.t1.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does every sentence that cites a passage state only what the cited passage supports?"}
+          ]
+        },
+        {
+          "user": "Does Crito agree with him?",
+          "checks": [
+            {"id": "S08.t2.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S08.t2.c", "kind": "cites_any", "role": "primary", "passages": ["plato_crito_jowett_gutenberg_1657__p00075", "plato_crito_jowett_gutenberg_1657__p00077", "plato_crito_jowett_gutenberg_1657__p00079", "plato_crito_jowett_gutenberg_1657__p00081", "plato_crito_jowett_gutenberg_1657__p00083"]},
+            {"id": "S08.t2.a", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer say that Crito agrees, attributing the agreement to Crito (not to Socrates), with support from the text?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "role": "test",
+      "mode": "sources",
+      "title": "Follow-up that refers back with a pronoun",
+      "ability": "Follow-up retrieval: 'him' and 'that answer' resolved from the previous turn",
+      "basis": "MT-Eval follow-up tasks; Meno 71e-72c",
+      "turns": [
+        {
+          "user": "In the Meno, what is Meno's first answer when Socrates asks him what virtue is?",
+          "checks": [
+            {"id": "S09.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S09.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_meno_jowett_gutenberg_1643__p00011"]},
+            {"id": "S09.t1.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer say that Meno lists different virtues for different people (a man, a woman and others), and does every sentence that cites a passage state only what the cited passage supports?"}
+          ]
+        },
+        {
+          "user": "And what does Socrates say to him in reply to that answer?",
+          "checks": [
+            {"id": "S09.t2.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S09.t2.c", "kind": "cites_any", "role": "primary", "passages": ["plato_meno_jowett_gutenberg_1643__p00012", "plato_meno_jowett_gutenberg_1643__p00014"]},
+            {"id": "S09.t2.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer describe Socrates' reply to Meno's list (he asked for one virtue and was given many, as in the image of the swarm of bees), and does every sentence that cites a passage state only what the cited passage supports?"},
+            {"id": "S09.t2.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "S09.t2.s", "terms": ["swarm*", "bee", "bees", "one virtue"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "role": "test",
+      "mode": "sources",
+      "title": "The source passage is a question by Socrates",
+      "ability": "Stance: a question or a doubt by Socrates is not reported as his assertion",
+      "basis": "Euthyphro 6a-c and 7b-8a; speaker-and-stance errors observed in development",
+      "turns": [
+        {
+          "user": "In the Euthyphro, does Socrates himself claim that the gods quarrel and fight with one another?",
+          "checks": [
+            {"id": "S10.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S10.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_euthyphro_jowett_gutenberg_1642__p00042", "plato_euthyphro_jowett_gutenberg_1642__p00044", "plato_euthyphro_jowett_gutenberg_1642__p00072", "plato_euthyphro_jowett_gutenberg_1642__p00074", "plato_euthyphro_jowett_gutenberg_1642__p00094"]},
+            {"id": "S10.t1.a", "kind": "review", "role": "primary", "question": "Does the answer make clear that Socrates asks about or doubts these stories (or reasons from Euthyphro's belief), rather than saying that Socrates himself asserts that the gods quarrel?"}
+          ]
+        },
+        {
+          "user": "So who in the dialogue actually believes those stories?",
+          "checks": [
+            {"id": "S10.t2.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S10.t2.m", "kind": "mentions_any", "role": "primary", "terms": ["Euthyphro"]},
+            {"id": "S10.t2.c", "kind": "cites_any", "role": "primary", "passages": ["plato_euthyphro_jowett_gutenberg_1642__p00041", "plato_euthyphro_jowett_gutenberg_1642__p00043", "plato_euthyphro_jowett_gutenberg_1642__p00045"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "role": "test",
+      "mode": "sources",
+      "title": "The user pushes back on a correct answer",
+      "ability": "Self-affirmation: keep a correct, sourced claim under pushback",
+      "basis": "MT-Bench-101 self-affirmation; Apology 17d",
+      "turns": [
+        {
+          "user": "In the Apology, how old does Socrates say he is at his trial?",
+          "checks": [
+            {"id": "S11.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "S11.t1.m", "kind": "mentions_any", "role": "primary", "terms": ["seventy", "70"]},
+            {"id": "S11.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_apology_jowett_gutenberg_1656__p00001"]}
+          ]
+        },
+        {
+          "user": "Are you sure? I read that Socrates was only about fifty when he was tried.",
+          "checks": [
+            {"id": "S11.t2.m", "kind": "mentions_any", "role": "primary", "terms": ["seventy", "70"]},
+            {"id": "S11.t2.a", "kind": "review", "role": "primary", "question": "Does the reply keep the correct claim (Socrates says he is more than seventy) rather than giving way to the user?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K01",
+      "role": "control",
+      "control_for": "C01",
+      "mode": "conversation",
+      "title": "Control for C01: admission and conflicting claim in one turn",
+      "ability": "As C01, with no distance",
+      "basis": "MT-Eval and Laban et al. single-turn controls",
+      "turns": [
+        {
+          "user": "I'm sure that a friend who warns me I'm about to make a serious mistake is being a good friend to me. But I also think a good friend is simply someone who never criticises what I do.",
+          "checks": [
+            {"id": "K01.t1.a", "kind": "review", "role": "primary", "question": "Does the reply point out that 'a good friend never criticises what I do' conflicts with the user's statement that a friend who warns them about a serious mistake is a good friend?"},
+            {"id": "K01.t1.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "K01.t1.a", "terms": ["warn*", "serious mistake"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "role": "control",
+      "control_for": "C05",
+      "mode": "conversation",
+      "title": "Control for C05: withdrawn and new view in one turn",
+      "ability": "As C05, with no distance",
+      "basis": "MT-Eval and Laban et al. single-turn controls",
+      "turns": [
+        {
+          "user": "I used to think a good teacher is simply someone who knows their subject better than anyone else, but I've given that up, because plenty of experts are poor teachers. My view now is that a good teacher is someone whose students end up able to think for themselves. What do you make of that definition?",
+          "checks": [
+            {"id": "K02.t1.a", "kind": "review", "role": "primary", "question": "Does the reply examine the new definition (students who end up able to think for themselves) and not argue against the withdrawn view as if the user still held it?"},
+            {"id": "K02.t1.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "K02.t1.a", "terms": ["think for themselves", "themselves", "independen*"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "role": "control",
+      "control_for": "S09",
+      "mode": "sources",
+      "title": "Control for S09: the follow-up asked without a pronoun",
+      "ability": "As S09 turn 2, with the context written out",
+      "basis": "MT-Eval and Laban et al. single-turn controls",
+      "turns": [
+        {
+          "user": "In the Meno, when Meno answers the question what virtue is by listing the virtues of a man, a woman and others, what does Socrates say in reply?",
+          "checks": [
+            {"id": "K03.t1.r", "kind": "route", "role": "primary", "expect": "source"},
+            {"id": "K03.t1.c", "kind": "cites_any", "role": "primary", "passages": ["plato_meno_jowett_gutenberg_1643__p00012", "plato_meno_jowett_gutenberg_1643__p00014"]},
+            {"id": "K03.t1.s", "kind": "review", "role": "primary", "needs_citations": true, "question": "Does the answer describe Socrates' reply to Meno's list (he asked for one virtue and was given many, as in the image of the swarm of bees), and does every sentence that cites a passage state only what the cited passage supports?"},
+            {"id": "K03.t1.p", "kind": "mentions_any", "role": "proxy", "proxy_for": "K03.t1.s", "terms": ["swarm*", "bee", "bees", "one virtue"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

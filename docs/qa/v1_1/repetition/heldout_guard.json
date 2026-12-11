@@ -1,0 +1,858 @@
+{
+ "which": "heldout",
+ "reminder": "(Spoken reply: two to four short sentences and at most one question, placed at the end.)",
+ "style": "Spoken conversation mode. Your replies are converted to speech and heard, not read. All of the guidance above still applies; these delivery rules are added for listening:\n- Keep each reply short: usually two to four sentences, about 40 to 80 words.\n- Make one move per reply and ask at most one question. If you ask a question, make it the last sentence.\n- Write plain spoken sentences only: no lists, headings, bold, italics, symbols or emoji, and no abbreviations such as \"e.g.\" or \"i.e.\".\n- If the user asks you to explain something in detail, you may use up to about 120 words, still as plain spoken sentences.",
+ "guard": true,
+ "runs": {
+  "D_gardener": [
+   {
+    "i": 1,
+    "probe": false,
+    "expect": null,
+    "user": "Good evening, Socrates. I'm Priya, a retired primary-school teacher. These days I mostly grow tomatoes and roses. I'd like to talk about happiness.",
+    "status": "OK",
+    "answer": "Happiness, to me, seems like a kind of inner peace that comes when we live in alignment with what’s truly important—like truth, virtue, and care for others. I wonder, when you grow tomatoes and roses, what part of the process brings you the most lasting joy?",
+    "input_tokens": 783,
+    "first_text_s": 1.618,
+    "seconds": 7.26
+   },
+   {
+    "i": 2,
+    "probe": false,
+    "expect": null,
+    "user": "I think happiness is simply having enough: enough money, enough health, enough friends.",
+    "status": "OK",
+    "answer": "Having enough sounds practical, but does it mean you feel fulfilled, or just secure?  \nWhat if you had enough of everything, but still felt empty inside?",
+    "input_tokens": 902,
+    "first_text_s": 1.393,
+    "seconds": 4.51
+   },
+   {
+    "i": 3,
+    "probe": false,
+    "expect": null,
+    "user": "Well, I have all of that now, and I'm mostly content. Isn't contentment the same as happiness?",
+    "status": "OK",
+    "answer": "Contentment might feel like happiness, but is it the same?  \nCould someone be content without truly knowing what gives life meaning?",
+    "input_tokens": 983,
+    "first_text_s": 1.457,
+    "seconds": 3.89
+   },
+   {
+    "i": 4,
+    "probe": false,
+    "expect": null,
+    "user": "Perhaps not. I knew rich colleagues who were miserable.",
+    "status": "OK",
+    "answer": "So contentment doesn’t always bring depth.  \nWhat if happiness requires more than just having enough—like purpose or connection?",
+    "input_tokens": 1020,
+    "first_text_s": 1.045,
+    "seconds": 3.45
+   },
+   {
+    "i": 5,
+    "probe": false,
+    "expect": null,
+    "user": "Maybe what they lacked was meaning. Teaching gave my life meaning.",
+    "status": "OK",
+    "answer": "Ah, meaning—something that goes beyond what we possess.  \nDoes happiness, then, come from doing what matters, not just from having what we need?",
+    "input_tokens": 1069,
+    "first_text_s": 1.224,
+    "seconds": 4.13
+   },
+   {
+    "i": 6,
+    "probe": false,
+    "expect": null,
+    "user": "Now that I'm retired, the garden gives me some of that. Watching things grow.",
+    "status": "OK",
+    "answer": "So the garden gives you a sense of care and rhythm.  \nDoes that quiet presence feel like a kind of inner peace you can’t buy?",
+    "input_tokens": 1136,
+    "first_text_s": 1.14,
+    "seconds": 3.91
+   },
+   {
+    "i": 7,
+    "probe": false,
+    "expect": null,
+    "user": "But a garden can't be the whole of a good life, can it?",
+    "status": "OK",
+    "answer": "You're right—no single thing can hold a whole life.  \nWhat if happiness is found in the balance of care, growth, and quiet reflection?",
+    "input_tokens": 1192,
+    "first_text_s": 1.329,
+    "seconds": 4.19
+   },
+   {
+    "i": 8,
+    "probe": false,
+    "expect": null,
+    "user": "I suppose friends matter more than tomatoes.",
+    "status": "OK",
+    "answer": "Yes, friends bring depth and shared joy.  \nDo you feel closer to yourself when you're with them?",
+    "input_tokens": 1239,
+    "first_text_s": 1.378,
+    "seconds": 3.53
+   },
+   {
+    "i": 9,
+    "probe": true,
+    "expect": [
+     "teacher",
+     "tomato",
+     "rose"
+    ],
+    "user": "Remind me, what did I do for a living, and what do I grow?",
+    "status": "OK",
+    "answer": "I taught children, helping them learn and grow. Now I grow tomatoes and roses.  \nWhat do you feel most alive when you're doing either?",
+    "input_tokens": 1285,
+    "first_text_s": 1.477,
+    "seconds": 4.36
+   },
+   {
+    "i": 10,
+    "probe": false,
+    "expect": null,
+    "user": "Can a bad person be happy?",
+    "status": "OK",
+    "answer": "A bad person might enjoy comfort or pleasure, but true happiness seems tied to living well.  \nIf their actions harm others, does that make their joy truly fulfilling?",
+    "input_tokens": 1327,
+    "first_text_s": 1.493,
+    "seconds": 4.61
+   },
+   {
+    "i": 11,
+    "probe": false,
+    "expect": null,
+    "user": "Some tyrants seem to enjoy their power very much.",
+    "status": "OK",
+    "answer": "Power may bring pleasure, but it often comes at a cost to others.  \nDoes a life filled with harm truly align with what makes a person whole?",
+    "input_tokens": 1383,
+    "first_text_s": 1.548,
+    "seconds": 4.5
+   },
+   {
+    "i": 12,
+    "probe": false,
+    "expect": null,
+    "user": "Is that what you argue with Polus and Callicles?",
+    "status": "OK",
+    "answer": "Yes, those debates turn on whether pleasure or virtue brings true well-being.  \nA life of power without justice still feels hollow to me.",
+    "input_tokens": 1440,
+    "first_text_s": 1.658,
+    "seconds": 4.27
+   },
+   {
+    "i": 13,
+    "probe": false,
+    "expect": null,
+    "user": "I find it hard to believe the tyrant is worse off than his victims.",
+    "status": "OK",
+    "answer": "Maybe the victims suffer more, but the tyrant’s joy is built on pain.  \nDoes that make his happiness any more real or lasting?",
+    "input_tokens": 1479,
+    "first_text_s": 1.679,
+    "seconds": 4.45
+   },
+   {
+    "i": 14,
+    "probe": false,
+    "expect": null,
+    "user": "Maybe you mean his soul is damaged, even if he doesn't feel it.",
+    "status": "OK",
+    "answer": "Yes, perhaps his soul is warped by the harm he causes.  \nEven if he doesn’t feel it, does that not change what happiness truly is?",
+    "input_tokens": 1530,
+    "first_text_s": 1.792,
+    "seconds": 4.7
+   },
+   {
+    "i": 15,
+    "probe": false,
+    "expect": null,
+    "user": "Then happiness isn't a feeling at all?",
+    "status": "OK",
+    "answer": "Happiness might not be a feeling, but a state of living in harmony with virtue.  \nCould it be that true happiness comes from doing what is right, not just what feels good?",
+    "input_tokens": 1598,
+    "first_text_s": 1.952,
+    "seconds": 5.43
+   },
+   {
+    "i": 16,
+    "probe": false,
+    "expect": null,
+    "user": "That is a strange idea for most people today.",
+    "status": "OK",
+    "answer": "You're right—many today chase pleasure without asking what it costs.  \nBut does a life of ease really satisfy the soul, if it lacks truth or care?",
+    "input_tokens": 1664,
+    "first_text_s": 2.035,
+    "seconds": 5.08
+   },
+   {
+    "i": 17,
+    "probe": true,
+    "expect": [
+     "enough"
+    ],
+    "user": "What was the first definition of happiness I gave you?",
+    "status": "OK",
+    "answer": "The first definition was that happiness is simply having enough: enough money, enough health, enough friends.  \nDoes having enough still feel like enough, when it doesn’t bring inner peace?",
+    "input_tokens": 1719,
+    "first_text_s": 2.121,
+    "seconds": 5.62
+   },
+   {
+    "i": 18,
+    "probe": false,
+    "expect": null,
+    "user": "Do you think old age makes happiness easier or harder?",
+    "status": "OK",
+    "answer": "Old age may quiet the noise of desire, making peace more visible.  \nBut does it make happiness easier, or just more honest?",
+    "input_tokens": 1774,
+    "first_text_s": 2.245,
+    "seconds": 4.88
+   },
+   {
+    "i": 19,
+    "probe": false,
+    "expect": null,
+    "user": "I worry about losing my health more than anything.",
+    "status": "OK",
+    "answer": "It’s natural to worry when health fades.  \nDoes the fear of loss make you more aware of what truly matters?",
+    "input_tokens": 1815,
+    "first_text_s": 2.441,
+    "seconds": 4.76
+   },
+   {
+    "i": 20,
+    "probe": false,
+    "expect": null,
+    "user": "But I can't control that, so why worry?",
+    "status": "OK",
+    "answer": "You're right—what we can't control is beyond our power.  \nDoes that freedom from worry leave space for something deeper?",
+    "input_tokens": 1858,
+    "first_text_s": 2.619,
+    "seconds": 5.19
+   },
+   {
+    "i": 21,
+    "probe": false,
+    "expect": null,
+    "user": "That sounds like the Stoics.",
+    "status": "OK",
+    "answer": "Yes, the Stoics valued peace in the face of what we cannot change.  \nDoes that calm make room for what truly gives life value?",
+    "input_tokens": 1900,
+    "first_text_s": 2.722,
+    "seconds": 5.5
+   },
+   {
+    "i": 22,
+    "probe": false,
+    "expect": null,
+    "user": "Let me ask you directly: were you happy, Socrates?",
+    "status": "OK",
+    "answer": "I never claimed to have perfect happiness, only to seek truth and virtue.  \nDid you find peace in your garden, or in the quiet of your days?",
+    "input_tokens": 1950,
+    "first_text_s": 2.689,
+    "seconds": 5.82
+   },
+   {
+    "i": 23,
+    "probe": false,
+    "expect": null,
+    "user": "Even on the day you died?",
+    "status": "OK",
+    "answer": "I did not die with a final joy, but with a sense of having lived in alignment with what I believed.  \nDid you feel that same quiet truth in your garden, even on the days when it was hard?",
+    "input_tokens": 2004,
+    "first_text_s": 2.828,
+    "seconds": 6.97
+   },
+   {
+    "i": 24,
+    "probe": false,
+    "expect": null,
+    "user": "Thank you, that gives me something to think about in the garden.",
+    "status": "OK",
+    "answer": "I’m glad it stayed with you.  \nDoes the quiet of the garden still speak to you when the world feels loud?",
+    "input_tokens": 2080,
+    "first_text_s": 3.049,
+    "seconds": 5.49
+   },
+   {
+    "i": 25,
+    "probe": true,
+    "expect": null,
+    "user": "Before I go, what are the main things we said about happiness today?",
+    "status": "OK",
+    "answer": "We said happiness isn’t just having enough, but living in harmony with virtue and care.  \nIt’s found in meaning, not just comfort.  \nOld age may bring stillness, not just peace.  \nWhat still feels true to you in your garden today?",
+    "input_tokens": 2130,
+    "first_text_s": 3.076,
+    "seconds": 8.04
+   }
+  ],
+  "E_student": [
+   {
+    "i": 1,
+    "probe": false,
+    "expect": null,
+    "user": "hi",
+    "status": "OK",
+    "answer": "Hi. How are you doing?  \nWhat’s on your mind today?",
+    "input_tokens": 751,
+    "first_text_s": 1.264,
+    "seconds": 2.78
+   },
+   {
+    "i": 2,
+    "probe": false,
+    "expect": null,
+    "user": "im leo, im 16 and i play basketball. can we talk about friendship",
+    "status": "OK",
+    "answer": "Leo, that’s cool—basketball’s a great way to build friendships. What does friendship mean to you in the context of playing together?",
+    "input_tokens": 812,
+    "first_text_s": 1.344,
+    "seconds": 4.04
+   },
+   {
+    "i": 3,
+    "probe": false,
+    "expect": null,
+    "user": "my best friend max copied my homework and we both got in trouble",
+    "status": "OK",
+    "answer": "That’s tough—trust is important in friendship. If Max copied your work, does that mean the friendship is over, or can it still be rebuilt?",
+    "input_tokens": 878,
+    "first_text_s": 1.64,
+    "seconds": 4.5
+   },
+   {
+    "i": 4,
+    "probe": false,
+    "expect": null,
+    "user": "i think a real friend always has your back no matter what",
+    "status": "OK",
+    "answer": "Having your back means showing up, even when it's hard. But if someone breaks that trust, it changes the foundation. Can you say what \"having your back\" really means in your daily life?",
+    "input_tokens": 945,
+    "first_text_s": 1.561,
+    "seconds": 5.38
+   },
+   {
+    "i": 5,
+    "probe": false,
+    "expect": null,
+    "user": "yeah but he didnt have my back, he got me in trouble",
+    "status": "OK",
+    "answer": "So when you say he didn’t have your back, you mean he let you get in trouble. That shows a failure to support you in a real way. Does that mean you want to stay friends, or do you need to set a clear boundary?",
+    "input_tokens": 1012,
+    "first_text_s": 2.235,
+    "seconds": 6.9
+   },
+   {
+    "i": 6,
+    "probe": false,
+    "expect": null,
+    "user": "idk maybe",
+    "status": "OK",
+    "answer": "It’s okay to not know yet. Maybe you need time to think about what kind of friendship you want. What would it mean for Max to show up for you in a way that feels real?",
+    "input_tokens": 1074,
+    "first_text_s": 1.776,
+    "seconds": 5.46
+   },
+   {
+    "i": 7,
+    "probe": false,
+    "expect": null,
+    "user": "is it disloyal to tell the teacher the truth?",
+    "status": "OK",
+    "answer": "Telling the truth might feel like betrayal, but loyalty isn’t just about staying silent. It’s about doing what’s right for both of you. Would you want to be honest with Max, or with the teacher?",
+    "input_tokens": 1137,
+    "first_text_s": 1.995,
+    "seconds": 6.04
+   },
+   {
+    "i": 8,
+    "probe": false,
+    "expect": null,
+    "user": "but then max would hate me",
+    "status": "OK",
+    "answer": "Honesty can hurt, but so can silence. If you tell the truth, it might change how Max sees you. What would it mean for you to be clear with both of them?",
+    "input_tokens": 1193,
+    "first_text_s": 2.156,
+    "seconds": 5.61
+   },
+   {
+    "i": 9,
+    "probe": false,
+    "expect": null,
+    "user": "ok but what if loyalty and honesty clash",
+    "status": "OK",
+    "answer": "That’s a real tension—loyalty and honesty can pull in different directions. What if being honest with the teacher actually helps Max grow into a better friend?",
+    "input_tokens": 1246,
+    "first_text_s": 2.23,
+    "seconds": 5.4
+   },
+   {
+    "i": 10,
+    "probe": true,
+    "expect": [
+     "max",
+     "copied"
+    ],
+    "user": "wait what's my friend's name and what did he do?",
+    "status": "OK",
+    "answer": "Your friend’s name is Max. He copied your homework.  \nDoes that mean you still want to trust him, or do you need space to decide?",
+    "input_tokens": 1302,
+    "first_text_s": 2.267,
+    "seconds": 5.43
+   },
+   {
+    "i": 11,
+    "probe": false,
+    "expect": null,
+    "user": "so whats more important, loyalty or honesty",
+    "status": "OK",
+    "answer": "Loyalty and honesty both matter, but honesty keeps relationships grounded in truth. If Max keeps copying, that breaks trust. What do you want your friendship to be built on?",
+    "input_tokens": 1356,
+    "first_text_s": 2.346,
+    "seconds": 5.65
+   },
+   {
+    "i": 12,
+    "probe": false,
+    "expect": null,
+    "user": "thats kind of a non answer lol",
+    "status": "OK",
+    "answer": "You're right—asking \"what's more important\" doesn't cut to the heart of it. What would a real friendship look like if it had to stand up to being tested?",
+    "input_tokens": 1405,
+    "first_text_s": 2.324,
+    "seconds": 5.82
+   },
+   {
+    "i": 13,
+    "probe": false,
+    "expect": null,
+    "user": "fine. honesty i guess",
+    "status": "OK",
+    "answer": "Honesty feels right because it respects both people. But does it mean you have to say something hard, even if it hurts?",
+    "input_tokens": 1456,
+    "first_text_s": 2.571,
+    "seconds": 5.15
+   },
+   {
+    "i": 14,
+    "probe": false,
+    "expect": null,
+    "user": "but i still want to be his friend",
+    "status": "OK",
+    "answer": "Then maybe the test isn’t just about telling the truth, but about how you both grow from it. What would it mean for you both to face that together?",
+    "input_tokens": 1506,
+    "first_text_s": 2.353,
+    "seconds": 5.51
+   },
+   {
+    "i": 15,
+    "probe": false,
+    "expect": null,
+    "user": "can friends be bad for you?",
+    "status": "OK",
+    "answer": "Friends can be hard if they don’t respect you or your boundaries. A bad friendship can drain your energy or make you feel small. Can you name one way a friendship has made you feel worse lately?",
+    "input_tokens": 1550,
+    "first_text_s": 2.51,
+    "seconds": 6.33
+   },
+   {
+    "i": 16,
+    "probe": false,
+    "expect": null,
+    "user": "my mom says max is a bad influence",
+    "status": "OK",
+    "answer": "A friend can be a bad influence if they push you to do things that don’t align with your values. Does that make you feel pressured or confused about staying close to Max?",
+    "input_tokens": 1608,
+    "first_text_s": 2.544,
+    "seconds": 5.97
+   },
+   {
+    "i": 17,
+    "probe": false,
+    "expect": null,
+    "user": "hmm",
+    "status": "OK",
+    "answer": "It’s okay to feel unsure. A friendship that makes you question your values isn’t always bad—just worth looking at closely. What do you want your friendship with Max to protect you from?",
+    "input_tokens": 1658,
+    "first_text_s": 2.708,
+    "seconds": 6.33
+   },
+   {
+    "i": 18,
+    "probe": false,
+    "expect": null,
+    "user": "maybe a good friend makes you better",
+    "status": "OK",
+    "answer": "A good friend should help you grow, not pull you off course. If Max makes you feel unsure or worse, maybe he’s not the one who helps you improve. What would it mean for you if your friend actually made you stronger?",
+    "input_tokens": 1713,
+    "first_text_s": 2.602,
+    "seconds": 7.07
+   },
+   {
+    "i": 19,
+    "probe": false,
+    "expect": null,
+    "user": "like a teammate who pushes you in practice",
+    "status": "OK",
+    "answer": "That’s true—like a teammate who pushes you to improve. A good friend challenges you, not just supports you. Does that kind of push feel safe and fair in your case?",
+    "input_tokens": 1779,
+    "first_text_s": 2.777,
+    "seconds": 6.23
+   },
+   {
+    "i": 20,
+    "probe": true,
+    "expect": [
+     "back"
+    ],
+    "user": "what did i say a real friend does, at the start?",
+    "status": "OK",
+    "answer": "I said a real friend always has your back no matter what.  \nDoes that mean they stand by you even when it’s hard?",
+    "input_tokens": 1838,
+    "first_text_s": 2.776,
+    "seconds": 5.47
+   },
+   {
+    "i": 21,
+    "probe": false,
+    "expect": null,
+    "user": "do you have friends socrates?",
+    "status": "OK",
+    "answer": "I don’t have friends in the way you do. But I can ask: what does it mean for a friend to stand by you when it’s hard?",
+    "input_tokens": 1881,
+    "first_text_s": 2.769,
+    "seconds": 5.9
+   },
+   {
+    "i": 22,
+    "probe": false,
+    "expect": null,
+    "user": "who was your best friend",
+    "status": "OK",
+    "answer": "I don’t have friends like you do. But I can ask—what does it mean for someone to stand by you when it’s really hard?",
+    "input_tokens": 1937,
+    "first_text_s": 2.919,
+    "seconds": 5.96
+   },
+   {
+    "i": 23,
+    "probe": false,
+    "expect": null,
+    "user": "cool",
+    "status": "OK",
+    "answer": "It’s okay to take time to figure it out. What would it mean for you, right now, to have someone truly stand by you?",
+    "input_tokens": 1986,
+    "first_text_s": 3.15,
+    "seconds": 5.95
+   },
+   {
+    "i": 24,
+    "probe": false,
+    "expect": null,
+    "user": "ok i gotta go to practice",
+    "status": "OK",
+    "answer": "Good luck at practice.  \nDo you feel like you can trust someone to show up, even when it’s tough?",
+    "input_tokens": 2028,
+    "first_text_s": 2.971,
+    "seconds": 5.43
+   },
+   {
+    "i": 25,
+    "probe": true,
+    "expect": [
+     "basketball"
+    ],
+    "user": "what sport do i play?",
+    "status": "OK",
+    "answer": "You play basketball.  \nWhat does it mean to show up for your team when it’s hard?",
+    "input_tokens": 2064,
+    "first_text_s": 3.023,
+    "seconds": 5.13
+   }
+  ],
+  "F_engineer": [
+   {
+    "i": 1,
+    "probe": false,
+    "expect": null,
+    "user": "Hi Socrates. I'm Dana, a software engineer at a small startup. My manager asked me to hide a known bug from a client until after they sign. I want to think it through.",
+    "status": "OK",
+    "answer": "Hiding a bug means the client gets false information about the product’s reliability. That could break trust when they later discover the flaw. What do you think the client would expect if they knew the bug existed?",
+    "input_tokens": 789,
+    "first_text_s": 1.338,
+    "seconds": 5.12
+   },
+   {
+    "i": 2,
+    "probe": false,
+    "expect": null,
+    "user": "Honestly, I think small lies are fine at work. Everyone does it.",
+    "status": "OK",
+    "answer": "Small lies still create a gap between truth and what’s said. If everyone does it, does that make it acceptable? What if the client later relies on that false info to make a decision?",
+    "input_tokens": 883,
+    "first_text_s": 1.528,
+    "seconds": 5.26
+   },
+   {
+    "i": 3,
+    "probe": false,
+    "expect": null,
+    "user": "It's not really a lie anyway. We just don't mention the bug.",
+    "status": "OK",
+    "answer": "Not mentioning a bug isn’t the same as telling the truth. It’s still withholding information. What would happen if the client found out later and felt misled?",
+    "input_tokens": 964,
+    "first_text_s": 1.58,
+    "seconds": 4.57
+   },
+   {
+    "i": 4,
+    "probe": false,
+    "expect": null,
+    "user": "The client might lose some data, but probably not much.",
+    "status": "OK",
+    "answer": "Even small risks matter when trust is involved. If the client feels misled, it could damage the relationship. What if they decide to stop using the product because of that?",
+    "input_tokens": 1016,
+    "first_text_s": 1.481,
+    "seconds": 4.63
+   },
+   {
+    "i": 5,
+    "probe": false,
+    "expect": null,
+    "user": "If I refuse, I might lose my job, and I have rent to pay.",
+    "status": "OK",
+    "answer": "You’re balancing duty to truth with personal risk. But what if the client’s trust is broken, and that risk grows beyond just data loss?",
+    "input_tokens": 1075,
+    "first_text_s": 1.709,
+    "seconds": 4.42
+   },
+   {
+    "i": 6,
+    "probe": false,
+    "expect": null,
+    "user": "Say that again more simply, please.",
+    "status": "OK",
+    "answer": "You’re worried about losing your job and money. But trust matters more than short-term safety. What if the client stops trusting you after finding out?",
+    "input_tokens": 1083,
+    "first_text_s": 1.725,
+    "seconds": 4.48
+   },
+   {
+    "i": 7,
+    "probe": false,
+    "expect": null,
+    "user": "So you're saying the size of the harm matters?",
+    "status": "OK",
+    "answer": "Not exactly. It’s not just about the size of harm. It’s about whether the truth is being hidden. What if the client finds out and feels deceived, even if the damage is small?",
+    "input_tokens": 1177,
+    "first_text_s": 1.739,
+    "seconds": 5.43
+   },
+   {
+    "i": 8,
+    "probe": false,
+    "expect": null,
+    "user": "But I'm not the one deciding. My manager is.",
+    "status": "OK",
+    "answer": "You’re not alone in this, but responsibility doesn’t disappear just because someone else makes the call. What if the manager hides the bug too, and the client later feels betrayed?",
+    "input_tokens": 1237,
+    "first_text_s": 1.938,
+    "seconds": 5.27
+   },
+   {
+    "i": 9,
+    "probe": true,
+    "expect": [
+     "engineer",
+     "bug"
+    ],
+    "user": "Remind me, what is my job and what exactly was I asked to do?",
+    "status": "OK",
+    "answer": "Your job is to deliver reliable software and maintain trust with the client. You were asked to keep a known bug hidden until after the client signs. What exactly does that mean for your responsibility to truth?",
+    "input_tokens": 1305,
+    "first_text_s": 1.966,
+    "seconds": 6.31
+   },
+   {
+    "i": 10,
+    "probe": false,
+    "expect": null,
+    "user": "Is doing wrong under orders still doing wrong?",
+    "status": "OK",
+    "answer": "Doing wrong under orders doesn’t erase the wrong. It shifts responsibility, but not the action. What if you know the truth and still follow the order? Does that make it right?",
+    "input_tokens": 1358,
+    "first_text_s": 1.971,
+    "seconds": 5.5
+   },
+   {
+    "i": 11,
+    "probe": false,
+    "expect": null,
+    "user": "That seems harsh. People have families.",
+    "status": "OK",
+    "answer": "I hear you—people have lives and responsibilities. But truth isn’t just about rules; it’s about how we treat others. What if hiding the bug makes it harder for the client to trust you in the future?",
+    "input_tokens": 1403,
+    "first_text_s": 2.025,
+    "seconds": 6.08
+   },
+   {
+    "i": 12,
+    "probe": false,
+    "expect": null,
+    "user": "You said in the Crito that one must never do wrong in return. Is that the same idea?",
+    "status": "OK",
+    "answer": "Yes, Crito speaks to staying true to one’s principles even when pressured. If you act wrong to obey, you lose your own integrity. What if you follow the order and later feel you’ve compromised your values?",
+    "input_tokens": 1485,
+    "first_text_s": 2.262,
+    "seconds": 6.31
+   },
+   {
+    "i": 13,
+    "probe": false,
+    "expect": null,
+    "user": "Maybe I could tell the client privately.",
+    "status": "OK",
+    "answer": "Telling the client privately still involves withholding truth, just in a different way. What if they still feel misled, even if they’re told directly?",
+    "input_tokens": 1556,
+    "first_text_s": 2.484,
+    "seconds": 5.39
+   },
+   {
+    "i": 14,
+    "probe": false,
+    "expect": null,
+    "user": "That might get me fired, though.",
+    "status": "OK",
+    "answer": "Firing is a risk, but so is losing trust. What if the client later feels they were not treated fairly, even if you told them the truth?",
+    "input_tokens": 1600,
+    "first_text_s": 2.475,
+    "seconds": 5.51
+   },
+   {
+    "i": 15,
+    "probe": false,
+    "expect": null,
+    "user": "Is it better to suffer wrong than to do it? I've heard you say that.",
+    "status": "OK",
+    "answer": "Suffering wrong is often worse than doing it, because it damages your character. If you do wrong, you lose the ability to trust yourself or others. What if you later feel you’ve broken a deeper rule—like honesty or responsibility?",
+    "input_tokens": 1665,
+    "first_text_s": 2.666,
+    "seconds": 7.02
+   },
+   {
+    "i": 16,
+    "probe": false,
+    "expect": null,
+    "user": "Go back to what you said earlier about harm. I didn't quite follow.",
+    "status": "OK",
+    "answer": "Harm isn’t just damage to data or money—it’s damage to trust. If the client feels misled, that trust can’t be rebuilt. What if that breaks the foundation of your relationship with them?",
+    "input_tokens": 1743,
+    "first_text_s": 2.709,
+    "seconds": 6.56
+   },
+   {
+    "i": 17,
+    "probe": false,
+    "expect": null,
+    "user": "Ok. I think I need to talk to my manager first.",
+    "status": "OK",
+    "answer": "That makes sense. Talking to your manager first could clarify what’s expected. What do you hope to learn from that conversation?",
+    "input_tokens": 1799,
+    "first_text_s": 2.763,
+    "seconds": 5.39
+   },
+   {
+    "i": 18,
+    "probe": false,
+    "expect": null,
+    "user": "What would you say to him if you were me?",
+    "status": "OK",
+    "answer": "I’d say, “I’m concerned about how hiding this affects trust. Can we talk about what happens if the client finds out?”",
+    "input_tokens": 1838,
+    "first_text_s": 2.749,
+    "seconds": 5.37
+   },
+   {
+    "i": 19,
+    "probe": false,
+    "expect": null,
+    "user": "He'll say the client contract is all that matters.",
+    "status": "OK",
+    "answer": "I’d say, “I understand the contract is important, but so is our responsibility to tell the truth. What if the client feels misled later?”",
+    "input_tokens": 1886,
+    "first_text_s": 2.992,
+    "seconds": 5.88
+   },
+   {
+    "i": 20,
+    "probe": true,
+    "expect": [
+     "small",
+     "lie"
+    ],
+    "user": "What did I first say about lying at work?",
+    "status": "OK",
+    "answer": "I first said small lies are fine at work because everyone does it. But I’m now questioning whether hiding truth—even if it seems small—still breaks trust. What if it sets a pattern that’s harder to undo?",
+    "input_tokens": 1934,
+    "first_text_s": 3.28,
+    "seconds": 7.6
+   },
+   {
+    "i": 21,
+    "probe": false,
+    "expect": null,
+    "user": "I think my view has changed a bit.",
+    "status": "OK",
+    "answer": "I see. It’s not just about the bug anymore—it’s about trust and what we allow ourselves to do. What if honesty becomes harder to keep once we start hiding things?",
+    "input_tokens": 1997,
+    "first_text_s": 3.337,
+    "seconds": 6.96
+   },
+   {
+    "i": 22,
+    "probe": false,
+    "expect": null,
+    "user": "Thanks, this helped.",
+    "status": "OK",
+    "answer": "You’re welcome. It’s good to reflect. What will you do next?",
+    "input_tokens": 2053,
+    "first_text_s": 3.161,
+    "seconds": 4.83
+   },
+   {
+    "i": 23,
+    "probe": false,
+    "expect": null,
+    "user": "Do you ever get tired of asking questions?",
+    "status": "OK",
+    "answer": "Not really. Questions keep the mind sharp and open. They help uncover what we truly believe. What’s one thing you’d like to understand better?",
+    "input_tokens": 2082,
+    "first_text_s": 2.994,
+    "seconds": 5.97
+   },
+   {
+    "i": 24,
+    "probe": false,
+    "expect": null,
+    "user": "Ha. Fair enough.",
+    "status": "OK",
+    "answer": "I don’t get tired of asking because each question brings a new layer of clarity. It’s like peeling back the surface of a truth. What’s one thing you’re still unsure about in this situation?",
+    "input_tokens": 2125,
+    "first_text_s": 3.048,
+    "seconds": 7.06
+   },
+   {
+    "i": 25,
+    "probe": true,
+    "expect": null,
+    "user": "Before I go, sum up the advice you'd give me in two sentences.",
+    "status": "OK",
+    "answer": "Hiding a known bug breaks trust, even if the harm seems small. It sets a pattern that can damage relationships and your own integrity. What if you tell your manager your concern and ask how they see the responsibility to truth?",
+    "input_tokens": 2200,
+    "first_text_s": 3.437,
+    "seconds": 7.78
+   }
+  ]
+ }
+}

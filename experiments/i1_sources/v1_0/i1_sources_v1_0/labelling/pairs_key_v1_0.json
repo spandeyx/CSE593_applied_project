@@ -1,0 +1,490 @@
+{
+ "L001": {
+  "origin": "natural",
+  "source_id": "N004"
+ },
+ "L002": {
+  "origin": "constructed",
+  "source_id": "C05"
+ },
+ "L003": {
+  "origin": "natural",
+  "source_id": "N132"
+ },
+ "L004": {
+  "origin": "constructed",
+  "source_id": "C16"
+ },
+ "L005": {
+  "origin": "natural",
+  "source_id": "N021"
+ },
+ "L006": {
+  "origin": "natural",
+  "source_id": "N089"
+ },
+ "L007": {
+  "origin": "natural",
+  "source_id": "N131"
+ },
+ "L008": {
+  "origin": "natural",
+  "source_id": "N140"
+ },
+ "L009": {
+  "origin": "natural",
+  "source_id": "N071"
+ },
+ "L010": {
+  "origin": "natural",
+  "source_id": "N123"
+ },
+ "L011": {
+  "origin": "natural",
+  "source_id": "N122"
+ },
+ "L012": {
+  "origin": "constructed",
+  "source_id": "C02"
+ },
+ "L013": {
+  "origin": "natural",
+  "source_id": "N041"
+ },
+ "L014": {
+  "origin": "natural",
+  "source_id": "N120"
+ },
+ "L015": {
+  "origin": "natural",
+  "source_id": "N072"
+ },
+ "L016": {
+  "origin": "natural",
+  "source_id": "N040"
+ },
+ "L017": {
+  "origin": "natural",
+  "source_id": "N111"
+ },
+ "L018": {
+  "origin": "natural",
+  "source_id": "N065"
+ },
+ "L019": {
+  "origin": "natural",
+  "source_id": "N100"
+ },
+ "L020": {
+  "origin": "natural",
+  "source_id": "N114"
+ },
+ "L021": {
+  "origin": "constructed",
+  "source_id": "C06"
+ },
+ "L022": {
+  "origin": "natural",
+  "source_id": "N005"
+ },
+ "L023": {
+  "origin": "constructed",
+  "source_id": "C08"
+ },
+ "L024": {
+  "origin": "natural",
+  "source_id": "N010"
+ },
+ "L025": {
+  "origin": "natural",
+  "source_id": "N022"
+ },
+ "L026": {
+  "origin": "natural",
+  "source_id": "N113"
+ },
+ "L027": {
+  "origin": "constructed",
+  "source_id": "C09"
+ },
+ "L028": {
+  "origin": "natural",
+  "source_id": "N063"
+ },
+ "L029": {
+  "origin": "natural",
+  "source_id": "N139"
+ },
+ "L030": {
+  "origin": "natural",
+  "source_id": "N104"
+ },
+ "L031": {
+  "origin": "constructed",
+  "source_id": "C18"
+ },
+ "L032": {
+  "origin": "natural",
+  "source_id": "N058"
+ },
+ "L033": {
+  "origin": "natural",
+  "source_id": "N036"
+ },
+ "L034": {
+  "origin": "constructed",
+  "source_id": "C11"
+ },
+ "L035": {
+  "origin": "natural",
+  "source_id": "N073"
+ },
+ "L036": {
+  "origin": "natural",
+  "source_id": "N060"
+ },
+ "L037": {
+  "origin": "constructed",
+  "source_id": "C14"
+ },
+ "L038": {
+  "origin": "natural",
+  "source_id": "N118"
+ },
+ "L039": {
+  "origin": "natural",
+  "source_id": "N117"
+ },
+ "L040": {
+  "origin": "natural",
+  "source_id": "N012"
+ },
+ "L041": {
+  "origin": "constructed",
+  "source_id": "C10"
+ },
+ "L042": {
+  "origin": "natural",
+  "source_id": "N053"
+ },
+ "L043": {
+  "origin": "natural",
+  "source_id": "N138"
+ },
+ "L044": {
+  "origin": "natural",
+  "source_id": "N102"
+ },
+ "L045": {
+  "origin": "natural",
+  "source_id": "N003"
+ },
+ "L046": {
+  "origin": "natural",
+  "source_id": "N052"
+ },
+ "L047": {
+  "origin": "natural",
+  "source_id": "N074"
+ },
+ "L048": {
+  "origin": "constructed",
+  "source_id": "C22"
+ },
+ "L049": {
+  "origin": "natural",
+  "source_id": "N009"
+ },
+ "L050": {
+  "origin": "natural",
+  "source_id": "N011"
+ },
+ "L051": {
+  "origin": "natural",
+  "source_id": "N007"
+ },
+ "L052": {
+  "origin": "natural",
+  "source_id": "N017"
+ },
+ "L053": {
+  "origin": "natural",
+  "source_id": "N085"
+ },
+ "L054": {
+  "origin": "natural",
+  "source_id": "N068"
+ },
+ "L055": {
+  "origin": "constructed",
+  "source_id": "C19"
+ },
+ "L056": {
+  "origin": "natural",
+  "source_id": "N051"
+ },
+ "L057": {
+  "origin": "natural",
+  "source_id": "N084"
+ },
+ "L058": {
+  "origin": "constructed",
+  "source_id": "C21"
+ },
+ "L059": {
+  "origin": "constructed",
+  "source_id": "C15"
+ },
+ "L060": {
+  "origin": "natural",
+  "source_id": "N016"
+ },
+ "L061": {
+  "origin": "natural",
+  "source_id": "N135"
+ },
+ "L062": {
+  "origin": "natural",
+  "source_id": "N015"
+ },
+ "L063": {
+  "origin": "natural",
+  "source_id": "N034"
+ },
+ "L064": {
+  "origin": "natural",
+  "source_id": "N092"
+ },
+ "L065": {
+  "origin": "natural",
+  "source_id": "N110"
+ },
+ "L066": {
+  "origin": "natural",
+  "source_id": "N045"
+ },
+ "L067": {
+  "origin": "natural",
+  "source_id": "N039"
+ },
+ "L068": {
+  "origin": "natural",
+  "source_id": "N137"
+ },
+ "L069": {
+  "origin": "natural",
+  "source_id": "N049"
+ },
+ "L070": {
+  "origin": "natural",
+  "source_id": "N079"
+ },
+ "L071": {
+  "origin": "natural",
+  "source_id": "N024"
+ },
+ "L072": {
+  "origin": "constructed",
+  "source_id": "C04"
+ },
+ "L073": {
+  "origin": "natural",
+  "source_id": "N050"
+ },
+ "L074": {
+  "origin": "constructed",
+  "source_id": "C01"
+ },
+ "L075": {
+  "origin": "constructed",
+  "source_id": "C13"
+ },
+ "L076": {
+  "origin": "natural",
+  "source_id": "N023"
+ },
+ "L077": {
+  "origin": "natural",
+  "source_id": "N082"
+ },
+ "L078": {
+  "origin": "natural",
+  "source_id": "N101"
+ },
+ "L079": {
+  "origin": "constructed",
+  "source_id": "C17"
+ },
+ "L080": {
+  "origin": "natural",
+  "source_id": "N115"
+ },
+ "L081": {
+  "origin": "natural",
+  "source_id": "N067"
+ },
+ "L082": {
+  "origin": "natural",
+  "source_id": "N030"
+ },
+ "L083": {
+  "origin": "natural",
+  "source_id": "N056"
+ },
+ "L084": {
+  "origin": "natural",
+  "source_id": "N035"
+ },
+ "L085": {
+  "origin": "natural",
+  "source_id": "N125"
+ },
+ "L086": {
+  "origin": "natural",
+  "source_id": "N077"
+ },
+ "L087": {
+  "origin": "natural",
+  "source_id": "N014"
+ },
+ "L088": {
+  "origin": "natural",
+  "source_id": "N130"
+ },
+ "L089": {
+  "origin": "natural",
+  "source_id": "N116"
+ },
+ "L090": {
+  "origin": "natural",
+  "source_id": "N142"
+ },
+ "L091": {
+  "origin": "natural",
+  "source_id": "N038"
+ },
+ "L092": {
+  "origin": "natural",
+  "source_id": "N042"
+ },
+ "L093": {
+  "origin": "natural",
+  "source_id": "N033"
+ },
+ "L094": {
+  "origin": "natural",
+  "source_id": "N008"
+ },
+ "L095": {
+  "origin": "natural",
+  "source_id": "N096"
+ },
+ "L096": {
+  "origin": "natural",
+  "source_id": "N093"
+ },
+ "L097": {
+  "origin": "natural",
+  "source_id": "N029"
+ },
+ "L098": {
+  "origin": "natural",
+  "source_id": "N086"
+ },
+ "L099": {
+  "origin": "constructed",
+  "source_id": "C07"
+ },
+ "L100": {
+  "origin": "natural",
+  "source_id": "N121"
+ },
+ "L101": {
+  "origin": "natural",
+  "source_id": "N098"
+ },
+ "L102": {
+  "origin": "natural",
+  "source_id": "N109"
+ },
+ "L103": {
+  "origin": "natural",
+  "source_id": "N044"
+ },
+ "L104": {
+  "origin": "natural",
+  "source_id": "N112"
+ },
+ "L105": {
+  "origin": "natural",
+  "source_id": "N105"
+ },
+ "L106": {
+  "origin": "natural",
+  "source_id": "N062"
+ },
+ "L107": {
+  "origin": "natural",
+  "source_id": "N078"
+ },
+ "L108": {
+  "origin": "natural",
+  "source_id": "N106"
+ },
+ "L109": {
+  "origin": "constructed",
+  "source_id": "C20"
+ },
+ "L110": {
+  "origin": "natural",
+  "source_id": "N126"
+ },
+ "L111": {
+  "origin": "natural",
+  "source_id": "N025"
+ },
+ "L112": {
+  "origin": "natural",
+  "source_id": "N006"
+ },
+ "L113": {
+  "origin": "natural",
+  "source_id": "N076"
+ },
+ "L114": {
+  "origin": "natural",
+  "source_id": "N127"
+ },
+ "L115": {
+  "origin": "natural",
+  "source_id": "N081"
+ },
+ "L116": {
+  "origin": "natural",
+  "source_id": "N143"
+ },
+ "L117": {
+  "origin": "natural",
+  "source_id": "N027"
+ },
+ "L118": {
+  "origin": "natural",
+  "source_id": "N075"
+ },
+ "L119": {
+  "origin": "natural",
+  "source_id": "N088"
+ },
+ "L120": {
+  "origin": "constructed",
+  "source_id": "C03"
+ },
+ "L121": {
+  "origin": "natural",
+  "source_id": "N083"
+ },
+ "L122": {
+  "origin": "constructed",
+  "source_id": "C12"
+ }
+}

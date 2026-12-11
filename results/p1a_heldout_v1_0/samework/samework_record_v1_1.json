@@ -1,0 +1,20 @@
+{
+ "what": "P1A held-out amendment v1.1: 120 same-work items (AMENDMENT_v1_1.md)",
+ "created_utc": "20261211T022443Z",
+ "script_sha256": "746156b289a5afb8a8ed5d53e44be3aa365055f108157533e43e078f193a9e13",
+ "sources": {
+  "labels/annotator_A.csv": "f20e5b8ef42df6f10d8e0157a150bfb02f6effe30755dea337e2263b56eb9d7e",
+  "labels/annotator_B.csv": "bca88729bf88f0dc93edae036e13c096288332975ed2b8714f02d22c11f8ebbe",
+  "labels/gold_adjudicated.csv": "c6e743dcbf817274cf98ae16d8a53845bcef013bafde4822c6d7eb3cab7020b9",
+  "not_for_annotators/stratum_key_v1_0.csv": "05993bb7dd948af44ab741e44446aaa8759e33cb985c2174e41b445d9bc9d64a",
+  "not_for_annotators/heldout_items_v1_0.jsonl": "fb47dbda801c85ead1890682454a2870d5e92ebb77749bca6a00cca3c32df35b"
+ },
+ "outputs": {
+  "heldout_items_samework_v1_1.jsonl": "62c963fa37dab7ce7c168a2cbbad5e6f2452ffb7d18bcb6082c506f80023dd91",
+  "stratum_key_samework_v1_1.csv": "adcfed146e6e3c0eb8ea6e159654fe30ff09dd039fb82a45ac2a59ac5c7b6c25",
+  "gold_adjudicated_samework_v1_1.csv": "64bff970fa7165320a89ef141204dc7dd95d18f0e69cf7467a2c29408b6e8d0f",
+  "annotator_A_samework_v1_1.csv": "b86cb46c6dc1ea7b293557d88d6a2e64fc17e714a1cbf543e7a402893b6d0376",
+  "annotator_B_samework_v1_1.csv": "3a58c326dedf8a6ef30a5bc910cfba6cf34ad4458346fb2fdef948b11b418f55"
+ },
+ "n_items": 120
+}

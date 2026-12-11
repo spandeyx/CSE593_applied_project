@@ -66,6 +66,21 @@ class RealVoiceTests(unittest.TestCase):
             self.assertEqual(words(heard), words(sentence))
             self.assertLess(elapsed, seconds / 3)  # well ahead of playback
 
+    def test_word_and_mouth_shape_timings_follow_the_audio(self):
+        """The talking head's lip timings (added 2026-12-06): every word, in order, inside the audio."""
+        long_text = " ".join(SENTENCES * 3)  # long enough for Kokoro to split it into chunks
+        for text in [*SENTENCES, long_text]:
+            audio, timing = self.speaker.synthesize_timed(text)
+            ms = 1000 * audio.size / OUTPUT_RATE
+            with self.subTest(text=text[:40]):
+                self.assertEqual(audio.size, self.speaker.synthesize(text).size)  # same speech as before
+                self.assertEqual([w.lower() for w in timing.words], words(text.replace("'", "")) or timing.words)
+                self.assertEqual(timing.wtimes, sorted(timing.wtimes))
+                self.assertEqual(timing.vtimes, sorted(timing.vtimes))
+                self.assertGreater(len(timing.visemes), len(timing.words))
+                self.assertLessEqual(timing.wtimes[-1] + timing.wdurations[-1], ms + 1)
+                self.assertGreater(timing.wtimes[-1] + timing.wdurations[-1], ms - 1500)  # ends near the audio
+
     def test_pinned_voice_and_blank_text(self):
         self.assertEqual(self.speaker.info["voice"], DEFAULT_VOICE)
         self.assertEqual(len(self.speaker.info["voice_sha256"]), 64)

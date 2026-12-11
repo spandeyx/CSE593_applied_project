@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Socratic Dialogue</title>
   <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/addons/",
+        "talkinghead": "./vendor/talkinghead/modules/talkinghead.mjs"
+      }
+    }
+  </script>
 </head>
 <body>
   <header class="bar">
@@ -24,6 +33,11 @@
     </div>
   </header>
 
+  <section id="stage" class="stage" hidden>
+    <div id="face" class="face" aria-hidden="true"></div>
+    <p id="face-status" class="face-status" aria-live="polite"></p>
+  </section>
+
   <main id="transcript" class="transcript" aria-live="polite">
     <section id="welcome" class="welcome">
       <p class="welcome-title">Examine a question together</p>
@@ -39,6 +53,7 @@
   </main>
 
   <footer class="controls">
+    <p id="voice-hint" class="voice-hint" aria-live="polite">Press <strong>Speak</strong> and ask Socrates a question.</p>
     <div id="notice" class="notice" role="alert" hidden></div>
     <div class="row main">
       <button id="mic" class="mic" type="button" aria-pressed="false">
@@ -55,11 +70,17 @@
       <button id="reset" type="button">New conversation</button>
       <label class="toggle"><input id="voice-mode" type="checkbox" checked> Short spoken answers</label>
       <label class="toggle"><input id="speak-aloud" type="checkbox" checked> Read answers aloud</label>
+      <label id="face-toggle" class="toggle" hidden><input id="show-face" type="checkbox" checked> Show face</label>
+      <label id="text-toggle" class="toggle" hidden><input id="show-text" type="checkbox" checked> Show text</label>
     </div>
-    <p id="mode-note" class="fineprint" hidden></p>
-    <p class="fineprint">Answers come from an AI model and can be wrong. <span id="voice-note"></span> Esc stops an answer.</p>
+    <details id="notes" class="notes" open>
+      <summary>AI answers can be wrong. Privacy and details</summary>
+      <p id="mode-note" class="fineprint" hidden></p>
+      <p class="fineprint">Answers come from an AI model and can be wrong. The voice is computer-generated.<span id="face-note" hidden> The face is a computer-animated 3D figure, not a likeness of any real person.</span> <span id="log-note">The text of each conversation is saved on the computer running Socrates for this project.</span> <span id="voice-note"></span> Esc stops an answer.</p>
+    </details>
   </footer>
 
+  <script src="captions.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

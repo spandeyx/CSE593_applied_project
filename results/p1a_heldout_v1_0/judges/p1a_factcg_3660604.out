@@ -1,0 +1,13 @@
+=== P1A held-out FactCG, MODE=apply ===
+Job ID: 3660604  Node: sg010
+2026-12-10T19:32:42-07:00
+factcg_heldout.py: OK
+tests/test_factcg.py: OK
+jobs/factcg_job.sbatch: OK
+jobs/heldout_judges_job.sbatch: OK
+{
+ "threshold": 0.23,
+ "dev_reproduction_max_abs_diff": 0.0,
+ "supported_calls": 22
+}
+2026-12-10T19:33:10-07:00

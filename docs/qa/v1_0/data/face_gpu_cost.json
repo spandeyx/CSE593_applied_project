@@ -1,0 +1,229 @@
+{
+ "what": "Time to the first spoken sentence and to the end of the answer, face rendering on vs off, same laptop GPU as Qwen3-4B (MPS). New session per run, voice mode on, Conversation v1, greedy decoding (identical answers). Order on, off, off, on per question, after one warm-up turn. Page in the in-app browser pane, displayed, canvas 836x339 CSS px at modelPixelRatio 1. No audio was played (rendering cost only). 'first' = first complete sentence event on the stream, 'done' = the done event; 'chars' = length of the spoken sentences joined. 2026-12-06.",
+ "head_builds": {
+  "a_sigmund_beard": {
+   "note": "first build, grinsegold_beard_sigmund_wip beard (file header says AGPL3; replaced). socrates.glb 3.9 MB.",
+   "runs_ms": [
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "on",
+     "first": 2766,
+     "done": 5957,
+     "chars": 264
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "off",
+     "first": 2680,
+     "done": 5668,
+     "chars": 264
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "off",
+     "first": 2684,
+     "done": 5682,
+     "chars": 264
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "on",
+     "first": 2788,
+     "done": 6064,
+     "chars": 264
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "on",
+     "first": 2742,
+     "done": 7107,
+     "chars": 322
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "off",
+     "first": 2600,
+     "done": 6781,
+     "chars": 322
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "off",
+     "first": 2565,
+     "done": 6702,
+     "chars": 322
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "on",
+     "first": 2682,
+     "done": 7109,
+     "chars": 322
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "on",
+     "first": 1377,
+     "done": 5256,
+     "chars": 245
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "off",
+     "first": 1356,
+     "done": 5001,
+     "chars": 245
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "off",
+     "first": 1346,
+     "done": 5011,
+     "chars": 245
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "on",
+     "first": 1441,
+     "done": 5245,
+     "chars": 245
+    }
+   ],
+   "summary": [
+    {
+     "q": "Is courage the same as having no fear?",
+     "first_delta_ms": 95,
+     "done_delta_ms": 336,
+     "first_delta_pct": 3.5,
+     "done_delta_pct": 5.9
+    },
+    {
+     "q": "Can virtue be taught?",
+     "first_delta_ms": 130,
+     "done_delta_ms": 366,
+     "first_delta_pct": 5.0,
+     "done_delta_pct": 5.4
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "first_delta_ms": 58,
+     "done_delta_ms": 244,
+     "first_delta_pct": 4.3,
+     "done_delta_pct": 4.9
+    }
+   ]
+  },
+  "b_viking_beard": {
+   "note": "current build, rehmanpolanski beard_viking + moustache_viking (CC0 in pack listing and file headers), greyed. socrates.glb 7,062,684 bytes, sha256 3cebd4faf0b12e3b3c16c20b7b78b974f9f9ca8b2cd88734acf4b54c68037562. Same protocol; measured with fetch() from the page while the page's face was shown (on) or hidden with its render loop stopped (off).",
+   "runs_ms": [
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "on",
+     "first": 2908,
+     "done": 6050,
+     "chars": 265
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "off",
+     "first": 2886,
+     "done": 6128,
+     "chars": 265
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "off",
+     "first": 2887,
+     "done": 6144,
+     "chars": 265
+    },
+    {
+     "q": "Is courage the same as having no fear?",
+     "cond": "on",
+     "first": 2885,
+     "done": 6374,
+     "chars": 265
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "on",
+     "first": 2890,
+     "done": 7392,
+     "chars": 324
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "off",
+     "first": 2600,
+     "done": 6707,
+     "chars": 324
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "off",
+     "first": 2603,
+     "done": 6695,
+     "chars": 324
+    },
+    {
+     "q": "Can virtue be taught?",
+     "cond": "on",
+     "first": 2710,
+     "done": 7029,
+     "chars": 324
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "on",
+     "first": 1499,
+     "done": 5313,
+     "chars": 243
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "off",
+     "first": 1376,
+     "done": 4980,
+     "chars": 243
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "off",
+     "first": 1463,
+     "done": 5094,
+     "chars": 243
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "cond": "on",
+     "first": 1500,
+     "done": 5271,
+     "chars": 243
+    }
+   ],
+   "summary": [
+    {
+     "q": "Is courage the same as having no fear?",
+     "first_delta_ms": 10,
+     "done_delta_ms": 76,
+     "first_delta_pct": 0.3,
+     "done_delta_pct": 1.2
+    },
+    {
+     "q": "Can virtue be taught?",
+     "first_delta_ms": 198,
+     "done_delta_ms": 510,
+     "first_delta_pct": 7.6,
+     "done_delta_pct": 7.6
+    },
+    {
+     "q": "Is it ever right to break the law?",
+     "first_delta_ms": 80,
+     "done_delta_ms": 255,
+     "first_delta_pct": 5.6,
+     "done_delta_pct": 5.1
+    }
+   ]
+  }
+ }
+}

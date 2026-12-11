@@ -113,6 +113,46 @@ h1 { margin: 0; font: 600 1.35rem/1.2 var(--serif); letter-spacing: 0.01em; }
 .status[data-state="error"] .dot { background: var(--alert); }
 @keyframes pulse { 50% { opacity: 0.35; } }
 
+/* -------------------------------------------------------------- face */
+.stage {
+  position: relative;
+  flex: none;
+  height: clamp(190px, 34vh, 340px);
+  border-bottom: 1px solid var(--line);
+  background: radial-gradient(ellipse at 50% 40%, color-mix(in srgb, var(--gold) 10%, var(--panel)), var(--bg) 75%);
+}
+.stage[hidden] { display: none; }
+.face { position: absolute; inset: 0; }
+.face canvas { display: block; }
+.face-status {
+  position: absolute;
+  inset: auto 0 12px 0;
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+.face-status:empty { display: none; }
+/* Room for the conversation (system test v1.1, N3: 155 px left at 1280x720, 53 px on a phone). */
+@media (max-height: 820px) { .stage { height: clamp(140px, 24vh, 220px); } }
+@media (max-width: 600px) { .stage { height: clamp(130px, 22vh, 200px); } }
+@media (max-height: 560px) { .stage { height: 140px; } }
+/* Wide screens (laptop, projector): the face beside the conversation, both full height. */
+@media (min-width: 1100px) {
+  body:has(.stage:not([hidden])) {
+    display: grid;
+    max-width: 1320px;
+    grid-template-columns: minmax(320px, 36%) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas: "bar bar" "stage transcript" "controls controls";
+  }
+  body:has(.stage:not([hidden])) .bar { grid-area: bar; }
+  body:has(.stage:not([hidden])) .stage { grid-area: stage; height: auto; border-bottom: none; border-right: 1px solid var(--line); }
+  body:has(.stage:not([hidden])) .transcript { grid-area: transcript; min-height: 0; }
+  body:has(.stage:not([hidden])) .controls { grid-area: controls; }
+}
+
 /* -------------------------------------------------------- transcript */
 .transcript { flex: 1; overflow-y: auto; padding: 16px; }
 
@@ -265,9 +305,36 @@ button:disabled { opacity: 0.45; cursor: default; }
   font-size: 1.3rem;
   line-height: 1.2;
 }
+.notice-action { margin-left: 4px; padding: 6px 12px; background: var(--accent); color: var(--accent-text); border: none; font-weight: 600; }
 .notice ol { margin: 6px 0 0; padding-left: 20px; }
 
 .fineprint { margin: 10px 0 0; color: var(--muted); font-size: 0.75rem; }
+/* Folded under one line on a phone (system test v1.0, 5.14) and under the avatar alone. */
+.notes > summary { display: none; margin-top: 10px; color: var(--muted); font-size: 0.8rem; cursor: pointer; }
+.avatar-first .notes > summary { display: list-item; text-align: center; list-style-position: inside; }
+.avatar-first .notes[open] { max-height: 30vh; overflow-y: auto; }
+@media (max-width: 600px) {
+  .notes > summary { display: list-item; }
+  .notes[open] { max-height: 40vh; overflow-y: auto; }
+}
+
+/* ---------------------------------------------------- avatar first */
+/* The face fills the page with Speak under it; the conversation is hidden and the text box faded
+   until the visitor types or ticks "Show text" (app.js, setText). */
+.voice-hint { display: none; }
+.avatar-first .transcript { display: none; }
+body.avatar-first:has(.stage:not([hidden])) { display: flex; max-width: 880px; }
+body.avatar-first:has(.stage:not([hidden])) .stage { flex: 1; height: auto; min-height: 140px; border: none; }
+.avatar-first .controls { border-top: none; }
+.avatar-first .voice-hint { display: block; min-height: 1.5em; margin: 0 0 10px; text-align: center; color: var(--muted); }
+.avatar-first .row.main { flex-wrap: wrap; justify-content: center; }
+.avatar-first .row.main .mic { flex: none; width: auto; height: 60px; padding: 0 34px 0 28px; border-radius: 30px; font-size: 1.15rem; justify-content: center; }
+.avatar-first .row.main::after { content: ""; order: 1; flex-basis: 100%; height: 2px; } /* Speak on its own line */
+.avatar-first .row.main input[type="text"], .avatar-first .row.main .send { order: 2; opacity: 0.5; transition: opacity 150ms; }
+.avatar-first .row.main input[type="text"] { flex: 1 1 200px; max-width: 420px; }
+.avatar-first .row.main input[type="text"]:is(:hover, :focus), .avatar-first .row.main .send:is(:hover, :focus),
+.avatar-first .row.main:focus-within input[type="text"] { opacity: 1; }
+.avatar-first .options { justify-content: center; }
 
 @media (max-width: 600px) {
   .modes { order: 3; width: 100%; }

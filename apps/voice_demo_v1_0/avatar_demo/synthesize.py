@@ -23,6 +23,7 @@ from typing import Any, Protocol
 import numpy as np
 
 from .model_identity import sha256_file, snapshot_dir
+from .visemes import Timing, add_word
 
 KOKORO_ID = "hexgrad/Kokoro-82M"
 KOKORO_REVISION = "f3ff3571791e39611d31c381e3a41a3af07b4987"
@@ -112,9 +113,29 @@ class KokoroSpeaker:
 
     def synthesize(self, text: str) -> np.ndarray:
         """Speech for `text` as float32 samples at 24 kHz (empty when there is nothing to say)."""
+        return self.synthesize_timed(text)[0]
+
+    def synthesize_timed(self, text: str) -> tuple[np.ndarray, Timing]:
+        """Speech for `text` and, for the talking head, when each word and mouth shape is heard.
+
+        Kokoro splits long text into chunks; each chunk's token times start at zero, so they are
+        shifted by the length of the audio before them.
+        """
+        parts: list[np.ndarray] = []
+        timing = Timing()
+        offset = 0.0
         with self._lock, self.torch.inference_mode():
-            parts = [r.audio.numpy() for r in self.pipeline(text, voice=self.voice_file) if r.audio is not None]
-        return np.concatenate(parts).astype(np.float32) if parts else np.zeros(0, dtype=np.float32)
+            for r in self.pipeline(text, voice=self.voice_file):
+                if r.audio is None:
+                    continue
+                audio = r.audio.numpy()
+                for t in r.tokens or []:
+                    if t.start_ts is not None and t.end_ts is not None:
+                        add_word(timing, t.text, t.phonemes or "", offset + t.start_ts, offset + t.end_ts)
+                parts.append(audio)
+                offset += len(audio) / OUTPUT_RATE
+        samples = np.concatenate(parts).astype(np.float32) if parts else np.zeros(0, dtype=np.float32)
+        return samples, timing
 
     def warm_up(self) -> None:
         """One short sentence, so the first answer does not pay start-up costs."""

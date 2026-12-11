@@ -1,0 +1,71 @@
+{
+  "what": "Cost of the face realism pass (skin detail map, 2048 px face texture, key-light shadows), MacBook M5, 2026-12-07 UTC. Browser pane visible (document.visibilityState 'visible') for every run.",
+  "heads": {
+    "before": {
+      "file": "socrates.glb as of the Look revision",
+      "bytes": 7038436,
+      "sha256_prefix": "10340f7c"
+    },
+    "after": {
+      "file": "web/avatars/socrates.glb",
+      "bytes": 7871476,
+      "sha256": "43210550ae773b1a71680fb233e0b49559d7e52b003a7862419b7396032d65af",
+      "rebuilt_identically": true
+    }
+  },
+  "render_rate": {
+    "method": "one head alone in a page, TalkingHead modelFPS raised to 240 so the display (60 Hz) is the only cap; frames counted with renderer.info.render.frame over 10-12 s",
+    "before_head_no_shadows": {
+      "fps": 59.98,
+      "draw_calls": 9,
+      "triangles": 41678
+    },
+    "after_head_no_shadows": {
+      "fps": 59.99,
+      "draw_calls": 9,
+      "triangles": 41678
+    },
+    "after_head_shadows": {
+      "fps": 59.99,
+      "draw_calls": 16,
+      "triangles": 80948
+    },
+    "after_head_shadows_while_the_model_generates": {
+      "fps": 59.99
+    },
+    "note": "All at the display cap, so the headroom above 60 fps is not known; the demo draws the face at 30 fps."
+  },
+  "model_slowdown": {
+    "method": "the same text-mode question (greedy, stops at the 384-token limit) sent to the running demo server while the browser pane showed: a blank page, the after head at 30 fps without shadows, or with shadows. Two rounds, the second in reverse order.",
+    "elapsed_seconds_384_tokens": {
+      "no_face": [
+        30.556,
+        30.705
+      ],
+      "face_no_shadows": [
+        31.902,
+        32.095
+      ],
+      "face_shadows": [
+        32.165,
+        32.03
+      ]
+    },
+    "reading": "The face costs about 4-5 % of generation time; the shadows add no difference larger than the run-to-run spread (about 0.2 s). Single machine, two runs per condition."
+  },
+  "detail_strength": "DETAIL_SLOPE 0.35 chosen by eye over 0.7, which made the neck and cheeks look scaly (compared side by side, same pose).",
+  "model_slowdown_old_vs_new_head": {
+    "method": "added after the first rounds, which had not timed the old head: the same 384-token question with the old head (before the realism pass, no shadows) and the new head with shadows, both at 30 fps, page visible; order old, new, new, old.",
+    "elapsed_seconds_384_tokens": {
+      "old_head": [
+        32.556,
+        32.642
+      ],
+      "new_head_shadows": [
+        32.707,
+        32.618
+      ]
+    },
+    "reading": "Mean 32.60 s vs 32.66 s (0.06 s, 0.2 %), inside the run-to-run spread. All four runs were about 0.5 s slower than the earlier rounds (machine drift), so only runs from the same round are compared."
+  }
+}

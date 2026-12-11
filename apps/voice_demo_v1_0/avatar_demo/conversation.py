@@ -30,6 +30,17 @@ Guarantees (each covered by tests/test_conversation.py):
   or failed grounded turn leaves the history unchanged.
 - answers "s1" (fixed for the session): every turn runs the S1 system with its
   own routing, as in the comparison.
+- crisis messages (safety.py; added 2026-12-06): after the input checks and before any routing, in every
+  answer mode, a turn whose text matches a crisis phrase, or (with `model_safety_check`) that the model
+  classifies as a risk, gets the fixed SAFETY message (988 Lifeline); no answer is generated. The message
+  enters the history, so that later answers know of it. If the model check fails, the turn goes on.
+- in sources mode, a turn routed as plain reasoning carries `UNSEARCHED_NOTE` (added 2026-12-06), so that an
+  answer not checked against the texts is never shown without a label.
+- Conversation mode v2 (improvement I-2, socratic_v2/): with a `controller`, each
+  plain answer gets the controller's block (the chosen move, the user's recorded
+  words and the voice reminder) in place of the voice reminder, in this turn's
+  prompt only, and the controller records the user's commitments after the
+  answer. Without a controller (the default), every prompt is exactly as above.
 """
 
 from __future__ import annotations
@@ -45,11 +56,15 @@ from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
-from typing import Any, Protocol
+from typing import TYPE_CHECKING, Any, Protocol
 
 from .backend import InputBudgetError, Prepared
 from .grounded import Engine, GroundedCancelled, not_indexed_message, not_indexed_note
+from .safety import SAFETY_MESSAGE, SAFETY_SPEECH, SAFETY_STATUS, crisis_match, model_flags_risk
 from .speech import clean_for_speech
+
+if TYPE_CHECKING:
+    from .socratic_v2.controller import SocraticController
 
 FALLBACKS = {
     "EMPTY_INPUT": "I did not catch a question. Could you say that again?",
@@ -64,6 +79,7 @@ NO_SUPPORTED_ANSWER = "NO_SUPPORTED_ANSWER"  # a grounded turn declined (its mes
 NOT_INDEXED = "NOT_INDEXED"  # the question names a text the index does not hold
 ANSWER_MODES = ("conversation", "sources", "s1")
 SOURCES_NOTE = "Not checked against Plato's text."
+UNSEARCHED_NOTE = "Answered without searching Plato's text."  # sources mode: a turn routed as plain reasoning
 
 
 class Backend(Protocol):
@@ -71,7 +87,9 @@ class Backend(Protocol):
 
     def prepare(self, system: str, history: list[dict], user: str) -> Prepared: ...
 
-    def generate(self, prepared: Prepared, max_new_tokens: int | None = None) -> dict: ...
+    def generate(
+        self, prepared: Prepared, max_new_tokens: int | None = None, avoid: list[str] | None = None
+    ) -> dict: ...
 
     def stream(
         self,
@@ -79,7 +97,29 @@ class Backend(Protocol):
         on_text: Callable[[str], None],
         cancel: threading.Event | None = None,
         max_new_tokens: int | None = None,
+        avoid: list[str] | None = None,
     ) -> dict: ...
+
+
+# Repeat guard (2026-12-07 UTC, docs/qa/v1_1/repetition): off unless `repeat_guard` is set.
+REPEAT_REQUEST = re.compile(r"\b(repeat|again)\b", re.IGNORECASE)  # the user asks to hear it again: no guard
+_QUESTION = re.compile(r"[^.?!\n]*\?")
+RECENT_QUESTIONS = 2
+
+
+def recent_questions(history: list[dict], k: int = RECENT_QUESTIONS) -> list[str]:
+    """The closing questions of the last `k` assistant answers that have one (oldest first), at most 25 words."""
+    answers = [m.get("content") or "" for m in history if m.get("role") == "assistant"][-k:]
+    closing = [_QUESTION.findall(a) for a in answers]
+    return [" ".join(qs[-1].split()[:25]) for qs in closing if qs]
+
+
+def repeat_note(history: list[dict]) -> str:
+    qs = recent_questions(history)
+    if not qs:
+        return ""
+    listed = " ".join(f'"{q}"' for q in qs)
+    return f"(You recently asked: {listed} Do not ask these again.)"
 
 
 def compose_system(system_prompt: str, voice_style: str | None) -> str:
@@ -116,6 +156,7 @@ class TurnResult:
     passages: list[dict] = field(default_factory=list)  # passages found for a declined source question
     source_cards: list[dict] = field(default_factory=list)  # those passages in context, for the page
     grounded_record: dict = field(default_factory=dict, repr=False)  # the frozen turn record (log only)
+    controller: dict = field(default_factory=dict, repr=False)  # Conversation mode v2 only (log only)
     time_utc: str = field(default_factory=lambda: datetime.now(UTC).isoformat())
 
     @property
@@ -159,6 +200,9 @@ class Conversation:
         voice_mode: bool = False,
         grounded_engine: Engine | None = None,
         answers: str | None = None,
+        controller: SocraticController | None = None,
+        model_safety_check: bool = False,
+        repeat_guard: bool = False,
     ):
         if not system_prompt.strip():
             raise ValueError("Empty system prompt")
@@ -179,9 +223,13 @@ class Conversation:
         self.voice_max_new_tokens = voice_max_new_tokens
         self._voice_mode = False
         self.grounded_engine = grounded_engine
+        self.controller = controller
+        self.model_safety_check = model_safety_check
+        self.repeat_guard = repeat_guard
         self.answers = answers
         self._route: tuple[str, str] = ("", "")
         self._note = ""
+        self._controller_info: dict = {}
         self._turn_answers = answers
         self._lock = threading.Lock()  # serializes turn() and reset()
         self.max_user_chars = max_user_chars
@@ -234,6 +282,8 @@ class Conversation:
         """Clear the history; waits for a running turn to finish (cancel it first to be quick)."""
         with self._lock:
             self.history = []
+            if self.controller is not None:
+                self.controller.reset()
             self._log({"event": "reset", "time_utc": datetime.now(UTC).isoformat()})
 
     def turn(
@@ -269,6 +319,7 @@ class Conversation:
         self.turns += 1
         self._route = ("", "")  # recorded on this turn's result by _finish
         self._note = ""  # likewise, on a plain answer only
+        self._controller_info = {}  # likewise, on a plain answer with a controller only
         self._turn_answers = mode = self.answers  # fixed for this turn, even if switched meanwhile
         text = user_text.strip() if isinstance(user_text, str) else ""
         if not text:
@@ -277,6 +328,9 @@ class Conversation:
             return self._finish(self._fallback("INPUT_TOO_LONG", text), voice)
         if any(tok in text for tok in getattr(self.backend, "special_tokens", ())):
             return self._finish(self._fallback("CONTROL_TOKENS", text), voice)
+        matched = crisis_match(text) or self._model_safety(text)
+        if matched:  # before routing, in every answer mode: the model does not answer
+            return self._safety_turn(text, matched, voice)
         route, rule = "", ""
         if mode == "s1":
             return self._grounded_turn(text, cancel, on_status, "auto", route, rule)
@@ -299,6 +353,8 @@ class Conversation:
                 return self._finish(self._fallback("MODEL_ERROR", text, error=self._describe(exc)), voice)
             route, rule = r.kind, r.rule
             self._route = (route, rule)
+            if r.kind == "inquiry":
+                self._note = UNSEARCHED_NOTE  # the plain answer below is not checked against the texts
             if r.kind == "source":
                 return self._grounded_turn(text, cancel, on_status, "source", route, rule)
             if r.kind == "not_indexed":
@@ -309,8 +365,20 @@ class Conversation:
                 return self._finish(result, False)
         system = compose_system(self.system_prompt, self.voice_style if voice else None)
         max_new = self.voice_max_new_tokens if voice else None  # None = backend (research) default
-        # The reminder goes into this prompt only; the history below stores `text`.
+        # The reminder (or the controller's block) goes into this prompt only; the history below stores `text`.
         prompt_user = f"{text}\n\n{self.voice_reminder}" if voice and self.voice_reminder else text
+        guard = voice and self.repeat_guard and self.controller is None and not REPEAT_REQUEST.search(text)
+        avoid = [m["content"] for m in self.history if m["role"] == "assistant"] if guard else []
+        note = repeat_note(self.history) if guard else ""
+        if note:
+            prompt_user = f"{prompt_user}\n{note}"
+        if self.controller is not None:
+            try:
+                plan = self.controller.plan(text, self.turns, self.voice_reminder if voice else None)
+                prompt_user = f"{text}\n\n{plan.block}"
+                self._controller_info = self.controller.turn_record()
+            except Exception as exc:  # noqa: BLE001 - without a plan, the turn gets the v1 prompt
+                self._controller_info = {"error": self._describe(exc)}
         try:
             prepared = self.backend.prepare(system, self.history, prompt_user)
         except InputBudgetError as exc:
@@ -320,9 +388,10 @@ class Conversation:
         t0 = time.monotonic()
         try:
             if on_text is not None:
-                gen = self.backend.stream(prepared, on_text, cancel, max_new_tokens=max_new)
+                extra = {"avoid": avoid} if avoid else {}
+                gen = self.backend.stream(prepared, on_text, cancel, max_new_tokens=max_new, **extra)
             else:
-                gen = self.backend.generate(prepared, max_new_tokens=max_new)
+                gen = self.backend.generate(prepared, max_new_tokens=max_new, **({"avoid": avoid} if avoid else {}))
         except Exception as exc:  # noqa: BLE001
             return self._finish(
                 self._fallback("MODEL_ERROR", text, error=self._describe(exc), prepared=prepared), voice
@@ -367,7 +436,13 @@ class Conversation:
             prompt_sha256=prepared.prompt_sha256,
         )
         if answer:
+            before = list(self.history)
             self.history += [{"role": "user", "content": text}, {"role": "assistant", "content": answer}]
+            if self.controller is not None and "plan" in self._controller_info:
+                try:
+                    self.controller.after_answer(before, text)
+                except Exception as exc:  # noqa: BLE001 - recording must never cost the answer
+                    self._controller_info["after_answer_error"] = self._describe(exc)
         if len(self.history) > 2 * self.max_history_pairs:
             self.history = self.history[-2 * self.max_history_pairs :]
         return self._finish(result, voice)
@@ -420,6 +495,31 @@ class Conversation:
             self.history = self.history[-2 * self.max_history_pairs :]
         return self._finish(self._mark_grounded(result, route, rule), False)
 
+    def _model_safety(self, text: str) -> str:
+        """The model's own crisis check (safety.py), for messages the phrases did not match."""
+        if not self.model_safety_check:
+            return ""
+        try:
+            return "model check" if model_flags_risk(self.backend, text) else ""
+        except Exception:  # noqa: BLE001 - the check must never block an answer; the phrases still apply
+            return ""
+
+    def _safety_turn(self, text: str, matched: str, voice: bool) -> TurnResult:
+        """The fixed crisis answer (safety.py). It enters the history, so that later answers know of it."""
+        result = TurnResult(
+            turn_index=self.turns,
+            status=SAFETY_STATUS,
+            user=text,
+            answer=SAFETY_MESSAGE,
+            speech_text=SAFETY_SPEECH,
+            route="safety",
+            route_rule=matched,
+        )
+        self.history += [{"role": "user", "content": text}, {"role": "assistant", "content": SAFETY_MESSAGE}]
+        if len(self.history) > 2 * self.max_history_pairs:
+            self.history = self.history[-2 * self.max_history_pairs :]
+        return self._finish(result, voice)
+
     @staticmethod
     def _mark_grounded(result: TurnResult, route: str, rule: str) -> TurnResult:
         result.grounded = True
@@ -446,6 +546,8 @@ class Conversation:
     def _finish(self, result: TurnResult, voice: bool) -> TurnResult:
         result.voice_mode = voice
         result.answers = self._turn_answers
+        if not result.grounded and self._controller_info:
+            result.controller = self._controller_info
         if not result.route:
             result.route, result.route_rule = self._route
         if result.is_answer and not result.grounded and result.status != "CANCELLED" and result.route:

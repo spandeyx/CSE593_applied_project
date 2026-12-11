@@ -1,0 +1,64 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 15280.08it/s]
+test_cancel_stops_generation_early (test_real_model.RealModelTests.test_cancel_stops_generation_early) ... ok
+test_consumer_error_propagates_and_backend_recovers (test_real_model.RealModelTests.test_consumer_error_propagates_and_backend_recovers) ... ok
+test_limit_flag_when_budget_exhausted (test_real_model.RealModelTests.test_limit_flag_when_budget_exhausted) ... ok
+test_model_crisis_check (test_real_model.RealModelTests.test_model_crisis_check)
+safety.model_flags_risk (added 2026-12-06): indirect crisis wording is flagged, talk of death is not. ... ok
+test_prompt_structure_matches_research_template_call (test_real_model.RealModelTests.test_prompt_structure_matches_research_template_call) ... ok
+test_server_turn_over_http (test_real_model.RealModelTests.test_server_turn_over_http) ... ok
+test_short_answer_ends_with_eos_not_limit (test_real_model.RealModelTests.test_short_answer_ends_with_eos_not_limit) ... ok
+test_stream_equals_generate (test_real_model.RealModelTests.test_stream_equals_generate) ... ok
+test_voice_mode_turn (test_real_model.RealModelTests.test_voice_mode_turn) ... ok
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 10810.93it/s]
+[transformers] Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+[transformers] Passing `generation_config` together with generation-related arguments=({'suppress_tokens', 'begin_suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+test_dialogue_names_are_heard (test_real_speech.RealSpeechTests.test_dialogue_names_are_heard) ... 
+  'In the Euthyphro, what is piety?'
+
+  'In the Charmides, what is Temperance?'
+
+  'What does Callicles say in the Gorgias?'
+
+  'In the Meno, what is the torpedo fish?'
+
+  'What did Chaerephon ask the oracle in the Apology?'
+
+  'Why does Socrates refuse to escape in the Crito?'
+
+  'What does Protagoras say about virtue?'
+
+  'In the latches, how is courage defined?'
+
+  'In the lysis, what is friendship?'
+ok
+test_noise_above_the_gate_does_not_produce_the_prompt (test_real_speech.RealSpeechTests.test_noise_above_the_gate_does_not_produce_the_prompt) ... ok
+test_silence_and_noise_give_no_text (test_real_speech.RealSpeechTests.test_silence_and_noise_give_no_text) ... ok
+test_spoken_questions_are_transcribed (test_real_speech.RealSpeechTests.test_spoken_questions_are_transcribed) ... 
+  0.26 s for 1.1 s: 'What is courage?'
+
+  0.24 s for 1.6 s: 'Is it ever right to break the law?'
+
+  0.26 s for 2.0 s: 'Can virtue be taught, Socrates?'
+
+  0.28 s for 3.6 s: 'I think justice means helping your friends and harming your enemies.'
+ok
+test_upload_over_http (test_real_speech.RealSpeechTests.test_upload_over_http) ... ok
+test_waits_for_the_shared_gpu_lock (test_real_speech.RealSpeechTests.test_waits_for_the_shared_gpu_lock) ... ok
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 26929.81it/s]
+test_pinned_voice_and_blank_text (test_real_voice.RealVoiceTests.test_pinned_voice_and_blank_text) ... ok
+test_sentences_are_spoken_clearly_and_fast (test_real_voice.RealVoiceTests.test_sentences_are_spoken_clearly_and_fast) ... 
+  0.44 s for 3.5 s of speech: 'Courage, you say, is standing firm in battle.'
+
+  0.53 s for 5.3 s of speech: 'But tell me, is the soldier who retreats in order to fight again a coward?'
+
+  0.42 s for 4.1 s of speech: 'Then let us examine what we mean by justice, my friend.'
+ok
+test_speech_over_http (test_real_voice.RealVoiceTests.test_speech_over_http) ... ok
+test_word_and_mouth_shape_timings_follow_the_audio (test_real_voice.RealVoiceTests.test_word_and_mouth_shape_timings_follow_the_audio)
+The talking head's lip timings (added 2026-12-06): every word, in order, inside the audio. ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 68.346s
+
+OK
+integration exit 0

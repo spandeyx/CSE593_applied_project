@@ -12,6 +12,7 @@ import unittest
 import urllib.error
 import urllib.request
 import wave
+from pathlib import Path
 
 import uvicorn
 from fakes import FakeBackend, FakeGroundedEngine, FakeSpeaker, FakeTranscriber
@@ -416,6 +417,32 @@ GROUNDED_ANSWER = {
 class ModesApiTests(unittest.TestCase):
     """Conversation and Sources modes over HTTP, with a scripted engine (the engine itself: test_grounded.py)."""
 
+    def test_conversation_v2_gives_each_session_a_controller(self):
+        from avatar_demo.socratic_v2 import moves
+        from avatar_demo.socratic_v2.controller import SocraticController
+
+        made = []
+
+        def controllers():
+            made.append(SocraticController(None, None, background=False))
+            return made[-1]
+
+        backend = FakeBackend(outputs=[{"raw": "What do you mean by it?"}])
+        with LiveServer(backend, controllers=controllers) as srv:
+            _, health = srv.json("GET", "/api/health")
+            sid = srv.session()
+            status, events = srv.turn(sid, "Is courage good?")
+            srv.session()
+        self.assertEqual(health["conversation"], "v2")
+        self.assertEqual(status, 200)
+        self.assertEqual(events[-1]["type"], "done")
+        self.assertEqual(len(made), 2)
+        self.assertEqual(made[0].moves, [moves.ASK_DEFINITION])
+        self.assertIn(moves.NOTES_HEADER, backend.prepared[-1].prompt)
+        with LiveServer(FakeBackend()) as srv:
+            _, health = srv.json("GET", "/api/health")
+        self.assertEqual(health["conversation"], "v1")
+
     def test_health_reports_answers_and_sources(self):
         with LiveServer(FakeBackend(), grounded_engine=FakeGroundedEngine()) as srv:
             _, health = srv.json("GET", "/api/health")
@@ -675,3 +702,25 @@ class UnspokenTailTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RepeatGuardOptionTests(unittest.TestCase):
+    """create_app(repeat_guard=...) (server option --repeat-guard, 2026-12-07 UTC)."""
+
+    def sessions(self, **kw):
+        with tempfile.TemporaryDirectory() as d:
+            store = create_app(FakeBackend(), DemoConfig(), log_dir=d, **kw).state.store
+            _sid, session = store.create(True)
+            log = next(Path(d).glob("*.jsonl"))
+            meta = json.loads(log.read_text().splitlines()[0])
+            return session.conv, meta
+
+    def test_off_by_default(self):
+        conv, meta = self.sessions()
+        self.assertFalse(conv.repeat_guard)
+        self.assertFalse(meta["repeat_guard"])
+
+    def test_on(self):
+        conv, meta = self.sessions(repeat_guard=True)
+        self.assertTrue(conv.repeat_guard)
+        self.assertTrue(meta["repeat_guard"])

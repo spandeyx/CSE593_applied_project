@@ -1,0 +1,8 @@
+..sssssss....
+----------------------------------------------------------------------
+Ran 13 tests in 0.063s
+
+OK (skipped=7)
+/home/spande96/.conda/envs/avatar-dapt-v01/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 5718.64it/s]

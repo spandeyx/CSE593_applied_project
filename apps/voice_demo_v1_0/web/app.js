@@ -20,6 +20,15 @@
     speak: $("speak-aloud"),
     modes: $("modes"),
     modeNote: $("mode-note"),
+    stage: $("stage"),
+    face: $("face"),
+    faceStatus: $("face-status"),
+    faceToggle: $("face-toggle"),
+    showFace: $("show-face"),
+    faceNote: $("face-note"),
+    textToggle: $("text-toggle"),
+    showText: $("show-text"),
+    hint: $("voice-hint"),
   };
 
   const state = {
@@ -36,6 +45,8 @@
     modes: false, // the server offers the two modes
     serverAnswers: "plain", // "modes" | "s1" | "plain"
     works: "Plato's dialogues",
+    text: true, // the conversation is shown; false: the avatar alone (only while the face is on screen)
+    typed: false, // the visitor has typed on this page
   };
 
   // ------------------------------------------------------------ status
@@ -198,6 +209,13 @@
         parent.append(part);
       }
     }
+  }
+
+  // An answer still appearing: emphasis that has begun but not ended is shown as emphasis, not as asterisks.
+  function renderPartial(bubble, text) {
+    const open = text.match(/(?<![\w*])(\*{1,2})(?=[^\s*])[^*\n]*$/);
+    bubble.replaceChildren();
+    appendEmphasis(bubble, open ? text.trimEnd() + open[1] : text);
   }
 
   function renderAnswer(bubble, row, text, markers) {
@@ -384,6 +402,163 @@
   let playChain = Promise.resolve(); // sentences play one after another
   let speechGen = 0; // stopSpeaking() starts a new generation; older sentences are dropped
   const downloads = new Set(); // AbortControllers of sentence requests in flight
+  let soundBlocked = false; // the browser plays no sound: answers are text until the visitor's next click
+  let clockSeen = -1; // the audio clock at the last check (soundRuns)
+  let toSay = []; // the spoken parts of the latest answer, for "Turn on sound"
+
+  // ------------------------------------------------- avatar first, text optional
+  // With the face on screen the page starts as the avatar with Speak under it, and the conversation is
+  // hidden. It appears when the visitor types or ticks "Show text", and whenever the voice and the face
+  // are not enough: the face or the voice is off, the microphone cannot be used, a checked answer has
+  // passages to read, or the system has a message (an error, the safety message with its phone numbers).
+  const TEXT_PREF = "socrates.text";
+  const narrow = window.matchMedia("(max-width: 600px)");
+
+  function savedText() {
+    try {
+      return localStorage.getItem(TEXT_PREF);
+    } catch {
+      return null; // private browsing: not remembered
+    }
+  }
+
+  function setText(on) {
+    state.text = on;
+    const avatarFirst = !on && !ui.stage.hidden;
+    const changed = document.body.classList.contains("avatar-first") !== avatarFirst;
+    document.body.classList.toggle("avatar-first", avatarFirst);
+    ui.showText.checked = !avatarFirst;
+    ui.textToggle.hidden = ui.stage.hidden;
+    if (!changed) return;
+    foldNotes();
+    if (!avatarFirst && !$("welcome")) ui.transcript.scrollTop = ui.transcript.scrollHeight; // the latest words
+  }
+
+  // When the face appears: the visitor's own choice, else text only if it is already needed.
+  function chooseText() {
+    const saved = savedText();
+    const needed = state.typed || !ui.speak.checked || ui.mic.disabled || state.micPermission === "denied";
+    setText(saved === "off" && !state.typed && ui.speak.checked ? false : saved === "on" || needed);
+  }
+
+  // The notes are folded on a phone and under the avatar alone, and open otherwise (style.css).
+  function foldNotes() {
+    $("notes").open = !narrow.matches && !document.body.classList.contains("avatar-first");
+  }
+  narrow.addEventListener("change", foldNotes);
+  foldNotes();
+
+  ui.showText.addEventListener("change", () => {
+    try {
+      localStorage.setItem(TEXT_PREF, ui.showText.checked ? "on" : "off");
+    } catch {
+      /* private browsing: not remembered */
+    }
+    state.typed = false; // an explicit choice; typing again shows the text again
+    setText(ui.showText.checked);
+  });
+
+  ui.input.addEventListener("input", () => {
+    if (!ui.input.value) return;
+    state.typed = true;
+    if (!state.text) setText(true);
+  });
+
+  // ------------------------------------------------------------- face
+  // Socrates' face (face.js): offered when /api/health names a head model and the voice is local.
+  // Off by the visitor's choice (remembered), or when the browser cannot show it, the page plays
+  // the same audio without it.
+  const FACE_PREF = "socrates.face";
+  let face = null; // the loaded face, or null
+  let faceLoading = null; // promise while the head model loads
+  let faceUrl = null;
+
+  function faceShown() {
+    return face !== null && ui.showFace.checked && !ui.stage.hidden;
+  }
+
+  function webglAvailable() {
+    try {
+      return !!document.createElement("canvas").getContext("webgl2");
+    } catch {
+      return false;
+    }
+  }
+
+  function loadFace() {
+    if (face || faceLoading) return faceLoading;
+    ui.stage.hidden = false;
+    ui.faceStatus.textContent = "Loading Socrates' face…";
+    chooseText();
+    if (!audioCtx) openAudio(); // shared with the face; unlocked by the first click
+    faceLoading = import("./face.js")
+      .then(({ createFace }) =>
+        createFace(ui.face, faceUrl, audioCtx, (part) => {
+          ui.faceStatus.textContent = `Loading Socrates' face… ${Math.round(part * 100)}%`;
+        })
+      )
+      .then((loaded) => {
+        face = loaded;
+        face.useAudio(audioCtx); // replaced while the head was loading (renewAudio)
+        ui.faceStatus.textContent = "";
+        if (!ui.showFace.checked) hideFace();
+      })
+      .catch((error) => {
+        console.warn(error);
+        ui.stage.hidden = true;
+        ui.faceToggle.hidden = true;
+        ui.faceNote.hidden = true;
+        setText(true);
+        notice("Socrates' face cannot be shown in this browser; the voice works as before.", "face");
+      })
+      .finally(() => {
+        faceLoading = null;
+      });
+    return faceLoading;
+  }
+
+  function hideFace() {
+    ui.stage.hidden = true;
+    face?.setVisible(false);
+    setText(true);
+  }
+
+  function showFace() {
+    if (!face) {
+      loadFace();
+      return;
+    }
+    ui.stage.hidden = false;
+    face.setVisible(true);
+    chooseText();
+  }
+
+  ui.showFace.addEventListener("change", () => {
+    try {
+      localStorage.setItem(FACE_PREF, ui.showFace.checked ? "on" : "off");
+    } catch {
+      /* private browsing: not remembered */
+    }
+    if (ui.showFace.checked) showFace();
+    else hideFace();
+  });
+
+  function setUpFace(health) {
+    faceUrl = typeof health?.face === "string" && health.face ? health.face : null;
+    if (!faceUrl || !useLocalVoice() || !webglAvailable()) return;
+    ui.faceToggle.hidden = false;
+    ui.faceNote.hidden = false;
+    // On by default, also on a phone: the conversation starts hidden, so the face has room there too
+    // (it was off on phones before; system test v1.1, N3). A visitor's own choice is remembered and wins.
+    let pref = "on";
+    try {
+      pref = localStorage.getItem(FACE_PREF) || pref;
+    } catch {
+      /* default */
+    }
+    ui.showFace.checked = pref !== "off";
+    if (ui.showFace.checked) loadFace();
+  }
 
   function useLocalVoice() {
     return speechOutput === "local" && AudioContextClass !== null;
@@ -410,8 +585,9 @@
   function primeSpeech() {
     // Browsers only allow sound that starts inside a user action (click, key press).
     if (useLocalVoice()) {
-      if (!audioCtx) audioCtx = new AudioContextClass();
-      if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+      if (soundBlocked) renewAudio();
+      if (!audioCtx) openAudio();
+      if (audioCtx.state !== "running") audioCtx.resume().catch(() => {}); // "suspended" or "interrupted"
     }
     // The browser voice is primed too, so a fallback in the middle of an answer can still speak.
     if (synth && !primed) {
@@ -420,9 +596,120 @@
     }
   }
 
+  // ---- is there sound?
+  // A browser can hold the sound back without an error: no click yet, another app or a call took the
+  // sound, the computer slept. The audio clock then stands still. Until 2026-12-10 the page waited for the
+  // voice in silence (9 s without voice or text, and "Speaking…"). Now it checks the clock before and during
+  // each sentence; if it stands still, the answer is shown at once with a button that starts the sound.
+  const SOUND_START_MS = 1500; // the longest wait for the clock to start, or to go on
+  const FIRST_CHECK_MS = 2500; // when a question is sent: about the time the first words take
+
+  // iPhone and iPad: "playback" sounds also with the silent switch on; recording needs "play-and-record".
+  function soundUse(type) {
+    try {
+      if (navigator.audioSession) navigator.audioSession.type = type;
+    } catch {
+      /* not offered by this browser */
+    }
+  }
+
+  function openAudio() {
+    soundUse("playback");
+    audioCtx = new AudioContextClass();
+    clockSeen = -1;
+  }
+
+  // Inside a click: a stuck AudioContext often stays stuck, a new one starts.
+  function renewAudio() {
+    const old = audioCtx;
+    soundBlocked = false;
+    clearNotice("sound");
+    openAudio();
+    face?.useAudio(audioCtx);
+    if (old && !faceLoading) old.close().catch(() => {}); // a head still loading holds the old one
+  }
+
+  async function soundRuns(limit = SOUND_START_MS) {
+    const until = performance.now() + limit;
+    const ctx = audioCtx;
+    if (ctx.state !== "running") ctx.resume().catch(() => {});
+    for (;;) {
+      if (ctx.state === "running" && ctx.currentTime > clockSeen && ctx.currentTime > 0) {
+        clockSeen = ctx.currentTime;
+        return true;
+      }
+      if (performance.now() >= until) return false;
+      await new Promise((resolve) => setTimeout(resolve, 20));
+    }
+  }
+
+  function soundFailed() {
+    if (soundBlocked) return;
+    soundBlocked = true;
+    console.warn(`No sound: the audio is ${audioCtx.state} at ${audioCtx.currentTime.toFixed(2)} s.`);
+    stopSpeaking(); // shows the whole text
+    setText(true);
+    settle();
+    const box = document.createElement("p");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "notice-action";
+    button.textContent = "Turn on sound";
+    button.addEventListener("click", () => {
+      const parts = toSay;
+      primeSpeech();
+      stopSpeaking();
+      for (const part of parts) speak(part.text, part.turnId, part.row);
+    });
+    box.append("Your browser is not playing sound, so the answer is shown as text. ", button);
+    notice(box, "sound");
+  }
+
+  // Text that follows the voice (captions.js). `follow` shows the words of one sentence while it plays,
+  // on the audio clock, so a sound that starts late or pauses holds its text back too.
+  const VOICE_LATE_MS = 4000; // the voice is not made in this time: show the text without waiting for it
+  const CAPTION_TICK_MS = 40;
+  let caption = null; // the caption of the answer being spoken
+  let voiceLate = 0;
+
+  function expectVoice(expected = true) {
+    clearTimeout(voiceLate);
+    const waiting = caption;
+    voiceLate = expected && waiting?.following ? setTimeout(() => waiting.release(), VOICE_LATE_MS) : 0;
+  }
+
+  function follow(target, place, text, timing, buffer, gen) {
+    const ctx = audioCtx;
+    const start = ctx.currentTime;
+    const ms = buffer.duration * 1000;
+    let last = -1;
+    let moved = performance.now();
+    const tick = () => {
+      if (gen !== speechGen) return clearInterval(timer); // stopped
+      const now = (ctx.currentTime - start) * 1000;
+      if (now === last) {
+        if (performance.now() - moved > SOUND_START_MS) soundFailed(); // it stopped in mid-sentence
+        return;
+      }
+      last = now;
+      moved = performance.now();
+      if (!target?.following) return;
+      expectVoice();
+      target.reveal(place.start + Captions.heard(text, timing, ms, now - (ctx.outputLatency || 0) * 1000));
+    };
+    const timer = setInterval(tick, CAPTION_TICK_MS);
+    return () => {
+      clearInterval(timer);
+      target?.reveal(place.end);
+    };
+  }
+
   function speak(text, turnId, row) {
-    if (!canSpeak() || !ui.speak.checked || turnId !== state.turnId) return;
+    if (!canSpeak() || !ui.speak.checked || soundBlocked || turnId !== state.turnId) return;
     const gen = speechGen;
+    const own = caption;
+    const place = own ? own.place(text) : null;
+    if (state.pendingSpeech === 0) expectVoice();
     const audio = useLocalVoice() ? loadSpeech(text) : null; // starts the request now
     audio?.catch(() => {}); // handled when its turn to play comes
     state.pendingSpeech++;
@@ -433,45 +720,74 @@
         if (gen !== speechGen) return;
         if (audio) {
           try {
-            return await playBuffer(await audio, gen);
+            const { buffer, timing } = await audio;
+            if (gen !== speechGen) return;
+            const runs = await soundRuns();
+            if (gen !== speechGen) return;
+            if (!runs) return soundFailed();
+            const finish = follow(own, place, text, timing, buffer, gen);
+            try {
+              if (faceShown()) await face.speak(buffer, timing, text);
+              else await playBuffer(buffer, gen);
+            } finally {
+              finish();
+            }
+            return;
           } catch (error) {
             if (gen !== speechGen) return;
             fallBackToBrowserVoice(error);
           }
         }
-        if (synth) await sayWithBrowser(text, gen);
+        if (synth) {
+          own?.reveal(place.end); // the browser's voice gives no reliable word times: sentence by sentence
+          expectVoice(false);
+          await sayWithBrowser(text, gen);
+        }
       } finally {
         if (gen === speechGen) {
           state.pendingSpeech = Math.max(0, state.pendingSpeech - 1);
+          if (state.pendingSpeech > 0) expectVoice();
+          else {
+            expectVoice(false); // the rest of the answer is still being written, or it is complete
+            if (own?.onRelease) own.release();
+          }
           settle();
         }
       }
     });
   }
 
+  // One sentence of Socrates' voice: {buffer, timing}; the timing says when each word (for the text) and
+  // mouth shape (for the face) is heard.
   async function loadSpeech(text) {
     const controller = new AbortController();
     downloads.add(controller);
     try {
-      const response = await fetch(`/api/sessions/${state.sessionId}/speech`, {
+      const response = await fetch(`/api/sessions/${state.sessionId}/speech/timed`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ text }),
         signal: controller.signal,
       });
       if (!response.ok) throw new Error(`Socrates' voice failed (${response.status}).`);
-      const data = await response.arrayBuffer();
-      if (!audioCtx) audioCtx = new AudioContextClass();
-      return await audioCtx.decodeAudioData(data);
+      const timing = await response.json();
+      const data = base64ToArrayBuffer(timing.wav_base64);
+      delete timing.wav_base64;
+      if (!audioCtx) openAudio();
+      return { buffer: await audioCtx.decodeAudioData(data), timing };
     } finally {
       downloads.delete(controller);
     }
   }
 
+  function base64ToArrayBuffer(b64) {
+    const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+    return bytes.buffer;
+  }
+
   function playBuffer(buffer, gen) {
     return new Promise((resolve) => {
       if (gen !== speechGen) return resolve();
-      if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
       const source = audioCtx.createBufferSource();
       source.buffer = buffer;
       source.connect(audioCtx.destination);
@@ -513,6 +829,8 @@
     if (!synth) {
       ui.speak.checked = false;
       ui.speak.disabled = true;
+      caption?.release();
+      setText(true);
     }
   }
 
@@ -530,7 +848,11 @@
       playing = null;
     }
     if (synth) synth.cancel();
+    face?.stop();
     state.pendingSpeech = 0;
+    expectVoice(false);
+    caption?.release(); // without the voice, the whole text
+    caption = null;
   }
 
   // ------------------------------------------------------ interruption
@@ -565,36 +887,67 @@
   async function runTurn(text) {
     const turnId = ++state.turnId;
     stopSpeaking();
+    toSay = [];
     addMessage("user", text);
     const bubble = addMessage("assistant", "…");
     const row = bubble.parentElement;
     row.classList.add("pending");
     state.busy = true;
     settle();
-    let shown = "";
     let done = null;
+    ui.hint.textContent = "";
+    // Read aloud: the words appear as they are heard. Otherwise: as they are written.
+    const words = new Captions.Caption((text) => {
+      const end = ui.transcript.scrollHeight - ui.transcript.scrollTop - ui.transcript.clientHeight < 80;
+      renderPartial(bubble, text.trimStart());
+      if (end) ui.transcript.scrollTop = ui.transcript.scrollHeight;
+    });
+    if (canSpeak() && ui.speak.checked && !soundBlocked) caption = words;
+    else words.release();
+    if (words === caption && useLocalVoice() && audioCtx) {
+      // Checked while the answer is being written, so without sound the text does not wait for the voice.
+      soundRuns(FIRST_CHECK_MS).then((runs) => {
+        if (!runs && words === caption) soundFailed();
+      });
+    }
     try {
       const response = await postTurn(text);
       await readEvents(response, (event) => {
         if (event.type === "status") {
           // "source": a source question in Sources mode; "grounded": any turn of the S1 research mode.
-          bubble.textContent =
-            event.status === "source"
+          if (event.status !== "waiting") setText(true); // a checked answer: its passages are to be read
+          bubble.textContent = ui.hint.textContent =
+            event.status === "waiting"
+              ? "Socrates is answering another visitor. Yours comes next or soon after…"
+              : event.status === "source"
               ? "Searching Plato's dialogues and checking the answer… (about half a minute)"
               : "Checking the answer… (this can take about half a minute)";
         } else if (event.type === "text") {
-          shown += event.text;
-          bubble.textContent = shown.trimStart();
+          ui.hint.textContent = "";
+          words.add(event.text);
+          if (words === caption && !voiceLate && state.pendingSpeech === 0) expectVoice();
         } else if (event.type === "sentence") {
+          toSay.push({ text: event.text, turnId, row });
           speak(event.text, turnId, row);
         } else if (event.type === "done") {
           done = event;
         }
       });
       if (!done) throw new Error("The connection closed before the answer was complete. Please ask again.");
-      if (done.is_answer && done.answer) renderAnswer(bubble, row, done.answer, Boolean(done.grounded));
-      else bubble.textContent = done.answer || (done.status === "CANCELLED" ? "(stopped)" : "");
+      const complete = () => {
+        if (done.is_answer && done.answer) renderAnswer(bubble, row, done.answer, Boolean(done.grounded));
+        else bubble.textContent = done.answer || (done.status === "CANCELLED" ? "(stopped)" : "");
+      };
+      // An answer being read aloud is completed when the voice ends or is stopped. Checked answers (to read
+      // with their passages) and messages of the system, such as the safety message, are shown at once.
+      if (words.following && state.pendingSpeech > 0 && done.is_answer && !done.grounded) words.onRelease = complete;
+      else {
+        words.onRelease = null;
+        words.release();
+        complete();
+      }
       if (!done.is_answer) row.classList.add("info");
+      if (done.grounded || (!done.is_answer && done.status !== "CANCELLED")) setText(true);
       if (done.grounded) showSources(row, done);
       if (done.note) {
         const offer = state.modes && state.mode === "conversation" && done.route === "source";
@@ -605,6 +958,8 @@
       }
       row.scrollIntoView({ block: "end" });
     } catch (error) {
+      words.release();
+      setText(true);
       bubble.textContent = error.message || "Something went wrong. Please ask again.";
       row.classList.add("error");
     } finally {
@@ -677,6 +1032,7 @@
 
   function applyPermission(permission) {
     state.micPermission = permission;
+    if (permission === "denied" && savedText() !== "off") setText(true); // the visitor has to type
     if (state.listening) return;
     setMicLook(permission === "denied" ? "blocked" : "ready");
     if (permission !== "denied") clearNotice("mic");
@@ -694,11 +1050,13 @@
 
   /** Open the microphone (the browser asks on first use); null with a notice when it cannot be used. */
   async function openMicrophone(constraints) {
+    soundUse("play-and-record");
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: constraints });
       applyPermission("granted");
       return stream;
     } catch (error) {
+      soundUse("playback");
       if (error.name === "NotAllowedError" || error.name === "SecurityError") {
         applyPermission("denied");
         notice(micHelp(), "mic");
@@ -801,6 +1159,7 @@
     if (rec.done) return;
     rec.done = true;
     for (const track of rec.stream.getTracks()) track.stop();
+    soundUse("playback");
     const rate = rec.context.sampleRate;
     rec.context.close().catch(() => {});
     if (recorder === rec) recorder = null;
@@ -947,6 +1306,7 @@
     };
     recognition.onend = () => {
       recognition = null;
+      soundUse("playback");
       endLiveRow();
       setListening(false);
       const text = heard;
@@ -1019,6 +1379,9 @@
     ui.transcript.replaceChildren();
     addMessage("assistant", "New conversation. What would you like to examine?").parentElement.classList.add("info");
     clearNotice("session");
+    ui.hint.textContent = "New conversation. Press Speak and ask a question.";
+    state.typed = false;
+    if (!ui.stage.hidden) chooseText(); // as on a first visit
   });
 
   ui.voice.addEventListener("change", async () => {
@@ -1032,7 +1395,10 @@
   });
 
   ui.speak.addEventListener("change", () => {
-    if (!ui.speak.checked) stopSpeaking();
+    if (!ui.speak.checked) {
+      stopSpeaking();
+      setText(true); // nothing is heard: show it
+    }
     settle();
   });
 
@@ -1049,8 +1415,16 @@
     speechInput = health?.speech_input === "browser" ? "browser" : "local";
     $("voice-note").textContent =
       speechInput === "local"
-        ? "Your voice is turned into text on the computer running Socrates; recordings are not kept."
+        ? "Your voice is turned into text there; the recordings themselves are not kept."
         : "Voice input uses your browser's speech service.";
+    if (health?.public) {
+      const relay = location.hostname.endsWith(".ts.net") ? "Tailscale" : "Cloudflare";
+      $("log-note").textContent = `This link carries your messages and voice through ${relay} to the computer running Socrates. ${
+        health.conversations_saved
+          ? "The text of each conversation is saved there for this project."
+          : "The text of conversations is not saved."
+      }`;
+    }
     const reason = micUnavailableReason();
     if (reason) {
       ui.mic.disabled = true;
@@ -1062,6 +1436,7 @@
       watchPermission();
     }
     speechOutput = health?.speech_output === "local" ? "local" : "browser";
+    setUpFace(health);
     // Answer modes: Conversation and Sources when the server offers both (Plato's texts loaded).
     state.serverAnswers = ["modes", "s1"].includes(health?.answers) ? health.answers : "plain";
     state.modes = state.serverAnswers === "modes";
@@ -1079,10 +1454,11 @@
       if (!health) throw new Error("no server");
       await newSession();
       settle();
-    } catch {
+    } catch (error) {
       state.offline = true;
       setStatus("error");
-      notice("Cannot reach the avatar server. Start it and reload this page.", "session");
+      // A server that answered (for example "too many conversations") explains itself.
+      notice(error.status ? error.message : "Cannot reach the avatar server. Start it and reload this page.", "session");
     }
   }
 

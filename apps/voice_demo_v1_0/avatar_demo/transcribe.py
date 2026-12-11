@@ -33,6 +33,15 @@ MAX_SECONDS = 30.0  # Whisper's window; longer audio would be cut silently
 MAX_WAV_BYTES = 44 + int(MAX_SECONDS * SAMPLE_RATE) * 2 + 1024  # header, samples, slack for extra chunks
 MAX_TEXT_TOKENS = 160  # decoder length incl. start tokens: enough for 30 s of fast speech; stops repetition loops
 
+# Vocabulary prompt (added 2026-12-06; system test review v1.0, finding 5.3). Without it Whisper heard the
+# dialogue name in 11 of 30 spoken source questions ("youth of fro", "menu", "critter"), and 11 of 27 were then
+# routed as plain questions; with it, 24 of 30 (synthetic voices, docs/qa/v1_0). Whisper reads the prompt as
+# the text before the audio, so it prefers these spellings; the prompt is not part of the output.
+VOCABULARY_PROMPT = (
+    "A question about Plato's dialogues: the Apology, Charmides, Crito, Euthyphro, Gorgias, Laches, Lysis, "
+    "Meno and Protagoras. Socrates, Chaerephon, Callicles, Polus, Nicias, Critias, Meletus, Xenophon."
+)
+
 # Silence gate. Whisper invents text for silence or noise ("Thank you.", "you"),
 # so audio without speech-like energy is never transcribed.
 FRAME_SAMPLES = 480  # 30 ms
@@ -98,6 +107,7 @@ class WhisperTranscriber:
         device: str,
         *,
         gpu_lock: Any = None,
+        prompt: str | None = VOCABULARY_PROMPT,
         model_id: str = WHISPER_ID,
         revision: str = WHISPER_REVISION,
     ):
@@ -122,21 +132,31 @@ class WhisperTranscriber:
         self.model.requires_grad_(False)
         gen = self.model.generation_config  # greedy decoding (no sampling, one beam) by default
         gen.forced_decoder_ids = None  # deprecated; generate() adds the English-only start tokens itself
-        gen.max_length = MAX_TEXT_TOKENS
+        self._prompt_ids = None
+        if prompt:
+            self._prompt_ids = self.processor.get_prompt_ids(prompt, return_tensors="pt").to(device)
+        # The prompt's tokens count toward the decoder length; the question keeps its full budget.
+        gen.max_length = MAX_TEXT_TOKENS + (len(self._prompt_ids) if self._prompt_ids is not None else 0)
         self._gpu_lock = gpu_lock if gpu_lock is not None else threading.Lock()
         self.info = {
             "model_id": model_id,
             "model_revision": revision,
             "device": device,
             "dtype": str(self.dtype).replace("torch.", ""),
+            "prompt": prompt or "",
             "load_seconds": round(time.monotonic() - t0, 2),
         }
 
     def _decode(self, audio: np.ndarray) -> str:
         features = self.processor(audio, sampling_rate=SAMPLE_RATE, return_tensors="pt").input_features
+        kwargs = {"prompt_ids": self._prompt_ids} if self._prompt_ids is not None else {}
         with self._gpu_lock, self.torch.inference_mode():
-            ids = self.model.generate(features.to(self.device, self.dtype))
-        return str(self.processor.batch_decode(ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0])
+            ids = self.model.generate(features.to(self.device, self.dtype), **kwargs)
+        text = str(self.processor.batch_decode(ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0])
+        prompt = str(self.info["prompt"])
+        if prompt and text.strip().startswith(prompt):  # never seen with transformers 5.17; kept as a guard
+            text = text.strip()[len(prompt) :]
+        return text
 
     def transcribe(self, audio: np.ndarray) -> str:
         """Text of the speech in `audio` (16 kHz float32), or "" when there is none."""

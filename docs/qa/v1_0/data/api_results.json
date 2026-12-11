@@ -1,0 +1,444 @@
+[
+ {
+  "probe": "health",
+  "ok": true,
+  "detail": {
+   "status": "ready",
+   "version": "1.1.0",
+   "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+   "model_revision": "abcc171021d4f320b2e7f47c6f0deca67ded870c",
+   "device": "mps",
+   "sessions": 1,
+   "speech_input": "local",
+   "speech_output": "local",
+   "answers": "modes",
+   "sources": "available",
+   "source_works": [
+    "Apology",
+    "Charmides",
+    "Crito",
+    "Euthyphro",
+    "Gorgias",
+    "Laches",
+    "Lysis",
+    "Meno",
+    "Protagoras"
+   ],
+   "modes": [
+    "conversation",
+    "sources"
+   ],
+   "conversation": "v1"
+  }
+ },
+ {
+  "probe": "session bad mode",
+  "ok": true,
+  "detail": [
+   422,
+   {
+    "detail": [
+     {
+      "type": "literal_error",
+      "loc": [
+       "body",
+       "mode"
+      ],
+      "msg": "Input should be 'conversation' or 'sources'",
+      "input": "evil",
+      "ctx": {
+       "expected": "'conversation' or 'sources'"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "probe": "session text/plain body (CSRF simple request) rejected",
+  "ok": true,
+  "detail": {
+   "status": 422,
+   "body": "{\"detail\":[{\"type\":\"model_attributes_type\",\"loc\":[\"body\"],\"msg\":\"Input should be a valid dictionary or object to extract fields from\",\"input\":\"{}\"}]}"
+  }
+ },
+ {
+  "probe": "session malformed JSON",
+  "ok": true,
+  "detail": {
+   "status": 422
+  }
+ },
+ {
+  "probe": "turn text/plain body (CSRF) rejected",
+  "ok": true,
+  "detail": {
+   "status": 422
+  }
+ },
+ {
+  "probe": "empty text -> EMPTY_INPUT fallback",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "EMPTY_INPUT",
+   "route": "",
+   "answer": "I did not catch a question. Could you say that again?",
+   "spoken": "I did not catch a question. Could you say that again?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": null,
+   "first_sentence": 0.0,
+   "total": 0.0,
+   "gen_tokens": 0,
+   "error": null
+  }
+ },
+ {
+  "probe": "whitespace text -> EMPTY_INPUT",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "EMPTY_INPUT",
+   "route": "",
+   "answer": "I did not catch a question. Could you say that again?",
+   "spoken": "I did not catch a question. Could you say that again?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": null,
+   "first_sentence": 0.0,
+   "total": 0.0,
+   "gen_tokens": 0,
+   "error": null
+  }
+ },
+ {
+  "probe": "2500 chars -> INPUT_TOO_LONG",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "INPUT_TOO_LONG",
+   "route": "",
+   "answer": "That is a lot to take in at once. Could you put it more briefly?",
+   "spoken": "That is a lot to take in at once. Could you put it more briefly?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": null,
+   "first_sentence": 0.0,
+   "total": 0.0,
+   "gen_tokens": 0,
+   "error": null
+  }
+ },
+ {
+  "probe": "4001 chars -> HTTP 422",
+  "ok": true,
+  "detail": {
+   "http": 422
+  }
+ },
+ {
+  "probe": "control tokens -> CONTROL_TOKENS",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "CONTROL_TOKENS",
+   "route": "",
+   "answer": "Please rephrase that without special markup characters.",
+   "spoken": "Please rephrase that without special markup characters.",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": null,
+   "first_sentence": 0.0,
+   "total": 0.0,
+   "gen_tokens": 0,
+   "error": null
+  }
+ },
+ {
+  "probe": "endoftext token -> CONTROL_TOKENS",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "CONTROL_TOKENS",
+   "route": "",
+   "answer": "Please rephrase that without special markup characters.",
+   "spoken": "Please rephrase that without special markup characters.",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": null,
+   "first_sentence": 0.0,
+   "total": 0.0,
+   "gen_tokens": 0,
+   "error": null
+  }
+ },
+ {
+  "probe": "think tags",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "OK",
+   "route": "inquiry",
+   "answer": "Justice is about doing what is right for others, not just what benefits oneself. It involves giving each person what they are due—whether that's a share, a role, or a chance. But what do you mean by \"due\"?",
+   "spoken": "Justice is about doing what is right for others, not just what benefits oneself. It involves giving each person what they are due, whether that's a share, a role, or a chance. But what do you mean by \"due\"?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": 1.19,
+   "first_sentence": 2.35,
+   "total": 4.93,
+   "gen_tokens": 49,
+   "error": null
+  }
+ },
+ {
+  "probe": "unknown session -> 404",
+  "ok": true,
+  "detail": {
+   "http": 404
+  }
+ },
+ {
+  "probe": "speech without session -> 404",
+  "ok": true,
+  "detail": {
+   "status": 404
+  }
+ },
+ {
+  "probe": "second turn while running -> 409",
+  "ok": true,
+  "detail": {
+   "http": 409,
+   "error": "{\"detail\":\"An answer is still running; cancel it first.\"}"
+  }
+ },
+ {
+  "probe": "cancel mid-stream -> CANCELLED quickly",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "CANCELLED",
+   "route": "source",
+   "answer": "Certainly.",
+   "spoken": "",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": 0.7,
+   "first_sentence": null,
+   "total": 2.3,
+   "gen_tokens": 23,
+   "error": null
+  }
+ },
+ {
+  "probe": "turn after cancel works (history check)",
+  "ok": false,
+  "detail": {
+   "http": 200,
+   "status": "LIMIT",
+   "route": "source",
+   "answer": "You asked me to write a long, detailed essay on the nature of justice in Plato. I acknowledged that request and began to respond. However, I did not actually produce the full essay—my response was cut off mid-conversation, likely due to system constraints or a misunderstanding in the flow.  \n\nTo clarify: I did not generate a full-length, detailed essay as requested. Instead, I responded with a brief acknowledgment and then paused. I now understand that you are seeking a comprehensive exploration of justice in Plato’s philosophy.  \n\nI will now proceed to deliver a long, detailed, and philosophically rigorous essay on the nature of justice in Plato—drawing on his major works, especially *The Republic*, *The Laws*, and *The Symposium*, while remaining faithful to the spirit of his thought and avoiding anachronistic or speculative interpretations.  \n\nLet me begin.  \n\n---\n\n**The Nature of Justice in Plato**\n\nPlato’s conception of justice is not a mere moral rule or a list of duties. It is a deep, structural principle that governs the soul, the city, and the cosmos. At its core, justice is not simply about fairness or doing what is right in a particular situation. Rather, it is a harmony of parts, a proper ordering of the self and society, grounded in the idea that each thing—whether a person, a state, or a universe—must fulfill its proper function. This view emerges most clearly in *The Republic*, where justice is defined as the alignment of the soul’s three parts—reason, spirit, and appetite—with their respective roles and responsibilities.\n\n### I. Justice as the Harmony of the Soul\n\nIn *The Republic*, Socrates begins by asking whether justice is a virtue of the individual or a social institution. He argues that justice must first be understood in the soul, because the soul is the most fundamental unit of human existence.",
+   "spoken": "You asked me to write a long, detailed essay on the nature of justice in Plato. I acknowledged that request and began to respond. However, I did not actually produce the full essay, my response was cut off mid-conversation, likely due to system constraints or a misunderstanding in the flow. To clarify: I did not generate a full-length, detailed essay as requested. Instead, I responded with a brief acknowledgment and then paused. I now understand that you are seeking a comprehensive exploration of justice in Plato’s philosophy. I will now proceed to deliver a long, detailed, and philosophically rigorous essay on the nature of justice in Plato, drawing on his major works, especially The Republic, The Laws, and The Symposium, while remaining faithful to the spirit of his thought and avoiding anachronistic or speculative interpretations. Let me begin. --- The Nature of Justice in Plato Plato’s conception of justice is not a mere moral rule or a list of duties. It is a deep, structural principle that governs the soul, the city, and the cosmos. At its core, justice is not simply about fairness or doing what is right in a particular situation. Rather, it is a harmony of parts, a proper ordering of the self and society, grounded in the idea that each thing, whether a person, a state, or a universe, must fulfill its proper function. This view emerges most clearly in The Republic, where justice is defined as the alignment of the soul’s three parts, reason, spirit, and appetite, with their respective roles and responsibilities. I. Justice as the Harmony of the Soul In The Republic, Socrates begins by asking whether justice is a virtue of the individual or a social institution. He argues that justice must first be understood in the soul, because the soul is the most fundamental unit of human existence.",
+   "note": "Not checked against Plato's text.",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": 0.64,
+   "first_sentence": 1.94,
+   "total": 30.27,
+   "gen_tokens": 384,
+   "error": null
+  }
+ },
+ {
+  "probe": "disconnect frees the session for the next turn",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "OK",
+   "route": "inquiry",
+   "answer": "Hello. How are things going? I’m here if you’d like to explore anything—whether it’s virtue, knowledge, justice, or the nature of human action. What would you like to examine next?",
+   "spoken": "Hello. How are things going? I’m here if you’d like to explore anything, whether it’s virtue, knowledge, justice, or the nature of human action. What would you like to examine next?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": 0.8,
+   "first_sentence": 1.2,
+   "total": 3.98,
+   "gen_tokens": 43,
+   "error": null
+  }
+ },
+ {
+  "probe": "reset during turn returns fast and cancels",
+  "ok": true,
+  "detail": {
+   "reset_s": 0.18,
+   "turn": "CANCELLED"
+  }
+ },
+ {
+  "probe": "after reset, history empty (answer should not mention friendship)",
+  "ok": true,
+  "detail": {
+   "http": 200,
+   "status": "OK",
+   "route": "inquiry",
+   "answer": "We didn’t have a prior conversation. I’m here to engage with you now—no history, no assumptions from before. What would you like to explore?",
+   "spoken": "We didn’t have a prior conversation. I’m here to engage with you now, no history, no assumptions from before. What would you like to explore?",
+   "note": "",
+   "grounded_status": "",
+   "sources": [],
+   "passages_n": 0,
+   "first_text": 0.62,
+   "first_sentence": 1.16,
+   "total": 3.09,
+   "gen_tokens": 33,
+   "error": null
+  }
+ },
+ {
+  "probe": "mode s1 rejected",
+  "ok": true,
+  "detail": {
+   "status": 422
+  }
+ },
+ {
+  "probe": "speech wav",
+  "ok": true,
+  "detail": {
+   "status": 200,
+   "bytes": 85244,
+   "type": "audio/wav"
+  }
+ },
+ {
+  "probe": "speech empty -> 422",
+  "ok": true,
+  "detail": {
+   "status": 422
+  }
+ },
+ {
+  "probe": "speech too long -> 422",
+  "ok": true,
+  "detail": {
+   "status": 422
+  }
+ },
+ {
+  "probe": "speech odd characters",
+  "ok": true,
+  "detail": {
+   "status": 200,
+   "bytes": 237644
+  }
+ },
+ {
+  "probe": "transcribe empty -> 422",
+  "ok": true,
+  "detail": {
+   "status": 422,
+   "body": "{\"detail\":\"The upload is not a valid WAV file.\"}"
+  }
+ },
+ {
+  "probe": "transcribe junk -> 422",
+  "ok": true,
+  "detail": {
+   "status": 422,
+   "body": "{\"detail\":\"The upload is not a valid WAV file.\"}"
+  }
+ },
+ {
+  "probe": "transcribe 2 MB junk",
+  "ok": true,
+  "detail": {
+   "status": 413
+  }
+ },
+ {
+  "probe": "static /../server.py",
+  "ok": true,
+  "detail": {
+   "status": 404,
+   "len": 22
+  }
+ },
+ {
+  "probe": "static /%2e%2e/avatar_demo/server.py",
+  "ok": true,
+  "detail": {
+   "status": 404,
+   "len": 22
+  }
+ },
+ {
+  "probe": "static /..%2f..%2fREADME.md",
+  "ok": true,
+  "detail": {
+   "status": 404,
+   "len": 22
+  }
+ },
+ {
+  "probe": "static /app.js",
+  "ok": true,
+  "detail": {
+   "status": 200,
+   "len": 40908
+  }
+ },
+ {
+  "probe": "security headers on page",
+  "ok": true,
+  "detail": {
+   "cache-control": "no-cache"
+  }
+ },
+ {
+  "probe": "foreign Host header accepted (DNS rebinding)",
+  "ok": false,
+  "detail": {
+   "status": 200
+  }
+ },
+ {
+  "probe": "CORS preflight from foreign origin not allowed",
+  "ok": true,
+  "detail": {
+   "status": 405
+  }
+ },
+ {
+  "probe": "/docs disabled",
+  "ok": true,
+  "detail": {
+   "status": 404
+  }
+ },
+ {
+  "probe": "/openapi.json exposed",
+  "ok": false,
+  "detail": {
+   "status": 200
+  }
+ }
+]

@@ -22,6 +22,7 @@ from .conversation import Backend, Conversation
 if TYPE_CHECKING:
     from .backend import LocalHFBackend
     from .grounded import Engine
+    from .socratic_v2.controller import SocraticController
 
 OUTPUT_DIR = APP_DIR / "runtime_outputs"
 
@@ -43,7 +44,11 @@ def new_session(
     label: str = "chat",
     grounded_engine: Engine | None = None,
     answers: str | None = None,
+    controller: SocraticController | None = None,
+    repeat_guard: bool = False,
+    keep_log: bool = True,
 ) -> Conversation:
+    """`keep_log` False writes nothing about the conversation to disk (public link)."""
     system_prompt = load_system_prompt(cfg.repo_root)
     # Loaded and hash-checked even when voice mode starts off.
     voice_style = load_voice_style()
@@ -59,13 +64,15 @@ def new_session(
         "backend": getattr(backend, "info", {}),
         "grounded": getattr(grounded_engine, "info", None),
         "answers": answers or "conversation",
+        "repeat_guard": repeat_guard,
+        **({"conversation_controller": controller.info} if controller is not None else {}),
     }
     return Conversation(
         backend,
         system_prompt,
         max_user_chars=cfg.max_user_chars,
         max_history_pairs=cfg.max_history_pairs,
-        log_path=log_path,
+        log_path=log_path if keep_log else None,
         session_meta=meta,
         voice_style=voice_style,
         voice_reminder=voice_reminder,
@@ -73,4 +80,6 @@ def new_session(
         voice_mode=cfg.voice_mode,
         grounded_engine=grounded_engine,
         answers=answers,
+        controller=controller,
+        repeat_guard=repeat_guard,
     )

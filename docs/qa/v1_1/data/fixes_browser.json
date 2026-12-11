@@ -1,0 +1,17 @@
+{
+ "what": "Browser checks after the v1.1 fixes (Chromium, app pane), 2026-12-06. Same logging as face_toggle_events.json.",
+ "face_off_while_speaking": {
+  "events_ms": [[9377,"start",7.8,1],[11070,"TOGGLE OFF"],[17127,"ended",7.8,0],[17378,"start",8.4,1],[25756,"start",6,2],[25756,"ended",8.4,1],[31077,"TOGGLE ON"],[31077,"ctx.resume","running"],[31756,"ended",6,0]],
+  "reading": "No suspend. The first sentence played to its end (7.75 s after its start) and the next started 0.25 s later. The count of 2 at 25756 ms is the logging order within one millisecond: the ended listener runs after the page's own onended handler has started the next sentence. Turning the face on again resumed drawing; the context was already running."
+ },
+ "layout_px_[left,top,width,height]": {
+  "1280x720_face_on": {"stage": [0,77,461,436], "transcript": [461,77,819,436], "controls": [0,513,1280,207]},
+  "1280x720_face_off": {"transcript": [200,77,880,400]},
+  "1024x768_face_on": {"stage": [72,77,880,184], "transcript": [72,261,880,263], "controls": [72,525,880,243]},
+  "375x812_no_saved_choice": {"face": "off by default, toggle offered, head model not downloaded", "transcript_[top,height]": [131,232]}
+ },
+ "before_fix": "face_toggle_events.json: 1280x720 transcript 155 px high, phone 53 px; two voices at once for 6.2 s",
+ "head_framing": "camera distance and height follow the panel's shape (face.js framing()); at 461x436 the whole head shows with room above it",
+ "first_audio_after_question_ms": [4091, 4388],
+ "console_errors": 0, "server_errors": 0
+}

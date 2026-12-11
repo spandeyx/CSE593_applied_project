@@ -643,3 +643,109 @@ class ConversationModeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RepeatGuardTests(unittest.TestCase):
+    """Conversation.repeat_guard (2026-12-07 UTC, docs/qa/v1_1/repetition)."""
+
+    def make(self, outputs, guard=True, voice=True):
+        backend = FakeBackend(outputs)
+        conv = Conversation(backend, SYSTEM, voice_style=VOICE, voice_reminder=REMINDER, voice_mode=voice)
+        conv.repeat_guard = guard
+        return backend, conv
+
+    def test_off_by_default(self):
+        c = Conversation(FakeBackend(), SYSTEM, voice_style=VOICE, voice_reminder=REMINDER, voice_mode=True)
+        self.assertFalse(c.repeat_guard)
+
+    def test_guard_passes_earlier_answers_and_names_last_two_questions(self):
+        b, c = self.make([{"raw": "One. Is it A?"}, {"raw": "Two. Is it B?"}, {"raw": "Three. Is it C?"}, {"raw": "x"}])
+        for t in ("a", "b", "c", "d"):
+            c.turn(t, on_text=lambda _s: None)
+        self.assertEqual(b.avoid_calls[0], None)  # nothing to avoid on the first turn
+        self.assertEqual(b.avoid_calls[3], ["One. Is it A?", "Two. Is it B?", "Three. Is it C?"])
+        self.assertEqual(b.prepared[0].messages[-1]["content"], "a\n\n" + REMINDER)
+        self.assertEqual(
+            b.prepared[3].messages[-1]["content"],
+            "d\n\n" + REMINDER + '\n(You recently asked: "Is it B?" "Is it C?" Do not ask these again.)',
+        )
+        self.assertEqual([m["content"] for m in c.history if m["role"] == "user"], ["a", "b", "c", "d"])
+
+    def test_no_note_without_questions_and_guard_off_for_repeat_requests(self):
+        b, c = self.make([{"raw": "Plain."}, {"raw": "x"}, {"raw": "y"}])
+        c.turn("a")
+        c.turn("b")
+        self.assertEqual(b.avoid_calls[1], ["Plain."])
+        self.assertEqual(b.prepared[1].messages[-1]["content"], "b\n\n" + REMINDER)
+        c.turn("Can you say that again?")
+        self.assertEqual(b.avoid_calls[2], None)
+
+    def test_guard_only_in_voice_mode(self):
+        b, c = self.make([{"raw": "One?"}, {"raw": "Two?"}], voice=False)
+        c.turn("a")
+        c.turn("b")
+        self.assertEqual(b.avoid_calls, [None, None])
+        self.assertEqual(b.prepared[1].messages[-1]["content"], "b")
+
+
+class RepeatGuardProcessorTests(unittest.TestCase):
+    def test_ngram_table(self):
+        from avatar_demo.backend import ngram_table
+
+        self.assertEqual(ngram_table([[1, 2, 3, 4], [1, 2, 5]], 3), {(1, 2): {3, 5}, (2, 3): {4}})
+        self.assertEqual(ngram_table([[1, 2]], 3), {})
+
+    def test_processor_bans_only_the_token_completing_an_earlier_ngram(self):
+        import torch
+
+        from avatar_demo import backend as bk
+        from avatar_demo.backend import LocalHFBackend, Prepared
+
+        class Tok:  # token ids are the numbers in the text; "s" + id is the id with a leading space (id + 100)
+            def __call__(self, text, add_special_tokens=False):
+                return {"input_ids": [int(w[1:]) + 100 if w.startswith("s") else int(w) for w in text.split()]}
+
+            def decode(self, ids):
+                return " ".join(str(i) for i in ids)
+
+        stub = type("Stub", (), {"tokenizer": Tok()})()
+        n = bk.REPEAT_NGRAM_TOKENS
+        earlier = " ".join(str(10 + k) for k in range(n))  # tokens 10 .. 10+n-1
+        prepared = Prepared("", [1, 2, 3], 3, 0, "", [])
+        proc = LocalHFBackend._avoid_args(stub, prepared, [earlier])["logits_processor"][0]
+        copied = torch.tensor([[1, 2, 3] + [10 + k for k in range(n - 1)]])
+        scores = proc(copied, torch.zeros(1, 40))
+        self.assertEqual(scores[0, 10 + n - 1].item(), -float("inf"))
+        self.assertEqual(int(torch.isinf(scores).sum()), 1)  # the fake tokenizer has no spaced variant here
+        other = torch.tensor([[1, 2, 3] + [10 + k for k in range(n - 2)] + [30]])
+        self.assertFalse(torch.isinf(proc(other, torch.zeros(1, 40))).any())
+        prompt_only = torch.tensor([[10 + k for k in range(n - 1)]])  # the copy must be in the new tokens
+        p2 = Prepared("", prompt_only[0].tolist(), n - 1, 0, "", [])
+        proc2 = LocalHFBackend._avoid_args(stub, p2, [earlier])["logits_processor"][0]
+        self.assertFalse(torch.isinf(proc2(prompt_only, torch.zeros(1, 40))).any())
+        self.assertEqual(LocalHFBackend._avoid_args(stub, prepared, []), {})
+
+    def test_processor_also_bans_the_other_spelling_of_a_banned_word(self):
+        import torch
+
+        from avatar_demo.backend import LocalHFBackend, Prepared
+
+        class Tok:  # "w" -> 5, " w" -> 6; ids 1..4 are other words
+            def __call__(self, text, add_special_tokens=False):
+                if text.strip() == "5" or text.strip() == "6":
+                    return {"input_ids": [6 if text.startswith(" ") else 5]}
+                return {"input_ids": [int(w) for w in text.split()]}
+
+            def decode(self, ids):
+                return " ".join(" 5" if i == 6 else str(i) for i in ids)
+
+        stub = type("Stub", (), {"tokenizer": Tok()})()
+        from avatar_demo import backend as bk
+
+        n = bk.REPEAT_NGRAM_TOKENS
+        earlier = " ".join(["1"] * (n - 1) + ["6"])  # the earlier answer continued with " w"
+        prepared = Prepared("", [9], 1, 0, "", [])
+        proc = LocalHFBackend._avoid_args(stub, prepared, [earlier])["logits_processor"][0]
+        scores = proc(torch.tensor([[9] + [1] * (n - 1)]), torch.zeros(1, 10))
+        self.assertTrue(torch.isinf(scores[0, 5]) and torch.isinf(scores[0, 6]))
+        self.assertEqual(int(torch.isinf(scores).sum()), 2)

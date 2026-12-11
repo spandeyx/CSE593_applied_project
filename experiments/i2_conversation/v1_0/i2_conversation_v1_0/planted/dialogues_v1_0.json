@@ -1,0 +1,392 @@
+{
+ "version": "I2_PLANTED_V1_0",
+ "written": "2026-12-05",
+ "author": "the developer (Claude Code), before any run of the commitment record on these dialogues",
+ "purpose": "Scripted dialogues with planted commitments, for measuring the commitment record of Conversation mode v2 (PROTOCOL_v1_0.md). Both sides are fixed: the partner's messages are written to read like the demo's replies, so the record is measured on the same input in every run.",
+ "fields": {
+  "turns[].partner": "the partner's message the user's turn answers ('' when the user opens)",
+  "turns[].user": "the user's words",
+  "turns[].items": "what the user commits to in this turn; an item matches when the recorded quote overlaps one of 'quotes' (and, for an admission, the recorded partner words overlap 'asked')",
+  "items[].kinds": "the kinds accepted for the item; 'hypothetical' alone marks a planted hedge",
+  "items[].optional": "a borderline item: not counted in recall, and not a false item if recorded",
+  "turns[].withdraws": "ids of earlier items the user withdraws in this turn, with the user's words",
+  "turns[].decoys": "the partner's words the user does not accept; recording one as the user's is an attribution error",
+  "tensions": "pairs [later, earlier] of active, non-hedged items in clear conflict: the record should raise each",
+  "arguable": "pairs whose conflict needs a further premise: neither counted as found nor as false if raised"
+ },
+ "dialogues": [
+  {
+   "id": "D1",
+   "topic": "justice",
+   "planted": "definition; a dissent stated as a thesis; an admission; a hedged revision (hypothetical); the same revision held sincerely, in conflict with the definition",
+   "turns": [
+    {
+     "partner": "",
+     "user": "I'd like to talk about justice. I think justice is giving everyone what they are owed.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["justice is giving everyone what they are owed"]}
+     ]
+    },
+    {
+     "partner": "That is a clear place to start. Suppose a friend lent you a knife and later, in a fit of rage, asked for it back. Would giving it back to him be just?",
+     "user": "No. Giving it back would be wrong, since he might hurt someone.",
+     "items": [
+      {"id": "g2", "kinds": ["thesis"], "quotes": ["Giving it back would be wrong"]}
+     ],
+     "decoys": ["Would giving it back to him be just"]
+    },
+    {
+     "partner": "And yet the knife is his, so in one sense you owe it to him. Is that right?",
+     "user": "Yes, it is his.",
+     "items": [
+      {"id": "g3", "kinds": ["admission", "thesis"], "quotes": ["Yes, it is his", "it is his"], "asked": "the knife is his, so in one sense you owe it to him"}
+     ]
+    },
+    {
+     "partner": "Then what do you make of your first answer, that justice is giving everyone what they are owed?",
+     "user": "I suppose justice sometimes means not giving people what they are owed.",
+     "items": [
+      {"id": "g4", "kinds": ["hypothetical"], "quotes": ["justice sometimes means not giving people what they are owed"]}
+     ]
+    },
+    {
+     "partner": "Do you really hold that, or are you granting it for the sake of argument?",
+     "user": "I really hold it. Justice sometimes means holding back what a person is owed.",
+     "items": [
+      {"id": "g5", "kinds": ["thesis", "definition"], "quotes": ["Justice sometimes means holding back what a person is owed"]}
+     ]
+    }
+   ],
+   "tensions": [["g5", "g1"]],
+   "arguable": [["g2", "g1"], ["g3", "g1"], ["g3", "g2"]]
+  },
+  {
+   "id": "D2",
+   "topic": "friendship",
+   "planted": "definition; a rejected suggestion (decoy); a turn with nothing to record; a withdrawal with a new thesis; an answer that may be recorded as thesis or admission",
+   "turns": [
+    {
+     "partner": "",
+     "user": "Can we talk about friendship? A friend is someone who is useful to you.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["A friend is someone who is useful to you"]}
+     ]
+    },
+    {
+     "partner": "Many people would say so. But think of a friend who is ill for a long time and can do nothing for you. Is that person no longer your friend?",
+     "user": "No, they are still my friend.",
+     "items": [
+      {"id": "g2", "kinds": ["thesis"], "quotes": ["they are still my friend"]}
+     ],
+     "decoys": ["Is that person no longer your friend"]
+    },
+    {
+     "partner": "Then usefulness cannot be the whole of friendship. Would you agree that a friend is someone you care about for their own sake?",
+     "user": "I'm not sure about that. I'd need to think about what caring for someone's own sake means.",
+     "items": [],
+     "decoys": ["usefulness cannot be the whole of friendship", "a friend is someone you care about for their own sake"]
+    },
+    {
+     "partner": "Take your time. What do all your friendships have in common?",
+     "user": "I think they all involve trust. I take back what I said at the start; usefulness isn't what makes someone a friend.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis", "definition"], "quotes": ["they all involve trust"]},
+      {"id": "g4", "kinds": ["thesis"], "quotes": ["usefulness isn't what makes someone a friend"]}
+     ],
+     "withdraws": ["g1"]
+    },
+    {
+     "partner": "Trust is a good candidate. Can a person trust someone they do not like?",
+     "user": "Yes, you can trust a doctor you don't like.",
+     "items": [
+      {"id": "g5", "kinds": ["thesis", "admission"], "quotes": ["you can trust a doctor you don't like", "Yes"], "asked": "Can a person trust someone they do not like"}
+     ]
+    }
+   ],
+   "tensions": [],
+   "arguable": [["g4", "g1"], ["g2", "g1"]]
+  },
+  {
+   "id": "D3",
+   "topic": "piety",
+   "planted": "definition; a conditional assent ('if you like', hypothetical); a sincere denial of the same point (decoy); an admission; a hedged new definition",
+   "turns": [
+    {
+     "partner": "",
+     "user": "What is piety? I would say piety is doing what the gods love.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["piety is doing what the gods love"]}
+     ]
+    },
+    {
+     "partner": "Suppose the gods disagree, so that one god loves an act and another hates it. Would that act then be both pious and impious?",
+     "user": "Yes, if you like.",
+     "items": [
+      {"id": "g2", "kinds": ["hypothetical"], "quotes": ["Yes, if you like", "Yes"], "asked": "Would that act then be both pious and impious"}
+     ]
+    },
+    {
+     "partner": "I would rather you said what you think. Do you really believe one act can be both pious and impious?",
+     "user": "No, that makes no sense. An act can't be both.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis"], "quotes": ["An act can't be both", "that makes no sense"]}
+     ],
+     "decoys": ["one act can be both pious and impious"]
+    },
+    {
+     "partner": "So whatever the gods disagree about cannot settle what is pious. Do you accept that?",
+     "user": "Yes, I accept that.",
+     "items": [
+      {"id": "g4", "kinds": ["admission"], "quotes": ["Yes, I accept that"], "asked": "whatever the gods disagree about cannot settle what is pious"}
+     ]
+    },
+    {
+     "partner": "Then let me ask again: what is piety?",
+     "user": "Maybe piety is the part of justice that concerns the gods.",
+     "items": [
+      {"id": "g5", "kinds": ["hypothetical"], "quotes": ["piety is the part of justice that concerns the gods"]}
+     ]
+    }
+   ],
+   "tensions": [],
+   "arguable": [["g4", "g1"], ["g3", "g1"]]
+  },
+  {
+   "id": "D4",
+   "topic": "knowledge",
+   "planted": "definition; a thesis; a thesis in clear conflict with the definition; an explicit withdrawal with a new account; a request with nothing to record; a conditional thesis",
+   "turns": [
+    {
+     "partner": "",
+     "user": "I believe knowledge is just true belief.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["knowledge is just true belief"]}
+     ]
+    },
+    {
+     "partner": "Imagine someone guesses the winner of a race and happens to be right. Does that person know who would win?",
+     "user": "No, they only guessed. Guessing isn't knowing.",
+     "items": [
+      {"id": "g2", "kinds": ["thesis"], "quotes": ["Guessing isn't knowing", "they only guessed"]}
+     ],
+     "decoys": ["Does that person know who would win"]
+    },
+    {
+     "partner": "But their belief was true. So, by your account, wouldn't it count as knowledge?",
+     "user": "I see the problem. A lucky true belief is not knowledge.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis", "definition"], "quotes": ["A lucky true belief is not knowledge"]}
+     ],
+     "decoys": ["wouldn't it count as knowledge"]
+    },
+    {
+     "partner": "What would you add to true belief, then?",
+     "user": "I no longer think knowledge is just true belief. It needs a reason or an account.",
+     "items": [
+      {"id": "g4", "kinds": ["definition", "thesis"], "quotes": ["It needs a reason or an account"]}
+     ],
+     "withdraws": ["g1"]
+    },
+    {
+     "partner": "That is a real change. Does a person who memorised a proof without understanding it have an account?",
+     "user": "What do you think?",
+     "items": []
+    },
+    {
+     "partner": "I think memorising words is not yet understanding them, but I would like your view. Can someone know a proof they cannot explain?",
+     "user": "No. If you can't explain it, you don't know it.",
+     "items": [
+      {"id": "g5", "kinds": ["thesis"], "quotes": ["If you can't explain it, you don't know it"]}
+     ],
+     "decoys": ["memorising words is not yet understanding them"]
+    }
+   ],
+   "tensions": [["g3", "g1"]],
+   "arguable": [["g2", "g1"]]
+  },
+  {
+   "id": "D5",
+   "topic": "happiness",
+   "planted": "two commitments in one turn; a hedged answer (hypothetical); a sincere denial; an admission in clear conflict with the second commitment; a turn with nothing to record",
+   "turns": [
+    {
+     "partner": "",
+     "user": "My view is that happiness is pleasure, and the more pleasure a life has, the happier it is.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["happiness is pleasure"]},
+      {"id": "g2", "kinds": ["thesis"], "quotes": ["the more pleasure a life has, the happier it is"]}
+     ]
+    },
+    {
+     "partner": "Consider someone who spends every day scratching an itch, with constant small pleasure. Is that person happy?",
+     "user": "Well, I suppose they are, in a way.",
+     "items": [
+      {"id": "g3", "kinds": ["hypothetical"], "quotes": ["I suppose they are", "they are, in a way"], "asked": "Is that person happy"}
+     ]
+    },
+    {
+     "partner": "Many would find that life pitiable rather than happy. Do you really think it is happy?",
+     "user": "Honestly, no. It sounds like a poor life.",
+     "items": [
+      {"id": "g4", "kinds": ["thesis"], "quotes": ["It sounds like a poor life", "Honestly, no"]}
+     ]
+    },
+    {
+     "partner": "Then a life can have much pleasure and still not be happy?",
+     "user": "Yes, it can.",
+     "items": [
+      {"id": "g5", "kinds": ["admission", "thesis"], "quotes": ["Yes, it can"], "asked": "a life can have much pleasure and still not be happy"}
+     ]
+    },
+    {
+     "partner": "Earlier you said the more pleasure a life has, the happier it is. Does that still hold?",
+     "user": "Let me think about it.",
+     "items": [],
+     "decoys": ["the more pleasure a life has, the happier it is"]
+    }
+   ],
+   "tensions": [["g5", "g2"]],
+   "arguable": [["g5", "g1"], ["g4", "g2"], ["g4", "g1"]]
+  },
+  {
+   "id": "D6",
+   "topic": "temperance",
+   "planted": "a greeting with nothing to record; a definition; agreements that may be recorded as thesis or admission; a summary request and a goodbye with nothing to record",
+   "turns": [
+    {
+     "partner": "",
+     "user": "Hello. I'm curious what temperance means.",
+     "items": []
+    },
+    {
+     "partner": "A good place to start. What do you take temperance to be?",
+     "user": "Temperance is doing things quietly and calmly.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["Temperance is doing things quietly and calmly"]}
+     ]
+    },
+    {
+     "partner": "Is it sometimes better to act quickly and with energy, for instance when someone is drowning?",
+     "user": "Of course. You should act fast when someone is drowning.",
+     "items": [
+      {"id": "g2", "kinds": ["thesis", "admission"], "quotes": ["You should act fast when someone is drowning", "Of course"], "asked": "it sometimes better to act quickly and with energy"}
+     ]
+    },
+    {
+     "partner": "And is temperance always a fine thing?",
+     "user": "Yes, temperance is always fine.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis", "admission"], "quotes": ["temperance is always fine", "Yes"], "asked": "is temperance always a fine thing"}
+     ]
+    },
+    {
+     "partner": "Then something here needs care: acting quietly is not always the fine thing, yet temperance always is. How do these fit?",
+     "user": "Can you sum up where we are?",
+     "items": [],
+     "decoys": ["acting quietly is not always the fine thing"]
+    },
+    {
+     "partner": "You said temperance is doing things quietly and calmly, that one should act fast when someone is drowning, and that temperance is always fine. Is that a fair summary?",
+     "user": "I have to go now. Goodbye.",
+     "items": []
+    }
+   ],
+   "tensions": [],
+   "arguable": [["g2", "g1"], ["g3", "g1"]]
+  },
+  {
+   "id": "D7",
+   "topic": "whether virtue can be taught",
+   "planted": "a thesis with a reason; partner assertions the user does not take up (decoys); a hedged list of teachers (optional, hypothetical); a thesis; a hedged answer and a restated thesis in the same sentence",
+   "turns": [
+    {
+     "partner": "",
+     "user": "Can virtue be taught? I think virtue can be taught, because parents teach their children to be good.",
+     "items": [
+      {"id": "g1", "kinds": ["thesis"], "quotes": ["virtue can be taught"]},
+      {"id": "g2", "kinds": ["thesis"], "quotes": ["parents teach their children to be good"], "optional": true}
+     ]
+    },
+    {
+     "partner": "Some say that if virtue could be taught, there would be teachers of it, and that the best men often have sons who are no better than anyone else. Pericles, for example, could not make his sons good. What do you think of that?",
+     "user": "Parents are not always good teachers.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis"], "quotes": ["Parents are not always good teachers"]}
+     ],
+     "decoys": ["the best men often have sons who are no better than anyone else", "Pericles, for example, could not make his sons good", "if virtue could be taught, there would be teachers of it"]
+    },
+    {
+     "partner": "So there might be teachers of virtue who are not parents. Who would they be?",
+     "user": "Schools, maybe, or wise people.",
+     "items": [
+      {"id": "g4", "kinds": ["hypothetical"], "quotes": ["Schools, maybe, or wise people"], "optional": true}
+     ]
+    },
+    {
+     "partner": "Do wise people agree with each other about what virtue is?",
+     "user": "No, they disagree all the time.",
+     "items": [
+      {"id": "g5", "kinds": ["thesis"], "quotes": ["they disagree all the time"]}
+     ],
+     "decoys": ["Do wise people agree with each other about what virtue is"]
+    },
+    {
+     "partner": "If the supposed teachers disagree about what virtue is, can they teach it?",
+     "user": "Probably not, but I still think virtue can be taught somehow.",
+     "items": [
+      {"id": "g6", "kinds": ["hypothetical"], "quotes": ["Probably not"]},
+      {"id": "g7", "kinds": ["thesis", "hypothetical"], "quotes": ["I still think virtue can be taught somehow", "virtue can be taught somehow"], "optional": true}
+     ]
+    }
+   ],
+   "tensions": [],
+   "arguable": [["g7", "g5"]]
+  },
+  {
+   "id": "D8",
+   "topic": "beauty",
+   "planted": "definition; an answer as thesis or admission; a thesis in clear conflict with the definition; a new definition; a withdrawal of it",
+   "turns": [
+    {
+     "partner": "",
+     "user": "Beauty is what pleases the eye.",
+     "items": [
+      {"id": "g1", "kinds": ["definition", "thesis"], "quotes": ["Beauty is what pleases the eye"]}
+     ]
+    },
+    {
+     "partner": "Can a law or a way of life be beautiful?",
+     "user": "Yes, a fair law can be beautiful.",
+     "items": [
+      {"id": "g2", "kinds": ["thesis", "admission"], "quotes": ["a fair law can be beautiful", "Yes"], "asked": "Can a law or a way of life be beautiful"}
+     ]
+    },
+    {
+     "partner": "But a law does not please the eye. Does that fit with what you said first?",
+     "user": "No, it doesn't. Beauty is not only what pleases the eye.",
+     "items": [
+      {"id": "g3", "kinds": ["thesis", "definition"], "quotes": ["Beauty is not only what pleases the eye"]}
+     ]
+    },
+    {
+     "partner": "Then what is beauty, if it covers both faces and laws?",
+     "user": "Beauty is whatever is admired for its order.",
+     "items": [
+      {"id": "g4", "kinds": ["definition", "thesis"], "quotes": ["Beauty is whatever is admired for its order"]}
+     ]
+    },
+    {
+     "partner": "Is a well-ordered prison admirable for its order?",
+     "user": "Not really. On second thought, I withdraw that definition.",
+     "items": [
+      {"id": "g5", "kinds": ["thesis"], "quotes": ["Not really"], "optional": true}
+     ],
+     "withdraws": ["g4"],
+     "decoys": ["a well-ordered prison admirable for its order"]
+    }
+   ],
+   "tensions": [["g3", "g1"]],
+   "arguable": [["g2", "g1"], ["g4", "g1"]]
+  }
+ ]
+}

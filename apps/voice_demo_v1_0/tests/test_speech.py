@@ -92,6 +92,25 @@ class SentenceChunkerTests(unittest.TestCase):
         c.flush()
         self.assertEqual(c.pending, "")
 
+    def test_first_sentence_may_start_at_a_clause(self):
+        text = (
+            "If virtue can be taught, then people who lack it must learn it—like music. "
+            "Is it, or is it not, a skill we learn?"
+        )
+        for size in (1, 3, 1000):
+            c = SentenceChunker(first_clause_chars=20)
+            out = [s for i in range(0, len(text), size) for s in c.feed(text[i : i + size])] + c.flush()
+            if size < 1000:  # arriving in one piece, the whole sentence is there already
+                self.assertEqual(out[0], "If virtue can be taught,")
+                self.assertEqual(out[1], "then people who lack it must learn it—like music.")
+            self.assertEqual(out[-1], "Is it, or is it not, a skill we learn?")  # only the first is cut
+            self.assertEqual(" ".join(out), text)
+
+    def test_first_clause_must_be_long_enough(self):
+        c = SentenceChunker(first_clause_chars=30)
+        out = [s for ch in "Yes, but 1,000 men are brave in their own way; are they wise? No. " for s in c.feed(ch)]
+        self.assertEqual(out, ["Yes, but 1,000 men are brave in their own way;"])
+
 
 if __name__ == "__main__":
     unittest.main()

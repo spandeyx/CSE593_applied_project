@@ -45,6 +45,7 @@ class FakeBackend:
         self.prepared: list[Prepared] = []
         self.generate_calls = 0
         self.max_new_tokens_calls: list[int | None] = []
+        self.avoid_calls: list[list[str] | None] = []
 
     def prepare(self, system, history, user):
         if self.prepare_error:
@@ -53,15 +54,16 @@ class FakeBackend:
         self.prepared.append(p)
         return p
 
-    def generate(self, prepared, max_new_tokens=None):
+    def generate(self, prepared, max_new_tokens=None, avoid=None):
         self.generate_calls += 1
         self.max_new_tokens_calls.append(max_new_tokens)
+        self.avoid_calls.append(avoid)
         item = self.outputs.pop(0) if self.outputs else {"raw": "A default answer.", "generated_tokens": 3}
         if isinstance(item, Exception):
             raise item
         return {"generated_tokens": 3, "generation_reached_limit": False, "elapsed_seconds": 0.01, **item}
 
-    def stream(self, prepared, on_text, cancel=None, max_new_tokens=None):
+    def stream(self, prepared, on_text, cancel=None, max_new_tokens=None, avoid=None):
         """Emits the scripted answer word by word, honouring `cancel` like the real backend.
 
         `cancel_after_words=n` in an output item sets `cancel` after n words,
@@ -69,6 +71,7 @@ class FakeBackend:
         """
         self.generate_calls += 1
         self.max_new_tokens_calls.append(max_new_tokens)
+        self.avoid_calls.append(avoid)
         item = self.outputs.pop(0) if self.outputs else {"raw": "A default answer."}
         if isinstance(item, Exception):
             raise item

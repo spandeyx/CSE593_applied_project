@@ -56,6 +56,10 @@ def clean_for_speech(text: str) -> str:
 _BOUNDARY = re.compile(r'[.!?…]["”’)\]]*\s+|\n\s*\n|\n(?=\s*(?:[-*•+]|\d+[.)])\s)')  # noqa: RUF001
 
 
+# A place inside a sentence where a voice can pause: after a comma, semicolon or colon, or at a dash.
+_CLAUSE = re.compile(r'[,;:]["”’)\]]*\s+|\s*—\s*')  # noqa: RUF001
+
+
 class SentenceChunker:
     """Accumulates streamed text and yields complete sentences.
 
@@ -64,10 +68,15 @@ class SentenceChunker:
     items are hard boundaries. At punctuation boundaries, fragments shorter
     than `min_chars` ("Yes.") are merged with the next sentence to avoid
     choppy speech. Call `flush()` at the end of the stream for the remainder.
+
+    `first_clause_chars`: the very first sentence may be cut once, at the first
+    clause end after at least this many characters, so that the voice starts
+    sooner. Later sentences stay whole.
     """
 
-    def __init__(self, min_chars: int = 20):
+    def __init__(self, min_chars: int = 20, first_clause_chars: int | None = None):
         self.min_chars = min_chars
+        self._first_clause = first_clause_chars
         self._buf = ""
 
     def feed(self, fragment: str) -> list[str]:
@@ -81,6 +90,16 @@ class SentenceChunker:
                 out.append(candidate)
                 start = m.end()
         self._buf = self._buf[start:]
+        if out:
+            self._first_clause = None
+        elif self._first_clause is not None:
+            for m in _CLAUSE.finditer(self._buf):
+                # A match at the very end may still grow (more spaces, a closing quote): wait for the next fragment.
+                if m.end() < len(self._buf) and len(self._buf[: m.end()].strip()) >= self._first_clause:
+                    out.append(self._buf[: m.end()].strip())
+                    self._buf = self._buf[m.end() :]
+                    self._first_clause = None
+                    break
         return out
 
     @property
